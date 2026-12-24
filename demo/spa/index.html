@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mộc An Spa — Gội Đầu Dưỡng Sinh &amp; Chăm Sóc Cơ Thể</title>
+<meta name="description" content="Mộc An Spa: gội đầu dưỡng sinh, massage body thảo dược, chăm sóc da chuyên sâu. Mẫu demo bởi Nori Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f4ea;--ink:#2c3327;--muted:#6f7566;--line:#e4dcc9;--card:#fffdf7;--sage:#6f8563;--sage-d:#526545;--sage-l:#e6ecdd;--gold:#b08d45;--gold-l:#f3e8cf}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:"Plus Jakarta Sans","Be Vietnam Pro",sans-serif;letter-spacing:-.02em;line-height:1.22}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+a{color:inherit;text-decoration:none}
+.demo-bar{background:#2c3327;color:#fff;font-size:13px;padding:9px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.demo-bar a{font-weight:700;color:#e8cf95;white-space:nowrap}
+.app{width:min(600px,100%);margin:0 auto;padding-bottom:120px}
+.hero{margin:14px 16px 0;border-radius:26px;padding:26px 20px 22px;background:linear-gradient(160deg,#eef1e4 0%,#dfe8d6 55%,#c9d6bd 100%);border:1px solid #d6dfc9;position:relative;overflow:hidden}
+.hero::after{content:"🌿";position:absolute;right:6px;top:0;font-size:96px;opacity:.22}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.hero h1{font-size:32px;font-weight:800;margin:6px 0 8px;color:#2f3b29}
+.hero p{font-size:15px;color:#4f5a47;max-width:420px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chips span{background:rgba(255,255,255,.7);border:1px solid #d6dfc9;padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:600}
+.hero .bk{margin-top:18px;display:inline-flex;align-items:center;gap:8px;background:var(--sage-d);color:#fff;padding:13px 20px;border-radius:999px;font-weight:700;min-height:48px}
+.sec{padding:28px 16px 0}
+.sec h2{font-size:22px;font-weight:800}
+.sec .sub{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px;display:grid;grid-template-columns:52px 1fr;gap:12px}
+.svc .ic{width:52px;height:52px;border-radius:16px;background:var(--sage-l);display:grid;place-items:center;font-size:26px}
+.svc h3{font-size:17px}
+.svc p{font-size:13.5px;color:var(--muted);margin-top:3px}
+.opts{grid-column:1/-1;display:grid;gap:8px;margin-top:4px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:#faf7ee;border:1px solid var(--line)}
+.opt .t{font-size:14px;font-weight:600}
+.opt .t small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+.opt .pr{font-weight:800;color:var(--sage-d);white-space:nowrap}
+.opt button{flex:none;padding:8px 12px;border-radius:10px;background:var(--gold-l);color:#7a5f25;font-weight:700;font-size:13px;min-height:36px}
+.booking{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.lbl{font-size:13px;font-weight:700;color:var(--muted);display:block;margin:14px 0 8px}
+.lbl:first-child{margin-top:0}
+select,input{width:100%;border:1px solid var(--line);border-radius:14px;padding:13px 12px;font:inherit;background:#fff;color:var(--ink);min-height:48px}
+.days,.times{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.days::-webkit-scrollbar,.times::-webkit-scrollbar{display:none}
+.day{flex:none;width:62px;padding:9px 0;border-radius:14px;border:1px solid var(--line);background:#fff;text-align:center}
+.day small{display:block;font-size:11.5px;color:var(--muted);font-weight:600}
+.day b{font-size:17px}
+.day.on,.time.on{background:var(--sage-d);border-color:var(--sage-d);color:#fff}
+.day.on small{color:#e6ecdd}
+.time{flex:none;padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14px;min-height:42px}
+.time:disabled{opacity:.35;text-decoration:line-through}
+.summary{margin-top:16px;border-radius:16px;background:linear-gradient(160deg,#f6f1e2,#f1ead6);border:1px solid #e6dcc2;padding:14px}
+.summary h3{font-size:14px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.summary .r{display:flex;justify-content:space-between;gap:10px;padding:6px 0;font-size:14.5px;border-bottom:1px dashed #e0d5b8}
+.summary .r:last-child{border-bottom:0}
+.summary .r span{color:var(--muted)}
+.summary .r b{text-align:right}
+.cta{width:100%;margin-top:14px;min-height:52px;border-radius:16px;background:var(--sage-d);color:#fff;font-weight:800;font-size:16px}
+.cta:disabled{opacity:.45}
+.err{color:#a4432c;font-size:13px;margin-top:8px;min-height:18px}
+.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));width:min(568px,calc(100% - 32px));z-index:30}
+.sticky button{width:100%;min-height:52px;border-radius:18px;background:var(--sage-d);color:#fff;font-weight:800;font-size:16px;box-shadow:0 14px 30px rgba(50,70,40,.28)}
+.ov{position:fixed;inset:0;background:rgba(30,36,26,.5);z-index:40;opacity:0;pointer-events:none;transition:.25s}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;width:min(600px,100%);transform:translate(-50%,105%);background:var(--card);border-radius:24px 24px 0 0;z-index:41;padding:10px 18px calc(20px + env(safe-area-inset-bottom));transition:transform .3s cubic-bezier(.2,.8,.2,1);max-height:92vh;overflow:auto}
+.sheet.on{transform:translate(-50%,0)}
+.grab{width:44px;height:5px;border-radius:9px;background:#d9d2bf;margin:2px auto 12px}
+.done{text-align:center}
+.done .ic{width:70px;height:70px;border-radius:50%;background:var(--sage-l);display:grid;place-items:center;font-size:34px;margin:4px auto 10px}
+.done h2{font-size:21px}
+.done p{color:var(--muted);font-size:14px;margin-top:4px}
+.code{display:inline-block;margin:10px 0 4px;padding:7px 14px;border-radius:12px;background:var(--gold-l);font-weight:800;letter-spacing:.06em}
+.foot{padding:28px 16px 0;text-align:center;font-size:13px;color:var(--muted)}
+.foot a{color:var(--sage-d);font-weight:700}
+</style>
+</head>
+<body>
+<div class="demo-bar"><span>Mẫu demo bởi Nori Studio</span><a href="../../">← Về Nori Studio</a></div>
+<div class="app">
+  <header class="hero">
+    <div class="eyebrow">Wellness · Thảo mộc Việt</div>
+    <h1>Mộc An Spa</h1>
+    <p>Không gian thư giãn với liệu trình thảo dược tự nhiên. Xem bảng giá minh bạch và giữ chỗ chỉ trong 1 phút.</p>
+    <div class="chips"><span>★ 4,9 · 320 đánh giá</span><span>9:00 – 21:00</span><span>Phòng riêng tư</span></div>
+    <a class="bk" href="#dat-lich">Đặt lịch ngay →</a>
+  </header>
+
+  <section class="sec" id="lieu-trinh">
+    <h2>Liệu trình &amp; bảng giá</h2>
+    <p class="sub">Giá niêm yết rõ ràng, không phụ phí.</p>
+    <div id="services"></div>
+  </section>
+
+  <section class="sec" id="dat-lich">
+    <h2>Đặt lịch giữ chỗ</h2>
+    <p class="sub">Chọn dịch vụ, ngày và khung giờ — xem tóm tắt ngay bên dưới.</p>
+    <div class="booking">
+      <label class="lbl" for="svc">Dịch vụ</label>
+      <select id="svc"></select>
+      <label class="lbl">Ngày</label>
+      <div class="days" id="days"></div>
+      <label class="lbl">Khung giờ</label>
+      <div class="times" id="times"></div>
+      <label class="lbl" for="name">Họ tên</label>
+      <input id="name" type="text" maxlength="40" placeholder="Ví dụ: Chị Lan" autocomplete="name">
+      <label class="lbl" for="phone">Số điện thoại / Zalo</label>
+      <input id="phone" type="tel" maxlength="15" placeholder="09xx xxx xxx" autocomplete="tel">
+      <div class="summary" id="summary" aria-live="polite"></div>
+      <div class="err" id="err"></div>
+      <button class="cta" id="book">Xác nhận đặt lịch</button>
+    </div>
+  </section>
+  <p class="foot">Thông tin trong trang chỉ mang tính minh hoạ cho bản demo.<br><a href="../../">Mẫu demo bởi Nori Studio — xem gói website 1.990.000đ →</a></p>
+</div>
+
+<div class="sticky"><button id="goBook">🌿 Đặt lịch giữ chỗ</button></div>
+<div class="ov" id="ov"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Xác nhận lịch hẹn">
+  <div class="grab"></div>
+  <div id="sheetBody"></div>
+</section>
+
+<script>
+(function(){
+var S=[
+ {g:"Gội đầu dưỡng sinh",ic:"💆‍♀️",d:"Gội thảo mộc, massage đầu – cổ – vai, thư giãn sâu.",o:[{n:"Gội đầu dưỡng sinh cơ bản",m:45,p:150000},{n:"Gội đầu dưỡng sinh chuyên sâu",m:70,p:250000}]},
+ {g:"Massage Body thảo dược",ic:"🌿",d:"Tinh dầu thảo mộc ấm, đá nóng, giảm căng cơ.",o:[{n:"Massage body thảo dược",m:60,p:320000},{n:"Massage body đá nóng",m:90,p:450000}]},
+ {g:"Chăm sóc da chuyên sâu",ic:"✨",d:"Làm sạch, cấp ẩm và phục hồi da với mặt nạ thiên nhiên.",o:[{n:"Chăm sóc da cơ bản",m:60,p:290000},{n:"Chăm sóc da chuyên sâu",m:90,p:490000}]}
+];
+var OPTS=[];S.forEach(function(s,gi){s.o.forEach(function(o,oi){OPTS.push({id:gi+"-"+oi,g:s.g,n:o.n,m:o.m,p:o.p})})});
+var TIMES=["09:00","10:00","11:00","13:30","14:30","15:30","16:30","18:00","19:00","20:00"];
+var THU=["CN","T2","T3","T4","T5","T6","T7"];
+var sel={opt:OPTS[0].id,day:0,time:null};
+var $=function(id){return document.getElementById(id)};
+var vnd=function(n){return n.toLocaleString("vi-VN")+"đ"};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+var DAYS=[];for(var i=0;i<7;i++){var d=new Date();d.setDate(d.getDate()+i);DAYS.push(d)}
+function fmtDay(d,i){return (i===0?"Hôm nay":i===1?"Ngày mai":THU[d.getDay()])+", "+String(d.getDate()).padStart(2,"0")+"/"+(String(d.getMonth()+1).padStart(2,"0"))}
+function cur(){return OPTS.find(function(o){return o.id===sel.opt})}
+function renderServices(){
+  $("services").innerHTML=S.map(function(s,gi){
+    return '<article class="svc"><div class="ic">'+s.ic+'</div><div><h3>'+s.g+'</h3><p>'+s.d+'</p></div><div class="opts">'+s.o.map(function(o,oi){
+      return '<div class="opt"><div class="t">'+o.n+'<small>⏱ '+o.m+' phút</small></div><div class="pr">'+vnd(o.p)+'</div><button data-pick="'+gi+'-'+oi+'">Chọn</button></div>'}).join("")+'</div></article>';
+  }).join("");
+}
+function renderSelect(){$("svc").innerHTML=OPTS.map(function(o){return '<option value="'+o.id+'"'+(o.id===sel.opt?' selected':'')+'>'+o.n+' · '+o.m+' phút · '+vnd(o.p)+'</option>'}).join("")}
+function renderDays(){$("days").innerHTML=DAYS.map(function(d,i){return '<button class="day'+(i===sel.day?' on':'')+'" data-day="'+i+'"><small>'+(i===0?'Hôm nay':THU[d.getDay()])+'</small><b>'+d.getDate()+'</b><small>Th'+(d.getMonth()+1)+'</small></button>'}).join("")}
+function busy(i,t){var h=parseInt(t,10);return ((i*3+h)%5===0)}
+function renderTimes(){
+  var now=new Date();
+  $("times").innerHTML=TIMES.map(function(t){
+    var past=false;if(sel.day===0){var p=t.split(":");past=(+p[0]<now.getHours())||(+p[0]===now.getHours()&&+p[1]<=now.getMinutes())}
+    var dis=past||busy(sel.day,t);
+    if(dis&&sel.time===t)sel.time=null;
+    return '<button class="time'+(t===sel.time?' on':'')+'" data-time="'+t+'"'+(dis?' disabled':'')+'>'+t+'</button>'}).join("");
+}
+function renderSummary(){
+  var o=cur();
+  $("summary").innerHTML='<h3>Tóm tắt lịch hẹn</h3>'
+   +'<div class="r"><span>Dịch vụ</span><b>'+o.n+'</b></div>'
+   +'<div class="r"><span>Thời lượng</span><b>'+o.m+' phút</b></div>'
+   +'<div class="r"><span>Ngày</span><b>'+fmtDay(DAYS[sel.day],sel.day)+'</b></div>'
+   +'<div class="r"><span>Giờ</span><b>'+(sel.time||'Chưa chọn')+'</b></div>'
+   +'<div class="r"><span>Giá niêm yết</span><b style="color:var(--sage-d)">'+vnd(o.p)+'</b></div>';
+}
+function refresh(){renderSelect();renderDays();renderTimes();renderSummary()}
+function openSheet(html){$("sheetBody").innerHTML=html;$("ov").classList.add("on");$("sheet").classList.add("on");document.body.style.overflow="hidden"}
+function closeSheet(){$("ov").classList.remove("on");$("sheet").classList.remove("on");document.body.style.overflow=""}
+document.addEventListener("click",function(e){
+  var t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.pick){sel.opt=t.dataset.pick;refresh();$("dat-lich").scrollIntoView({behavior:"smooth"})}
+  else if(t.dataset.day!==undefined){sel.day=+t.dataset.day;renderDays();renderTimes();renderSummary()}
+  else if(t.dataset.time){sel.time=t.dataset.time;renderTimes();renderSummary();$("err").textContent=""}
+  else if(t.id==="goBook"){$("dat-lich").scrollIntoView({behavior:"smooth"})}
+  else if(t.id==="book"){
+    var name=$("name").value.trim(),phone=$("phone").value.trim();
+    if(!sel.time){$("err").textContent="Bạn chọn giúp một khung giờ nhé.";return}
+    if(!name){$("err").textContent="Bạn nhập giúp họ tên nhé.";$("name").focus();return}
+    if(!/^[0-9 +]{9,15}$/.test(phone)){$("err").textContent="Số điện thoại chưa hợp lệ.";$("phone").focus();return}
+    $("err").textContent="";
+    var o=cur(),code="MA-"+Math.floor(1000+Math.random()*9000);
+    openSheet('<div class="done"><div class="ic">🌿</div><h2>Đã giữ chỗ cho '+esc(name)+'!</h2><p>Mộc An Spa sẽ liên hệ qua '+esc(phone)+' để xác nhận.</p><div class="code">Mã lịch hẹn '+code+'</div></div>'
+     +'<div class="summary"><h3>Lịch hẹn của bạn</h3><div class="r"><span>Dịch vụ</span><b>'+o.n+'</b></div><div class="r"><span>Thời lượng</span><b>'+o.m+' phút</b></div><div class="r"><span>Thời gian</span><b>'+sel.time+' · '+fmtDay(DAYS[sel.day],sel.day)+'</b></div><div class="r"><span>Giá niêm yết</span><b>'+vnd(o.p)+'</b></div></div>'
+     +'<p style="text-align:center;font-size:12px;color:var(--muted);margin-top:10px">(Đây là bản demo, không phát sinh lịch hẹn thật.)</p><button class="cta" id="closeSheet">Đóng</button>');
+  }
+  else if(t.id==="closeSheet"){closeSheet()}
+});
+$("svc").addEventListener("change",function(e){sel.opt=e.target.value;renderSummary()});
+$("ov").addEventListener("click",closeSheet);
+renderServices();refresh();
+})();
+</script>
+</body>
+</html>

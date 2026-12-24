@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nori Studio — Website Mặt Tiền Số & Đặt Lịch Cho Quán Cafe, Spa, Shop Online</title>
+<meta name="description" content="Website mặt tiền số & đặt lịch chuyên nghiệp cho quán cafe, spa, shop online. Trọn gói 1.990.000đ · Bàn giao 48h.">
+<meta property="og:title" content="Nori Studio — Website Mặt Tiền Số & Đặt Lịch">
+<meta property="og:description" content="Trọn gói 1.990.000đ · Bàn giao 48h · Tặng bảo hành 30 ngày">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f3;--ink:#1b1a17;--muted:#6b665e;--line:#e8e1d6;--card:#fff;--accent:#c8552b;--accent-d:#a5421d;--dark:#1f1d1a;--gold:#b8893b;--ok:#2e7d4f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Be Vietnam Pro",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;overflow-x:hidden}
+h1,h2,h3,.display{font-family:"Plus Jakarta Sans","Be Vietnam Pro",sans-serif;letter-spacing:-.02em;line-height:1.2}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s,background .2s,box-shadow .2s;min-height:48px}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(200,85,43,.28)}
+.btn-primary:hover{background:var(--accent-d)}
+.btn-ghost{border:1.5px solid var(--line);background:#fff}
+.btn-dark{background:var(--dark);color:#fff}
+.nav{position:sticky;top:0;z-index:40;background:rgba(251,248,243,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:18px}
+.logo i{width:32px;height:32px;border-radius:10px;background:var(--dark);color:#fff;display:grid;place-items:center;font-style:normal;font-size:15px}
+.nav-links{display:none;gap:26px;font-weight:600;font-size:15px;color:var(--muted)}
+.nav .btn{padding:10px 16px;min-height:40px;font-size:14px}
+.hero{padding:44px 0 28px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--muted)}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block}
+.hero h1{font-size:clamp(30px,7.6vw,56px);font-weight:800;margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:600px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-cta .btn{flex:1 1 160px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 12px}
+.stat b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:clamp(17px,4.6vw,24px);font-weight:800}
+.stat span{font-size:12.5px;color:var(--muted)}
+section{padding:48px 0}
+.sec-head{margin-bottom:22px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.sec-head h2{font-size:clamp(24px,5.6vw,38px);font-weight:800;margin-top:6px}
+.sec-head p{color:var(--muted);margin-top:8px;max-width:620px}
+.demos{display:grid;gap:16px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.demo:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(30,25,15,.08)}
+.mock{height:190px;position:relative;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+.mock .tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.9);color:#222}
+.mock h3{font-size:22px;font-weight:800}
+.mock small{opacity:.85;font-size:13px}
+.m-cafe{background:radial-gradient(120% 100% at 100% 0%,#c98a4b 0%,#6b3e1e 55%,#2e1a0e 100%)}
+.m-spa{background:radial-gradient(120% 100% at 0% 0%,#dfe8d6 0%,#8fa684 55%,#4d6347 100%);color:#1f2a1c}
+.m-shop{background:radial-gradient(120% 100% at 100% 100%,#f3d9a4 0%,#d8a35d 40%,#3b2f2a 100%)}
+.demo-body{padding:18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.demo-body ul{list-style:none;display:grid;gap:6px;font-size:14.5px;color:var(--muted)}
+.demo-body li::before{content:"✓";color:var(--ok);font-weight:800;margin-right:8px}
+.demo-body .btn{margin-top:auto}
+.pricing{background:var(--dark);color:#fff;border-radius:28px;padding:26px 20px;display:grid;gap:22px}
+.price-main .kicker{color:#f0b48f}
+.price-main h2{font-size:clamp(24px,5.6vw,36px);margin-top:6px}
+.price-num{font-family:"Plus Jakarta Sans",sans-serif;font-size:clamp(38px,10vw,58px);font-weight:800;margin:14px 0 4px}
+.price-num small{font-size:18px;font-weight:600;opacity:.7}
+.price-sub{color:#cfc8bd;font-size:15px}
+.inc{list-style:none;display:grid;gap:10px;margin-top:18px}
+.inc li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.inc li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:12px;font-weight:800;color:#f0b48f}
+.pay{background:#fff;color:var(--ink);border-radius:20px;padding:20px}
+.pay h3{font-size:17px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.row:last-of-type{border-bottom:0}
+.row span{color:var(--muted)}
+.row b{text-align:right}
+.pay .btn{width:100%;margin-top:14px}
+.steps{display:grid;gap:12px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;gap:14px}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:12px;background:#f3e6dc;color:var(--accent);display:grid;place-items:center;font-weight:800}
+.step h3{font-size:16px}
+.step p{font-size:14.5px;color:var(--muted)}
+.faq{display:grid;gap:10px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 18px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding-bottom:16px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:28px 0 110px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,243,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;gap:10px}
+.sticky-cta .btn{flex:1}
+.overlay{position:fixed;inset:0;background:rgba(20,16,12,.55);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
+.overlay.on{opacity:1;pointer-events:auto}
+.modal{position:fixed;left:0;right:0;bottom:0;z-index:61;background:#fff;border-radius:24px 24px 0 0;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding:10px 18px calc(22px + env(safe-area-inset-bottom))}
+.modal.on{transform:none}
+.grab{width:44px;height:5px;border-radius:9px;background:#ddd6cb;margin:4px auto 12px}
+.modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.modal-head h3{font-size:19px}
+.x{width:38px;height:38px;border-radius:50%;background:#f3efe8;font-size:20px;display:grid;place-items:center}
+.qr{margin:14px auto 6px;width:min(280px,78vw);border:1px solid var(--line);border-radius:18px;padding:8px;background:#fff}
+.qr img{width:100%;border-radius:12px;min-height:200px;background:#f6f3ee}
+.amount{text-align:center;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:28px;color:var(--accent)}
+.bank{margin-top:12px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.bank .r{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.bank .r:last-child{border-bottom:0}
+.bank small{display:block;color:var(--muted);font-size:12.5px}
+.bank b{font-size:15.5px;word-break:break-all}
+.copy{flex:none;padding:8px 12px;border-radius:10px;background:#f3efe8;font-weight:700;font-size:13px;min-height:36px}
+.copy.done{background:#e3f2e8;color:var(--ok)}
+.note{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--dark);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (min-width:760px){
+ .nav-links{display:flex}
+ .hero{padding:72px 0 40px}
+ .demos{grid-template-columns:repeat(3,1fr)}
+ .pricing{grid-template-columns:1.2fr 1fr;padding:40px;align-items:center}
+ .steps{grid-template-columns:repeat(4,1fr)}
+ .step{flex-direction:column}
+ .hero-cta .btn{flex:0 0 auto;padding-inline:26px}
+ .sticky-cta{display:none}
+ .modal{left:50%;right:auto;bottom:auto;top:50%;width:440px;border-radius:24px;transform:translate(-50%,-46%) scale(.96);opacity:0}
+ .modal.on{transform:translate(-50%,-50%) scale(1);opacity:1}
+ footer{padding-bottom:28px}
+}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="./"><i>N</i>Nori Studio</a>
+  <nav class="nav-links"><a href="#demo">Mẫu demo</a><a href="#bang-gia">Bảng giá</a><a href="#quy-trinh">Quy trình</a><a href="#faq">Hỏi đáp</a></nav>
+  <button class="btn btn-dark" data-open>Đặt cọc 50%</button>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <span class="pill"><b></b> Dành cho quán cafe, spa &amp; shop online</span>
+  <h1>Website <em>Mặt Tiền Số</em> &amp; Đặt Lịch Chuyên Nghiệp Cho Quán Cafe, Spa, Shop Online</h1>
+  <p class="lead">Trọn gói <strong>1.990.000đ</strong> · Bàn giao <strong>48h</strong>. Khách xem menu, bảng giá và đặt lịch ngay trên điện thoại — không cần inbox hỏi giá.</p>
+  <div class="hero-cta">
+    <a class="btn btn-primary" href="#demo">Xem 3 mẫu demo</a>
+    <button class="btn btn-ghost" data-open>Đặt cọc 50% (995.000đ)</button>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>1.990.000đ</b><span>Trọn gói, không phí ẩn</span></div>
+    <div class="stat"><b>48h</b><span>Bàn giao sau khi chốt nội dung</span></div>
+    <div class="stat"><b>30 ngày</b><span>Tặng bảo hành</span></div>
+  </div>
+</div></section>
+
+<section id="demo"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Mẫu demo tương tác</div><h2>Bấm thử ngay trên điện thoại</h2><p>Mỗi mẫu là một website thật, chạy mượt trên mobile. Anh/chị thử chọn món, đặt lịch, thêm giỏ hàng như khách của mình.</p></div>
+  <div class="demos">
+    <a class="demo" href="./demo/cafe/">
+      <div class="mock m-cafe"><span class="tag">☕ Quán Cafe</span><h3>Lá &amp; Rang Coffee</h3><small>Menu specialty · Giỏ hàng · Đặt món</small></div>
+      <div class="demo-body"><ul><li>Menu theo danh mục, giá rõ ràng</li><li>Giỏ hàng tăng/giảm số lượng</li><li>Xác nhận đơn nhanh</li></ul><span class="btn btn-dark">Mở demo Cafe →</span></div>
+    </a>
+    <a class="demo" href="./demo/spa/">
+      <div class="mock m-spa"><span class="tag">🌿 Spa &amp; Dưỡng sinh</span><h3>Mộc An Spa</h3><small>Liệu trình · Bảng giá · Đặt lịch</small></div>
+      <div class="demo-body"><ul><li>Liệu trình kèm thời lượng &amp; giá</li><li>Chọn ngày, giờ, dịch vụ</li><li>Tóm tắt lịch hẹn tức thì</li></ul><span class="btn btn-dark">Mở demo Spa →</span></div>
+    </a>
+    <a class="demo" href="./demo/shop/">
+      <div class="mock m-shop"><span class="tag">👗 Shop Online</span><h3>Sợi &amp; Nắng Studio</h3><small>Catalog · Size/màu · Đặt nhanh</small></div>
+      <div class="demo-body"><ul><li>Lọc sản phẩm theo danh mục</li><li>Chọn size &amp; màu</li><li>Giỏ hàng &amp; tóm tắt đơn</li></ul><span class="btn btn-dark">Mở demo Shop →</span></div>
+    </a>
+  </div>
+</div></section>
+
+<section id="bang-gia"><div class="wrap">
+  <div class="pricing">
+    <div class="price-main">
+      <div class="kicker">Bảng giá minh bạch</div>
+      <h2>Gói Mặt Tiền Số trọn bộ</h2>
+      <div class="price-num">1.990.000đ <small>/ trọn gói</small></div>
+      <p class="price-sub">Cọc 50% = <strong>995.000đ</strong> khi bắt đầu · Thanh toán phần còn lại khi bàn giao.</p>
+      <ul class="inc">
+        <li>01 Website/Landing Page chuẩn mobile, tối ưu cho điện thoại</li>
+        <li>Menu / bảng giá dịch vụ / catalog sản phẩm rõ ràng</li>
+        <li>Nút đặt lịch, đặt món hoặc đặt hàng 1 chạm (Zalo / gọi điện)</li>
+        <li>05 ảnh thiết kế nội dung + 03 clip ngắn Reels/TikTok (9:16)</li>
+        <li>Bàn giao trong 48h sau khi chốt nội dung</li>
+        <li>Tặng bảo hành 30 ngày, hỗ trợ chỉnh sửa nội dung</li>
+      </ul>
+    </div>
+    <div class="pay">
+      <h3>Thanh toán theo 2 đợt</h3>
+      <div class="row"><span>Tổng trọn gói</span><b>1.990.000đ</b></div>
+      <div class="row"><span>Đợt 1 · Cọc 50%</span><b>995.000đ</b></div>
+      <div class="row"><span>Đợt 2 · Khi bàn giao</span><b>995.000đ</b></div>
+      <div class="row"><span>Thời gian bàn giao</span><b>48 giờ</b></div>
+      <div class="row"><span>Bảo hành</span><b>30 ngày (tặng)</b></div>
+      <button class="btn btn-primary" data-open>Đặt cọc 50% qua VietQR</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="quy-trinh"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Quy trình</div><h2>4 bước, gọn trong 48 giờ</h2></div>
+  <div class="steps">
+    <div class="step"><div><h3>Chốt nội dung</h3><p>Anh/chị gửi logo, menu/bảng giá, ảnh quán qua Zalo.</p></div></div>
+    <div class="step"><div><h3>Đặt cọc 50%</h3><p>Chuyển 995.000đ qua VietQR VPBank để bắt đầu dựng.</p></div></div>
+    <div class="step"><div><h3>Duyệt bản nháp</h3><p>Gửi link xem thử trên điện thoại, chỉnh theo góp ý.</p></div></div>
+    <div class="step"><div><h3>Bàn giao</h3><p>Thanh toán phần còn lại, nhận website + ảnh + clip, bảo hành 30 ngày.</p></div></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Hỏi đáp</div><h2>Câu hỏi thường gặp</h2></div>
+  <div class="faq">
+    <details open><summary>Tôi chưa có website, có làm được không?</summary><p>Được. Bên em dựng từ đầu dựa trên Fanpage, Google Maps và ảnh anh/chị đang có.</p></details>
+    <details><summary>Giá 1.990.000đ đã gồm những gì?</summary><p>01 website chuẩn mobile, 05 ảnh thiết kế nội dung, 03 clip ngắn Reels/TikTok, bàn giao 48h và bảo hành 30 ngày.</p></details>
+    <details><summary>Thanh toán thế nào?</summary><p>Cọc 50% (995.000đ) khi bắt đầu, 50% còn lại khi bàn giao. Chuyển khoản VPBank qua mã VietQR.</p></details>
+    <details><summary>Sau bàn giao có được sửa không?</summary><p>Có. Trong 30 ngày bảo hành, bên em hỗ trợ chỉnh sửa nội dung như giá, món, hình ảnh.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Nori Studio · Website mặt tiền số cho SMB Việt Nam</span><span>Liên hệ: Quốc Anh Trần — Nori Studio</span></div></footer>
+
+<div class="sticky-cta"><a class="btn btn-ghost" href="#demo">Xem demo</a><button class="btn btn-primary" data-open>Đặt cọc 995.000đ</button></div>
+
+<div class="overlay" id="ov"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="grab"></div>
+  <div class="modal-head"><h3 id="mt">Đặt cọc 50% qua VietQR VPBank</h3><button class="x" id="close" aria-label="Đóng">×</button></div>
+  <div class="amount">995.000đ</div>
+  <div class="qr"><img src="https://img.vietqr.io/image/VPB-0366885632-compact2.png?amount=995000&amp;addInfo=COC%20NORI%20STUDIO&amp;accountName=TRAN%20QUOC%20ANH" alt="Mã VietQR VPBank đặt cọc 995.000đ Nori Studio" loading="lazy"></div>
+  <p class="note">Mở app ngân hàng bất kỳ → Quét QR. Số tiền và nội dung đã điền sẵn.</p>
+  <div class="bank">
+    <div class="r"><div><small>Ngân hàng</small><b>VPBank</b></div></div>
+    <div class="r"><div><small>Số tài khoản</small><b id="stk">0366885632</b></div><button class="copy" data-copy="0366885632">Sao chép</button></div>
+    <div class="r"><div><small>Chủ tài khoản</small><b>TRAN QUOC ANH</b></div><button class="copy" data-copy="TRAN QUOC ANH">Sao chép</button></div>
+    <div class="r"><div><small>Số tiền</small><b>995.000đ</b></div><button class="copy" data-copy="995000">Sao chép</button></div>
+    <div class="r"><div><small>Nội dung chuyển khoản</small><b>COC NORI STUDIO</b></div><button class="copy" data-copy="COC NORI STUDIO">Sao chép</button></div>
+  </div>
+  <p class="note">Sau khi chuyển khoản, anh/chị nhắn lại giúp em ảnh biên lai để xác nhận và bắt đầu dựng nhé.</p>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var ov=document.getElementById('ov'),md=document.getElementById('modal'),toast=document.getElementById('toast'),tt;
+  function open(){ov.classList.add('on');md.classList.add('on');document.body.style.overflow='hidden'}
+  function close(){ov.classList.remove('on');md.classList.remove('on');document.body.style.overflow=''}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',open)});
+  ov.addEventListener('click',close);document.getElementById('close').addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  function show(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},1800)}
+  function fallback(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-copy');
+      var done=function(){var o=b.textContent;b.textContent='Đã chép ✓';b.classList.add('done');show('Đã sao chép: '+t);setTimeout(function(){b.textContent=o;b.classList.remove('done')},1600)};
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,function(){fallback(t);done()})}else{fallback(t);done()}
+    });
+  });
+})();
+</script>
+</body>
+</html>

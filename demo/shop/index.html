@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sợi &amp; Nắng Studio — Thời Trang &amp; Lifestyle</title>
+<meta name="description" content="Sợi & Nắng Studio: catalog thời trang linen, váy, phụ kiện. Mẫu demo bởi Nori Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f2;--ink:#2b2522;--muted:#7b706a;--line:#e9e0d6;--card:#fff;--brand:#3b2f2a;--sand:#d8a35d;--sand-l:#f6ead6;--ok:#2e7d4f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:"Plus Jakarta Sans","Be Vietnam Pro",sans-serif;letter-spacing:-.02em;line-height:1.2}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+a{color:inherit;text-decoration:none}
+.demo-bar{background:#1f1d1a;color:#fff;font-size:13px;padding:9px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.demo-bar a{font-weight:700;color:#f0b48f;white-space:nowrap}
+.app{width:min(1040px,100%);margin:0 auto;padding-bottom:110px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 4px}
+.brand{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:19px}
+.brand small{display:block;font-family:"Be Vietnam Pro",sans-serif;font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.bag{position:relative;width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid var(--line);font-size:20px;display:grid;place-items:center}
+.bag .n{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;border-radius:10px;background:var(--sand);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;padding:0 5px}
+.bag .n:empty,.bag .n[data-z="0"]{display:none}
+.hero{margin:10px 16px 0;border-radius:24px;padding:26px 20px;background:linear-gradient(135deg,#f6ead6 0%,#ecd3ab 60%,#d8a35d 100%);position:relative;overflow:hidden}
+.hero::after{content:"🌾";position:absolute;right:8px;bottom:-10px;font-size:100px;opacity:.3}
+.hero small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#7a5a2a}
+.hero h1{font-size:clamp(26px,7vw,40px);font-weight:800;margin:6px 0 6px;max-width:520px}
+.hero p{font-size:14.5px;color:#5b4630;max-width:440px}
+.filters{display:flex;gap:8px;padding:18px 16px 12px;overflow-x:auto;scrollbar-width:none;position:sticky;top:0;background:linear-gradient(var(--bg) 82%,rgba(250,247,242,0));z-index:15}
+.filters::-webkit-scrollbar{display:none}
+.f{flex:none;padding:9px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:14px;color:var(--muted);min-height:40px}
+.f.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:0 16px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-align:left}
+.ph{aspect-ratio:4/5;display:grid;place-items:center;font-size:64px;position:relative}
+.ph .new{position:absolute;top:10px;left:10px;background:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;color:var(--brand)}
+.pb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pb h3{font-size:14.5px;font-weight:700}
+.pb .c{font-size:12px;color:var(--muted)}
+.pb .pr{font-weight:800;font-size:15px;margin-top:auto}
+.pb .pr s{color:var(--muted);font-weight:500;font-size:12.5px;margin-left:6px}
+.ov{position:fixed;inset:0;background:rgba(30,24,20,.5);z-index:40;opacity:0;pointer-events:none;transition:.25s}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;width:min(560px,100%);transform:translate(-50%,105%);background:#fff;border-radius:24px 24px 0 0;z-index:41;max-height:92vh;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.sheet.on{transform:translate(-50%,0)}
+.grab{width:44px;height:5px;border-radius:9px;background:#e0d6ca;margin:10px auto 4px}
+.sh{display:flex;justify-content:space-between;align-items:center;padding:8px 18px 12px;border-bottom:1px solid var(--line)}
+.sh h2{font-size:18px}
+.x{width:36px;height:36px;border-radius:50%;background:#f3ede5;font-size:20px}
+.sb{overflow:auto;padding:14px 18px}
+.sf{padding:12px 18px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.pd{display:flex;gap:14px;align-items:center}
+.pd .ph{width:96px;flex:none;aspect-ratio:1;border-radius:16px;font-size:46px}
+.pd h3{font-size:18px}
+.pd .pr{font-weight:800;font-size:17px;margin-top:4px}
+.lbl{font-size:13px;font-weight:700;color:var(--muted);margin:16px 0 8px;display:block}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-width:46px;padding:9px 14px;border-radius:12px;border:1.5px solid var(--line);font-weight:700;font-size:14px;background:#fff;min-height:42px}
+.chip.on{border-color:var(--brand);background:var(--brand);color:#fff}
+.col{display:flex;align-items:center;gap:8px;padding:7px 12px 7px 8px;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:14px;background:#fff}
+.col i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.12);display:inline-block}
+.col.on{border-color:var(--brand);background:#f7f1e9}
+.cta{width:100%;min-height:50px;border-radius:16px;background:var(--brand);color:#fff;font-weight:800;font-size:16px}
+.cta.alt{background:#fff;color:var(--brand);border:1.5px solid var(--brand);margin-top:8px}
+.ci{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:center}
+.ci .ph{width:58px;flex:none;aspect-ratio:1;border-radius:12px;font-size:28px}
+.ci .n{flex:1;min-width:0}
+.ci .n b{display:block;font-size:14.5px}
+.ci .n small{color:var(--muted);font-size:12.5px}
+.ci .rt{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.qty{display:flex;align-items:center;gap:3px;background:#f3ede5;border-radius:10px;padding:2px}
+.qty button{width:28px;height:28px;border-radius:8px;background:#fff;font-weight:800}
+.qty span{min-width:20px;text-align:center;font-weight:800;font-size:14px}
+.rm{font-size:12px;color:var(--muted);text-decoration:underline}
+.tot{display:flex;justify-content:space-between;font-size:15px;color:var(--muted);margin-bottom:4px}
+.tot.big{font-size:18px;font-weight:800;color:var(--ink);margin:6px 0 12px}
+.form{display:grid;gap:10px;margin-top:14px}
+.form input,.form textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;background:#fff;min-height:46px}
+.err{color:#a4432c;font-size:13px;margin-top:8px;min-height:18px}
+.empty{text-align:center;color:var(--muted);padding:30px 0}
+.done{text-align:center;padding:10px 4px}
+.done .ic{width:70px;height:70px;border-radius:50%;background:#e4f1e6;color:var(--ok);display:grid;place-items:center;font-size:34px;margin:0 auto 10px}
+.done h2{font-size:21px}
+.done p{color:var(--muted);font-size:14px;margin-top:4px}
+.code{display:inline-block;margin-top:10px;padding:7px 14px;border-radius:12px;background:var(--sand-l);font-weight:800;letter-spacing:.06em}
+.sum{margin-top:14px;text-align:left;border:1px solid var(--line);border-radius:14px;padding:6px 14px}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;font-size:14px;border-bottom:1px dashed var(--line)}
+.sum div:last-child{border-bottom:0;font-weight:800}
+.foot{padding:28px 16px 0;text-align:center;font-size:13px;color:var(--muted)}
+.foot a{color:var(--brand);font-weight:700}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}.ph{font-size:80px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><span>Mẫu demo bởi Nori Studio</span><a href="../../">← Về Nori Studio</a></div>
+<div class="app">
+  <div class="top">
+    <div class="brand">Sợi &amp; Nắng Studio<small>Linen · Cotton · Thủ công</small></div>
+    <button class="bag" id="bag" aria-label="Giỏ hàng">👜<span class="n" id="bagN" data-z="0"></span></button>
+  </div>
+  <header class="hero">
+    <small>Bộ sưu tập Xuân 2027</small>
+    <h1>Trang phục nhẹ tênh cho những ngày nắng</h1>
+    <p>Chất liệu linen &amp; cotton tự nhiên, may đo tỉ mỉ. Chọn size, màu và đặt nhanh ngay trên điện thoại.</p>
+  </header>
+  <nav class="filters" id="filters" aria-label="Danh mục"></nav>
+  <main class="grid" id="grid"></main>
+  <p class="foot">Sản phẩm và giá chỉ mang tính minh hoạ cho bản demo.<br><a href="../../">Mẫu demo bởi Nori Studio — xem gói website 1.990.000đ →</a></p>
+</div>
+
+<div class="ov" id="ov"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true">
+  <div class="grab"></div>
+  <div class="sh"><h2 id="shTitle">Chi tiết</h2><button class="x" id="close" aria-label="Đóng">×</button></div>
+  <div class="sb" id="sb"></div>
+  <div class="sf" id="sf"></div>
+</section>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+var P=[
+ {id:1,c:"Áo",n:"Áo sơ mi linen cổ V",p:390000,o:490000,e:"👚",bg:"#f3e6d3",sizes:["S","M","L"],cols:[["Kem","#efe3cf"],["Trắng ngà","#fbf8f1"],["Xanh rêu","#7d8b6a"]],new:true},
+ {id:2,c:"Áo",n:"Áo croptop cotton tay phồng",p:290000,e:"👕",bg:"#f6e3df",sizes:["S","M","L"],cols:[["Hồng đất","#d9a39a"],["Trắng","#ffffff"]]},
+ {id:3,c:"Áo",n:"Áo khoác cardigan len mỏng",p:450000,e:"🧥",bg:"#e8e2d6",sizes:["M","L"],cols:[["Be","#d8c7ad"],["Nâu cacao","#6b4a36"]]},
+ {id:4,c:"Váy & Đầm",n:"Đầm linen dáng suông",p:520000,o:620000,e:"👗",bg:"#f1ead9",sizes:["S","M","L"],cols:[["Vàng nắng","#e3c27a"],["Kem","#efe3cf"]],new:true},
+ {id:5,c:"Váy & Đầm",n:"Váy midi xếp ly",p:430000,e:"🥻",bg:"#e6e9df",sizes:["S","M","L"],cols:[["Xanh sage","#a9b89a"],["Đen","#2b2522"]]},
+ {id:6,c:"Váy & Đầm",n:"Đầm hai dây hoa nhí",p:380000,e:"🌸",bg:"#f7e4e6",sizes:["S","M"],cols:[["Hoa nhí","#e9b7bd"]]},
+ {id:7,c:"Quần",n:"Quần ống rộng linen",p:360000,e:"👖",bg:"#ece6da",sizes:["S","M","L","XL"],cols:[["Be cát","#d9c7a8"],["Đen","#2b2522"],["Trắng","#ffffff"]]},
+ {id:8,c:"Quần",n:"Quần short cotton lưng cao",p:250000,e:"🩳",bg:"#e3e8ee",sizes:["S","M","L"],cols:[["Xanh denim","#6f86a3"],["Kem","#efe3cf"]]},
+ {id:9,c:"Phụ kiện",n:"Túi cói đan tay",p:220000,e:"👜",bg:"#f4ead3",sizes:["Freesize"],cols:[["Tự nhiên","#d8b98a"]],new:true},
+ {id:10,c:"Phụ kiện",n:"Mũ cói vành rộng",p:180000,e:"👒",bg:"#f6efdc",sizes:["Freesize"],cols:[["Tự nhiên","#d8b98a"],["Nâu","#8a6642"]]},
+ {id:11,c:"Phụ kiện",n:"Khăn lụa vuông hoạ tiết",p:150000,e:"🧣",bg:"#efe4ea",sizes:["Freesize"],cols:[["Hồng phấn","#e6bfc9"],["Xanh biển","#8fb3c9"]]}
+];
+var CATS=["Tất cả","Áo","Váy & Đầm","Quần","Phụ kiện"];
+var cat="Tất cả", cart=[], pick=null, view="product";
+var $=function(id){return document.getElementById(id)};
+var vnd=function(n){return n.toLocaleString("vi-VN")+"đ"};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+var tt;
+function toast(m){var t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("on")},1700)}
+function count(){return cart.reduce(function(a,i){return a+i.q},0)}
+function total(){return cart.reduce(function(a,i){return a+i.q*i.p},0)}
+function renderFilters(){$("filters").innerHTML=CATS.map(function(c){return '<button class="f'+(c===cat?' on':'')+'" data-cat="'+c+'">'+c+'</button>'}).join("")}
+function renderGrid(){
+  $("grid").innerHTML=P.filter(function(p){return cat==="Tất cả"||p.c===cat}).map(function(p){
+    return '<button class="p" data-open="'+p.id+'"><div class="ph" style="background:'+p.bg+'">'+(p.new?'<span class="new">MỚI</span>':'')+p.e+'</div><div class="pb"><h3>'+p.n+'</h3><span class="c">'+p.c+'</span><div class="pr">'+vnd(p.p)+(p.o?'<s>'+vnd(p.o)+'</s>':'')+'</div></div></button>';
+  }).join("");
+}
+function renderBag(){var c=count();$("bagN").textContent=c?c:"";$("bagN").dataset.z=c}
+function renderProduct(){
+  var p=pick.p;
+  $("shTitle").textContent="Chọn size & màu";
+  $("sb").innerHTML='<div class="pd"><div class="ph" style="background:'+p.bg+'">'+p.e+'</div><div><h3>'+p.n+'</h3><span style="font-size:13px;color:var(--muted)">'+p.c+'</span><div class="pr">'+vnd(p.p)+(p.o?' <s style="color:var(--muted);font-weight:500;font-size:13px">'+vnd(p.o)+'</s>':'')+'</div></div></div>'
+   +'<span class="lbl">Size</span><div class="chips">'+p.sizes.map(function(s){return '<button class="chip'+(s===pick.size?' on':'')+'" data-size="'+s+'">'+s+'</button>'}).join("")+'</div>'
+   +'<span class="lbl">Màu: <b style="color:var(--ink)">'+pick.col+'</b></span><div class="chips">'+p.cols.map(function(c){return '<button class="col'+(c[0]===pick.col?' on':'')+'" data-col="'+c[0]+'"><i style="background:'+c[1]+'"></i>'+c[0]+'</button>'}).join("")+'</div>'
+   +'<span class="lbl">Số lượng</span><div class="qty" style="display:inline-flex"><button data-pq="-1">−</button><span>'+pick.q+'</span><button data-pq="1">+</button></div>';
+  $("sf").innerHTML='<button class="cta" id="addCart">Thêm vào giỏ · '+vnd(p.p*pick.q)+'</button>';
+}
+function renderCartView(){
+  view="cart";
+  $("shTitle").textContent="Giỏ hàng ("+count()+")";
+  if(!cart.length){$("sb").innerHTML='<p class="empty">Giỏ hàng đang trống.<br>Chọn một món bạn thích nhé 🌾</p>';$("sf").innerHTML='<button class="cta" id="close2">Tiếp tục xem sản phẩm</button>';return}
+  $("sb").innerHTML=cart.map(function(i,k){var p=P.find(function(x){return x.id===i.id});
+    return '<div class="ci"><div class="ph" style="background:'+p.bg+'">'+p.e+'</div><div class="n"><b>'+p.n+'</b><small>Size '+i.size+' · '+i.col+' · '+vnd(i.p)+'</small></div><div class="rt"><b>'+vnd(i.p*i.q)+'</b><div class="qty"><button data-cq="'+k+'" data-d="-1">−</button><span>'+i.q+'</span><button data-cq="'+k+'" data-d="1">+</button></div><button class="rm" data-rm="'+k+'">Xoá</button></div></div>'}).join("");
+  var ship=total()>=500000?0:30000;
+  $("sf").innerHTML='<div class="tot"><span>Tạm tính</span><span>'+vnd(total())+'</span></div><div class="tot"><span>Phí giao hàng</span><span>'+(ship?vnd(ship):'Miễn phí')+'</span></div><div class="tot big"><span>Tổng cộng</span><span>'+vnd(total()+ship)+'</span></div><button class="cta" id="checkout">Đặt hàng nhanh</button>';
+}
+function renderCheckout(){
+  view="checkout";
+  $("shTitle").textContent="Thông tin nhận hàng";
+  $("sb").innerHTML='<div class="form"><input id="cn" type="text" maxlength="40" placeholder="Họ tên người nhận"><input id="cp" type="tel" maxlength="15" placeholder="Số điện thoại"><textarea id="ca" rows="2" maxlength="120" placeholder="Địa chỉ nhận hàng"></textarea></div><div class="err" id="err"></div>';
+  $("sf").innerHTML='<button class="cta" id="place">Xác nhận đặt hàng</button><button class="cta alt" id="backCart">← Quay lại giỏ</button>';
+}
+function renderDone(name,phone,addr){
+  view="done";
+  var ship=total()>=500000?0:30000,code="SN-"+Math.floor(1000+Math.random()*9000);
+  $("shTitle").textContent="Đặt hàng thành công";
+  $("sb").innerHTML='<div class="done"><div class="ic">✓</div><h2>Cảm ơn '+esc(name)+'!</h2><p>Shop sẽ gọi '+esc(phone)+' để xác nhận đơn.</p><div class="code">Mã đơn '+code+'</div><div class="sum">'
+    +cart.map(function(i){var p=P.find(function(x){return x.id===i.id});return '<div><span>'+i.q+' × '+p.n+'<br><small style="color:var(--muted)">Size '+i.size+' · '+i.col+'</small></span><span>'+vnd(i.p*i.q)+'</span></div>'}).join("")
+    +'<div><span>Giao đến</span><span style="text-align:right">'+esc(addr)+'</span></div><div><span>Phí giao hàng</span><span>'+(ship?vnd(ship):'Miễn phí')+'</span></div><div><span>Tổng cộng</span><span>'+vnd(total()+ship)+'</span></div></div><p style="margin-top:10px;font-size:12px">(Đây là bản demo, không phát sinh đơn thật.)</p></div>';
+  $("sf").innerHTML='<button class="cta" id="finish">Tiếp tục mua sắm</button>';
+  cart=[];renderBag();
+}
+function open(){$("ov").classList.add("on");$("sheet").classList.add("on");document.body.style.overflow="hidden"}
+function close(){$("ov").classList.remove("on");$("sheet").classList.remove("on");document.body.style.overflow=""}
+function openProduct(id){var p=P.find(function(x){return x.id==id});pick={p:p,size:p.sizes[0],col:p.cols[0][0],q:1};view="product";renderProduct();open()}
+document.addEventListener("click",function(e){
+  var t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.cat){cat=t.dataset.cat;renderFilters();renderGrid()}
+  else if(t.dataset.open){openProduct(t.dataset.open)}
+  else if(t.dataset.size){pick.size=t.dataset.size;renderProduct()}
+  else if(t.dataset.col){pick.col=t.dataset.col;renderProduct()}
+  else if(t.dataset.pq){pick.q=Math.max(1,Math.min(20,pick.q+(+t.dataset.pq)));renderProduct()}
+  else if(t.id==="addCart"){
+    var ex=cart.find(function(i){return i.id===pick.p.id&&i.size===pick.size&&i.col===pick.col});
+    if(ex)ex.q+=pick.q;else cart.push({id:pick.p.id,size:pick.size,col:pick.col,q:pick.q,p:pick.p.p});
+    renderBag();toast("Đã thêm vào giỏ 👜");renderCartView();
+  }
+  else if(t.id==="bag"){renderCartView();open()}
+  else if(t.dataset.cq!==undefined){var k=+t.dataset.cq;cart[k].q+=+t.dataset.d;if(cart[k].q<=0)cart.splice(k,1);renderBag();renderCartView()}
+  else if(t.dataset.rm!==undefined){cart.splice(+t.dataset.rm,1);renderBag();renderCartView()}
+  else if(t.id==="checkout"){renderCheckout()}
+  else if(t.id==="backCart"){renderCartView()}
+  else if(t.id==="place"){
+    var n=$("cn").value.trim(),ph=$("cp").value.trim(),a=$("ca").value.trim();
+    if(!n){$("err").textContent="Bạn nhập giúp họ tên nhé.";return}
+    if(!/^[0-9 +]{9,15}$/.test(ph)){$("err").textContent="Số điện thoại chưa hợp lệ.";return}
+    if(!a){$("err").textContent="Bạn nhập giúp địa chỉ nhận hàng nhé.";return}
+    renderDone(n,ph,a);
+  }
+  else if(t.id==="close"||t.id==="close2"||t.id==="finish"){close()}
+});
+$("ov").addEventListener("click",close);
+renderFilters();renderGrid();renderBag();
+})();
+</script>
+</body>
+</html>
