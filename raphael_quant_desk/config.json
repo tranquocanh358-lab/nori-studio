@@ -1,0 +1,21 @@
+{
+  "live_orders_enabled": false,
+  "endpoint": "https://agent.bitget.com/mcp",
+  "history_days": 730,
+  "costs": {"taker_fee": 0.0006, "slippage_entry": 0.0003, "slippage_tp": 0.0003, "slippage_stop": 0.0008, "funding_per_8h": 0.0001,
+    "wide_tick_extra": {"ADA": 0.0004}},
+  "walk_forward": {"train_days": 270, "test_days": 90, "min_train_trades": 30},
+  "strategies": {
+    "donchian_breakout": {"timeframe": "4H", "symbols": ["BTC","ETH","SOL","XRP","HYPE","ZEC","BNB","DOGE","ADA","AVAX","LINK","LTC"], "max_hold_bars": 180,
+      "grid": {"n": [20, 55], "sl_atr": [2.0, 3.0], "rr": [2.0, 3.0]}},
+    "ema_trend": {"timeframe": "1H", "symbols": ["BTC","ETH","SOL","XRP","HYPE","ZEC"], "max_hold_bars": 48,
+      "grid": {"fast_slow": [[9, 21], [20, 50]], "sl_atr": [1.5, 2.5], "rr": [2.0, 3.0]}},
+    "band_reversion": {"timeframe": "4H", "symbols": ["BTC","ETH","SOL","XRP","HYPE","ZEC","BNB","DOGE","ADA","AVAX","LINK","LTC"], "max_hold_bars": 30,
+      "grid": {"z": [2.0, 2.5], "sl_atr": [2.0, 3.0], "rr": [1.0, 1.5]}}
+  },
+  "gate2": {"min_oos_trades": 100, "min_profit_factor": 1.15, "min_positive_fold_share": 0.6, "min_positive_symbol_share": 0.5, "max_drawdown_r": 25, "cost_stress": 1.5, "family_alpha": 0.05},
+  "gate3": {"min_days": 28, "min_closed_trades": 30, "min_profit_factor": 1.1},
+  "paper": {"start_equity": 1000.0},
+  "risk": {"risk_per_trade": 0.01, "max_open_positions": 3, "max_leverage": 3.0, "daily_loss_limit": 0.05, "max_drawdown": 0.15},
+  "stale": {"candle_grace_s": 180, "ticker_max_age_s": 60, "account_max_age_s": 900}
+}
