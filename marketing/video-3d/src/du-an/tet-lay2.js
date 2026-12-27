@@ -111,7 +111,7 @@ function kenhNV(){const nhip=(a,c)=>t=>t>a&&t<c?1:0,sn=t=>Math.sin((t-D0)*Math.P
   return kenh(DAI+.1,P)}
 function kenhMay(){const f=.95,z=1;return kenh(DAI+.1,{x:{p:[[0,0],[3.25,.5],[NO,0],[D0-.4,.25],[C-.3,.25],[E-.3,0]],f,z},y:{p:[[0,6.15],[3.25,6.0],[NO,7.1],[D0-.3,6.3],[C-.3,5.9],[E-.3,6.75]],f,z},d:{p:t=>t<3.25?27.5-t*.55:t<NO?22-(t-3.25)*1.6:t<D0-.35?24:t<C-.3?27.6-(t-D0)*.3:t<E-.3?26.6-(t-C)*.35:30.2-(t-E)*.25,f,z},a:{p:t=>t<3.25?-.1+t*.04:t<NO?.06:t<D0-.55?.62:t<C-.3?-.1+(t-D0)*.035:t<E-.3?.34-(t-C)*.08:-.05+(t-E)*.03,f:1.1,z},e:{p:[[0,.07],[3.25,.1],[NO,-.075],[D0-.45,.075],[C-.3,.13],[E-.3,.05]],f:1.1,z},l:{p:[[0,0],[NO,-.07],[D0-.4,0]],f:1.2,z}})}
 
-window.ready=(async()=>{may=san(location.search=='?nho'?{w:540,h:960}:{w:1080,h:1920});const F=await taiPhong('phong/dela.ttf','Dela');await taiPhong('phong/brico.ttf','Brico');
+window.ready=(async()=>{may=san(window.NHO?{w:540,h:960}:{w:1080,h:1920});const F=await taiPhong('phong/dela.ttf','Dela');await taiPhong('phong/brico.ttf','Brico');
   await Promise.all(['dung1','dung2','dung3','dem2','tin',...[...Array(15).keys()].map(i=>'cuon'+i),...[2,3].flatMap(k=>[...Array(16).keys()].map(i=>`xe${k}_${String(i).padStart(2,'0')}`))].map(async n=>{const i=new Image;i.src='anh/'+n+'.jpg';await i.decode();IM[n]=i}));
   nhanVat();daoCu();await vatLy();K=kenhNV();L=kenhMay();
   const add=(d,w)=>{const g=chuKhoi(F,d.v,d);g.position.set(...d.p);g.rotation.y=d.ry||0;may.sc.add(g);return{...d,g}};

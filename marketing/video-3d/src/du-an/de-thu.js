@@ -1,0 +1,5 @@
+import {T,san,nhua,bong,hop,taiPhong} from '../may.js';import {deBong,lechLong} from '../de-bong.js';
+window.ready=(async()=>{const may=san(window.NHO?{w:540,h:960}:{w:1080,h:1920}),d=(await taiPhong('phong/dela.ttf','Dela'),deBong({do:{ao:'#1b1722',in:'#ffd23a',quan:'#6f9fe6'}}));may.sc.add(d.root);may.U.c0.value.set('#7a5cff');may.U.c1.value.set('#7a5cff');window.suKien={};
+ const P=t=>({sq:[0,-.2,.22,0][Math.floor(t)%4],nang:0,vai:[0,-.2,.9,.2][Math.floor(t)%4],trx:0,trz:0,drx:0,dry:0,drz:t%4>=3?.18:0,tai:[0,.3,.6,-.1][Math.floor(t)%4],taiy:0,rau:0,rauz:0,duoi:0,duoiz:0,nhayl:0,nhayr:0,vui:t%4>=3?1:0,kinh:Math.floor(t)%4==1?1:0,ha:[0,.0,.7,1][Math.floor(t)%4],tl:[1.0,1.3,.5],tr:t%4>=2?[1.3,3.1,.4]:[1.0,1.3,.5],cl:t%4>=2&&t%4<3?[.46,.7,.5,-.5]:[.46,0,.1],cr:[.46,0,.1],gio:[0,-.6,0]});
+ const dat=t=>{lechLong(t);d.dat(P(t));const a=[-.45,.5,0,.9][Math.floor(t)%4];d.root.rotation.y=a;return{vi:[0,3.8,17],nhin:[0,2.8,0],fov:28,khau:.1}};
+ window.soPhu=()=>9;window.seek=(t,n=9,so=0)=>may.chup(t,n,dat,.001,so);seek(0,2)})();

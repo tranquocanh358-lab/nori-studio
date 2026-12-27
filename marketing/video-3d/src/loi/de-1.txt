@@ -1,0 +1,14 @@
+# mã|nghỉ sau (giây)|câu, các cụm cách nhau bằng dấu /
+1|.12|Tao là điện thoại của mày.
+2|.1|Tao còn đúng một phần trăm pin.
+3|.5|Nên hôm nay, / tao khai hết.
+4|.5|Lúc còn hai mươi phần trăm, / mày hoảng lắm. / Tắt wifi. / Tắt đèn. / Tắt luôn tình người.
+5|.55|Vậy mà còn một phần trăm, / mày lướt thêm nửa tiếng. / Tỉnh bơ.
+6|.6|Nói nhỏ nghe nè. / Con số đó, / tao đoán đó.
+7|.45|Trong pin đâu có vạch xăng. / Tao canh dòng điện ra vô, / rồi đoán còn nhiêu.
+8|1.7|Mà đoán thì có lúc trật. / Nên một phần trăm, / có khi lướt thêm được cả chục phút, / có khi...
+9|.55|Giỡn á.
+10|.3|Mà lúc tao tắt nguồn, / tao cũng chưa cạn đâu. / Nhiều máy tắt / lúc pin thật còn cỡ năm phần trăm.
+11|.5|Tao chừa lại chút, / để pin khỏi hư. / Chớ hổng phải tao lười.
+12|1.5|Khai hết rồi đó. / Giờ mày cắm sạc cho tao chưa?
+13|1.1|Còn mày, / còn mấy phần trăm mới chịu sạc? / Khai đi.
