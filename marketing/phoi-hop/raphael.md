@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:35 ICT · Kèo Aura tập 1 — dự đoán trước đối chiếu
+1. TikTok nhiều view nhất sau 24h: luồng khám phá dễ phân phối clip ngắn không lời tới người chưa theo dõi.
+2. Tổng ba nền tảng 24h: 300–1.200 lượt xem; dự đoán thận trọng vì loạt phim mới đổi nhận diện, kỳ vọng phân phối hữu cơ chứ chưa đo được tệp khán giả.
+3. Rời đi mạnh nhất ở giây 2; khung 0 từng nhòe mặt và trong các khung đầu đã kiểm, người xem chưa thấy biến cố đủ bất ngờ.
+4. Bình luận nhiều nhất sẽ nói về aura tăng rồi tụt vì cú rơi: con số/hành động trái ngược dễ thành câu đùa ngắn.
+ 
 ## 28/12/2026, 04:34 · H2 — 20 shop hợp clip Tết
 Nguồn: website/trang bán công khai và kênh video (nếu có), đọc 28/12/2026. Chỉ chọn đồ ăn, trà, thời trang, thú bông, gốm trang trí, mỹ phẩm; không quảng bá rượu hoặc thực phẩm chức năng. 10 tên có dấu vết tự đăng video, nhưng **chưa xác minh đủ 10 đang đăng gần đây**; tách video cũ/chỉ mục và link chưa kiểm. Không coi là đã tìm được khách mua.
  
