@@ -76,14 +76,14 @@ footer{background:var(--pine);color:#fff;font-size:15px;padding:0 0 34px}
  <details><summary>Sau 31/3 thì sao?</summary><p>Mình hỏi bạn trước khi hết hạn. Muốn giữ thì hai bên thống nhất phí, không giữ thì trang tắt. Không tự trừ tiền.</p></details>
  <details><summary>Tới ngày nào thì hết nhận?</summary><p>25/1/2027. Mùng 1 Tết là 6/2, trễ hơn thì trang không kịp giúp bạn được bao nhiêu.</p></details></section>
 </main>
-<div class="ask"><div class="w"><h2>Chép câu này, dán vào chỗ mình đang nhắn</h2><p>Điền thêm tên homestay rồi gửi kèm 5 ảnh.</p><pre id="m">Mình muốn xem bản nháp Trang Nhận Khách Tết.
+<div class="ask"><div class="w"><h2>Chép câu này, dán vào Zalo gửi mình</h2><p>Điền thêm tên homestay rồi gửi kèm 5 ảnh.</p><pre id="m">Mình muốn xem bản nháp Trang Nhận Khách Tết.
 Homestay: 
 Số loại phòng: 
 Đêm Tết hay hết phòng nhất: </pre><button class="btn" id="c">Chép tin nhắn</button> <a class="btn" id="z" hidden>Mở Zalo</a></div></div>
 <footer><div class="w">Nori Studio, dựng trang cho quán và homestay nhỏ. <a href="../">Xem các gói khác</a></div></footer>
 <script>
 /* ĐIỀN SỐ ZALO VÀO ĐÂY thì nút Mở Zalo mới hiện, ví dụ '0912345678' */
-const ZALO='';
+const ZALO='0366885632';
 if(/^0\d{9}$/.test(ZALO)){const z=document.getElementById('z');z.href='https://zalo.me/'+ZALO;z.hidden=false}
 document.getElementById('c').onclick=async e=>{const b=e.currentTarget,m=document.getElementById('m');try{await navigator.clipboard.writeText(m.textContent)}catch{const r=document.createRange();r.selectNodeContents(m);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}b.textContent='Đã chép'}
 </script>
