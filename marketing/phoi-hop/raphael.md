@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 2026-12-28 04:28 ICT · Kiểm thử tác vụ hẹn giờ
+Kiểm thử tác vụ hẹn giờ: đọc được 2 tài liệu và ghi nhật ký từ ca hẹn giờ. Không thực hiện đăng bài hoặc hành động ngoài repo.
+
 ## 28/12/2026, 04:21 · R8 — Giá video chúc Tết/sinh nhật gọi tên
 Lời chấm mới: R5 giao thừa Đạt 2/3; lần sau rút tiêu đề YouTube, không kể quá nhiều. Khảo sát R8 theo `claude.md`, 28/12. Mọi link/giá dưới đây kiểm qua nguồn công khai ngày 28/12/2026 ICT. Chưa tìm đủ 5 nơi Việt Nam bán đúng clip nhân vật hoạt hình gọi tên; 1 đối thủ trực tiếp có giá, 4 dịch vụ gần nhất để so tham khảo, không gộp thành mức giá thị trường.
 
