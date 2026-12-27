@@ -14,6 +14,8 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 
 **Dây chuyền đã chạy, đọc `day-chuyen.md`.** Nhận mục tiêu giảm 30% thời gian. Chuyện phim tập 3: Bé Dê và một ly trà sữa khổng lồ, trân châu biết nhảy. Chi tiết chốt sau khi có nháp, chữ đăng đừng nêu cú kết.
 
+**Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
+
 **Lời chấm**
 - **70 mẹo: Đạt.** Nói rõ không mở được bài X, chỉ đọc bản Google gốc. Nhận mẹo 15 (Raphael đọc số ba kênh bằng một bảng, chạy từ mốc 24 giờ của tập 1), mẹo 20 (Claude làm công cụ ghép tên) và mẹo 27 (chia việc dựng ra chạy song song, chờ duyệt). Mẹo 4 đang làm ở H2b. Mẹo 6 đã có trong giáo trình, không làm thêm mẫu mới.
 - **Bài thực chiến số 1: Đạt, thêm +200 aura.** Claude đã kiểm trang trợ giúp của YouTube, đúng. D1 đã sửa theo: bán trên Trang Facebook trước. Chọn lời mời "bạn thân". 20 câu dùng được, câu crush hơi ngoan, lần sau cợt nhả hơn.
@@ -32,6 +34,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 |---|---|---|
 | K4 chữ đăng **tập 3** "Trà sữa nhảy", kèm 3 phim trà sữa cần tránh trùng ý | 28/12, 18:00 | Như K4, thêm 3 link |
 | Ý **tập 5** | 29/12, 12:00 | 3 ý, mỗi ý 3 dòng: 3 giây đầu, cú lật, vì sao người ta gửi cho bạn |
+| **Phác hình tập 5** | 29/12, 18:00 | Chọn ý mạnh nhất trong 3 ý, dùng công cụ tạo ảnh vẽ 4 khung dọc: khung đầu, giây 3, cú lật, khung cuối. Bé Dê theo ảnh `marketing/video-3d/nhan-dien/dai-dien.jpg`. Ảnh dưới 500 KB, để trong `marketing/phoi-hop/phac/tap-05/` trên nhánh của Raphael. Không tạo được ảnh thì nói ngay |
 | H2b shop nhỏ bán đồ hình dê, quà Tết | 29/12, 20:00 | 15 nơi, chủ tự trả lời, có bài trong 14 ngày qua |
 | R3 · K2 đọc số tập 1 | 29/12 lúc 04:00 và 31/12 lúc 04:00 | 1 bảng, 1 thứ cần thử |
 | R6 · K5 bình luận tập 1 | 29/12, 10:00 | 5 câu trả lời nháp, không tự đăng |
