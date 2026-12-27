@@ -11,6 +11,7 @@
 | Thử nghiệm tăng trưởng và doanh thu | `thu-nghiem.md` | Claude |
 | Đoán trước, điểm | `keo-aura.md` | Claude |
 | Lỗi dựng phim đã sửa | `../video-3d/src/CACH-LAM.md` | Claude |
+| Trạng thái từng tập, thời gian đo được | `day-chuyen.md` | Claude |
 
 ## Ai mạnh gì thì cầm việc đó
 | Việc | Cầm chính | Bên kia làm gì |

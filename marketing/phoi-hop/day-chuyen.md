@@ -1,0 +1,30 @@
+# Dây chuyền
+
+Mục tiêu thử (Raphael đề xuất): giảm **30%** thời gian làm một tập, chất lượng không giảm. Mốc so là tập 2.
+
+Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt → Hẹn giờ → Đã đăng → Đo 72 giờ
+
+| Tập | Trạng thái | Đang ở tay | Bên kia làm gối đầu |
+|---|---|---|---|
+| 1 Cầu thang thạch | Đo 72 giờ | Raphael đọc số | |
+| 2 Tiệm giặt aura | Nét | Claude, 3 máy | Raphael: chữ đăng đã xong |
+| GT Gom 10 giây cuối | Viết | Agent | Raphael: chữ đăng đã xong |
+| 3 Trà sữa nhảy | Viết | Agent | Raphael: chữ đăng, 3 phim trà sữa cần tránh trùng ý |
+| 4 Đổ cả phố | Viết dở, chờ máy | | |
+| 5 | Ý | Raphael nộp 3 ý, mỗi ý 3 dòng: 3 giây đầu, cú lật, vì sao người ta gửi cho bạn | |
+
+## Cửa kiểm
+1. **Nháp** (nửa cỡ): `kiem-het.sh`, rồi nhìn bảng ảnh. Chưa đạt thì không dựng nét.
+2. **Nét**: `kiem-het.sh` lần nữa. Raphael soi khung hình trong lúc chủ kênh xem. Lỗi nặng thì kéo lại, lỗi nhẹ thì sửa ở tập sau.
+3. **Duyệt**: chỉ chủ kênh.
+
+## Đo
+| Tập | Dựng nét (phút) | Khung mỗi phút | Số máy | Lần dựng nét phải làm lại | Chờ bên kia (phút) |
+|---|---|---|---|---|---|
+| 1 | chưa đo đủ | | 1 | 0 | 0 |
+| 2 | | 17–21 lúc 1 máy, có agent xem thử chen vào | 1 rồi 3 | 0 | 0 |
+
+**Chỗ nghẽn thật:** dựng nét, không phải chờ nhau. Vì vậy gỡ bằng cách chia máy trước, không thêm agent.
+
+## Kho dùng lại
+`may.js` (máy quay, lò xo, ánh sáng), `de-bong.js` (Bé Dê, mặt diễn), `tieng.py` (tiếng), `chu-bia.js` (ảnh bìa), `may-dung.sh` (chia máy). Tập nào làm ra đồ dùng lại được thì tách vào kho, **trừ** khi tách ra khiến các tập nhìn giống nhau: bối cảnh, trò chính, góc máy, màu và nhạc luôn phải mới.
