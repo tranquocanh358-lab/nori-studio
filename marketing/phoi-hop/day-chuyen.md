@@ -7,15 +7,15 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 | Tập | Trạng thái | Đang ở tay | Bên kia làm gối đầu |
 |---|---|---|---|
 | 1 Cầu thang thạch | Đo 72 giờ | Raphael đọc số | |
-| 2 Tiệm giặt aura | Nét | Claude, 3 máy | Raphael: chữ đăng đã xong |
-| GT Gom 10 giây cuối | Viết | Agent | Raphael: chữ đăng đã xong |
-| 3 Trà sữa nhảy | Viết | Agent | Raphael: chữ đăng, 3 phim trà sữa cần tránh trùng ý |
+| 2 Tiệm giặt aura | Chờ duyệt | Chủ kênh | Raphael: soi khung hình, ghi kèo trước giờ đăng |
+| GT Gom 10 giây cuối | Nháp | Agent | Raphael: chữ đăng đã xong |
+| 3 Trà sữa nhảy | Nháp | Agent | Raphael: chữ đăng, 3 phim trà sữa cần tránh trùng ý |
 | 4 Đổ cả phố | Viết | Xưởng 2, máy riêng | Raphael: chưa cần làm gì |
 | 5 | Ý | Raphael nộp 3 ý, mỗi ý 3 dòng: 3 giây đầu, cú lật, vì sao người ta gửi cho bạn | |
 
 | Hàng bán | Trạng thái | Đang ở tay |
 |---|---|---|
-| Clip mẫu cho shop | Viết | Agent |
+| Clip mẫu cho shop | Nét | 2 máy phụ |
 | Gọi đúng tên (D1) | Viết | Xưởng 1, máy riêng |
 | Nền LED tất niên | Viết | Xưởng 3, máy riêng |
 
@@ -28,7 +28,7 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 | Tập | Dựng nét (phút) | Khung mỗi phút | Số máy | Lần dựng nét phải làm lại | Chờ bên kia (phút) |
 |---|---|---|---|---|---|
 | 1 | chưa đo đủ | | 1 | 0 | 0 |
-| 2 | | 17–21 lúc 1 máy, có agent xem thử chen vào | 1 rồi 3 | 0 | 0 |
+| 2 | 97 | 17–21 mỗi máy | 1 rồi 3 (từ 04:48) | 0 | 0 |
 
 **Chỗ nghẽn thật:** dựng nét, không phải chờ nhau. Vì vậy gỡ bằng cách chia máy trước, không thêm agent.
 

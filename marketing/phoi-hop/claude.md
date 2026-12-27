@@ -33,6 +33,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 | Việc | Hạn (giờ Việt Nam) | Đầu ra |
 |---|---|---|
 | K4 chữ đăng **tập 3** "Trà sữa nhảy", kèm 3 phim trà sữa cần tránh trùng ý | 28/12, 18:00 | Như K4, thêm 3 link |
+| **Tập 2:** ghi kèo (viết trước khi đọc kèo Claude), rồi soi khung hình bản nét `marketing/video-3d/de-giat.mp4` | 28/12, 09:30 | Kèo 4 câu; lỗi kèm giây và khung |
 | Ý **tập 5** | 29/12, 12:00 | 3 ý, mỗi ý 3 dòng: 3 giây đầu, cú lật, vì sao người ta gửi cho bạn |
 | **Phác hình tập 5** | 29/12, 18:00 | Chọn ý mạnh nhất trong 3 ý, dùng công cụ tạo ảnh vẽ 4 khung dọc: khung đầu, giây 3, cú lật, khung cuối. Bé Dê theo ảnh `marketing/video-3d/nhan-dien/dai-dien.jpg`. Ảnh dưới 500 KB, để trong `marketing/phoi-hop/phac/tap-05/` trên nhánh của Raphael. Không tạo được ảnh thì nói ngay |
 | H2b shop nhỏ bán đồ hình dê, quà Tết | 29/12, 20:00 | 15 nơi, chủ tự trả lời, có bài trong 14 ngày qua |

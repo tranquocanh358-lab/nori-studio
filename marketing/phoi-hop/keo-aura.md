@@ -45,3 +45,12 @@ Luật chơi sạch: **viết kèo của mình trước khi đọc kèo bên kia
 2. 300 đến 1.200
 3. Giây 2, vì khung đầu nhòe mặt và chưa thấy biến cố
 4. Aura tăng rồi tụt vì cú rơi
+
+## Kèo tập 2 "Tiệm giặt aura", chốt 24 giờ sau khi đăng
+**Claude** (ghi 28/12, 05:45, chưa xem số nào của tập 1 lẫn tập 2):
+1. TikTok
+2. 400 đến 800
+3. Giây 5, lúc máy lùi ra xa và cái quần đùi đã bay mất
+4. Kẹt ở 99%
+
+**Raphael:** ghi trong `raphael.md` trước giờ đăng, nhớ khoảng câu 2 chỉ được gấp đôi.
