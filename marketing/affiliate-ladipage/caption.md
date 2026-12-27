@@ -1,7 +1,7 @@
-# Bộ 4 video affiliate LadiPage
+# Bộ 5 video affiliate LadiPage
 
-Bốn video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-spa.mp4`, `ladipage-shop.mp4`, `ladipage-lop.mp4`. Dọc 1080 × 1920, 29,5 giây.
-Ảnh bìa: `bia-cafe.jpg`, `bia-spa.jpg`, `bia-shop.jpg`, `bia-lop.jpg`.
+Năm video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-spa.mp4`, `ladipage-shop.mp4`, `ladipage-lop.mp4`, `ladipage-home.mp4`. Dọc 1080 × 1920, 29,5 giây.
+Ảnh bìa: `bia-cafe.jpg`, `bia-spa.jpg`, `bia-shop.jpg`, `bia-lop.jpg`, `bia-home.jpg`.
 
 ## Trước khi đăng
 
@@ -41,14 +41,23 @@ Bốn video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage
 > Bạn đang dạy môn gì?
 > #lophoc #khoahoconline #giaovien #lamweb
 
-**Bình luận ghim cho cả bốn**
+**Homestay, đăng trước Tết (mùng 1 là 6/2/2027)**
+> Quảng cáo, mình nhận hoa hồng nếu bạn mua gói qua link.
+> "Mùng 3 còn phòng không ạ?" Câu này sắp dồn dập rồi. Để ảnh phòng, giá Tết và chỗ giữ phòng lên một trang, khách tự xem.
+> Làm thử bằng gói 0đ của LadiPage. Gói này có 1.000 lượt truy cập mỗi tháng, mùa cao điểm nhớ để ý số lượt.
+> Homestay của bạn ở đâu?
+> #homestay #dulichtet #chuhomestay #lamweb
+
+**Bình luận ghim cho cả năm**
 > Link ở trang cá nhân. Giao diện trong video là minh họa, app thật sẽ khác. Giá đọc ngày 27/12/2026.
 
 ## Đăng thử để biết bản nào ra tiền
 
-Đăng 4 bản vào 4 ngày khác nhau, cùng khung giờ. Mỗi bản dùng một link hoặc một mã theo dõi riêng nếu trang affiliate cho tạo. Sau 7 ngày, so **số lượt bấm link và số người đăng ký**, không so lượt xem. Bản nhiều đăng ký nhất thì làm tiếp 3 mở đầu mới cho đúng nhóm đó.
+Đăng bản homestay trước vì gần Tết, 4 bản còn lại vào 4 ngày khác nhau, cùng khung giờ. Mỗi bản dùng một link hoặc một mã theo dõi riêng nếu trang affiliate cho tạo. Sau 7 ngày, so **số lượt bấm link và số người đăng ký**, không so lượt xem. Bản nhiều đăng ký nhất thì làm tiếp 3 mở đầu mới cho đúng nhóm đó.
 
 ## Lời đọc, nếu muốn thu giọng thật
+
+Muốn máy đọc thay thì dùng câu lệnh trong `hyperframes-co-giong-doc.md`.
 
 Có giọng người thường dễ giữ người xem hơn. Bản cafe:
 
