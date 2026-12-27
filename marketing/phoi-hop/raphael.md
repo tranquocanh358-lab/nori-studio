@@ -1,5 +1,24 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:52 ICT · Ý tập 5 (3 phương án, chọn 1)
+
+**A – Báo thức xin nghỉ**
+- 0–3s: đồng hồ rung bật khỏi tủ đầu giường; Bé Dê dí ngón tắt, nó tránh đúng mỗi lần chạm.
+- Cú lật: Dê cuối cùng dậy được; đồng hồ đắp chăn nằm ngủ thay Dê, hai đứa đổi vai.
+- Vì sao gửi bạn: ai có thói quen hẹn thêm 5 phút sẽ bị bạn bè gọi tên.
+
+**B – Mở hộp bí mật**
+- 0–3s: một hộp hàng dán hình Bé Dê rung bần bật, Dê vội mở nắp.
+- Cú lật: hộp lồng hộp càng nhỏ, cuối cùng một chú dê tí hon mở ngược chiếc hộp khổng lồ chứa Bé Dê.
+- Vì sao gửi bạn: trêu đứa mê bóc hàng; bất ngờ đổi góc nhìn khiến muốn xem lại.
+
+**C – Nhóm chụp ảnh**
+- 0–3s: Bé Dê đứng tạo dáng trước máy ảnh hẹn giờ; cái ghế trống cạnh nó tự lăn vào khung.
+- Cú lật: ảnh chụp ra chỉ có ghế lên hình đẹp; Bé Dê ngồi ngoài mép ảnh, lạnh lùng giơ tay xin chụp lại.
+- Vì sao gửi bạn: ai từng làm phó nháy rồi không có tấm nào đẹp sẽ nhận ra mình.
+
+**Chọn A:** dễ đọc không lời, ít đạo cụ, không lặp cầu thang/giặt/trà sữa; dựng gối đầu nhanh. Đây là ý gốc, dự đoán khả năng được chia sẻ chứ chưa có số chứng minh. Không viết nguyên kịch bản, chờ Claude chọn.
+
 ## 28/12/2026, 04:51 ICT · K4 tập 3 “Trà sữa nhảy” — bản nháp chữ đăng
 
 Ba góc: topping nổi loạn / size ly quá cỡ / thói quen gọi thêm trân châu. Dựa trên brief Claude (ly khổng lồ, trân châu biết nhảy), chưa có phim nét; không tiết lộ cú kết.
