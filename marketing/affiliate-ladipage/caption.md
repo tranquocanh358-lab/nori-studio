@@ -1,7 +1,7 @@
-# Bộ 3 video affiliate LadiPage
+# Bộ 4 video affiliate LadiPage
 
-Ba video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-spa.mp4`, `ladipage-shop.mp4`. Dọc 1080 × 1920, 29,5 giây.
-Ảnh bìa: `bia-cafe.jpg`, `bia-spa.jpg`, `bia-shop.jpg`.
+Bốn video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-spa.mp4`, `ladipage-shop.mp4`, `ladipage-lop.mp4`. Dọc 1080 × 1920, 29,5 giây.
+Ảnh bìa: `bia-cafe.jpg`, `bia-spa.jpg`, `bia-shop.jpg`, `bia-lop.jpg`.
 
 ## Trước khi đăng
 
@@ -34,12 +34,19 @@ Ba video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-sp
 > Shop bạn bán gì, mình góp ý thử trang cho.
 > #shoponline #banhangonline #thoitrang #lamweb
 
-**Bình luận ghim cho cả ba**
+**Lớp học, khóa học**
+> Quảng cáo, mình nhận hoa hồng nếu bạn mua gói qua link.
+> Đang đứng lớp mà phụ huynh hỏi học phí, hỏi lịch, hỏi học thử. Để hết lên một trang, ai cần thì tự xem rồi giữ chỗ.
+> Làm thử bằng gói 0đ của LadiPage trước đã.
+> Bạn đang dạy môn gì?
+> #lophoc #khoahoconline #giaovien #lamweb
+
+**Bình luận ghim cho cả bốn**
 > Link ở trang cá nhân. Giao diện trong video là minh họa, app thật sẽ khác. Giá đọc ngày 27/12/2026.
 
 ## Đăng thử để biết bản nào ra tiền
 
-Đăng 3 bản vào 3 ngày khác nhau, cùng khung giờ. Mỗi bản dùng một link hoặc một mã theo dõi riêng nếu trang affiliate cho tạo. Sau 7 ngày, so **số lượt bấm link và số người đăng ký**, không so lượt xem. Bản nhiều đăng ký nhất thì làm tiếp 3 mở đầu mới cho đúng nhóm đó.
+Đăng 4 bản vào 4 ngày khác nhau, cùng khung giờ. Mỗi bản dùng một link hoặc một mã theo dõi riêng nếu trang affiliate cho tạo. Sau 7 ngày, so **số lượt bấm link và số người đăng ký**, không so lượt xem. Bản nhiều đăng ký nhất thì làm tiếp 3 mở đầu mới cho đúng nhóm đó.
 
 ## Lời đọc, nếu muốn thu giọng thật
 
