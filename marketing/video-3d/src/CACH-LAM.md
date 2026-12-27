@@ -1,0 +1,29 @@
+# Cách dựng một tập Mùi Aura
+
+Mẫu chuẩn để học: `du-an/de-leo.js` (hình) và `nhac-de.py` (nhạc). Đọc cả hai cùng `may.js`, `de-bong.js`, `tieng.py` trước khi viết.
+
+## Tập phải đạt
+- 45–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
+- Mọi chuyển động có lấy đà, quá đà và lắng lại bằng lò xo (`kenh`, `lx`). Không có gì đứng chết, trừ khoảng lặng cố ý dưới 1,2 giây.
+- Hành động chính rơi đúng phách. Mỗi va chạm có tiếng riêng, lấy mốc từ `window.suKien`, không gõ tay mốc lần hai trong file nhạc.
+- 3 giây đầu đã có chuyện đang xảy ra, có một cú cười. Có một khoảng im bất ngờ rồi cú lật.
+- Bé Dê luôn đọc được mặt ở cảnh chính, không bị vật che, không ra khỏi khung. Chữ to nằm trong y 150–420 và x 90–990; chừa 340 điểm ảnh dưới cùng và 140 bên phải cho nút của app.
+- Khác tập trước ít nhất 4 thứ: bối cảnh, trò vật lý, góc máy, bảng màu, nhạc, cú kết.
+- Không logo hãng, không nhạc hay giai điệu có sẵn, không meme của người khác. Áo chỉ in GOAT / 2027.
+
+## Bẫy đã gặp
+- Mọi thứ phải là hàm của t: `seek(t)` gọi theo thứ tự bất kỳ, nhiều tab, phải ra cùng một hình. Vật lý rapier thì tính sẵn cả quỹ đạo lúc nạp, đường lặp phải khép.
+- `lechLong()` gọi một lần mỗi khung phụ trong `dat`.
+- LatheGeometry: điểm đi từ dưới lên trên, từ ngoài vào trong, nếu không mặt trên bị thủng.
+- Nạp phông `phong/dela.ttf` TRƯỚC khi tạo `deBong`, nếu không chữ áo sai phông.
+- Vật trong suốt: tránh `transmission` (chậm, hỏng ở SwiftShader); dùng MeshStandardMaterial transparent + viền fresnel.
+- Bóng đổ có khung khoảng ±11 đơn vị quanh điểm nhìn.
+- Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
+
+## Lệnh (đứng trong thư mục này, S=/tmp/claude-0/s/851725501600/scratchpad/v3)
+- Gói: `sh goi.sh <dự án> $S`
+- Xem thử: `VAR=<dự án> NHO=1 TAB=1 sh hang.sh node dung.js $S/<dự án>-x --s 0.5,3,...` (tối đa 8 mốc mỗi lần, ra b000.jpg...). Ghép bảng bằng ffmpeg rồi mở bằng Read mà nhìn thật.
+- Xem chuyển động: chọn 1–2 giây khó nhất, chụp 8 mốc sát nhau.
+- Sự kiện: `VAR=<dự án> NHO=1 sh hang.sh node dung.js $S/<dự án>-e --e`
+- Nhạc: `python3 nhac-<dự án>.py $S/<dự án>-e/su-kien.json $S/<dự án>-e/a.wav && sh am.sh $S/<dự án>-e/a.wav $S/<dự án>-e/b.wav`; cần khoảng −14,5 LUFS, đỉnh dưới −2 dB.
+- Máy chỉ có 4 nhân và đang dựng bản nét: mọi lệnh trình duyệt đi qua `hang.sh`. Không dựng cả phim, việc đó do người điều phối.
