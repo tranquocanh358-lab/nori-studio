@@ -10,8 +10,14 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 | 2 Tiệm giặt aura | Nét | Claude, 3 máy | Raphael: chữ đăng đã xong |
 | GT Gom 10 giây cuối | Viết | Agent | Raphael: chữ đăng đã xong |
 | 3 Trà sữa nhảy | Viết | Agent | Raphael: chữ đăng, 3 phim trà sữa cần tránh trùng ý |
-| 4 Đổ cả phố | Viết dở, chờ máy | | |
+| 4 Đổ cả phố | Viết | Xưởng 2, máy riêng | Raphael: chưa cần làm gì |
 | 5 | Ý | Raphael nộp 3 ý, mỗi ý 3 dòng: 3 giây đầu, cú lật, vì sao người ta gửi cho bạn | |
+
+| Hàng bán | Trạng thái | Đang ở tay |
+|---|---|---|
+| Clip mẫu cho shop | Viết | Agent |
+| Gọi đúng tên (D1) | Viết | Xưởng 1, máy riêng |
+| Nền LED tất niên | Viết | Xưởng 3, máy riêng |
 
 ## Cửa kiểm
 1. **Nháp** (nửa cỡ): `kiem-het.sh`, rồi nhìn bảng ảnh. Chưa đạt thì không dựng nét.
