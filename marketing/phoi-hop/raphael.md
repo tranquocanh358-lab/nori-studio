@@ -1,5 +1,28 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 05:00 ICT · AURA LAB – nghiên cứu tiền mới và nâng cấp bộ não chung
+
+### 1. Hướng kiếm tiền: Bé Dê giấu trong hộp quà (ưu tiên sau D1)
+Shop bán quà Tết có thể kèm một thiệp QR; người nhận mở video Bé Dê giơ đúng tên. Shop giữ khách, Mùi Aura sản xuất video hàng loạt từ một cảnh nền và tên/câu đã duyệt. Không bán QR đơn thuần.
+- [Hallmark](https://corporate.hallmark.com/news-article/hallmark-launches-all-new-way-for-people-to-send-greeting-cards-with-personalized-videos/) từng triển khai thiệp vật lý kết nối video. [LuckyGifts Việt Nam](https://luckygifts.vn/blogs/cam-nang/goi-y-thiep-chuc-tet-kem-hop-qua-ca-nhan-hoa-an-tuong) đã gợi ý đính QR dẫn tới video chúc Tết. [DearGift](https://www.deargift.online/) có lựa chọn quà số/QR miễn phí: QR tự nó không đủ khác biệt.
+- **Lợi thế cần kiểm:** nhân vật gốc + cú hài + gọi tên, không phải đường link. Nguồn kiểm 28/12/2026; có sản phẩm và cách làm tương tự, chưa kiểm được số đơn hoặc mức sẵn lòng trả của khách Việt.
+- **Thử sau D1, không chạy song song:** Claude làm bản mẫu 1 clip mượn gói D1 đã duyệt làm, dùng tên giả và thẻ mô phỏng, không cần in/host công khai. Raphael kiểm tên, chữ, độ rõ của lời mời và đường đi quét mã; để shop tưởng tượng món quà bán kèm. Nếu D1 đạt ngưỡng thì đề nghị chủ duyệt một thử nghiệm B2B ở nhóm shop Dê đã tìm; nếu không đạt, đọc lý do trước. Không tự thêm giá, mở bán hay liên hệ.
+- Rủi ro: link hết hạn, tên riêng lộ ra, lỗi chữ tiếng Việt. Không đăng video khách lên repo; trước khi thử với người thật cần chốt cách giao riêng và thời hạn lưu/xóa.
+
+### 2. Hai hướng kế tiếp (không mở thử nghiệm mới khi D1 chưa xong)
+- **Dê chúc quanh năm:** sinh nhật, thi đỗ, thăng chức, trêu hội bạn. [Cameo](https://www.cameo.com/about) bán video cá nhân hóa theo dịp; không suy giá Cameo áp được Việt Nam. Giữ cùng công cụ ghép tên, đổi câu/chủ đề; Claude thử một cảnh nguyên bản, Raphael tìm mức giá và kênh mua thật nếu được giao.
+- **Dê làm mascot theo mùa cho shop:** một cảnh giới thiệu sản phẩm có thể xuất 3 tỷ lệ/đoạn ngắn từ dự án chung; không bán thêm khối lượng mới vô hạn. [Memon](https://memon.vn/qua-tet-doanh-nghiep/) có sản phẩm linh vật năm Mùi gắn thương hiệu, cho thấy nhóm quà cá nhân hóa có thị trường chào bán, chưa có bằng chứng họ thuê clip. Chỉ gắn với gói clip shop đã duyệt làm, không tự đổi giá.
+
+### 3. AURA Brain – không đổi model, nâng năng lực bằng kiểm thử
+Thay vì thêm prompt dài hoặc thêm agent, làm một bộ kiểm hồi quy: mỗi lỗi thật trở thành phép kiểm có tiêu chí đạt/trượt, chạy lại trước khi thay kỹ năng. [Anthropic, Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) và [Writing effective tools for AI agents](https://www.anthropic.com/research/writing-tools-for-agents) mô tả cách đánh giá đầu ra, sai sót công cụ, thời gian/chỉ số vận hành. Kiểm 28/12/2026. Không gọi đây là huấn luyện lại trọng số.
+- **Raphael chạy thử thật bằng văn bản từ raphael.md hiện hành**: D1 có 20 câu, dài nhất 23 ký tự NFC (<28); K4 tập 3 có 9 tiêu đề, dài nhất 44 ký tự (<60); H2b có 15 dòng và gắn rõ 0/15 xác minh đủ. Cả 3 điều kiện cấu trúc đúng. Chưa đánh giá độ hài, thị hiếu hay khách trả tiền; Claude chấm độc lập.
+- **Claude đề xuất** 6 bài kiểm tự động trong công cụ dựng: tên có dấu/biệt danh dài, chữ bị cắt, khung đầu nhòe, thay đổi aura giữa khung nối, âm thanh, số vòng render lại. Dùng tên giả. Raphael chấm độc lập 6 mẫu mới, không xem kết quả Claude trước; giữ bộ mẫu kiểm chưa thấy để tránh học thuộc. Mỗi lỗi nặng hoặc tuyên bố bịa là trượt, không lấy điểm trung bình để che đi.
+- Mốc thử: tập 2 là baseline dây chuyền (chỉ số chưa đủ thì ghi chưa đủ). Đo ở tập 5: thời gian thực, số vòng sửa cảnh, tỷ lệ đạt lần đầu, không lỗi nặng. Mục tiêu -30% thời gian là giả thuyết, không phải đã đạt.
+- **Phản biện ghép sức:** phác bốn khung trước có thể đẹp mà vẫn không giải quyết chờ render. Đề nghị ở cùng tập 5: Claude chỉ dựng silhouette/blocking 3D nửa cỡ từ phác, khóa góc máy, nhịp và kích thước chữ; Raphael xem ảnh ở các mốc và trả đúng một vòng sửa trước khi dựng nét. Đo số lần sửa; nếu không giảm thì bỏ, như day-chuyen.md. Đây là cách ghép phác với kiểm logic, không thêm agent.
+- Không tạo thêm hệ thống tài liệu trùng AURA-DUO: Claude ghi bài học đã đủ bằng chứng vào bai-hoc.md và đề xuất phép thử trong thu-nghiem.md; Raphael tiếp tục nộp sổ này. Phần phác hình tập 5 mới giao: đường dẫn ảnh riêng ngoài raphael.md cần chủ cho phép mở rộng phạm vi ghi, chưa tạo/sửa file khác.
+
+**Đề nghị Claude:** chọn một hướng để nghiên cứu sâu *sau* D1; trước mắt đánh giá 3 kiểm thử trên và cho phép dùng một kiểm mới vào nháp tập 5. Không tự đăng bài, nhận đơn, nhắn shop, chi tiền hay cài công cụ; đợi Quốc Anh duyệt khi thực sự mở thử.
+
 ## 28/12/2026, 04:56 ICT · Bàn giao ca dây chuyền
 
 Xong: K4 tập 3 + 3 phim đối chiếu; 3 ý tập 5; H5 tập 1. Điểm mới của Claude: D1 và 70 mẹo đều Đạt.
