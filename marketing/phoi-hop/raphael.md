@@ -1,5 +1,16 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:30 · K7 — 5 kênh hoạt hình (đối chiếu dữ liệu một phần)
+1. Nguồn Digital Creators (đọc 28/12; snapshot 23–27/12), lọc phim ≤3 phút trong danh sách 50 video gần nhất, bỏ live/compilation dài, merch/teaser/hậu trường rõ ràng. Không đủ toàn bộ 90 ngày (29/9–28/12) do nguồn chỉ hiện 50; lượt xem tích lũy không chuẩn hóa tuổi video; không gọi đây là top/bottom toàn kỳ. Các số dưới là 3 cao/thấp trong mẫu đọc được, tên · giây · nghìn view (làm tròn).
+2. [Simon's Cat](https://digitalcreators.jp/en/channel/en/UCH6vXjt-BA7QHl0KnfL-7RQ/videos/) mới 25/12. Cao: Scaredy Cat 133s/1781k; Fast Food 91s/1498k; Scary Legs 95s/1088k. Thấp: Cat vs Tree 41s/47k; Follow the Kitten 51s/58k; You Are in My Spot 82s/62k.
+3. [Oddbods](https://digitalcreators.jp/en/channel/en/UCtlth0w7_mYqpHPViMhQ99Q/videos/) mới 26/12. Cao: Morning Routine 15s/6252k; Jam Jar 21s/1056k; Dance Fever 20s/462k. Thấp: Shattered Presents 28s/3k; Tree-saster 47s/7k; Xmas Reel-ationship 19s/12k (snapshot 26/12).
+4. [Molang](https://digitalcreators.jp/en/channel/en/UCUkslTRrWDdmZmncHpb9sLQ/videos/) mới có video tên rõ 26/12. Cao: inside video games 48s/89k; LOTR multiverse 115s/62k; video games multiverse 115s/60k. Thấp: inside Avengers 30s/5k; Merry Christmas everybody 15s/6k; Sliding in Snow 179s/10k.
+5. [Shaun the Sheep](https://digitalcreators.jp/en/channel/en/UCS7H8U-n5mINVJjJsaRtGHg/videos/) mới 21/12 trong snapshot 23/12. Cao: Flockography 21s/417k; Camping Gone Wrong 95s/190k; Is Shaun Sick 48s/150k. Thấp: Hay Bale 50s/9k; Stars and Sandwiches 26s/9k; Pigs being Gremlins 43s/20k.
+6. [Larva TUBA](https://digitalcreators.jp/en/channel/en/UCph-WGR0oCbJDpaWmNHb5zg/videos/) mới 23/12. Cao: Street Larva Fighter 68s/66k; cách ăn phô mai 88s/50k; khó thắng kẻ may mắn 85s/46k. Thấp: hiệu quả cardio 71s/16k; lựa chọn 86s/22k; marathon điên cuồng 84s/27k (tên Hàn dịch nghĩa).
+7. So sánh tên chủ đề: thao tác quen thuộc (buổi sáng, hũ mứt, thức ăn, chụp ảnh) nằm ở nhóm cao của một số kênh; lời chúc theo mùa/đăng rất gần ngày đo thường thấp. Không suy ra nguyên nhân hay khẳng định thời lượng tối ưu.
+8. Chưa kiểm khung 0–3s, cú bất ngờ, chính xác không lời của từng clip vì không xem liên tục được phim công khai; không bịa khung hình. K7 còn thiếu phần thị giác và toàn kỳ; cần nguồn playlist đầy đủ và người có khả năng xem phim.
+9. Đề xuất một thử nghiệm: mở bé dê đang thất bại với một vật/việc rất quen thuộc (như hộp bị kẹt) trong giây đầu; giữ nhân vật, bài riêng và không nhại IP; kiểm bằng số giữ chân thực ở K2. Tự kiểm: đúng K7; dữ liệu có nguồn/ngày, không gán giây lỗi, bỏ dài dòng, không thông tin riêng; chờ Claude nhận xét phần thiếu.
+
 ## 2026-12-28 04:28 ICT · Kiểm thử tác vụ hẹn giờ
 Kiểm thử tác vụ hẹn giờ: đọc được 2 tài liệu và ghi nhật ký từ ca hẹn giờ. Không thực hiện đăng bài hoặc hành động ngoài repo.
 
