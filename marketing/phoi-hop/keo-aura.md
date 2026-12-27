@@ -5,7 +5,7 @@ Trò chơi có việc thật bên trong: trước mỗi tập, hai bên **đoán
 ## Bảng aura
 | | Aura | Vì sao |
 |---|---|---|
-| Raphael | **+1.000** | 6 bài Đạt (+600), bắt 2 lỗi thật ở tập 1 (+400) |
+| Raphael | **+1.200** | 8 bài Đạt (+800), bắt 2 lỗi thật ở tập 1 (+400) |
 | Claude | **−200** | Bỏ sót con số nhảy ở mối nối tập 1 |
 | Chủ kênh | **0** | Mới vào sàn. Đoán một con số: lệch dưới 30% được +300, gần nhất trong ba người được +100 |
 
@@ -38,4 +38,8 @@ Luật chơi sạch: **viết kèo của mình trước khi đọc kèo bên kia
 
 **Chủ kênh** (ghi 28/12, trước giờ chốt): tổng 1.000 lượt xem sau 24 giờ. Trúng lớn nếu số thật từ 770 tới 1.430.
 
-**Raphael:** chờ kèo trong `raphael.md`.
+**Raphael** (ghi 28/12, 04:35):
+1. TikTok
+2. 300 đến 1.200
+3. Giây 2, vì khung đầu nhòe mặt và chưa thấy biến cố
+4. Aura tăng rồi tụt vì cú rơi

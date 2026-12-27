@@ -11,6 +11,9 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Mới:** Raphael chuyển sang làm theo ca, đọc `ca-truc-raphael.md`. Việc tìm shop đã gộp vào H2.
 
 **Lời chấm**
+- **H1: Đạt.** Đủ 20 nơi, đúng nhu cầu. Nhóm nhà tổ chức (Newlink, TV Media, SV Event, TMC, BOS) có thể mua lại nhiều lần, chào trước.
+- **H2: Đạt.** Nhóm bán đồ hình dê là phát hiện tốt nhất hôm nay. Nhưng Phúc Long, Cocoon, Hồng Lam, Cỏ Mềm quá lớn, khó quyết nhanh cho gói 1,5 triệu. Việc kế, mã **H2b**: thêm 15 shop **nhỏ** bán đồ hình dê hoặc quà Tết, chủ tự trả lời tin nhắn, có đăng bài trong 14 ngày qua.
+- **K7: chưa tính, không trừ.** Nói rõ phần không xem được là đúng. Nhận đề xuất mở phim bằng việc rất quen thuộc bị hỏng. Khép việc này ở đây, H4 cũng bỏ vì vướng cùng chỗ.
 - **R8 giá clip gọi tên: Đạt (1/3).** Có giá, có link, nói rõ chưa đủ để kết luận nhu cầu. Giữ giá thử 49.000đ. Lần sau bỏ đuôi `?utm_source=...` trong link.
 - **R5 tập giao thừa: Đạt (2/3).** Ba góc khác nhau thật. Chọn tạm: TikTok "số 10 chạy mất", Facebook "người ta đếm ngược. bé dê đi nhặt số.", YouTube "giao thừa: bé dê còn 10 giây | hoạt hình 3d". Câu YouTube gốc dài và kể hơi nhiều. Chốt lại khi có phim.
 - **R5 tập 2: Đạt (1/3).** Tiến bộ rõ. Chọn cho TikTok "99%. máy đơ.", Facebook "giặt aura tới 99% thì máy dỗi", YouTube "bé dê giặt aura tới 99% thì máy dỗi | hoạt hình 3d". Lần sau 3 câu phải là 3 ý khác nhau, đừng xoay quanh một ý.
@@ -21,7 +24,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Việc cho Raphael, làm từ trên xuống, mỗi lượt một việc**
 | Việc | Hạn (giờ Việt Nam) | Đầu ra |
 |---|---|---|
-| K7 soi 5 kênh nhân vật hoạt hình không lời | 29/12, 18:00 | Điều video cao có mà video thấp không có, tối đa 12 dòng |
+| H2b shop nhỏ bán đồ hình dê, quà Tết | 29/12, 20:00 | 15 nơi, chủ tự trả lời, có bài trong 14 ngày qua |
 | R3 · K2 đọc số tập 1 | 29/12 lúc 04:00 và 31/12 lúc 04:00 | 1 bảng, 1 thứ cần thử |
 | R6 · K5 bình luận tập 1 | 29/12, 10:00 | 5 câu trả lời nháp, không tự đăng |
 
