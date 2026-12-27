@@ -43,7 +43,7 @@ def kiem(ten,cau):
 # ---------- Vẽ chữ lên tấm trải phẳng
 def _chia(tu,n):
     for c in combinations(range(1,len(tu)),n-1):
-        k=(0,)+c+(len(tu),); yield [' '.join(tu[a:b]) for a,b in zip(k,k[1:])]
+        k=(0,)+c+(len(tu),); yield [' '.join(tu[a:b]).replace(' \u200b','').lstrip('\u200b') for a,b in zip(k,k[1:])]
 def _xep(ds,f,co):
     """Vị trí chân chữ từng dòng: xếp sát theo mực thật (dấu, chân chữ) nhưng không sát quá"""
     b=[f.getbbox(x,anchor='ls') for x in ds]; y=[0.]
@@ -51,7 +51,10 @@ def _xep(ds,f,co):
     return y,b[0][1],y[-1]+b[-1][3]
 def _vua(s,rong,cao,to,ndong,phat):
     """Cỡ chữ to nhất vừa khung, thử mọi cách xuống dòng; trả (cỡ, các dòng)"""
-    tu=s.split(' '); tot=None; f0=ImageFont.truetype(PHONG,200)
+    tu=[]
+    for x in s.split(' '):   # chữ viết liền quá dài thì cho phép bẻ dòng giữa chữ
+        m=-(-len(x)//11) if len(x)>13 else 1; k=-(-len(x)//m); tu+=[('\u200b' if i else '')+x[i:i+k] for i in range(0,len(x),k)]
+    tot=None; f0=ImageFont.truetype(PHONG,200)
     for n in range(1,min(ndong,len(tu))+1):
         for d in _chia(tu,n):
             _,a,b=_xep(d,f0,200); w=max(f0.getlength(x) for x in d); co=200*min(to/200,rong/w,cao/(b-a)); lech=(max(map(len,d))-min(map(len,d)))/max(map(len,d)); diem=co*(1-phat*(n-1))*(1-.10*lech)

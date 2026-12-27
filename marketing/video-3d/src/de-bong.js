@@ -36,7 +36,7 @@ export function deBong(o={}){const DO=o.do;const KEM=o.kem||'#fff1dc',NAU=o.nau|
   const cuoi=new T.Group;for(const s of[-1,1]){const a=new T.Mesh(new T.TorusGeometry(.115,.026,8,20,Math.PI),den);a.rotation.z=Math.PI;a.position.set(s*.115,-.38,1.4);cuoi.add(a)}dau.add(cuoi);
   const ha=new T.Group,h1=new T.Mesh(khoi(.2,.2,.1),nhua('#5a1024',{roughness:.5})),h2=new T.Mesh(khoi(.13,.09,.06),nhua('#ff6f88',{roughness:.5}));h2.position.set(0,-.09,.07);ha.add(h1,h2);ha.position.set(0,-.5,1.35);dau.add(ha);
   const mat=[-1,1].map(s=>{const g=new T.Group;const a=new T.Mesh(khoi(.25,.3,.15),den);g.add(a);const b=new T.Mesh(khoi(.088,.1,.04),tr);b.position.set(.07,.11,.13);const c=new T.Mesh(khoi(.04,.045,.03),tr);c.position.set(-.08,-.1,.135);g.add(b,c);g.position.set(s*.6,.08,1.02);g.rotation.set(-.04,s*.42,0);dau.add(g);const v=new T.Mesh(new T.TorusGeometry(.2,.05,10,24,Math.PI),den);v.position.set(s*.6,.02,1.12);v.rotation.set(-.04,s*.42,0);dau.add(v);
-    const mi=new T.Mesh(new T.SphereGeometry(1,28,14,0,6.2832,0,1.6),new T.MeshStandardMaterial({color:s<0?KEM:NAU,roughness:.8,side:T.DoubleSide}));mi.scale.set(.285,.335,.19);g.add(mi);
+    const mi=new T.Mesh(new T.SphereGeometry(1,28,14,0,6.2832,0,1.6),new T.MeshStandardMaterial({color:s<0?KEM:NAU,roughness:.8,side:T.DoubleSide}));mi.scale.set(.29,.362,.207);g.add(mi);
     const may=bong(new T.Mesh(new T.CapsuleGeometry(.066,.25,8,16),nhua('#53301f',{roughness:.7})));may.rotation.order='YXZ';dau.add(may);
     return{s,g,v,b,c,mi,may}});
   // sừng vàng có khía
@@ -60,7 +60,7 @@ export function deBong(o={}){const DO=o.do;const KEM=o.kem||'#fff1dc',NAU=o.nau|
     for(const e of tai)e.g.rotation.set(0,-e.s*(.25+p.taiy*.3),e.s*(-.28+p.tai));rau.rotation.set(p.rau,0,p.rauz);duoi.rotation.set(-.7+p.duoi*.5,0,p.duoiz);if(DO)ao.dat(cl(p.vai||0,-1,1),p.rauz*.5);chuong.rotation.set(p.rau*.9,0,p.rauz*1.4);
     for(const e of mat){const b=e.s<0?p.nhayl:p.nhayr;const nx=cl(p.nhinx||0,-1,1),ny=cl(p.nhiny||0,-1,1),mi=cl(p.mi||0),to=p.mato||1,m=(e.s<0?p.mayl:p.mayr)||0;e.g.visible=p.vui<.5;e.g.scale.set((1+.1*b)*to,Math.max(.1,1-b)*to,1);e.v.visible=p.vui>=.5;
       // liếc: cả mắt nhích nhẹ, đốm sáng nhích nhiều hơn; mi trên sụp xuống; lông mày lên xuống và nghiêng (nghieng>0: lo lắng)
-      e.g.position.set(e.s*.6+nx*.05,.08+ny*.035,1.02);e.b.position.set(.07+nx*.075,.11+ny*.08,.13);e.c.position.set(-.08+nx*.06,-.1+ny*.07,.135);e.mi.visible=mi>.03;e.mi.rotation.x=(mi-.5)*1.9;
+      e.g.position.set(e.s*.6+nx*.05,.08+ny*.035,1.02);e.b.position.set(.07+nx*.075,.11+ny*(ny>0?.02:.08)-.15*cl((mi-.2)/.24),.13);e.c.position.set(-.08+nx*.06,-.1+ny*.07,.135);e.mi.visible=mi>.03;e.mi.rotation.x=(mi-.5)*1.9;
       const my=.57+.115*m+.16*cl(p.kinh)+(p.vui>=.5?.05:0)-.05*mi;e.may.position.set(e.s*.62+nx*.03,my,1.13-.3*Math.max(0,my-.5));e.may.rotation.set(-.35,e.s*.42,1.5708-e.s*((p.nghieng||0)*.45+.1))}
     kinh.visible=p.kinh>.001;const kr=1-p.kinh;kinh.position.set(0,.12+kr*5,1.3+kr*.6);kinh.rotation.set(-.05,0,kr*6);
     cuoi.visible=p.ha<.12;ha.visible=!cuoi.visible;ha.scale.set(.75+p.ha*.45,p.ha*1.25,1);
