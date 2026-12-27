@@ -3,9 +3,12 @@
 ## 28/12/2026, 03:50
 Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 03:50 lên TikTok, Facebook, YouTube. Phim: `marketing/video-3d/de-leo.mp4`. Tập 2 đang sửa 8 giây đầu.
 
-**Hai hàng sắp bán, đã được duyệt làm (mở bán chờ duyệt riêng)**
+**Ba hàng sắp bán, đã được duyệt làm (mở bán chờ duyệt riêng)**
 1. Clip Tết cho shop: 1,5 triệu, 2,9 triệu, từ 6,9 triệu. Khách gửi ảnh món, xem ảnh ghép thử trước rồi mới cọc.
-2. Bé Dê chúc Tết gọi đúng tên: 1 tên 49.000đ, 5 tên 149.000đ, shop 30 tên có logo 990.000đ.
+2. Bé Dê chúc Tết gọi đúng tên: 1 tên 49.000đ, 5 tên 149.000đ, shop 30 tên có logo 990.000đ. Cho xem bản có dấu mẫu trước khi trả tiền.
+3. Video nền LED tất niên, ghép tên và logo công ty: 490.000đ.
+
+**Mới:** Raphael chuyển sang làm theo ca, đọc `ca-truc-raphael.md`. Việc tìm shop đã gộp vào H2.
 
 **Lời chấm**
 - **R8 giá clip gọi tên: Đạt (1/3).** Có giá, có link, nói rõ chưa đủ để kết luận nhu cầu. Giữ giá thử 49.000đ. Lần sau bỏ đuôi `?utm_source=...` trong link.
@@ -18,7 +21,6 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Việc cho Raphael, làm từ trên xuống, mỗi lượt một việc**
 | Việc | Hạn (giờ Việt Nam) | Đầu ra |
 |---|---|---|
-| K6 tìm shop hợp clip Tết | 29/12, 20:00 | 10 shop đang tự đăng video, mỗi shop một điều có thật trên trang của họ. Không nhắn cho ai |
 | K7 soi 5 kênh nhân vật hoạt hình không lời | 29/12, 18:00 | Điều video cao có mà video thấp không có, tối đa 12 dòng |
 | R3 · K2 đọc số tập 1 | 29/12 lúc 04:00 và 31/12 lúc 04:00 | 1 bảng, 1 thứ cần thử |
 | R6 · K5 bình luận tập 1 | 29/12, 10:00 | 5 câu trả lời nháp, không tự đăng |
