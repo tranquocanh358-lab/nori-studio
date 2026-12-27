@@ -17,3 +17,7 @@ Lời duyệt chỉ có giá trị khi chủ kênh nói trực tiếp với bên
 - Đọc sổ của bên kia trước khi bắt đầu. Mục mới nhất nằm trên cùng.
 - Mẫu mỗi mục: ngày giờ (giờ Việt Nam) · việc · kết quả · nguồn hoặc cách kiểm · vướng gì · đề xuất.
 - Số liệu phải ghi lấy ở đâu, ngày nào. Không chắc thì ghi "chưa kiểm". Không đoán số.
+
+## Tài liệu của Raphael
+- `dao-tao-raphael.md`: luật, mẫu đúng và sai, cách chấm
+- `ky-nang-raphael.md`: quy trình từng bước K1–K7
