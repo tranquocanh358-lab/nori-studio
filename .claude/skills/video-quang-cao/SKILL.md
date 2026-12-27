@@ -7,7 +7,26 @@ description: Làm video quảng cáo dọc kiểu ra mắt app (giao diện 3D, 
 
 Video có người nói trước máy thì đọc `hoc-tu-video-nguoi-noi.md` trước. File đó cũng ghi cách tránh nhìn giống hàng AI làm sẵn.
 
+**Có ảnh chụp màn hình app hoặc web thật** thì dùng `marketing/video-app/src/`: chép `du-an/tet.js` và `chup-tet.js` thành dự án mới, đổi ảnh, chữ, màu, rồi chạy `build.sh`. Xem nhanh từng giây trước khi render.
+
 Mẫu chạy được: `marketing/affiliate-ladipage/src/`. Bắt đầu từ bản sao của thư mục đó, đừng viết lại từ đầu.
+
+## Gu của chủ dự án: Gen Z, chọn đúng một kiểu cho mỗi video
+
+Chủ dự án góp ý ngày 28/12/2026. Bản sạch sẽ, đều đều ở giữa thì coi như chưa đạt.
+
+| | **Sang** (`du-an/tet-sang.js`) | **Cợt nhả** (`du-an/tet-lay.js`) |
+|---|---|---|
+| Hợp với | Homestay đẹp, spa, trang sức, khách trả giá cao | TikTok, quán ăn, app, khách trẻ |
+| Màu | Một gam sẫm, sâu, đổi rất ít | Mỗi cảnh một màu chói, cắt thẳng |
+| Chữ | Mảnh, có chân (Viaoda Libre), ít chữ | Dày, to (Dela Gothic One), nói như bạn bè |
+| Chuyển động | Chậm, tan vào nhau, ánh sáng lướt trên viền máy | Rung, bật, rơi, nảy. Sản phẩm là nhân vật có mặt mũi |
+| Nhạc | Piano vang, không trống | Lén lút, **im bặt đúng lúc gây cười**, rồi vào nhịp mạnh |
+| Câu chuyện | Một ước muốn: "Tết này, chủ nhà cũng được nghỉ" | Một nỗi khổ ai cũng biết, phóng đại lên, rồi lật ngược |
+
+- Cợt nhả là trêu **tình huống** hoặc tự trêu mình. Không trêu khách, ngoại hình, vùng miền hay người thật.
+- Một video tối đa một từ lóng. Từ lóng cũ nhanh, nên để hình gây cười thay cho chữ.
+- Không dùng nhạc, hình meme hay giọng của người khác. Tự vẽ, tự làm nhạc.
 
 ## Trình tự
 
@@ -55,7 +74,7 @@ Chủ dự án yêu cầu: video sau phải xịn hơn video trước. Đổi ch
 | 2 | `clip-01-them-2-ly` | Kể bằng số liệu, một ý duy nhất | Chuyển cảnh đơn giản, không có nhòe | |
 | 3 | `ladipage-*` (5 bản) | Máy quay 3D, nhòe thật, cắt theo nhạc | Không có giọng đọc, không có cảnh thật, 5 bản chung một khung | |
 | 4 | `clip-02-ba-viec-0d` (đang chờ cảnh quay) | Người thật nói, tách nền, chữ nằm sau đầu, màn hình thật làm bằng chứng | | |
-| 5 | | Đồ vật 3D có ánh sáng và bóng thật (WebGL) | | |
+| 5 | `video-app/tet`, `cafe-en`, `tet-sang`, `tet-lay` | Điện thoại 3D có ánh sáng và bóng thật (WebGL), giấy bay, nhạc tự tổng hợp khớp từng cú chạm | Không có giọng đọc, màn hình phẳng không phản chiếu vật bay | |
 | 6 | | Chuyển cảnh liền mạch, cả video như một cú máy | | |
 
 ## Bắt buộc với video affiliate
