@@ -46,3 +46,4 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 ## Lỗi tập 1 không được lặp lại
 - Mối nối: mọi **con số trên màn hình** ở khung cuối phải bằng khung 0, không chỉ hình. Tập 1 bị +800 nhảy về +100.
 - Khung 0: mặt nhân vật phải nét. Đặt cú động mạnh sau khung 0, không đặt đúng khung 0.
+- Tiếng: tập 1 có thể có tiếng tách nhỏ ở mối nối vì bộ chặn đỉnh trễ 2 ms. `am.sh` đã sửa; đừng tự gọi `alimiter` chỗ khác.
