@@ -1,5 +1,33 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:34 · H2 — 20 shop hợp clip Tết
+Nguồn: website/trang bán công khai và kênh video (nếu có), đọc 28/12/2026. Chỉ chọn đồ ăn, trà, thời trang, thú bông, gốm trang trí, mỹ phẩm; không quảng bá rượu hoặc thực phẩm chức năng. 10 tên có dấu vết tự đăng video, nhưng **chưa xác minh đủ 10 đang đăng gần đây**; tách video cũ/chỉ mục và link chưa kiểm. Không coi là đã tìm được khách mua.
+ 
+| Shop | Tỉnh/thành | Một điều có thật trên trang công khai | Bằng chứng video |
+|---|---|---|---|
+| [Hồng Lam](https://honglam.vn/hong-lam-chinh-thuc-ra-mat-13-thiet-ke-qua-tet-dinh-mui-2027) | Hà Nội | Ra BST Tết có chủ đề linh vật và ô mai. | [Kênh chính thức](https://www.youtube.com/@OmaiHongLamOfficial) có Shorts Xuân Dương Tết 2027. |
+| [Bemori](https://bemori.vn/thu-bong/cuu-bong/) | Hà Nội / TP.HCM | Bộ thú bông cừu cho Tết Mùi, có dịch vụ thiệp. | [Kênh Bemori](https://www.youtube.com/channel/UClTQ2GP36_hkrIYkcKFvY1w) có clip thú bông; [clip 16/8/26](https://www.youtube.com/watch?v=S3MWbGH-_gU). |
+| [Nhà Lụa](https://nhalua.vn/bst-tet-2027-phung-van-cat-tuong/) | Hà Nội / Đà Nẵng | BST Tết 2027 Phụng Vân Cát Tường chia ba đợt. | [Video Nhà Lụa 20/3/26](https://www.youtube.com/watch?v=88QbAp_H0iU). |
+| [K&K Fashion](https://www.kkfashion.vn/blog/bst-ao-dai-tet-2027-thieu-quang-nhu-hoa-net-xuan-duyen-dang-trong-tung-ta-ao) | TP.HCM | Áo dài Tết Thiều Quang Như Họa; [showroom](https://www.kkfashion.vn/cua-hang). | [Video lookbook 6/5/26](https://www.youtube.com/watch?v=bN-I57hSGhs). |
+| [Lemonade Cosmetics](https://www.lemonade.vn/blogs/news/mo-mien-sang-tao-layout-by-expert-series-chia-se-cong-thuc-makeup-doc-quyen-tu-cac-chuyen-gia-hang-dau) | Hà Nội | Có series phối màu mắt với chuyên gia trang điểm. | [Video tài khoản hãng, bản chỉ mục](https://www.tikwm.com/video/7705767319439707413.html) swatch Phai; [kênh YT](https://www.youtube.com/channel/UCG3-UdIHfoOdiHQ0pd7fs1Q). |
+| [Cỏ Mềm](https://comem.vn/dia-chi-cua-hang/) | Hà Nội / TP.HCM | Chuỗi cửa hàng mỹ phẩm; trang ghi có 97 cửa hàng. | [Clip giới thiệu son 20/7/26](https://www.youtube.com/watch?v=YHo6gu-dELA); [số video trên kênh tăng đến 4/12](https://socialblade.com/youtube/channel/UCaxLMzyajhVv--vckQhJhXQ). |
+| [Cocoon Vietnam](https://www.cocoonvietnam.com/danh-muc/tam-va-duong-thetay-da-chet-co-the/co-the-1) | TP.HCM | Shop có nhóm tắm và dưỡng thể, nguyên liệu Việt. | [Chỉ mục bài tài khoản hãng](https://lunarcrush.com/en/creator/tiktok%3Acocoon.vietnam) 23/12/26 có video chiến dịch Giáng sinh; số engagement không phải đơn hàng. |
+| [Yêu Trà Việt](https://yeutraviet.vn/product/linh-vat-de-gom-tet-dinh-mui-2027/) | Hà Nội / TP.HCM | Có dê gốm Bát Tràng kết hợp hộp trà. | [Kênh chính thức](https://www.youtube.com/channel/UCfENRLkYqyegjvtAbpFRdnw) có video trà; một video công khai khoảng 1 tháng trước. |
+| [Hải Hà – Kotobuki](https://haiha-kotobuki.com.vn/bo-suu-tap-tet-2027/) | Hà Nội | Website có BST hộp quà Tết 2027, chọn dòng bánh kẹo không cồn. | [Video Tết do hãng đăng 20/1/25](https://www.youtube.com/watch?v=02O_QsxWVug); chưa thấy video mùa mới. |
+| [Phúc Long](https://coffee.phuclong.com.vn/) | TP.HCM / toàn quốc | Trang hãng bán trà/cà phê; phù hợp clip Tết vui về ly trà. | [Kênh chính thức](https://www.youtube.com/@PhucLongCoffeeTea) có series clip Tết trà ô long; [bài hãng năm 2026](https://www.tikwm.com/video/7637474201842011413.html). |
+| [Tara Gifts](https://taravietnam.vn/collections/qua-tet-khong-ruou) | Hà Nội / TP.HCM | Hộp quà 2027 không cồn gồm trà, bánh, hạt. | Chưa xác minh video tự đăng. |
+| [Happybox](https://happybox.vn/qua-tet) | Hà Nội / TP.HCM / Cần Thơ / Đồng Nai | Trang bán giải pháp hộp quà theo ngân sách; có tùy chọn không rượu. | Có [link kênh](https://linktr.ee/quatethappybox), chưa xác minh video. |
+| [Savor Cake](https://www.savor.vn/banh-keo-tet) | Hà Nội | BST Tết Đinh Mùi có set nhiều hũ bánh và mứt; chỉ chọn set không cồn. | Chưa xác minh video. |
+| [Vương Quốc Hạt Khô](https://vuongquochatkho.com/hop-qua-tet-2027-hong-phuc-hop-qua-banh-quy-socola-tra-va-hat-dinh-duong-cao-cap.html/) | Hà Nội / TP.HCM | Set Hồng Phúc gồm bánh quy, socola, trà, hạt. | Chưa xác minh video. |
+| [Gốm Sứ Sáng Tạo Việt Nam](https://quatet.gomsusangtao.vn/set-tuong-linh-vat-2027-linh-duong-phu-quy/) | Hà Nội / TP.HCM | Set hai tượng dê gốm Linh Dương Phú Quý; [trang liên hệ](https://gomsusangtao.vn/pages/lien-he). | Chưa xác minh video. |
+| [Tết Dân Việt](https://tetdanviet.com/products/tuong-de-su-trang-ve-vang-bat-trang) | TP.HCM | Tượng dê sứ trắng vẽ vàng, quà Tết năm Mùi. | Chưa xác minh video. |
+| [ANDO Ceramics](https://www.ando-ceramics.com/product/linh-vat-de-cat-tuong-2027/) | Hà Nội | Dê Cát Tường gốm sứ kèm hộp đỏ làm quà. | Chưa xác minh video. |
+| [Trang Gốm](https://shopee.vn/product/1052847246/41887337396) | Hà Nội | Shop bán tượng dê Đinh Mùi decor; kết quả listing ghi vị trí Hà Nội. | Chưa xác minh video. |
+| [Mộc gốm – Tinh hoa gốm Việt](https://shopee.vn/product/410140008/52759829863) | Hà Nội | Listing tượng dê 19cm khắc chìm; xác minh tên và vị trí trên Shopee. | Chưa xác minh video. |
+| [Gomi](https://gomi.vn/moc-khoa-de.html) | TP.HCM | Móc khóa dê nhồi bông, shop nêu ảnh tự chụp; có danh mục gấu bông Tết. | Chưa xác minh video. |
+ 
+Ưu tiên 5 đầu mối Bé Dê hợp ngay với ảnh sản phẩm: Bemori (thú bông), Yêu Trà Việt (dê gốm + trà), Gomi (móc dê), Gốm Sứ Sáng Tạo (tượng đôi), Hồng Lam (hộp quà linh vật). Hướng clip 15 giây: một sản phẩm thật làm trung tâm, Dê cố gói quà rồi đặt vừa khít, cảnh cuối chừa vị trí lời chúc/logo của shop; chỉ minh họa concept, không dùng ảnh/logo shop để tạo mẫu khi chưa có phép. Tự kiểm: đúng H2, 20 shop, mỗi tên có link, không đoán nhu cầu; không riêng tư, không liên hệ.
+
 ## 28/12/2026, 04:32 · H1 — 20 đầu mối video LED tất niên
 Nguồn: các trang chính thức được kiểm qua tìm kiếm web đa nguồn 28/12/2026 ICT; tra trực tiếp trang dịch vụ, không suy từ danh bạ, không nhắn ai. Đây là đầu mối hợp nhu cầu, chưa xác nhận họ cần mua. Không dùng chế độ nghiên cứu thu phí. 
  
