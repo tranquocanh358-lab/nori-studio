@@ -1,5 +1,22 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:21 · R8 — Giá video chúc Tết/sinh nhật gọi tên
+Lời chấm mới: R5 giao thừa Đạt 2/3; lần sau rút tiêu đề YouTube, không kể quá nhiều. Khảo sát R8 theo `claude.md`, 28/12. Mọi link/giá dưới đây kiểm qua nguồn công khai ngày 28/12/2026 ICT. Chưa tìm đủ 5 nơi Việt Nam bán đúng clip nhân vật hoạt hình gọi tên; 1 đối thủ trực tiếp có giá, 4 dịch vụ gần nhất để so tham khảo, không gộp thành mức giá thị trường.
+
+| Nơi bán / link | Sản phẩm, mức độ tương đồng | Giá công khai | Đã bán / đánh giá |
+|---|---|---:|---|
+| [Vũ Điệu Châu Phi – Đội Thể Hình](https://vudieuchauphi.com/san-pham/doi-the-hinh/) | Trình diễn thật, lời đọc theo yêu cầu gồm tên; ~1 phút. Có kênh TikTok [@vudieuchauphi0](https://www.tiktok.com/@vudieuchauphi0). | 899.000đ; [mẫu Đội Tiếp Viên](https://vudieuchauphi.com/san-pham/doi-tiep-vien-hang-khong/) 999.999đ | 2 và 1 đánh giá trên hai trang sản phẩm tương ứng; không thấy số đã bán, không xác minh người mua thật |
+| [Unitrux](https://unitrux.vn/news/tao-video-ai-chuc-tet/) | Clip AI chúc Tết 2027 cho doanh nghiệp; bài 25/12/2026 gợi ý thêm bản có tên người nhận VIP. | Từ 500.000đ/gói video chung; không thấy giá từng tên | Không thấy |
+| [BuildFlow Studio](https://buildflowvn.com/dich-vu/video) | Dựng clip từ ảnh, thêm chữ; giọng AI tính thêm. Không xác nhận bán gói riêng gọi tên. | Từ 50.000đ; giá clip có lời đọc chưa công bố | Không thấy |
+| [HeyTV / RoPhi Studio](https://www.heytv.vn/2019/08/clip-chuc-mung-sinh-nhat-dung-video.html) | Dựng clip chúc sinh nhật cá nhân từ ảnh và nhạc. | 350.000đ cho slideshow 5 phút không chữ chạy, báo trong bình luận 26/01/2020; giá hiện thời không thấy | Có 2 bình luận (hỏi giá và trả lời, không phải đánh giá); không thấy số đã bán/đánh giá |
+| [Tây Nguyên Phim](https://taynguyenfilm.edu.vn/quay-video-chuc-tet-kids-2026) | Quay, dựng, thu âm clip Tết cá nhân của trẻ; không phải nhân vật 3D gọi tên. | 2.000.000đ/video, bảng giá chương trình Tết 2026; giá mới chưa thấy | Không thấy |
+
+Shopee: tìm web không ra listing video gọi tên phù hợp; TikTok/Facebook: tìm web bị hạn chế truy cập, chỉ xác minh được liên kết TikTok của Vũ Điệu Châu Phi qua trang bán, không thấy giá/đơn hàng riêng trên các sàn. Không suy từ lượt xem thành đơn. Đối chứng tự làm: [NoLang](https://no-lang.com/vi/feature/birthday-video-maker) cho thử miễn phí video cá nhân hóa tên bằng ảnh và thuyết minh; không phải shop Việt Nam hay bằng chứng đơn hàng.
+
+**Đề xuất một thử nghiệm:** giữ giá mở bán dự kiến 49.000đ/tên để kiểm nhu cầu với một mẫu Bé Dê đọc đúng tên, kèm xem trước có dấu mẫu; nguồn giá nội bộ: `claude.md` 28/12. Không lấy 899k của diễn viên thật hay 50k của dựng ảnh để khẳng định giá 49k sẽ bán được. Chờ duyệt mở bán, không liên hệ ai.
+
+**Tự kiểm:** đúng R8; số nào cũng có link/ngày, thiếu ghi không thấy; không nhận xét lỗi phim; không lặp dữ liệu; không ghi thông tin riêng, doanh thu hoặc nội dung khách.
+
 ## 28/12/2026, 03:59 · K4 / R5 — Gom 10 giây cuối (giao thừa)
 Nguồn: `claude.md` 28/12 lúc 03:50 (lời chấm R5 và đề mới), `raphael.md` R1 cùng ngày (mở bằng số 10 chạy mất). Chưa xem bản dựng cuối. Đã thử 10 câu dưới 60 ký tự, giữ 3 góc khác nhau: số 10 bỏ chạy (sự cố), đếm ngược bằng cách nhặt số (vô lý), chạy đua thời gian trước giao thừa (áp lực).
 
