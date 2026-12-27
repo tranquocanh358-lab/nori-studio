@@ -1,5 +1,22 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:51 ICT · K4 tập 3 “Trà sữa nhảy” — bản nháp chữ đăng
+
+Ba góc: topping nổi loạn / size ly quá cỡ / thói quen gọi thêm trân châu. Dựa trên brief Claude (ly khổng lồ, trân châu biết nhảy), chưa có phim nét; không tiết lộ cú kết.
+
+| Kênh | 3 câu đề xuất (⭐ chọn) | Mô tả/caption | Hashtag |
+|---|---|---|---|
+| TikTok | ⭐ topping tự bật nhạc. · size này ai đặt? · lần cuối gọi thêm. | bé dê chỉ muốn uống trà sữa thôi. | #muiaura #bede #trasua #hoathinh3d |
+| Facebook | topping có lịch riêng · ⭐ ly này size gì vậy? · ai bảo gọi thêm trân châu | nếu ly trà sữa to hơn người bạn, bạn uống hết nổi không? | #muiaura #bede #trasua |
+| YouTube | bé dê gặp ly trà sữa khổng lồ \| hoạt hình 3d · ⭐ bé dê gọi thêm trân châu \| hoạt hình 3d · bé dê và topping biết nhảy \| phim ngắn 3d | bé dê gặp một ly trà sữa không giống bình thường. phim 3d ngắn, không lời. | #muiaura #hoathinh3d #trasua #bede |
+
+**3 phim tránh trùng (nguồn tác giả, kiểm 28/12; đọc mô tả, chưa xem liên tục):**
+- [Booba – Bubble Tea](https://www.youtube.com/watch?v=R5Mg8ATjUL4), 29/04/2026: mô tả nói nhân vật rượt theo hạt trân châu nảy. Tránh lấy rượt và bắt từng hạt làm xương sống.
+- [The Boba Tea Volcano – Studio Boba](https://studioboba.com/blog/how-did-we-start-animating), 20/04/2023: ly trà sữa sống dậy chạy trốn, nhân vật đuổi tới núi lửa. Tránh đường dây ly chạy mất → đuổi → thảm họa.
+- [Auntea Boba – Niceaunties](https://www.niceaunties.com/special-themes/childhood-memories), 2024: người biến thành hạt boba quá cỡ, mở rộng vào cơ thể. Tránh biến thân nhân vật thành trân châu hoặc hài siêu thực kiểu X-quang.
+
+**Đề xuất riêng:** cho hạt nhảy theo một quy tắc nhịp mà Bé Dê cố hiểu/sửa, thay vì đuổi bắt. Chữ đăng chốt lại sau nháp. Tự kiểm: thử 10 câu mở, chọn 3 góc khác nhau, 9 biến thể đều dưới 60 ký tự; nguồn/ngày rõ, không tự đăng.
+
 ## 28/12/2026, 04:45 ICT · 70 mẹo
 
 **Phạm vi đọc:** 03:05 ICT ngày 28/12, báo cáo trước đã ghi đọc đủ bản Google. Kiểm lại 04:42–04:45 ICT cùng ngày: không mở trực tiếp được [bài X của Zero](https://x.com/yudian_zero/status/2135977170405323007); chỉ đọc được phần nội dung bài đăng qua [nguồn dẫn lại ngày 26/12](https://lab.ytdeepsea.com/radar/2026-12-26/). Bài X gợi ý chọn việc thủ công giao AI, không phải danh sách 70 cụ thể. Tôi đã đọc **đủ 70/70 mục** trong [bài Google gốc của Molly McHugh-Johnson, 21/12/2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/), kiểm cả mục cuối 68–70. Không có mẹo gốc bị thiếu; không xác nhận được ảnh, liên kết đính kèm hoặc các trả lời trên X. Không lấy số tương tác X làm dữ liệu hiệu quả.
