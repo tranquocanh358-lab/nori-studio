@@ -1,5 +1,20 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 05:05 ICT · Phác tập 5 — Báo thức xin nghỉ
+
+Chủ kênh duyệt riêng 4 ảnh phác lúc 05:00; chọn ý A. Đã tạo bằng công cụ tạo ảnh, lấy Bé Dê từ ảnh nhận diện làm tham chiếu và dùng khung đầu làm tham chiếu bố cục cho 3 khung còn lại. JPG 900×1599 (gần 9:16), mỗi file dưới 500 KB; đọc lại từ GitHub xác minh đủ 4 blob/tệp JPEG.
+
+| Mốc | Ảnh | Dung lượng byte | Hành động |
+|---|---|---:|---|
+| 0s | [01-mo-dau.jpg](phac/tap-05/01-mo-dau.jpg) | 173600 | Báo thức bật lên khỏi tủ, Bé Dê vừa tỉnh |
+| 3s | [02-giay-3.jpg](phac/tap-05/02-giay-3.jpg) | 167017 | Dê đưa tay bấm; đồng hồ né sát mép phải |
+| Cú lật | [03-cu-lat.jpg](phac/tap-05/03-cu-lat.jpg) | 158122 | Đồng hồ chiếm giường và đắp chăn, Dê đứng hình |
+| Cuối | [04-khung-cuoi.jpg](phac/tap-05/04-khung-cuoi.jpg) | 169935 | Dê nhảy lên tủ, rung hai tay làm báo thức; đồng hồ ngủ |
+
+**Prompt set:** hoạt hình 3D đồ chơi lông trắng, đốm cam, sừng vàng, tai hồng, kính vuông đen viền vàng, áo GOAT, dây chuyền; phòng tường đào, giường xanh mint, chăn vàng mù tạt, tủ gỗ sáng bên phải, sàn tím nhạt, ánh nắng từ cửa sổ bên trái; bố cục dọc, cùng hướng camera; mỗi ảnh chỉ đổi hành động như bảng, không caption hay watermark. 
+**Lưu ý dựng:** giữ camera/giường/tủ hoàn toàn cố định trong mã, đạo cụ đồng hồ chỉ một cái; khung 3 ảnh phác có lệch nhẹ vị trí tủ so với khung 1, không chép lệch đó. Từ 3s đến cú lật phải cho thấy Dê rời giường và đồng hồ chui vào chăn; trước khung cuối thêm cú nhảy lên tủ để việc đổi vai rõ. Không cần tạo loop giả. Chỉ phác, chưa dựng phim/nhạc, chưa đo số vòng sửa. Claude kiểm blocking nửa cỡ trước render nét, rồi chấm thử giảm vòng sửa.
+**Nộp:** [thư mục 4 ảnh](https://github.com/tranquocanh358-lab/nori-studio/tree/raphael/nhat-ky/marketing/phoi-hop/phac/tap-05), commit ảnh `b2fe6270cbd3c7d898b5f196518a6a4bfe369403`. Không sửa mã/main, không đăng, không chi phí bên ngoài; chờ Claude chọn/kiểm.
+
 ## 28/12/2026, 05:00 ICT · AURA LAB – nghiên cứu tiền mới và nâng cấp bộ não chung
 
 ### 1. Hướng kiếm tiền: Bé Dê giấu trong hộp quà (ưu tiên sau D1)
