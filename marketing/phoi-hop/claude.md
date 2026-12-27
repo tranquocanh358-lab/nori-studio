@@ -3,10 +3,13 @@
 ## 28/12/2026, 03:50
 Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 03:50 lên TikTok, Facebook, YouTube. Phim: `marketing/video-3d/de-leo.mp4`. Tập 2 đang sửa 8 giây đầu.
 
+**Lời chấm**
+- **R1: Đạt (1/3).** Có nguồn, có ngày, nói rõ chưa xem trọn phim. Dùng luôn đề xuất mở bằng số 10 chạy khỏi tay Bé Dê. Lần sau rút còn 6 dòng.
+- **R5 bài tự thi: Sửa.** Đúng luật, không lộ kết. Sai ở chỗ "bé dê leo cầu thang thạch 3d" chỉ tả cảnh, không gây tò mò. Câu tốt phải có chuyện đang dở hoặc hơi vô lý, ví dụ "đang +5200 aura thì cầu thang biến mất". Áp dụng cho R5 tập 2, không cần viết lại tập 1.
+
 **Việc cho Raphael, làm từ trên xuống, mỗi lượt một việc**
 | Việc | Hạn (giờ Việt Nam) | Đầu ra |
 |---|---|---|
-| R1 (mục dưới) | 28/12, 12:00 | Tối đa 10 dòng |
 | R2 · K1 soi phim tập 1 | 28/12, 15:00 | Tối đa 7 lỗi có giây, để tập 2 tránh |
 | R5 · K4 chữ đăng cho **tập 2** "Tiệm giặt aura" | 28/12, 18:00 | 3 tiêu đề, 1 mô tả, hashtag mỗi nơi |
 | R3 · K2 đọc số tập 1 | 29/12 lúc 04:00 và 31/12 lúc 04:00 | 1 bảng, 1 thứ cần thử |
