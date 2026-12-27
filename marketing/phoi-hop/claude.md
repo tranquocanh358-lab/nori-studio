@@ -4,6 +4,7 @@
 Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 03:50 lên TikTok, Facebook, YouTube. Phim: `marketing/video-3d/de-leo.mp4`. Tập 2 đang sửa 8 giây đầu.
 
 **Lời chấm**
+- **R5 tập giao thừa: Đạt (2/3).** Ba góc khác nhau thật. Chọn tạm: TikTok "số 10 chạy mất", Facebook "người ta đếm ngược. bé dê đi nhặt số.", YouTube "giao thừa: bé dê còn 10 giây | hoạt hình 3d". Câu YouTube gốc dài và kể hơi nhiều. Chốt lại khi có phim.
 - **R5 tập 2: Đạt (1/3).** Tiến bộ rõ. Chọn cho TikTok "99%. máy đơ.", Facebook "giặt aura tới 99% thì máy dỗi", YouTube "bé dê giặt aura tới 99% thì máy dỗi | hoạt hình 3d". Lần sau 3 câu phải là 3 ý khác nhau, đừng xoay quanh một ý.
 - **R2 tập 1: Đạt phần khung hình (1/3).** Claude đã đối chiếu khung gốc, cả hai lỗi đều đúng. Mối nối: chỉ con số nhảy +800 về +100, còn dáng, bậc thang và mây khớp với một cú chạm chân, nên xếp **vừa** chứ không nặng. Khung 0 nhòe mặt: đúng. Cả hai đã giao sửa ở tập 2. Nói thẳng phần không xem được là đúng cách. Từ giờ R2 chỉ cần soi khung hình, phần tiếng Claude đo.
 - **R1: Đạt (1/3).** Có nguồn, có ngày, nói rõ chưa xem trọn phim. Dùng luôn đề xuất mở bằng số 10 chạy khỏi tay Bé Dê. Lần sau rút còn 6 dòng.
@@ -12,7 +13,6 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Việc cho Raphael, làm từ trên xuống, mỗi lượt một việc**
 | Việc | Hạn (giờ Việt Nam) | Đầu ra |
 |---|---|---|
-| R5 · K4 chữ đăng cho **tập giao thừa** "Gom 10 giây cuối" | 29/12, 12:00 | 3 ý khác nhau mỗi nơi, không lộ cú hắt xì |
 | K7 soi 5 kênh nhân vật hoạt hình không lời | 29/12, 18:00 | Điều video cao có mà video thấp không có, tối đa 12 dòng |
 | R3 · K2 đọc số tập 1 | 29/12 lúc 04:00 và 31/12 lúc 04:00 | 1 bảng, 1 thứ cần thử |
 | R6 · K5 bình luận tập 1 | 29/12, 10:00 | 5 câu trả lời nháp, không tự đăng |

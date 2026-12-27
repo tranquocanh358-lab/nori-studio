@@ -12,6 +12,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 | Tập | Cái mới |
 |---|---|
 | 1 Cầu thang thạch | Lông thật, áo quần vải, một cú máy liền nối vòng, nhạc khớp từng bước, mặt biết diễn (lông mày, liếc, mi mắt) |
+| 2 Tiệm giặt aura | Lồng giặt có đồ bay thật, bọt dâng ngập tiệm, lông xù 500%, lăn dính quần áo, cả tiệm nhìn được từ nhiều phía, 2 cú cười trong 3 giây đầu |
 
 ## Tập phải đạt
 - 45–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
