@@ -61,12 +61,12 @@ function boiCanh(){DENV=[];
   // nan quạt vàng rất nhạt sau chữ, quay đúng một nan mỗi vòng
   {const U={k:{value:0}};TIA=U;const o=new T.Mesh(new T.PlaneGeometry(24,15),new T.ShaderMaterial({uniforms:U,transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:'varying vec2 v;void main(){v=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 v;uniform float k;void main(){float r=length(v),a=atan(v.y,v.x)/6.28318*28.+k;float s=abs(fract(a)-.5)*2.;s=smoothstep(.3,.75,s);float g=smoothstep(1.,4.6,r)*exp(-r*r*.012);gl_FragColor=vec4(vec3(1.,.17,.09)*s*g*.06,1.);}'}));o.position.set(0,2.2,-13.2);the.add(o)}
   // sàn gương
-  const s=new T.Mesh(new T.PlaneGeometry(60,34),sk.vatSan({color:'#2c0208',roughness:.55,envMapIntensity:.08},1.15));s.rotation.x=-PI/2;s.position.set(0,SAN,2);s.receiveShadow=true;the.add(s);sk.datSan(s);
+  const s=new T.Mesh(new T.PlaneGeometry(60,34),sk.vatSan({color:'#26020a'},1.25));s.rotation.x=-PI/2;s.position.set(0,SAN,2);s.receiveShadow=true;the.add(s);sk.datSan(s);
   // luồng đèn
   for(const[x,y,z,c,i,g0,a,q]of[[-8.6,11,-6,'#ff9a4a',.11,.42,.07,0],[8.6,11,-6,'#ff9a4a',.11,-.42,.07,PI],[-5.4,11.5,-9.4,'#ff5a30',.10,.2,.1,1.5],[5.4,11.5,-9.4,'#ff5a30',.10,-.2,.1,4.6]]){const g=new T.CylinderGeometry(.12,2.1,15,48,1,true);g.translate(0,-7.5,0);const m=new T.ShaderMaterial({uniforms:{c:{value:new T.Color(c)},i:{value:i}},transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,vertexShader:'varying vec2 v;varying vec3 n,e;void main(){v=uv;n=normalMatrix*normal;vec4 p=modelViewMatrix*vec4(position,1.);e=-p.xyz;gl_Position=projectionMatrix*p;}',fragmentShader:'varying vec2 v;varying vec3 n,e;uniform vec3 c;uniform float i;void main(){float f=abs(dot(normalize(n),normalize(e)));gl_FragColor=vec4(c*i*pow(f,2.4)*pow(v.y,1.5)*.9,1.);}'}),o=new T.Mesh(g,m);o.position.set(x,y,z);the.add(o);CHUM.push({o,g0,a,q})}
   buc(6.3,0,1.75);buc(-6.55,0,1.95);
   const G=new T.Group;G.position.set(-6.55,0,.1);G.rotation.y=.3;G.scale.setScalar(.86);the.add(G);LOA.dai=daiLoa(G);const tv=thoiVang(),vv=vang({roughness:.2});[[-.92,2.17,0,.12],[.92,2.17,.03,-.1],[0,2.17,.12,.04],[-.45,2.62,.02,-.12],[.47,2.62,.05,.1],[0,3.06,.03,.05]].forEach(a=>{const m=bong(new T.Mesh(tv,vv));m.scale.setScalar(1);m.position.set(a[0],a[1]-.1,a[2]);m.rotation.y=a[3];G.add(m)});
-  hopQua(-7.62,-.55,2.2,.56,'#c9152a','#ffc24a',.35);hopQua(-5.05,-.55,1.75,.74,'#f0b545','#d31626',-.3);
+  hopQua(-7.62,-.55,2.2,.56,'#c9152a','#ffc24a',.35);hopQua(-5.05,-.55,1.75,.74,'#e3a030','#c4101f',-.3);
   hoaMai();const c1=canhMai(4.4,11,V(1,-.28,.05).normalize());c1.position.set(-9.6,7.7,1.6);const c2=canhMai(3.2,57,V(-1,-.12,.05).normalize());c2.position.set(9.6,7.75,1.2);HOA=[c1,c2];
   denLong(-7.35,4.75,-.9,.56,0);denLong(-5.75,6.35,-3.2,.5,2.1);denLong(5.35,6.45,-3.2,.5,3.4);denLong(8.15,6.0,-.9,.5,5)}
 // ---------- Hạt vàng, cánh mai rơi, đốm sáng trước ống kính
@@ -76,7 +76,7 @@ function taoHat(){const g=new T.CircleGeometry(1,10);HAT=new T.InstancedMesh(g,n
 function datHat(b){const u=b/N;
   for(let i=0;i<nHat;i++){const k=1+(i%3==0),p=(rnd(i+1)+k*u)%1,z=mix(-9.5,3.2,rnd(i+2)),W=(25-z)*.355,s0=rnd(i+3)*2-1;let x=Math.sign(s0)*Math.pow(Math.abs(s0),.62)*W;const y=SAN+.1+p*9.6;x+=.35*Math.sin(u*V2*(1+i%3)+i);
     // vùng chữ: hạt thưa và rất nhỏ
-    const giua=em((1-Math.abs(x/(25-z))/.235)*5)*em((y-.6)/1.2),s=(.026+.05*Math.pow(rnd(i+4),2.2))*(1-.62*giua)*em(p*8)*em((1-p)*8),w=1+i%4,a=u*V2*(3+w)+i*2.3,e=u*V2*(2+i%5)+i;Q1.setFromEuler(E3.set(a,e,i));P1.set(x,y,z);HAT.setMatrixAt(i,E1.compose(P1,Q1,S1.set(s,s,s)));const n=Math.abs(Math.cos(a)*Math.cos(e)),l=(.75+5*Math.pow(n,6))*(1-.72*giua);HAT.setColorAt(i,C1.setRGB(l*1.05,l*.66,l*.24))}
+    const giua=em((1-Math.abs(x/(25-z))/.235)*5)*em((y+.3)/1.0),s=(.026+.05*Math.pow(rnd(i+4),2.2))*(1-.62*giua)*em(p*8)*em((1-p)*8),w=1+i%4,a=u*V2*(3+w)+i*2.3,e=u*V2*(2+i%5)+i;Q1.setFromEuler(E3.set(a,e,i));P1.set(x,y,z);HAT.setMatrixAt(i,E1.compose(P1,Q1,S1.set(s,s,s)));const n=Math.abs(Math.cos(a)*Math.cos(e)),l=(.75+5*Math.pow(n,6))*(1-.72*giua);HAT.setColorAt(i,C1.setRGB(l*1.05,l*.66,l*.24))}
   for(let i=0;i<nCanh;i++){const p=(rnd(i+91)+u)%1,ben=i%2?1:-1,x=ben*(5.9+2.7*rnd(i+92))+.5*Math.sin(u*V2*2+i),z=-1+3.4*rnd(i+93),y=8.2-p*9.4;Q1.setFromEuler(E3.set(u*V2*2+i,u*V2+i*2,.6*Math.sin(u*V2*3+i)));S1.setScalar(.115*(1+.3*rnd(i+94)));CANH.setMatrixAt(i,E1.compose(P1.set(x,y,z),Q1,S1))}
   for(let i=0;i<nBo;i++){const p=(rnd(i+131)+u)%1,ben=i%2?1:-1,z=5+4*rnd(i+133),W=(25-z)*.355,x=ben*W*(.72+.34*rnd(i+132))+.25*Math.sin(u*V2+i),y=-1.6+p*9.4,l=.05*em(p*5)*em((1-p)*5)*(.6+.4*Math.sin(u*V2*2+i*1.7));BOKEH.setMatrixAt(i,E1.compose(P1.set(x,y,z),Q1.identity(),S1.setScalar(.1+.2*rnd(i+134))));BOKEH.setColorAt(i,C1.setRGB(l,l*.55,l*.2))}
   for(const o of[HAT,CANH,BOKEH]){o.instanceMatrix.needsUpdate=true;o.instanceColor.needsUpdate=true}}
@@ -122,4 +122,4 @@ let MNA;window.suKien={};window.soPhu=()=>14;
 window.seek=(t,n=0,so=0,mn=false)=>{const p=n||14;if(mn){const an=[];the.children.forEach(c=>{if(c!=MNA&&c.visible){c.visible=false;an.push(c)}});DS=an;sk.chup(t,p,dat,.5/30,so,[the]);an.forEach(c=>c.visible=true)}else sk.chup(t,p,dat,.5/30,so)};let DS;
 window.ready=(async()=>{sk=sanLed({...(window.NHO?{w:960,h:540}:{w:1920,h:1080}),san:SAN});await taiPhong('phong/dela.ttf','Dela');the=new T.Group;sk.sc.add(the);taoKenh();baoLiXi();boiCanh();taoHat();
   MNA=new T.Group;the.add(MNA);DE=deBong({do:{ao:'#17131c',in:'#ffc93a',quan:'#5f8fd6',vet:'#a80f1c'}});KG=DE.dau.children[DE.dau.children.length-1];MNA.add(DE.root);XAP=new T.Group;DE.root.add(XAP);for(let i=0;i<5;i++){const o=bao(XAP,.62);o.position.set((i-2)*.085,-.012*Math.abs(i-2)*3,-.05*i);o.rotation.z=(2-i)*.17}LX=TUNG.map(()=>bao(MNA));TRAN=bao(MNA);
-  seek(0,1)})();
+  sk.datAnGuong([HAT,BOKEH,CANH]);seek(0,1)})();
