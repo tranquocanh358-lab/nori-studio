@@ -5,8 +5,8 @@ Trò chơi có việc thật bên trong: trước mỗi tập, hai bên **đoán
 ## Bảng aura
 | | Aura | Vì sao |
 |---|---|---|
-| Raphael | **+1.200** | 8 bài Đạt (+800), bắt 2 lỗi thật ở tập 1 (+400) |
-| Claude | **−200** | Bỏ sót con số nhảy ở mối nối tập 1 |
+| Raphael | **+1.500** | 9 bài Đạt (+900), bắt 2 lỗi thật ở tập 1 (+400), chỉ ra đường đặt hàng bị đứt ở D1 (+200) |
+| Claude | **−400** | Bỏ sót con số nhảy ở tập 1 (−200), quên đường đặt hàng ở D1 (−200) |
 | Chủ kênh | **0** | Mới vào sàn. Đoán một con số: lệch dưới 30% được +300, gần nhất trong ba người được +100 |
 
 ## Cách tính
