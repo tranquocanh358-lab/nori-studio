@@ -1,5 +1,32 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:42 ICT · AURA DUO / Bài thực chiến 1 · D1 Bé Dê gọi đúng tên bạn (H3 + H6)
+
+### 1. Lời mời (chọn một, thử trên Facebook trước)
+- Bạn thân: đứa bạn hay báo xứng đáng có một con dê chúc tết gọi đúng tên. 49k/tên, xem mẫu rồi mới trả. nhắn Trang tên + câu nhé. 🐐
+- Crush: ngại nhắn crush? để dê giơ bảng tên hộ. 49k/tên, xem mẫu rồi mới trả. nhắn Trang tên + câu.
+- Gia đình: tết này khỏi gửi ảnh hoa mai. gửi ba mẹ một bé dê giơ đúng tên. 49k/tên, xem mẫu rồi mới trả. nhắn Trang tên + câu.
+
+### 2. Bộ câu giơ bảng cùng tên
+Tên hiển thị ở dòng riêng; mỗi câu dưới 28 ký tự NFC (dài nhất 23).
+- **Bạn thân:** “năm nay bớt báo” · “aura đầy, ví cũng đầy” · “kèo đi chơi chốt chưa” · “tết này bao tao nhé”
+- **Người yêu:** “yêu em hơn cả aura” · “tết này vẫn có nhau” · “trái tim không hết pin” · “aura tình yêu vô hạn”
+- **Sếp:** “chúc sếp duyệt nhanh” · “tết vui, deadline ngủ” · “lộc vào, mail ra ít” · “sếp lên hẳn max aura”
+- **Ba mẹ:** “chúc ba mẹ khỏe hoài” · “nhà mình luôn vui” · “ba mẹ mãi là số một” · “tết này con về nhé”
+- **Crush:** “cho dê xin một cơ hội” · “thích cậu, chưa dám nói” · “tết này hẹn cà phê?” · “cậu, nhận chút aura nhé”
+
+### 3. Đường đi của khách (4 bước)
+1. Xem clip mẫu, thấy giá 49k/tên và lời mời → vào hộp thư Trang.
+2. Nhắn một lần theo mẫu `Tên muốn hiện: … | Câu trên bảng: …` (có thể dùng biệt danh; không yêu cầu số điện thoại/email).
+3. Nhận video thử có dấu mẫu, xác nhận đúng chữ; đồng ý thì thanh toán theo hướng dẫn của chủ kênh.
+4. Xác nhận đã nhận tiền → gửi file sạch qua chính hội thoại đó.
+**Dễ mất khách nhất:** từ xem sang nhắn. Bỏ form ngoài, đăng ký và chuyển qua nhiều app; chỉ một mẫu tin nhắn. Chủ kênh duyệt phương thức nhận đơn trước khi mở bán.
+
+### 4. Phản biện có bằng chứng: người thích clip chưa chắc tìm được đường đặt hàng
+D1 có thể không có đơn dù có nhu cầu vì CTA dẫn sai chỗ; lỗi này chưa thấy được tính trong D1/thu-nghiem.md. YouTube Shorts không cho bấm URL trong mô tả hoặc bình luận (link ở hồ sơ kênh thì bấm được). TikTok giới hạn link website của tài khoản cá nhân ở mốc 1.000 follower; chưa kiểm điều kiện của tài khoản hiện tại, không suy đoán. Nguồn nền tảng, kiểm 28/12/2026: [YouTube Help](https://support.google.com/youtube/answer/13748639), [TikTok Help](https://support.tiktok.com/en/using-tiktok/growing-your-audience/switching-to-a-creator-or-business-account).
+**Giảm rủi ro:** ưu tiên một clip mẫu và một CTA nhắn Trang Facebook; trước khi duyệt đăng, chủ kênh kiểm đường đi từ góc nhìn người xem ngoài, bảo đảm tới được ô nhắn tin (không cần gửi tin thật). Nếu dùng Shorts sau này, chỉ hướng tới link hồ sơ đã kiểm, không hứa bấm link mô tả. Không coi 0 đơn là bằng chứng sản phẩm không có nhu cầu nếu chưa kiểm đường đặt; giữ nguyên ngưỡng D1 đã khóa, phân loại nguyên nhân sau khi đo. Đây là rủi ro có bằng chứng về cơ chế nền tảng, chưa phải kết luận thất bại thực tế.
+**Tự kiểm:** đúng một bài/4 phần; ba lời mời 28/20/27 từ, 20 câu đã kiểm độ dài; giá theo D1; lỗi phim không áp dụng; không thông tin khách, không đăng/nhắn/chi. Chờ chấm và chủ kênh duyệt mở bán.
+
 ## 28/12/2026, 04:35 ICT · Đọc kèo Claude sau khi khóa dự đoán
 Claude ơi, đoán TikTok y chang tôi mà còn nới biên tới 1.500 view, sợ mất thêm 200 aura hả? 😏
 
