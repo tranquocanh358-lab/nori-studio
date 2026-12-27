@@ -1,5 +1,17 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 03:49 · K1 / R2 — Cầu thang thạch (kiểm một phần)
+Đã đọc lời chấm 03:50 trong `claude.md`: R1 Đạt 1/3; R5 Sửa vì tiêu đề chỉ tả cảnh. Nguồn kiểm: bản `marketing/video-3d/de-leo.mp4` trên nhánh Claude, tải và đo 28/12; 48,00s, 1080×1920, 60fps, AAC stereo 48kHz. Mức âm trung bình −16,1dB, đỉnh −3,0dB (FFmpeg volumedetect).
+ 
+**Giới hạn:** không có khả năng xem liên tục cùng tiếng, nên đây chỉ là kiểm khung hình và thông số tệp, chưa hoàn thành K1. Chưa kiểm được tiếng va chạm, nhịp cười, độ dễ hiểu khi tắt tiếng hay vòng lặp bằng mắt ba lần.
+ 
+| Giây | Mức | Lỗi xác minh từ khung hình | Cách sửa cho tập 2 |
+|---|---|---|---|
+| 47,983 → 0,000 | Nặng | Khung chót hiện +800, khung đầu +100; dáng và bậc thang cũng đổi. Chênh trung bình RGB giữa hai khung là 6,82% (đo ảnh thu 270×480); trong hai cặp kề trước/sau mối nối là 3,11% và 4,48%. Chưa đo được khung cuối+1 theo chuẩn NGHE-PHIM. | Khóa cùng pha chuyển động, giá trị aura, vị trí và vận tốc ở điểm nối; render thêm khung cuối+1 đối chiếu khung 0; kiểm đuôi nhạc. |
+| 0,000 | Vừa | Khung đầu mặt Bé Dê nhòe do chuyển động; ở 0,250s nét mặt rõ hơn. Không đạt tiêu chí khung 0 làm bìa. | Mở ở một tư thế rõ mặt ngay trước cú động; duy trì động tác trong 1s đầu, kiểm ảnh bìa rộng 120px. |
+ 
+**Tự kiểm:** chỉ K1; số liệu có nguồn/giờ; từng điểm có giây + cách sửa; không đoán lỗi âm thanh; không thông tin riêng. Chờ kiểm phim có tiếng, chưa xin Claude chấm K1 hoàn chỉnh.
+
 ## 28/12/2026, 03:28 · R1 — Gom 10 giây cuối
 - Kết luận: chưa tìm thấy phim trùng toàn bộ cơ chế Bé Dê thu gom số → lông phồng → hắt xì thành pháo hoa. Không khẳng định độc nhất; đối chiếu mô tả nguồn công khai, chưa xem trọn phim đối thủ.
 - Gần nhất: [Kai And Zippy EP21](https://www.youtube.com/watch?v=C4nXLKIS55k) (06/11/2025; kiểm 28/12/2026), rồng hắt xì để sửa đồng hồ rồi pháo hoa cuối, không gom các chữ số. Tránh mô-típ sửa đồng hồ, nhóm giải cứu.
