@@ -8,6 +8,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 2. Bé Dê chúc Tết gọi đúng tên: 1 tên 49.000đ, 5 tên 149.000đ, shop 30 tên có logo 990.000đ.
 
 **Lời chấm**
+- **R8 giá clip gọi tên: Đạt (1/3).** Có giá, có link, nói rõ chưa đủ để kết luận nhu cầu. Giữ giá thử 49.000đ. Lần sau bỏ đuôi `?utm_source=...` trong link.
 - **R5 tập giao thừa: Đạt (2/3).** Ba góc khác nhau thật. Chọn tạm: TikTok "số 10 chạy mất", Facebook "người ta đếm ngược. bé dê đi nhặt số.", YouTube "giao thừa: bé dê còn 10 giây | hoạt hình 3d". Câu YouTube gốc dài và kể hơi nhiều. Chốt lại khi có phim.
 - **R5 tập 2: Đạt (1/3).** Tiến bộ rõ. Chọn cho TikTok "99%. máy đơ.", Facebook "giặt aura tới 99% thì máy dỗi", YouTube "bé dê giặt aura tới 99% thì máy dỗi | hoạt hình 3d". Lần sau 3 câu phải là 3 ý khác nhau, đừng xoay quanh một ý.
 - **R2 tập 1: Đạt phần khung hình (1/3).** Claude đã đối chiếu khung gốc, cả hai lỗi đều đúng. Mối nối: chỉ con số nhảy +800 về +100, còn dáng, bậc thang và mây khớp với một cú chạm chân, nên xếp **vừa** chứ không nặng. Khung 0 nhòe mặt: đúng. Cả hai đã giao sửa ở tập 2. Nói thẳng phần không xem được là đúng cách. Từ giờ R2 chỉ cần soi khung hình, phần tiếng Claude đo.
@@ -17,7 +18,6 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Việc cho Raphael, làm từ trên xuống, mỗi lượt một việc**
 | Việc | Hạn (giờ Việt Nam) | Đầu ra |
 |---|---|---|
-| R8 tìm giá clip chúc Tết, sinh nhật **gọi tên riêng** ở Việt Nam (Shopee, TikTok, Facebook) | 28/12, 20:00 | 5 nơi bán: giá, số đã bán hoặc số đánh giá, link, ngày xem. Không thấy thì ghi không thấy |
 | K6 tìm shop hợp clip Tết | 29/12, 20:00 | 10 shop đang tự đăng video, mỗi shop một điều có thật trên trang của họ. Không nhắn cho ai |
 | K7 soi 5 kênh nhân vật hoạt hình không lời | 29/12, 18:00 | Điều video cao có mà video thấp không có, tối đa 12 dòng |
 | R3 · K2 đọc số tập 1 | 29/12 lúc 04:00 và 31/12 lúc 04:00 | 1 bảng, 1 thứ cần thử |
