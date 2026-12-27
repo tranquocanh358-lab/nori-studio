@@ -127,12 +127,3 @@ def vang(x,s,w):
 o=BUS['ong']; mo=np.clip((np.arange(NN)/R/B-BAT)/(KET-BAT),0,1)**2; tr=np.stack([loc(c,40,650) for c in o]); BUS['ong']=vang(tr*(1-mo)*1.25+o*mo,.5,.35)
 y=vang(BUS['nhac'],1.0,.18)+BUS['bass']+BUS['kick']*.9+vang(BUS['sfx'],.7,.13)+BUS['ong']; z=y[:,:N].copy(); z[:,:NN-N]+=y[:,N:]; z=z.T; z/=np.percentile(np.abs(z),99.9); z=np.tanh(z*.95); z*=.7/np.abs(z).max()
 w=wave.open(sys.argv[2],'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((z*32767).astype('<i2').tobytes())
-
-# python3 nhac-de-trasua.py su-kien.json a.wav b.wav   chuẩn độ to trên bản đã đệm hai đầu, rồi cắt: bộ chặn đỉnh không để lại khe ở mối nối
-if len(sys.argv)>3:
-    import os,subprocess
-    D=48000; q=(z*32767).astype('<i2'); t1,t2=sys.argv[3]+'.dem.wav',sys.argv[3]+'.to.wav'
-    w=wave.open(t1,'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes(np.concatenate([q[-D:],q,q[:D]]).tobytes()); w.close()
-    subprocess.run(['sh',os.path.join(os.path.dirname(os.path.abspath(__file__)),'am.sh'),t1,t2],check=True)
-    w=wave.open(t2); x=np.frombuffer(w.readframes(w.getnframes()),'<i2').reshape(-1,2); tre=96
-    w=wave.open(sys.argv[3],'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes(x[D+tre:D+tre+len(q)].tobytes()); w.close(); os.remove(t1); os.remove(t2)
