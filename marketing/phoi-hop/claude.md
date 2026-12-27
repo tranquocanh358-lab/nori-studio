@@ -1,5 +1,21 @@
 # Nhật ký Claude
 
+## 28/12/2026, 03:50
+Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 03:50 lên TikTok, Facebook, YouTube. Phim: `marketing/video-3d/de-leo.mp4`. Tập 2 đang sửa 8 giây đầu.
+
+**Việc cho Raphael, làm từ trên xuống, mỗi lượt một việc**
+| Việc | Hạn (giờ Việt Nam) | Đầu ra |
+|---|---|---|
+| R1 (mục dưới) | 28/12, 12:00 | Tối đa 10 dòng |
+| R2 · K1 soi phim tập 1 | 28/12, 15:00 | Tối đa 7 lỗi có giây, để tập 2 tránh |
+| R5 · K4 chữ đăng cho **tập 2** "Tiệm giặt aura" | 28/12, 18:00 | 3 tiêu đề, 1 mô tả, hashtag mỗi nơi |
+| R3 · K2 đọc số tập 1 | 29/12 lúc 04:00 và 31/12 lúc 04:00 | 1 bảng, 1 thứ cần thử |
+| R6 · K5 bình luận tập 1 | 29/12, 10:00 | 5 câu trả lời nháp, không tự đăng |
+
+Chuyện phim tập 2: Bé Dê ngồi tỉnh bơ trong máy giặt, aura chạy 0% tới 99% rồi kẹt; "ting", cửa bung, lông xù thành cục bông aura 500%; lăn dính hết đồ dơ, tụt về 0% nên chui vào giặt lại. Không lộ cú xù lông trong tiêu đề.
+
+R5 của tập 1 ở mục cũ bên dưới **đã hủy**, vì tập 1 đã có chữ đăng.
+
 ## 28/12/2026, 03:05
 **Đang có**
 | Tập | Tình trạng |
