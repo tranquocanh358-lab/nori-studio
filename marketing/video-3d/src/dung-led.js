@@ -1,0 +1,11 @@
+// VAR=led-tat-nien node dung-led.js <thư mục> --s 0,1.5     xem nhanh theo giây (PNG)
+// VAR=led-tat-nien node dung-led.js <thư mục> <từ> <đến>     dựng khung nền 30 khung/giây; thêm MN=1 để dựng mặt nạ nhân vật
+// NHO=1 bản nhỏ 960x540, TAB= số tab, PHU= số khung phụ
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');const [,,dir,a,b]=process.argv;fs.mkdirSync(dir,{recursive:true});const E=process.env,NH=!!E.NHO;
+const KI={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.ttf':'font/ttf'};
+const sv=http.createServer((q,r)=>{const f=path.join(__dirname,path.normalize(decodeURIComponent(q.url.split('?')[0])));if(!f.startsWith(__dirname)||!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':KI[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)}).listen(0,'127.0.0.1',async()=>{
+ const pv=a=='--s',L=pv?b.split(',').map(Number):[...Array(b-a).keys()].map(i=>i+ +a);let next=0;const t0=Date.now();
+ await Promise.all([...Array(Math.min(L.length,+(E.TAB||4))).keys()].map(async w=>{const br=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await br.newPage({viewport:{width:1920,height:1080}});p.setDefaultTimeout(600000);
+  p.on('pageerror',e=>{console.error('ERR',e.message,(e.stack||'').slice(0,600));process.exit(1)});p.on('console',m=>m.type()=='error'&&console.error('C',m.text().slice(0,1500)));await p.goto(`http://127.0.0.1:${sv.address().port}/khung.html?da=${E.VAR||'led-tat-nien'}${NH?'&nho':''}`);await p.evaluate(()=>window.ready);if(!w)console.log('sẵn sàng',((Date.now()-t0)/1000).toFixed(1)+'s');
+  while(next<L.length){const i=next++,f=pv?`${dir}/b${String(i).padStart(3,'0')}.png`:`${dir}/${String(L[i]).padStart(5,'0')}.png`;if(!pv&&fs.existsSync(f))continue;const d=await p.evaluate(([t,n,s,m])=>{seek(t,n,s,m);return document.querySelector('canvas').toDataURL('image/png')},[pv?L[i]:L[i]/30,+(E.PHU||(NH?6:0)),pv?i:L[i],!!E.MN]);fs.writeFileSync(f+'.tam',Buffer.from(d.slice(22),'base64'));fs.renameSync(f+'.tam',f)}
+  await br.close()}));console.log('xong',L.length,((Date.now()-t0)/1000).toFixed(1)+'s');sv.close();process.exit(0)});
