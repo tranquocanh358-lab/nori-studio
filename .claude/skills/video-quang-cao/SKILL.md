@@ -7,13 +7,15 @@ description: Làm video quảng cáo dọc kiểu ra mắt app (giao diện 3D, 
 
 Video có người nói trước máy thì đọc `hoc-tu-video-nguoi-noi.md` trước. File đó cũng ghi cách tránh nhìn giống hàng AI làm sẵn.
 
-**Có ảnh chụp màn hình app hoặc web thật** thì dùng `marketing/video-app/src/`: chép `du-an/tet.js` và `chup-tet.js` thành dự án mới, đổi ảnh, chữ, màu, rồi chạy `build.sh`. Xem nhanh từng giây trước khi render.
+**Mặc định từ 28/12/2026: hoạt hình 3D cợt nhả** ở `marketing/video-3d/src/`. Chép `du-an/tet-lay2.js` thành dự án mới rồi đổi câu chuyện, màu, đạo cụ. Đọc mục "Chuẩn hoạt hình 3D" bên dưới trước.
+
+**Cần bản sang, có ảnh chụp màn hình app hoặc web thật** thì dùng `marketing/video-app/src/`: chép `du-an/tet.js` và `chup-tet.js` thành dự án mới, đổi ảnh, chữ, màu, rồi chạy `build.sh`. Xem nhanh từng giây trước khi render.
 
 Mẫu chạy được: `marketing/affiliate-ladipage/src/`. Bắt đầu từ bản sao của thư mục đó, đừng viết lại từ đầu.
 
 ## Gu của chủ dự án: Gen Z, chọn đúng một kiểu cho mỗi video
 
-Chủ dự án góp ý ngày 28/12/2026. Bản sạch sẽ, đều đều ở giữa thì coi như chưa đạt.
+Chủ dự án góp ý ngày 28/12/2026. Bản sạch sẽ, đều đều ở giữa thì coi như chưa đạt. Cùng ngày, chủ dự án **chốt kiểu cợt nhả** làm mặc định, và chê bản `tet-lay` chuyển động chưa mượt, trông củ chuối. Kiểu sang chỉ làm khi khách cần.
 
 | | **Sang** (`du-an/tet-sang.js`) | **Cợt nhả** (`du-an/tet-lay.js`) |
 |---|---|---|
@@ -27,6 +29,21 @@ Chủ dự án góp ý ngày 28/12/2026. Bản sạch sẽ, đều đều ở gi
 - Cợt nhả là trêu **tình huống** hoặc tự trêu mình. Không trêu khách, ngoại hình, vùng miền hay người thật.
 - Một video tối đa một từ lóng. Từ lóng cũ nhanh, nên để hình gây cười thay cho chữ.
 - Không dùng nhạc, hình meme hay giọng của người khác. Tự vẽ, tự làm nhạc.
+
+## Chuẩn hoạt hình 3D (`marketing/video-3d/src/`)
+
+Bản `tet-lay` bị chê vì: 30 khung/giây, mặt nhảy qua lại giữa 2 hình, mỗi cảnh là một nền phẳng với chữ dán lên. Đừng lặp lại.
+
+- **60 khung/giây, 9 đến 14 khung phụ mỗi khung.** Mỗi khung phụ lệch thời gian, điểm ảnh, ống kính và đèn, nên nhòe chuyển động, xóa phông và bóng mềm đều là thật.
+- **Lò xo cho mọi thứ** (`kenh`): chỉ đặt đích, lò xo tự tạo chuyển động. Mắt, lông mày, tay, chân có độ cứng khác nhau nên tới nơi lệch nhau. Không đổi hình đột ngột, miệng cũng vẽ bằng thông số.
+- **Lấy đà, bật, dẹp xuống khi chạm đất** ở mọi cú nhảy. Vật rơi trúng người thì người phải lún.
+- **Vật lý thật** (rapier) cho thứ rơi, đổ, nổ. Tính sẵn một lần rồi phát lại.
+- **Một cú máy liền.** Đổi cảnh bằng màu loang ra từ chỗ nhân vật chạm đất, không cắt.
+- **Có lúc chậm, có lúc im.** Khoảng 1 giây im bặt trước cú nổ, rồi quay chậm.
+- **Chữ là khối 3D** trong cảnh, không dán lên màn hình. Mỗi cảnh tối đa 4 từ.
+- **Tiếng động lấy từ sự kiện của cảnh** (`dung.js --e` rồi `nhac.py`): mỗi tin rơi, mỗi cú chạm đều có tiếng đúng lúc.
+
+Cách chạy: `goi.sh` đóng gói, `dung.js --s` xem từng khoảnh khắc, `NHO=1 dung.js <thư mục> 0 <số khung>` dựng nháp nhỏ để soi chuyển động, đạt rồi mới dựng đủ và ghép bằng `ghep.sh`.
 
 ## Trình tự
 
@@ -75,7 +92,8 @@ Chủ dự án yêu cầu: video sau phải xịn hơn video trước. Đổi ch
 | 3 | `ladipage-*` (5 bản) | Máy quay 3D, nhòe thật, cắt theo nhạc | Không có giọng đọc, không có cảnh thật, 5 bản chung một khung | |
 | 4 | `clip-02-ba-viec-0d` (đang chờ cảnh quay) | Người thật nói, tách nền, chữ nằm sau đầu, màn hình thật làm bằng chứng | | |
 | 5 | `video-app/tet`, `cafe-en`, `tet-sang`, `tet-lay` | Điện thoại 3D có ánh sáng và bóng thật (WebGL), giấy bay, nhạc tự tổng hợp khớp từng cú chạm | Không có giọng đọc, màn hình phẳng không phản chiếu vật bay | |
-| 6 | | Chuyển cảnh liền mạch, cả video như một cú máy | | |
+| 6 | `video-3d/tet-lay2` | Nhân vật 3D tay chân cao su, vật lý thật, một cú máy liền, 60 khung/giây, quay chậm | Không có giọng đọc, dựng lâu | |
+| 7 | | Nhân vật nói được, miệng khớp lời | | |
 
 ## Bắt buộc với video affiliate
 
