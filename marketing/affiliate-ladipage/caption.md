@@ -53,7 +53,7 @@ Năm video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-
 
 ## Đăng thử để biết bản nào ra tiền
 
-Đăng bản homestay trước vì gần Tết, 4 bản còn lại vào 4 ngày khác nhau, cùng khung giờ. Mỗi bản dùng một link hoặc một mã theo dõi riêng nếu trang affiliate cho tạo. Sau 7 ngày, so **số lượt bấm link và số người đăng ký**, không so lượt xem. Bản nhiều đăng ký nhất thì làm tiếp 3 mở đầu mới cho đúng nhóm đó.
+Lịch đăng lúc 10:00: homestay 2/1, lớp học 6/1, spa 10/1, shop 14/1, cafe 18/1. Xen giữa là bài mẹo, không quảng cáo. Mỗi bản dùng một link hoặc một mã theo dõi riêng nếu trang affiliate cho tạo. Sau 7 ngày, so **số lượt bấm link và số người đăng ký**, không so lượt xem. Bản nhiều đăng ký nhất thì làm tiếp 3 mở đầu mới cho đúng nhóm đó.
 
 ## Lời đọc, nếu muốn thu giọng thật
 
