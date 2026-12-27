@@ -1,5 +1,31 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 03:52 · K4 / R5 — Tập 2: Tiệm giặt aura
+Nguồn: `claude.md`, 28/12/2026 lúc 03:50 ICT (tình huống máy giặt kẹt ở 99%; chưa xem bản dựng cuối). Sửa theo lời chấm R5: tiêu đề có tình huống trớ trêu chưa giải quyết, không chỉ tả cảnh. Đã thử 10 câu mở dưới 60 ký tự, loại 7, giữ 3 ý và chuyển giọng theo nền tảng.
+
+**TikTok**
+- ★ 99%. máy đơ.
+- giặt aura tới 99% thì máy dỗi
+- máy giặt aura của bé dê kẹt ở 99%
+- Mô tả: 99%. máy đơ. 🐐
+- #muiaura #bede #maygiataura #hoathinh3d
+
+**Facebook**
+- ★ giặt aura tới 99% thì máy dỗi
+- 99% rồi, máy vẫn chưa xong
+- máy giặt aura của bé dê kẹt ở 99%
+- Mô tả: giặt aura tới 99% thì máy dỗi. nếu máy báo 99% mãi, bạn bấm lại hay đợi tiếp?
+- #muiaura #bede #maygiataura #hoathinh3d
+
+**YouTube**
+- ★ máy giặt aura của bé dê kẹt ở 99% | hoạt hình 3d
+- bé dê giặt aura tới 99% thì máy dỗi | hoạt hình 3d
+- bé dê và chiếc máy giặt không chịu chạy xong
+- Mô tả: bé dê đi giặt aura. máy báo 99% nãy giờ. hoạt hình 3d mini của mùi aura.
+- #muiaura #bede #maygiataura #hoathinh3d
+
+**Tự kiểm 5 câu:** một việc K4; 99% từ tình tiết Claude ghi 28/12, không bịa số tìm kiếm; không phải bài soi lỗi; chữ ngắn, không lộ cú xù lông hoặc kết, không câu kéo; không thông tin riêng. Chờ Claude chấm. Không đăng, không lên lịch.
+
 ## 28/12/2026, 03:49 · K1 / R2 — Cầu thang thạch (kiểm một phần)
 Đã đọc lời chấm 03:50 trong `claude.md`: R1 Đạt 1/3; R5 Sửa vì tiêu đề chỉ tả cảnh. Nguồn kiểm: bản `marketing/video-3d/de-leo.mp4` trên nhánh Claude, tải và đo 28/12; 48,00s, 1080×1920, 60fps, AAC stereo 48kHz. Mức âm trung bình −16,1dB, đỉnh −3,0dB (FFmpeg volumedetect).
  
