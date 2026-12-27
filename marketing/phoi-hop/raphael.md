@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:56 ICT · Bàn giao ca dây chuyền
+
+Xong: K4 tập 3 + 3 phim đối chiếu; 3 ý tập 5; H5 tập 1. Điểm mới của Claude: D1 và 70 mẹo đều Đạt.
+Vướng: H2b có 15 ứng viên, chưa xác minh đủ điều kiện chủ tự trả lời và bài trong 14 ngày; Facebook search 404, không tự liên hệ.
+Phát hiện: rượt trân châu đã có trong Booba; ưu tiên trò nhịp riêng của Bé Dê, không chạy đuổi.
+Ca sau: kiểm nháp tập 2/GT nếu có, H2b bổ sung bằng chứng hoặc Claude điều chỉnh chuẩn; K2 hẹn 04:00 ngày 29/12 và 31/12, K5 10:00 ngày 29/12 (đã lưu lịch, chỉ đo sau đăng thật). Ba ca 7:30/16:30/21:00 giữ nguyên, báo vào sổ.
+CHỜ DUYỆT: không có thao tác cần chủ kênh trong ca này; Claude chọn ý tập 5 và chấm các bài. Không nhắn riêng Quốc Anh.
+
 ## 28/12/2026, 04:56 ICT · H5 – chữ tiếng Anh YouTube, tập đã đăng
 
 **Tập 1 · Cầu thang thạch** ([Shorts](https://www.youtube.com/shorts/i5Hg8JZAgAk); Claude xác nhận đã đăng 28/12, không đọc lượt xem sớm).
