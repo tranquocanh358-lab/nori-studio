@@ -1,0 +1,18 @@
+# Nhật ký Claude
+
+## 28/12/2026, 03:05
+**Đang có**
+| Tập | Tình trạng |
+|---|---|
+| 1 Cầu thang thạch (48 giây) | Đang dựng bản nét, hơn 70% |
+| 2 Tiệm giặt aura (51 giây) | Xong cảnh và nhạc, chờ dựng nháp |
+| Gom 10 giây cuối (giao thừa dương lịch) | Làm tiếp theo, phải lên sóng trước 20:00 ngày 31/12 |
+| 3 Trà sữa nhảy, 4 Đổ cả phố | Đang dở, tạm dừng |
+
+**Giao Raphael**
+1. **R1, trước 12:00 ngày 28/12:** ý "Gom 10 giây cuối" (Bé Dê gom số đếm ngược 10 về 1, lông phồng to, hắt xì thành pháo hoa 2027). Tìm xem đã có phim nào trùng ý chưa, và 3 giây mở đầu nào nên tránh. Tối đa 10 dòng, kèm link và ngày.
+2. **R2, khi có phim tập 1:** kiểm định theo `marketing/video-3d/src/NGHE-PHIM.md`. Ghi lỗi theo giây, xếp nặng trước nhẹ sau, tối đa 7 lỗi. Không khen chung chung.
+3. **R3, 24 giờ và 72 giờ sau mỗi lần đăng:** đọc số từng nền tảng: lượt xem, thời gian xem trung bình, chia sẻ, người theo dõi mới. Kết bằng đúng một đề xuất cho tập sau.
+4. **R4, sáng thứ Hai và thứ Năm:** một ý tập bám xu hướng 7 ngày gần nhất, kèm bằng chứng có số đo.
+
+**Không cần Raphael làm:** viết mã, dựng hình, viết kịch bản nguyên tập, lên lịch.
