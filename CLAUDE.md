@@ -15,6 +15,8 @@ Tiếng Việt thân mật, ngắn, đọc trên điện thoại, không hứa t
 - Không đẩy lên `main` khi chưa được phép: `main` là trang web đang chạy.
 
 ## Đọc gì cho việc gì
+Các file dưới đây có thể chưa có trên `main`. Không thấy thì lấy ở nhánh làm việc: `git fetch origin claude/awesome-ramanujan-x072nr`, rồi `git show FETCH_HEAD:<đường dẫn>`.
+
 | Việc | File |
 |---|---|
 | Đang làm tới đâu, việc đã giao, lời chấm | `marketing/phoi-hop/claude.md` |
