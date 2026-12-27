@@ -94,7 +94,7 @@ details p{color:var(--muted);padding-bottom:16px;font-size:15px}
 footer{border-top:1px solid var(--line);padding:28px 0 110px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,243,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;gap:10px}
-.sticky-cta .btn{flex:1}
+.sticky-cta .btn{flex:1}[hidden]{display:none!important}
 .overlay{position:fixed;inset:0;background:rgba(20,16,12,.55);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
 .overlay.on{opacity:1;pointer-events:auto}
 .modal{position:fixed;left:0;right:0;bottom:0;z-index:61;background:#fff;border-radius:24px 24px 0 0;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding:10px 18px calc(22px + env(safe-area-inset-bottom))}
@@ -134,7 +134,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="./"><i>N</i>Nori Studio</a>
-  <nav class="nav-links"><a href="#demo">Mẫu demo</a><a href="#bang-gia">Bảng giá</a><a href="#quy-trinh">Quy trình</a><a href="#faq">Hỏi đáp</a></nav>
+  <nav class="nav-links"><a href="#demo">Mẫu demo</a><a href="#bang-gia">Bảng giá</a><a href="#quy-trinh">Quy trình</a><a href="#faq">Hỏi đáp</a><a href="./do-nghe/">Đồ nghề miễn phí</a></nav>
   <button class="btn btn-dark" data-open>Đặt cọc 50%</button>
 </div></header>
 
@@ -145,6 +145,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <p class="lead">Trọn gói <strong>1.990.000đ</strong> · Bàn giao <strong>48h</strong>. Khách xem menu, bảng giá và đặt lịch ngay trên điện thoại — không cần inbox hỏi giá.</p>
   <div class="hero-cta">
     <a class="btn btn-primary" href="#demo">Xem 3 mẫu demo</a>
+    <a class="btn btn-ghost" data-zalo hidden>Nhắn Zalo hỏi thử</a>
     <button class="btn btn-ghost" data-open>Đặt cọc 50% (995.000đ)</button>
   </div>
   <div class="stats">
@@ -196,6 +197,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <div class="row"><span>Thời gian bàn giao</span><b>48 giờ</b></div>
       <div class="row"><span>Bảo hành</span><b>30 ngày (tặng)</b></div>
       <button class="btn btn-primary" data-open>Đặt cọc 50% qua VietQR</button>
+      <a class="btn btn-ghost" data-zalo hidden style="margin-top:10px">Chưa chắc? Nhắn Zalo hỏi trước</a>
     </div>
   </div>
 </div></section>
@@ -221,9 +223,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Nori Studio · Website mặt tiền số cho SMB Việt Nam</span><span>Liên hệ: Quốc Anh Trần — Nori Studio</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Nori Studio · Website mặt tiền số cho SMB Việt Nam</span><span>Liên hệ: Quốc Anh Trần — Nori Studio <a data-zalo hidden style="text-decoration:underline">Nhắn Zalo</a></span><span><a href="./do-nghe/" style="text-decoration:underline">Tính chi phí mở quán</a> · <a href="./do-nghe/hoa-don/" style="text-decoration:underline">Tạo hóa đơn kèm mã VietQR</a></span></div></footer>
 
-<div class="sticky-cta"><a class="btn btn-ghost" href="#demo">Xem demo</a><button class="btn btn-primary" data-open>Đặt cọc 995.000đ</button></div>
+<div class="sticky-cta"><a class="btn btn-ghost" data-zalo hidden>Nhắn Zalo</a><a class="btn btn-ghost" data-nozalo href="#demo">Xem demo</a><button class="btn btn-primary" data-open>Đặt cọc 995.000đ</button></div>
 
 <div class="overlay" id="ov"></div>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
@@ -240,10 +242,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div class="r"><div><small>Nội dung chuyển khoản</small><b>COC NORI STUDIO</b></div><button class="copy" data-copy="COC NORI STUDIO">Sao chép</button></div>
   </div>
   <p class="note">Sau khi chuyển khoản, anh/chị nhắn lại giúp em ảnh biên lai để xác nhận và bắt đầu dựng nhé.</p>
+  <a class="btn btn-primary" data-zalo hidden style="width:100%">Gửi biên lai qua Zalo</a>
 </div>
 <div class="toast" id="toast"></div>
 
 <script>
+/* ĐIỀN SỐ ZALO BÁN HÀNG VÀO ĐÂY, ví dụ '0912345678'. Để trống thì mọi nút Zalo tự ẩn. */
+var ZALO='';
+if(/^0\d{9}$/.test(ZALO)){document.querySelectorAll('[data-zalo]').forEach(function(a){a.href='https://zalo.me/'+ZALO;a.target='_blank';a.rel='noopener';a.hidden=false});document.querySelectorAll('[data-nozalo]').forEach(function(a){a.hidden=true})}
 (function(){
   var ov=document.getElementById('ov'),md=document.getElementById('modal'),toast=document.getElementById('toast'),tt;
   function open(){ov.classList.add('on');md.classList.add('on');document.body.style.overflow='hidden'}

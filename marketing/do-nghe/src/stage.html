@@ -1,0 +1,52 @@
+<!doctype html><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:"Be Vietnam Pro",sans-serif;color:#fff;background:#c8552b}
+.abs{position:absolute;inset:0}h1,b.n{font-family:"Plus Jakarta Sans";font-weight:800;letter-spacing:-.035em}
+#dark{background:#1f1d1a}
+h1{position:absolute;left:80px;right:80px;top:250px;font-size:96px;line-height:1.1;text-wrap:balance}
+h1 small{display:block;font:600 42px/1.35 "Be Vietnam Pro";letter-spacing:0;margin-top:26px;opacity:.94}
+#cups{position:absolute;left:80px;top:690px;width:920px;height:640px}
+#cups svg{position:absolute;width:74px;height:84px;transform-origin:50% 90%}
+#meter{position:absolute;left:80px;right:80px;top:1370px}
+#meter b.n{font-size:92px;line-height:1;white-space:nowrap}#meter span{font-size:36px;font-weight:600;margin-left:16px}
+#bar{position:relative;height:40px;border-radius:20px;background:#0000004d;margin-top:34px}#bar i{position:absolute;inset:0 auto 0 0;border-radius:20px;background:#ffd9bf}
+#bar u{position:absolute;left:80%;top:-16px;bottom:-16px;width:7px;border-radius:4px;background:#fff}#bar em{position:absolute;left:80%;top:62px;transform:translateX(-50%);font:700 34px "Be Vietnam Pro";white-space:nowrap}
+#paper{position:absolute;left:110px;width:860px;top:640px;height:800px;overflow:hidden}
+#sheet{position:absolute;left:0;right:0;top:0;background:#fffdf8;color:#201c18;font:400 38px/1.4 "JetBrains Mono";padding:54px 52px 60px}
+#sheet header{text-align:center;font-weight:700;font-size:44px;padding-bottom:26px;border-bottom:4px dashed #b9ae9e}
+.ln{display:flex;justify-content:space-between;padding:26px 0;border-bottom:2px dashed #d9cfbf;font-weight:600}
+.tot{padding-top:30px;font-weight:700}.tot b{display:block;font:800 112px/1.1 "Plus Jakarta Sans";letter-spacing:-.04em;color:#a5421d}
+#sheet p{font-size:27px;color:#5f574d;margin-top:18px;line-height:1.45}
+#slot{position:absolute;left:80px;width:920px;top:618px;height:34px;border-radius:17px;background:#0b0a09}
+#end{background:#fbf8f3;color:#1b1a17}#end h1{top:470px;font-size:140px;line-height:1.04}#end p{position:absolute;left:80px;right:80px;top:880px;font-size:50px;line-height:1.4;font-weight:500;color:#4d473f}
+#cta{position:absolute;left:80px;top:1110px;background:#c8552b;color:#fff;font-weight:700;font-size:44px;padding:34px 44px 38px;border-radius:26px;white-space:nowrap}
+#by{position:absolute;left:80px;top:1330px;font-size:36px;font-weight:600;color:#625d55}
+</style>
+<div class="abs" id="dark"></div><h1 id="h"></h1><div id="cups"></div>
+<div id="meter"><b class="n" id="num"></b><span>một năm</span><div id="bar"><i></i><u></u><em>1 tỷ</em></div></div>
+<div id="paper"><div id="sheet"><header>THÊM MỖI NĂM</header><div class="ln"><span>Phần mềm</span><span>1.800.000đ</span></div><div class="ln"><span>Hóa đơn điện tử</span><span>4.005.000đ</span></div><div class="tot">TỔNG<b>5.805.000đ</b></div><p>Gói rẻ nhất ghi đủ giá trong bảng tụi mình so, ngày 27/12/2026. Mỗi đơn một hóa đơn.</p></div></div><div id="slot"></div>
+<div class="abs" id="end"><h1>Quán bạn bán mấy ly?</h1><p>Kéo số của quán, ra phiếu chi phí ngay. Có cả lựa chọn 0đ.</p><div id="cta">Đồ Nghề Quán, link ở trang cá nhân</div><div id="by">Nori Studio làm</div></div>
+<script>
+const $=s=>document.querySelector(s),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,d)=>cl((t-a)/d),out=p=>1-Math.pow(1-p,4),io=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2,back=p=>1+2.4*Math.pow(p-1,3)+1.4*Math.pow(p-1,2);
+const cup=c=>`<svg viewBox="0 0 74 84"><path d="M10 22h54l-7 56a6 6 0 0 1-6 5H23a6 6 0 0 1-6-5z" fill="${c}"/><path d="M37 22h27l-7 56a6 6 0 0 1-6 5H37z" fill="#000" opacity=".1"/><rect x="5" y="12" width="64" height="12" rx="5" fill="#2b1a12"/><path d="M42 12 50 0" stroke="#2b1a12" stroke-width="6" stroke-linecap="round"/><path d="M14 42h46l-2 18H16z" fill="#6b3a1e"/></svg>`;
+$('#cups').innerHTML=[...Array(62).keys()].map(i=>cup(i<60?'#fff1e4':'#ffd34d')).join('');
+const C=[...document.querySelectorAll('#cups svg')];C.forEach((e,i)=>{const x=i<60?i%10:i-60+4,y=i<60?i/10|0:6;e.style.left=x*93+'px';e.style.top=y*(i<60?90:91)+'px'});
+const H=[[0,1.55,'Quán bán 60 ly mỗi ngày.'],[1.55,3.6,'Có phải mua phần mềm không?'],[3.6,7,'60 ly × 45.000đ<small>bán đủ 360 ngày một năm</small>'],[7,10.5,'Chưa tới 1 tỷ: chưa phải nộp thuế.<small>Thuế GTGT và TNCN. Vẫn phải thông báo doanh thu.</small>'],[10.5,12.2,'Thêm đúng 2 ly mỗi ngày…'],[12.2,14.4,'…là qua mốc 1 tỷ.'],[14.4,19.2,'Từ đây bắt buộc có hóa đơn điện tử.']];
+const vn=(n,k=0)=>n.toLocaleString('vi-VN',{maximumFractionDigits:k,minimumFractionDigits:k});
+function seek(t){
+  const h=H.find(x=>t>=x[0]&&t<x[1]);$('#h').innerHTML=h?h[2]:'';if(h){const p=h[0]?out(P(t,h[0],.35)):1;$('#h').style.opacity=h[0]?cl(p*1.4):1;$('#h').style.transform=`translateY(${(1-p)*46}px)`}
+  C.forEach((e,i)=>{const a=i<60?(i<12?-.3:0)+i*.022:10.75+(i-60)*.42,p=P(t,a,i<60?.28:.36);const s=p?Math.max(0,back(p)):0;e.style.opacity=p?1:0;e.style.transform=i<60?`scale(${s})`:`translateY(${(1-out(p))*-420}px) scale(${1+.25*(1-p)})`});
+  const pushed=io(P(t,14.3,.5));$('#cups').style.opacity=$('#meter').style.opacity=1-pushed;
+  const m=out(P(t,3.6,.4));$('#meter').style.transform=`translateY(${(1-m)*80}px)`;if(t<3.6)$('#meter').style.opacity=0;else if(t<4)$('#meter').style.opacity=m;
+  let v=972*io(P(t,3.9,2.1))+16.2*P(t,11,.12)+16.2*P(t,11.42,.12);$('#num').textContent=v>1000?vn(v/1000,3)+' tỷ':vn(Math.round(v))+' triệu';
+  $('#bar i').style.width=Math.min(100,v/1000*80+(v>1000?2.2:0))+'%';
+  const over=P(t,11.45,.3);$('#dark').style.opacity=out(over);$('#bar i').style.background=over>.5?'#ffd34d':'#ffd9bf';
+  const sh=t>11.5&&t<12?Math.sin(t*90)*14*(1-P(t,11.5,.5)):0;$('#cups').style.transform=$('#meter').style.transform=t>4.1?`translateX(${sh}px)`:$('#meter').style.transform;
+  const steps=[[14.7,.5,.3],[15.5,.35,.5],[16.2,.35,.67],[16.9,.5,1]];let q=0,prev=0;for(const [a,d,k] of steps){q+=(k-prev)*io(P(t,a,d));prev=k}
+  const sheetH=$('#sheet').offsetHeight;$('#sheet').style.transform=`translateY(${(q-1)*sheetH}px)`;$('#paper').style.height=sheetH+'px';$('#paper').style.visibility=t>14.6?'visible':'hidden';$('#slot').style.opacity=P(t,14.4,.25);
+  const e=io(P(t,19.05,.45));$('#end').style.transform=`translateY(${(1-e)*1920}px)`;
+  const pc=out(P(t,19.75,.4));$('#cta').style.transform=`scale(${.9+.1*pc+.025*Math.sin(Math.max(0,t-20.2)*5)})`;$('#cta').style.opacity=pc;
+}
+window.ready=document.fonts.ready.then(()=>Promise.all(['800 96px "Plus Jakarta Sans"','600 42px "Be Vietnam Pro"','600 38px "JetBrains Mono"'].map(f=>document.fonts.load(f,'Ạệưđ1')))).then(()=>seek(0));
+</script>

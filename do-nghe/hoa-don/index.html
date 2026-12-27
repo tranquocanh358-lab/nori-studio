@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tạo hóa đơn kèm mã VietQR</title>
+<meta name="claude:search" content="Công cụ tiếng Việt để chủ quán, shop, người làm dịch vụ tạo hóa đơn bán lẻ kèm mã VietQR đã điền sẵn số tiền cần trả. Nhập món, giảm giá, tiền cọc, rồi tải ảnh hóa đơn hoặc in. Bên trái là phần nhập, bên phải là tờ hóa đơn.">
+<meta name="description" content="Nhập món, ra hóa đơn có mã VietQR đúng số tiền khách cần trả. Tải ảnh gửi Zalo hoặc in. Miễn phí, số tài khoản chỉ lưu trên máy bạn.">
+<meta property="og:title" content="Tạo hóa đơn kèm mã VietQR"><meta property="og:description" content="Khách quét là có sẵn số tiền và nội dung chuyển khoản.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbf8f3;--ink:#1b1a17;--muted:#625d55;--line:#d8cebe;--accent:#c8552b;--accent-d:#a5421d;--dark:#1f1d1a}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Plus Jakarta Sans","Be Vietnam Pro",sans-serif;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(30px,4vw,44px);font-weight:800}h2{font-size:20px;font-weight:800;margin-bottom:14px}
+nav{background:var(--dark);color:#fff}nav div{padding:0 max(24px,calc((100vw - 1240px)/2));display:flex;align-items:center;gap:20px;height:60px}
+nav b{font:800 18px "Plus Jakarta Sans",sans-serif;margin-right:auto}nav a{color:#e9e1d6;font-size:15px;padding:11px 0}
+.g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:calc(100vh - 60px)}
+.l{padding:clamp(26px,4vw,52px) clamp(16px,4vw,56px) 60px max(24px,calc((100vw - 1240px)/2))}
+.r{background:var(--accent);padding:clamp(24px,3.4vw,44px) max(24px,calc((100vw - 1240px)/2)) 60px clamp(20px,3.4vw,48px)}
+.st{position:sticky;top:24px;max-width:470px;margin-inline:auto}
+@media(max-width:900px){.g{grid-template-columns:minmax(0,1fr)}.l,.r{padding:26px 16px 40px}.st{position:static}}
+.sub{color:var(--muted);margin:10px 0 30px;max-width:54ch}
+section{padding:26px 0;border-top:2px solid var(--ink)}section+section{border-top:1px solid var(--line)}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}.f .w{grid-column:1/-1}
+@media(max-width:460px){.f{grid-template-columns:minmax(0,1fr)}}
+label.t{display:block;font-weight:600;font-size:14.5px;margin-bottom:5px}
+input:not([type=radio],[type=checkbox]),select{width:100%;height:46px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:500 16px "Be Vietnam Pro",sans-serif}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #e58b62;outline-offset:1px}
+input::placeholder{color:#8d857a}.num{text-align:right;font-variant-numeric:tabular-nums}
+.it{display:grid;grid-template-columns:minmax(0,1fr) 62px 124px 40px;gap:8px;margin-bottom:8px}.hd{font-size:14px;font-weight:600;margin-bottom:6px}.hd span:nth-child(n+2){text-align:right}
+@media(max-width:460px){.it{grid-template-columns:minmax(0,1fr) 50px 104px 34px;gap:6px}.it input{padding:0 8px!important}}
+button{font:700 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.x{border:0;background:none;font-size:24px;line-height:1;color:var(--muted);border-radius:8px}.x:hover{color:var(--accent-d);background:#f0e7da}
+.add{border:1.5px dashed #b9ab96;background:none;border-radius:10px;width:100%;min-height:46px;color:var(--accent-d);margin-top:4px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg label{position:relative}.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;background:#efe6d8;font-weight:600;font-size:15px}.seg input:checked+span{background:var(--ink);color:#fff}.seg input:focus-visible+span{outline:3px solid #e58b62;outline-offset:2px}
+.hint{font-size:14px;color:var(--muted);margin-top:10px}.err{color:#a3271c;font-weight:600}
+#img{display:block;width:100%;height:auto;filter:drop-shadow(0 16px 26px #5b1f0799);background:#fff}
+.act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.btn{min-height:50px;border-radius:10px;border:0;padding:8px 14px;background:#fff;color:var(--ink)}.btn.p{background:var(--dark);color:#fff;grid-column:1/-1;font-size:17px}.btn:hover{filter:brightness(.93)}
+.r p{color:#fff;font-size:14.5px;margin-top:14px}
+.ck{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600;cursor:pointer;margin-top:8px}.ck input{width:22px;height:22px;accent-color:var(--accent)}
+summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;justify-content:space-between;min-height:44px;list-style:none}summary::-webkit-details-marker{display:none}summary h2{margin-bottom:8px}summary span{color:var(--accent-d);font-weight:600;font-size:15px}
+[hidden]{display:none!important}
+@media print{@page{margin:8mm}body{background:#fff}nav,.l,.act,.r p{display:none!important}.g{display:block;min-height:0}.r{background:none;padding:0}.st{position:static;max-width:110mm;margin:0 auto}#img{filter:none;max-height:262mm;width:auto;max-width:100%;margin:auto}}
+</style>
+</head>
+<body>
+<nav><div><b>Tạo hóa đơn</b><a href="../" id="back">Đồ Nghề Quán</a></div></nav>
+<main class="g">
+<div class="l">
+<h1>Hóa đơn kèm mã, khách quét là đúng số tiền</h1>
+<p class="sub">Nhập xong tải ảnh gửi Zalo hoặc in ra. Mã tạo ngay trên máy bạn, số tài khoản không gửi đi đâu.</p>
+<form id="f" autocomplete="off" onsubmit="return false">
+<section><details id="d1"><summary><h2>Nhận tiền vào đâu</h2><span id="s1"></span></summary><div class="f">
+<div><label class="t" for="bank">Ngân hàng</label><select id="bank"></select></div>
+<div><label class="t" for="acc">Số tài khoản</label><input id="acc" maxlength="19" autocapitalize="characters" placeholder="Nhập số tài khoản"></div>
+<div class="w"><label class="t" for="own">Tên chủ tài khoản</label><input id="own" maxlength="40" placeholder="Như trong app ngân hàng"></div>
+</div><p class="hint" id="h1">Lần đầu dùng, quét thử bằng app ngân hàng xem có hiện đúng tên bạn không rồi hãy gửi khách.</p></details></section>
+<section><h2>Bên bán và khách</h2><div class="f">
+<div class="w"><label class="t" for="shop">Tên quán, shop</label><input id="shop" maxlength="50"></div>
+<div class="w"><label class="t" for="info">Địa chỉ, số điện thoại</label><input id="info" maxlength="110" placeholder="Không bắt buộc"></div>
+<div><label class="t" for="cus">Khách hàng</label><input id="cus" maxlength="60" placeholder="Không bắt buộc"></div>
+<div><label class="t" for="no">Số hóa đơn</label><input id="no" maxlength="12"></div>
+<div><label class="t" for="date">Ngày</label><input id="date" type="date"></div>
+</div></section>
+<section><h2>Món, dịch vụ</h2><div class="it hd" aria-hidden="true"><span>Tên</span><span>SL</span><span>Đơn giá</span><span></span></div><div id="items"></div><button type="button" class="add" id="add">Thêm dòng</button></section>
+<section><h2>Khách cần trả lần này</h2>
+<div class="seg" role="radiogroup" aria-label="Khách cần trả"><label><input type="radio" name="mode" id="m_all" value="all"><span>Trả hết</span></label><label><input type="radio" name="mode" id="m_half" value="half"><span>Cọc 50%</span></label><label><input type="radio" name="mode" id="m_other" value="other"><span>Số khác</span></label></div>
+<div class="f" style="margin-top:16px"><div id="wo"><label class="t" for="other">Số tiền lần này</label><input id="other" class="num" inputmode="numeric" placeholder="0"></div>
+<div><label class="t" for="off">Giảm giá</label><input id="off" class="num" inputmode="numeric" placeholder="0"></div>
+<div><label class="t" for="paid">Đã trả trước đó</label><input id="paid" class="num" inputmode="numeric" placeholder="0"></div>
+<div class="w"><label class="t" for="note">Lời nhắn cuối hóa đơn</label><input id="note" maxlength="90"></div></div>
+<p class="hint" id="h2" role="status"></p>
+<label class="ck"><input type="checkbox" id="done">Khách đã chuyển, in thành biên nhận</label>
+</section>
+</form></div>
+<div class="r"><div class="st"><img id="img" alt="Hóa đơn"><div class="act"><button class="btn p" id="save" type="button">Tải ảnh hóa đơn</button><button class="btn" id="share" type="button" hidden>Gửi qua Zalo, Messenger</button><button class="btn" id="print" type="button">In hoặc lưu PDF</button><button class="btn" id="new" type="button">Hóa đơn mới</button></div>
+<p id="msg" role="status"></p><p>Đây là hóa đơn bán lẻ để thu tiền, không thay hóa đơn điện tử của cơ quan thuế. Mã không tự báo tiền về, bạn nhớ kiểm tra app ngân hàng.</p></div></div>
+</main>
+<script src="qrcode.js"></script><script src="banks.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),vn=n=>Math.round(n).toLocaleString('vi-VN'),toN=v=>Math.min(99999999999,+String(v).replace(/\D/g,'')||0),fmt=n=>n?vn(n):'';
+const NORI=location.hash=='#nori',KEY=NORI?'hoa-don-nori':'hoa-don-1';
+const today=()=>{const d=new Date;return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-')};
+const BASE={bank:'',acc:'',own:'',shop:'Quán của bạn',info:'',cus:'',no:'HD0001',date:today(),items:[['Cà phê sữa đá',2,29000],['Bánh mì chảo',1,55000]],mode:'all',other:0,off:0,paid:0,note:'Cảm ơn quý khách!',done:false};
+const PN={...BASE,bank:'970432',acc:'0366885632',own:'TRAN QUOC ANH',shop:'Nori Studio',info:'Website mặt tiền số cho quán, shop',no:'NORI0001',items:[['Gói Website Mặt Tiền Số',1,1990000]],mode:'half',note:'Bàn giao 48 giờ sau khi chốt nội dung, bảo hành 30 ngày.'};
+let S={...(NORI?PN:BASE)};try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.items))S={...S,...o}}catch(e){}
+$('bank').innerHTML='<option value="">Chọn ngân hàng</option>'+BANKS.map(b=>`<option value="${b[0]}">${b[1]}</option>`).join('');
+
+/* VietQR theo chuẩn EMVCo của NAPAS */
+const ascii=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toUpperCase().replace(/[^A-Z0-9 ]/g,' ').replace(/ +/g,' ').trim();
+const tlv=(i,v)=>i+String(v.length).padStart(2,'0')+v;
+const crc=s=>{let c=0xffff;for(const h of s){c^=h.charCodeAt(0)<<8;for(let i=0;i<8;i++)c=(c&0x8000?(c<<1)^0x1021:c<<1)&0xffff}return c.toString(16).toUpperCase().padStart(4,'0')};
+const vietqr=(bin,acc,amt,txt)=>{const s=tlv('00','01')+tlv('01','12')+tlv('38',tlv('00','A000000727')+tlv('01',tlv('00',bin)+tlv('01',acc))+tlv('02','QRIBFTTA'))+tlv('53','704')+tlv('54',String(amt))+tlv('58','VN')+(txt?tlv('62',tlv('08',txt)):'')+'6304';return s+crc(s)};
+const memo=()=>ascii(S.no+' '+S.shop).slice(0,25).trim();
+const sums=()=>{const sub=S.items.reduce((a,r)=>a+r[1]*r[2],0),tot=Math.max(0,sub-S.off),left=Math.max(0,tot-S.paid),due=Math.min(left,S.mode=='half'?Math.round(tot/2):S.mode=='other'?S.other:left);return{sub,tot,left,due}};
+const accOk=()=>/^[A-Z0-9]{4,19}$/.test(S.acc);
+
+const cv=document.createElement('canvas'),W=1080;let blob=null,ver=0;
+function paint(){
+  const {sub,tot,left,due}=sums(),M=72,F='"Be Vietnam Pro",sans-serif',J='"Plus Jakarta Sans",sans-serif';
+  const bank=BANKS.find(b=>b[0]==S.bank),qrOk=!S.done&&bank&&accOk()&&due>0;
+  const run=(c,real)=>{
+    let y=84;const ink='#1b1a17',mut='#5f574d';
+    const T=(s,x,f,col=ink,al='left')=>{c.font=f;c.fillStyle=col;c.textAlign=al;if(real)c.fillText(s,x,y)};
+    const wrap=(s,f,w)=>{c.font=f;const o=[];let l='';for(let q of String(s).split(/\s+/)){while(c.measureText(q).width>w){let k=q.length-1;while(k>1&&c.measureText(q.slice(0,k)).width>w)k--;if(l){o.push(l);l=''}o.push(q.slice(0,k));q=q.slice(k)}const t=l?l+' '+q:q;if(c.measureText(t).width>w){o.push(l);l=q}else l=t}if(l)o.push(l);return o};
+    const mid=(s,f,h,col)=>wrap(s,f,W-2*M).forEach(l=>{T(l,W/2,f,col,'center');y+=h});
+    const dash=(a=0,b=0)=>{y+=a;if(real){c.strokeStyle='#b9ae9e';c.lineWidth=3;c.setLineDash([12,10]);c.beginPath();c.moveTo(M,y);c.lineTo(W-M,y);c.stroke();c.setLineDash([])}y+=b};
+    const pair=(a,b,f,col)=>{T(a,M,f,col);T(b,W-M,f,col,'right')};
+    y+=20;if(S.shop)mid(S.shop,`800 60px ${J}`,68);if(S.info)mid(S.info,`500 30px ${F}`,42,mut);
+    y+=22;mid(S.done?'BIÊN NHẬN THANH TOÁN':'HÓA ĐƠN BÁN LẺ',`700 38px ${F}`,46);
+    const d=/^\d{4}-\d\d-\d\d$/.test(S.date)?S.date.split('-').reverse().join('/'):'';
+    mid([S.no&&'Số '+S.no,d&&'ngày '+d].filter(Boolean).join(', '),`500 30px ${F}`,42,mut);
+    if(S.cus)mid('Khách: '+S.cus,`600 32px ${F}`,44);
+    dash(2,54);
+    S.items.filter(r=>r[0]||r[2]).forEach(r=>{const L=wrap(r[0]||'Món chưa đặt tên',`600 36px ${F}`,W-2*M-290);L.forEach((l,i)=>{T(l,M,`600 36px ${F}`);if(!i)T(vn(r[1]*r[2])+'đ',W-M,`600 36px ${F}`,ink,'right');y+=46});T(`${vn(r[1])} × ${vn(r[2])}đ`,M,`500 29px ${F}`,mut);y+=62});
+    dash(-26,56);
+    const f=`500 33px ${F}`;if(S.off){pair('Tạm tính',vn(sub)+'đ',f);y+=50;pair('Giảm giá','−'+vn(Math.min(S.off,sub))+'đ',f);y+=50}
+    pair('Tổng cộng',vn(tot)+'đ',`700 38px ${F}`);y+=52;
+    if(S.paid){pair('Đã trả trước đó','−'+vn(Math.min(S.paid,tot))+'đ',f);y+=50}
+    y+=14;const h=178;if(real){c.fillStyle=S.done?'#2e7d4f':'#c8552b';c.fillRect(M,y-24,W-2*M,h)}
+    y+=30;T(S.done?'ĐÃ NHẬN':S.mode=='all'?'CẦN THANH TOÁN':S.mode=='half'?'CẦN CỌC (50%)':'CẦN TRẢ LẦN NÀY',W/2,`700 32px ${F}`,'#fff','center');y+=88;
+    let s=94;do c.font=`800 ${s}px ${J}`;while(c.measureText(vn(due)+'đ').width>W-2*M-60&&(s-=4));T(vn(due)+'đ',W/2,c.font,'#fff','center');y+=h-24-30-88+44;
+    if(left-due>0){y+=6;mid(`Còn lại sau lần này: ${vn(left-due)}đ`,`600 31px ${F}`,46);}
+    if(qrOk){
+      const q=qrcode(0,'M');q.addData(vietqr(S.bank,S.acc,due,memo()));q.make();const n=q.getModuleCount(),u=Math.floor(560/n),z=n*u,x=(W-z)/2;y-=26;
+      if(real){c.fillStyle='#fff';c.fillRect(x-4*u,y,z+8*u,z+8*u);c.fillStyle='#000';for(let i=0;i<n;i++)for(let k=0;k<n;k++)if(q.isDark(i,k))c.fillRect(x+k*u,y+4*u+i*u,u,u)}
+      y+=z+8*u+40;mid('Quét bằng app ngân hàng, số tiền đã điền sẵn',`600 31px ${F}`,50);
+      mid(`${bank[1]}   ${S.acc}`,`700 38px ${F}`,50);if(S.own)mid(ascii(S.own),`600 32px ${F}`,46);mid('Nội dung: '+memo(),`500 30px ${F}`,46,mut);
+    }else if(!S.done){y+=26;mid(due<=0?'Chưa có số tiền cần trả':'Chọn ngân hàng và nhập số tài khoản để hiện mã',`600 32px ${F}`,48,'#a3271c')}
+    if(S.note){dash(4,54);mid(S.note,`500 31px ${F}`,44)}
+    y+=4;mid('Không thay hóa đơn điện tử của cơ quan thuế.',`400 24px ${F}`,34,mut);
+    return y+30;
+  };
+  const x=cv.getContext('2d');const H=Math.ceil(run(x,false));cv.width=W;cv.height=H;const c=cv.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,W,H);
+  // mép răng cưa như giấy in nhiệt
+  run(c,true);c.fillStyle='#e9ddd0';for(let i=0;i<W;i+=36)for(const [a,b] of [[0,14],[H,H-14]]){c.beginPath();c.moveTo(i,a);c.lineTo(i+18,b);c.lineTo(i+36,a);c.fill()}
+  $('img').alt=`${S.done?'Biên nhận':'Hóa đơn'} ${S.no}, ${S.done?'đã nhận':'cần trả'} ${vn(due)} đồng`;
+  const v=++ver;blob=null;cv.toBlob(b=>{if(v!=ver)return;blob=b;const o=$('img').src;$('img').src=URL.createObjectURL(b);if(o.startsWith('blob:'))setTimeout(()=>URL.revokeObjectURL(o),2000)},'image/png');
+  // nhắc lỗi
+  $('wo').hidden=S.mode!='other';$('s1').textContent=bank&&accOk()?`${bank[1]} ${S.acc}, bấm để sửa`:'';
+  const bad=S.acc&&!accOk();$('h1').className=bad?'hint err':'hint';$('h1').textContent=bad?'Số tài khoản cần từ 4 đến 19 chữ hoặc số.':'Lần đầu dùng, quét thử bằng app ngân hàng xem có hiện đúng tên bạn không rồi hãy gửi khách.';
+  $('h2').textContent=`Tổng ${vn(tot)}đ, lần này trả ${vn(due)}đ`+(left-due>0?`, còn lại ${vn(left-due)}đ.`:'.')+(S.mode=='other'&&S.other>left?' Số bạn nhập lớn hơn phần còn lại nên đã hạ xuống.':'')+(S.off>sub?' Giảm giá lớn hơn tiền hàng.':'');
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+}
+const rows=()=>{$('items').innerHTML='';S.items.forEach((r,i)=>{const d=document.createElement('div');d.className='it';d.innerHTML=`<input id="n${i}" maxlength="70" aria-label="Tên món ${i+1}" placeholder="Tên món"><input id="q${i}" class="num" inputmode="numeric" aria-label="Số lượng ${i+1}"><input id="p${i}" class="num" inputmode="numeric" aria-label="Đơn giá ${i+1}" placeholder="0"><button type="button" class="x" data-del="${i}" aria-label="Xóa dòng ${i+1}">×</button>`;$('items').append(d);$('n'+i).value=r[0];$('q'+i).value=r[1];$('p'+i).value=fmt(r[2])})};
+const TX=['bank','own','shop','info','cus','no','date','note'],NU=['other','off','paid'];
+const sync=()=>{TX.forEach(k=>$(k).value=S[k]);$('acc').value=S.acc;NU.forEach(k=>$(k).value=fmt(S[k]));$('m_'+S.mode).checked=true;$('done').checked=S.done;rows()};
+const money=t=>{const e=t.value.length-t.selectionStart,v=toN(t.value);t.value=fmt(v);const p=Math.max(0,t.value.length-e);t.setSelectionRange(p,p);return v};
+$('f').addEventListener('input',e=>{const t=e.target,k=t.id;let m;
+  if(TX.includes(k))S[k]=t.value;else if(k=='acc'){S.acc=ascii(t.value).replace(/ /g,'').slice(0,19)}
+  else if(NU.includes(k))S[k]=money(t);else if(t.name=='mode'){S.mode=t.value;if(S.mode=='other'){$('wo').hidden=false;$('other').focus()}}else if(k=='done')S.done=t.checked;
+  else if(m=k.match(/^([nqp])(\d+)$/)){const r=S.items[m[2]];if(m[1]=='n')r[0]=t.value;else if(m[1]=='q')r[1]=Math.min(9999,toN(t.value));else r[2]=money(t)}
+  $('msg').textContent='';paint()});
+$('acc').addEventListener('change',()=>$('acc').value=S.acc);
+$('items').addEventListener('click',e=>{const i=e.target.dataset.del;if(i!==undefined){S.items.splice(i,1);if(!S.items.length)S.items.push(['',1,0]);rows();paint()}});
+$('add').addEventListener('click',()=>{S.items.push(['',1,0]);rows();$('n'+(S.items.length-1)).focus();paint()});
+const name=()=>`${S.done?'bien-nhan':'hoa-don'}-${ascii(S.no).replace(/ /g,'')||'moi'}.png`,wait=async()=>{for(let i=0;i<80&&!blob;i++)await new Promise(r=>setTimeout(r,25));return blob};
+$('save').addEventListener('click',async()=>{const b=await wait();
+  try{const d=window.claude?.use&&await Promise.race([claude.use('downloads'),new Promise(r=>setTimeout(r,2500))]);
+    if(d)await d.save({filename:name(),data:b});else{const a=document.createElement('a');a.href=$('img').src;a.download=name();a.click()}
+    $('msg').textContent='Nếu không thấy file tải về, nhấn giữ vào hình rồi chọn Lưu ảnh.'}catch(e){$('msg').textContent='Chưa tải được. Nhấn giữ vào hình rồi chọn Lưu ảnh.'}});
+const can=()=>{try{return navigator.canShare?.({files:[new File(['x'],'a.png',{type:'image/png'})]})}catch(e){return false}};
+if(can())$('share').hidden=false;else $('print').style.gridColumn='auto';
+$('share').addEventListener('click',async()=>{try{await navigator.share({files:[new File([await wait()],name(),{type:'image/png'})]})}catch(e){if(e.name!='AbortError')$('msg').textContent='Máy này chưa cho gửi trực tiếp, hãy bấm Tải ảnh.'}});
+$('print').addEventListener('click',async()=>{await wait();await $('img').decode().catch(()=>{});print()});
+$('new').addEventListener('click',()=>{const m=S.no.match(/^(.*?)(\d+)$/);S={...S,no:m?m[1]+String(+m[2]+1).padStart(m[2].length,'0'):S.no,date:today(),cus:'',items:NORI?PN.items.map(r=>[...r]):[['',1,0]],mode:NORI?'half':'all',other:0,off:0,paid:0,done:false};sync();paint();$('msg').textContent='Đã mở hóa đơn '+S.no+'.';$(NORI?'cus':'n0').focus()});
+addEventListener('hashchange',()=>location.reload());
+sync();$('d1').open=!(S.bank&&accOk());paint();Promise.all(['800 60px "Plus Jakarta Sans"','500 30px "Be Vietnam Pro"','600 30px "Be Vietnam Pro"','700 30px "Be Vietnam Pro"','400 24px "Be Vietnam Pro"'].map(f=>document.fonts.load(f,'Ạệưđ1'))).then(paint,()=>{});
+}
+</script>
+</body></html>

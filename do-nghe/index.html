@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đồ Nghề Quán: tính chi phí phần mềm khi mở quán</title>
+<meta name="claude:search" content="Công cụ tiếng Việt giúp chủ quán cafe, spa, shop nhỏ tính chi phí phần mềm bán hàng, hóa đơn điện tử, máy in và website năm đầu. Người dùng kéo số đơn mỗi ngày, xem kết quả in ra như một tờ phiếu tính tiền, so sánh các phần mềm và dùng danh sách việc cần làm trước khi mở quán.">
+<meta name="description" content="Kéo số đơn mỗi ngày, xem ngay cần phần mềm nào và hết bao nhiêu năm đầu. So sánh cả lựa chọn 0đ. Giá đọc từ trang chính thức, có ghi ngày kiểm tra.">
+<meta property="og:title" content="Mở quán cần phần mềm gì, hết bao nhiêu?">
+<meta property="og:description" content="Tính chi phí năm đầu cho quán cafe, spa, shop nhỏ. Có cả lựa chọn 0đ.">
+<meta property="og:type" content="website"><meta property="og:locale" content="vi_VN">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbf8f3;--ink:#1b1a17;--muted:#625d55;--line:#e3dbce;--card:#fff;--accent:#c8552b;--accent-d:#a5421d;--dark:#1f1d1a;--ok:#2e7d4f;--warn:#8a5a00;--bad:#a3271c}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans","Be Vietnam Pro",sans-serif;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(26px,3.6vw,40px);font-weight:800;max-width:30ch}h3{font-size:19px;font-weight:800}
+a{color:inherit}.w{width:min(1160px,100% - 32px);margin-inline:auto}
+.lead{color:var(--muted);max-width:62ch;margin-top:12px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:8px;background:#fff;padding:10px;z-index:9}
+:focus-visible{outline:3px solid #e58b62;outline-offset:2px;border-radius:6px}
+nav{position:sticky;top:0;z-index:5;background:var(--dark);color:#fff}
+nav .w{display:flex;align-items:center;gap:22px;height:60px}
+nav b{font:800 18px "Plus Jakarta Sans",sans-serif;margin-right:auto;white-space:nowrap}
+nav a{text-decoration:none;font-size:15px;color:#e9e1d6;padding:11px 0;white-space:nowrap}nav a:hover{color:#fff;text-decoration:underline}
+@media(max-width:760px){nav a.m{display:none}}
+.disc{background:#efe6d8;font-size:14px}.disc .w{padding:9px 0}
+/* công cụ */
+.tool{background:var(--accent);color:#fff;padding:clamp(28px,4.4vw,56px) 0 clamp(36px,5vw,64px)}
+.tool h1{font-size:clamp(32px,4.9vw,52px);font-weight:800;line-height:1.06;max-width:16ch}
+.tool .sub{max-width:52ch;margin-top:12px;font-size:17px}
+.grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+form{margin-top:24px;display:grid;gap:20px}
+fieldset{border:0;padding:0}legend,.lab{font-weight:600;padding:0;margin-bottom:8px;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative;cursor:pointer}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.seg span{display:flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;background:#a9421c;font-weight:600;font-size:15px}
+.seg label:hover span{background:#963814}.seg input:checked+span{background:#fff;color:var(--ink)}
+.seg input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;align-items:baseline}
+.sl output{font:800 24px "Plus Jakarta Sans",sans-serif;white-space:nowrap}
+.sl input{grid-column:1/-1;width:100%;height:44px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.sl input::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:#8d3312}
+.sl input::-moz-range-track{height:8px;border-radius:9px;background:#8d3312}
+.sl input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;border-radius:50%;background:#fff;border:0;box-shadow:0 2px 8px #0005}
+.sl input::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:#fff;border:0;box-shadow:0 2px 8px #0005}
+.sl input:focus-visible{outline:3px solid #fff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+.gate{background:#8d3312;border-radius:14px;padding:16px 18px 14px}
+.gate p{font-size:15px;margin-top:10px}.gate b.big{font:800 20px "Plus Jakarta Sans",sans-serif}
+.tr{position:relative;height:14px;border-radius:9px;background:#6f2509;margin:14px 0 6px}
+.tr i{display:block;height:100%;border-radius:9px;background:#ffd2b8;transition:width .25s}
+.tr u{position:absolute;left:50%;top:-6px;bottom:-6px;width:3px;background:#fff}
+.tk{display:flex;justify-content:space-between;font-size:13px}
+/* phiếu */
+.bill{position:sticky;top:84px}@media(max-width:860px){.bill{position:static}}
+.paper{background:#fffdf8;color:#201c18;font:400 14.5px/1.5 "JetBrains Mono",ui-monospace,monospace;padding:30px clamp(16px,2.6vw,28px) 34px;filter:drop-shadow(0 18px 26px #5b1f0799);
+ --z:10px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50% 100%/calc(2*var(--z)) 51% repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50% 0/calc(2*var(--z)) 51% repeat-x;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50% 100%/calc(2*var(--z)) 51% repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50% 0/calc(2*var(--z)) 51% repeat-x}
+.paper header{text-align:center;padding-bottom:12px;border-bottom:2px dashed #b9ae9e}
+.paper header b{display:block;font-size:19px;font-weight:700}
+.ln{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-bottom:1px dashed #d9cfbf}
+.ln b{font-weight:600}.ln span:last-child{white-space:nowrap;text-align:right;font-weight:600}.ln small{grid-column:1/-1;font-size:13px;color:#5f574d}
+.tot{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-top:14px;font-weight:700;flex-wrap:wrap}
+.tot strong{font:800 clamp(32px,4.6vw,42px)/1.1 "Plus Jakarta Sans",sans-serif;color:var(--accent-d);white-space:nowrap}
+.y2{display:flex;justify-content:space-between;gap:10px;margin-top:4px}
+.ask{margin-top:14px;padding-top:12px;border-top:2px dashed #b9ae9e;font-size:14px}.ask ul{padding-left:18px;margin-top:4px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:10px;border:0;font:700 15px "Be Vietnam Pro",sans-serif;cursor:pointer;text-decoration:none;background:var(--dark);color:#fff}
+.btn:hover{background:#000}.btn.l{background:#fff;color:var(--ink);border:1.5px solid #cfc4b3}.btn.l:hover{background:#f4eee4}.btn.a{background:var(--accent)}.btn.a:hover{background:var(--accent-d)}
+.tag{font-size:13px;color:#5f574d;align-self:center}
+section{padding:clamp(48px,6.5vw,88px) 0}
+#mini{display:none}@media(max-width:860px){#mini{position:fixed;inset:auto 0 0;z-index:6;display:flex;align-items:center;gap:12px;background:var(--dark);color:#fff;padding:13px 16px calc(13px + env(safe-area-inset-bottom,0px));text-decoration:none;font-size:15px}#mini b{font:800 20px "Plus Jakarta Sans",sans-serif;margin-left:auto;white-space:nowrap}#mini.off{display:none}}
+/* thanh so sánh */
+.opts{list-style:none;padding:0;margin-top:28px;border-top:2px solid var(--ink)}
+.opts li{display:grid;grid-template-columns:200px minmax(0,1fr) 150px;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--line);align-items:center}
+.opts .bar{height:30px;background:#efe7da;border-radius:6px;overflow:hidden;display:flex}.opts .bar i{background:var(--dark);transition:width .3s}.opts .bar i+i{background:var(--accent)}
+.opts .amt{font:800 20px "Plus Jakarta Sans",sans-serif}.opts .note{grid-column:2;font-size:15px;color:var(--muted)}.opts .who{font-weight:700}
+.opts .who small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+.st{font-weight:700}.st.ok{color:var(--ok)}.st.warn{color:var(--warn)}.st.miss{color:var(--bad)}
+.opts button{justify-self:start;background:none;border:0;color:var(--accent-d);font:700 15px "Be Vietnam Pro",sans-serif;text-decoration:underline;min-height:44px;cursor:pointer;padding:0;text-align:left}
+.opts button[aria-pressed=true]{color:var(--ink);text-decoration:none;cursor:default}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:12px}.key i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:7px;vertical-align:-2px}
+@media(max-width:760px){.opts li{grid-template-columns:minmax(0,1fr) auto}.opts .bar,.opts .note{grid-column:1/-1}.opts .bar{order:1;height:18px}.opts .note{order:2}.opts button{order:3;grid-column:1/-1}}
+/* bảng */
+.scroll{overflow-x:auto;margin-top:26px}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:13px 14px 13px 0;border-bottom:1px solid var(--line)}thead th{border-bottom:2px solid var(--ink);font-size:14px}
+tbody th{font-weight:700}td a,p a,dd a{color:var(--accent-d);font-weight:600}
+@media(max-width:760px){.stack thead{display:none}.stack tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.stack th,.stack td{display:block;border:0;padding:3px 0}.stack tbody th{font-size:18px}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--muted)}}
+.dark{background:var(--dark);color:#f3ece1}.dark .lead{color:#cabfb0}
+.ren{--m:62%;margin-top:30px;display:grid;gap:26px}.ren .row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 22px}
+.ren .b{display:flex;align-items:center;gap:12px;font-weight:700}.ren .b i{height:26px;border-radius:5px;background:#e8dccb;flex:none}.ren .b+.b{margin-top:7px}.ren .b+.b i{background:#f0733a}.ren .b span{white-space:nowrap;font-size:15px}
+.ren small{display:block;color:#cabfb0;font-size:14px;margin-top:8px;font-weight:400}
+@media(max-width:600px){.ren{--m:36%}.ren .row{grid-template-columns:minmax(0,1fr)}}
+.sand{background:#efe6d8}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:30px;border-top:2px solid var(--ink)}
+.paths>div{padding:22px 24px 6px 0}.paths>div+div{padding-left:24px;border-left:1px solid #cdbfa9}
+.paths strong{display:block;font:800 clamp(24px,2.7vw,32px)/1.2 "Plus Jakarta Sans",sans-serif;margin:8px 0 10px}.paths p{font-size:15.5px;margin-bottom:12px}
+@media(max-width:820px){.paths{grid-template-columns:minmax(0,1fr)}.paths>div+div{padding-left:0;border-left:0;border-top:1px solid #cdbfa9}}
+.chk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:28px}@media(max-width:860px){.chk{grid-template-columns:minmax(0,1fr)}}
+.chk ul{list-style:none;padding:0;margin-top:10px}.chk label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15.5px}
+.chk input{width:22px;height:22px;accent-color:var(--accent);margin:2px 0 0}.chk input:checked+span{color:var(--muted);text-decoration:line-through}
+.faq{margin-top:24px;border-top:2px solid var(--ink);max-width:860px}.faq dt{font:800 18px/1.35 "Plus Jakarta Sans",sans-serif;padding-top:20px}.faq dd{padding:8px 0 20px;border-bottom:1px solid var(--line);max-width:70ch}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;margin-top:20px}@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}.cols p+p{margin-top:12px}
+footer{background:var(--dark);color:#cabfb0;padding:30px 0;font-size:14.5px}footer a{color:#fff}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Đồ Nghề Quán","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"vi","offers":{"@type":"Offer","price":"0","priceCurrency":"VND"},"publisher":{"@type":"Organization","name":"Nori Studio"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quán nhỏ có bắt buộc mua phần mềm bán hàng không?","acceptedAnswer":{"@type":"Answer","text":"Nếu doanh thu từ 1 tỷ đồng một năm trở xuống, bạn không phải nộp thuế GTGT và TNCN, nhưng vẫn phải thông báo doanh thu. Đừng mua phần mềm chỉ vì nghe dọa về thuế. Trên 1 tỷ đồng thì bắt buộc dùng hóa đơn điện tử, lúc đó phần mềm mới đỡ việc thật."}},{"@type":"Question","name":"Có phần mềm bán hàng nào miễn phí không?","acceptedAnswer":{"@type":"Answer","text":"Có. Tại ngày 27/12/2026, Loyverse có gói bán hàng 0đ, còn Sapo 6870 có chương trình tặng 2 năm phần mềm, 2.000 hóa đơn điện tử và 3 tháng chữ ký số cho hộ kinh doanh."}},{"@type":"Question","name":"Chi phí nào hay bị quên nhất?","acceptedAnswer":{"@type":"Answer","text":"Số hóa đơn điện tử đi kèm gói, phí chữ ký số sau thời gian tặng, và giá gia hạn hosting từ kỳ thứ hai."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#cong-cu">Tới công cụ tính</a>
+<nav aria-label="Chính"><div class="w"><b>Đồ Nghề Quán</b><a class="m" href="#so-sanh">So sánh</a><a class="m" href="#gia-han">Bẫy giá</a><a class="m" href="#website">Website</a><a class="m" href="#viec">Việc cần làm</a><a href="hoa-don/">Tạo hóa đơn</a></div></nav>
+<div class="disc"><div class="w" id="disc"></div></div>
+
+<main>
+<div class="tool" id="cong-cu"><div class="w grid">
+<div>
+<h1>Mở quán cần phần mềm gì, hết bao nhiêu?</h1>
+<p class="sub">Kéo theo số của quán bạn. Phiếu bên cạnh tính lại ngay, kể cả lựa chọn 0đ.</p>
+<form id="f" onsubmit="return false">
+<fieldset><legend>Bạn mở</legend><div class="seg" id="kind"></div></fieldset>
+<div class="two">
+<div class="sl"><label class="lab" for="orders">Số đơn mỗi ngày</label><output for="orders" id="o1"></output><input type="range" id="orders" min="1" max="200" step="1"></div>
+<div class="sl"><label class="lab" for="ticket">Tiền mỗi đơn</label><output for="ticket" id="o2"></output><input type="range" id="ticket" min="10" max="800" step="5"></div>
+</div>
+<div class="gate" aria-live="polite"><b class="big" id="yr"></b><div class="tr"><i id="fill"></i><u></u></div><div class="tk"><span>0</span><span>1 tỷ đồng/năm</span><span>2 tỷ</span></div><p id="gt"></p></div>
+<div class="two">
+<fieldset><legend>Số người dùng máy</legend><div class="seg" id="team"><label><input type="radio" name="team" id="t3" value="3"><span>1 đến 3</span></label><label><input type="radio" name="team" id="t4" value="4"><span>4 trở lên</span></label></div></fieldset>
+<fieldset><legend id="sl"></legend><div class="seg"><label><input type="radio" name="stock" id="s1" value="1"><span>Có</span></label><label><input type="radio" name="stock" id="s0" value="0"><span>Chưa cần</span></label></div></fieldset>
+</div>
+<fieldset><legend>Mua thêm máy</legend><div class="seg" id="gear"></div></fieldset>
+<fieldset><legend>Website</legend><div class="seg" id="web"></div></fieldset>
+</form>
+</div>
+<div class="bill"><div class="paper" id="paper" aria-live="polite"></div><div class="act"><button class="btn" id="copy" type="button">Chép phiếu để gửi Zalo</button><button class="btn l" id="reset" type="button">Đặt lại</button></div></div>
+</div></div>
+
+<section id="so-sanh"><div class="w">
+<h2>Xếp theo việc quán bạn cần, rồi mới tới giá</h2>
+<p class="lead">Danh sách đổi theo số bạn vừa kéo. Hoa hồng không ảnh hưởng thứ tự: hai lựa chọn 0đ vẫn đứng trên khi chúng đủ dùng.</p>
+<div class="key"><span><i style="background:var(--dark)"></i>Phần mềm</span><span><i style="background:var(--accent)"></i>Hóa đơn điện tử mua thêm</span></div>
+<ul class="opts" id="opts"></ul>
+<h3 style="margin-top:52px">Mỗi bên hợp với ai</h3>
+<table class="stack" id="tbl"><thead><tr><th>Phần mềm</th><th>Giá công bố</th><th>Hợp nhất khi</th><th>Chưa hợp khi</th><th>Nguồn</th></tr></thead><tbody></tbody></table>
+<p class="lead" style="font-size:14.5px">Giá đọc trên trang chính thức ngày <span class="ck"></span>, tính cho một điểm bán. Tụi mình chưa dùng thử lâu dài từng phần mềm, nên bảng này so giá và giới hạn được công bố, không chấm điểm chất lượng.</p>
+</div></section>
+
+<section class="dark" id="gia-han"><div class="w">
+<h2>Giá nhỏ nhất thường kèm điều kiện</h2>
+<p class="lead">Con số in to trên bảng giá có thể chỉ dành cho kỳ đầu, hoặc cho người trả trước nhiều năm. Ba ví dụ, tính theo tháng, đọc ngày <span class="ck"></span>.</p>
+<div class="ren" id="ren"></div>
+</div></section>
+
+<section class="sand" id="website"><div class="w">
+<h2>Website cho quán: ba đường, tùy bạn có gì</h2>
+<div class="paths">
+<div><h3>Chưa có tiền</h3><strong>0đ</strong><p>Lập trang quán trên Google Maps và Zalo trước. Cần thêm một trang giới thiệu thì gói Starter của LadiPage 0đ, có 10 trang và 1.000 lượt xem mỗi tháng.</p><p>Hợp khi mới thử bán, chưa chắc giữ quán lâu.</p><p data-link="ladipage"></p></div>
+<div><h3>Có thời gian tự làm</h3><strong>từ 348.000đ/năm</strong><p>Hosting AZDIGI gói nhỏ nhất, trả 12 tháng, chưa VAT và chưa gồm tên miền. Bạn tự cài và tự sửa khi lỗi.</p><p>Hợp khi bạn chịu bỏ vài buổi tối học WordPress.</p><p data-link="azdigi"></p></div>
+<div><h3>Muốn có người làm</h3><strong>1.990.000đ một lần</strong><p>Dịch vụ của Nori Studio, là tụi mình: web cho điện thoại, 5 ảnh, 3 clip ngắn, bàn giao 48 giờ sau khi chốt nội dung, bảo hành 30 ngày.</p><p>Chưa hợp nếu bạn cần kho, nhiều chi nhánh hoặc thanh toán thẻ ngay trên web.</p><p><a class="btn a" id="nori" href="../#bang-gia">Xem gói và mẫu thật</a></p></div>
+</div>
+</div></section>
+
+<section id="viec"><div class="w">
+<h2>Việc cần làm trước ngày mở cửa</h2>
+<p class="lead">Tick tới đâu trang nhớ tới đó, chỉ lưu trên máy bạn. <span id="done"></span></p>
+<div class="chk" id="chk"></div>
+</div></section>
+
+<section class="dark"><div class="w cols" style="align-items:center;margin-top:0"><div><h2>Thu tiền bằng hóa đơn có sẵn mã</h2><p class="lead">Nhập món, trang ra tờ hóa đơn kèm mã VietQR đúng số tiền khách cần trả, kể cả khi chỉ thu cọc. Miễn phí, không cần tài khoản.</p></div><div><a class="btn a" href="hoa-don/">Tạo hóa đơn đầu tiên</a></div></div></section>
+
+<section class="sand"><div class="w">
+<h2>Hỏi nhanh</h2>
+<dl class="faq">
+<dt>Quán nhỏ có bắt buộc mua phần mềm bán hàng không?</dt><dd>Nếu doanh thu từ 1 tỷ đồng một năm trở xuống, bạn không phải nộp thuế GTGT và TNCN, nhưng vẫn phải thông báo doanh thu. Đừng mua phần mềm chỉ vì nghe dọa về thuế. Trên 1 tỷ đồng thì bắt buộc dùng hóa đơn điện tử, lúc đó phần mềm mới đỡ việc thật. <a href="https://www.sapo.vn/blog/nghi-dinh-141-2026-nd-cp" rel="nofollow noopener">Bài giải thích Nghị định 141/2026</a>.</dd>
+<dt>Có phần mềm nào miễn phí không?</dt><dd>Có. Loyverse có gói bán hàng 0đ. Sapo 6870 có chương trình tặng 2 năm phần mềm, 2.000 hóa đơn và 3 tháng chữ ký số cho hộ kinh doanh. Cả hai đều nằm trong bảng trên.</dd>
+<dt>Chi phí nào hay bị quên nhất?</dt><dd>Số hóa đơn đi kèm gói, phí chữ ký số sau thời gian tặng, và giá gia hạn hosting từ kỳ thứ hai. Hỏi ba câu này trước khi chuyển tiền.</dd>
+<dt>Số trên phiếu có chính xác không?</dt><dd>Đó là ước tính từ giá công bố, một điểm bán, 30 ngày mỗi tháng, mỗi đơn một hóa đơn. Giá có thể đổi. Hãy xin báo giá cuối cùng từ nhà cung cấp. Trang này không thay cho tư vấn thuế.</dd>
+</dl>
+</div></section>
+
+<section><div class="w">
+<h2>Trang này kiếm tiền thế nào</h2>
+<div class="cols"><div><p id="how"></p><p>Tụi mình cũng bán dịch vụ làm website, nên phần Website có ghi rõ đâu là gói của mình.</p></div><div><p>Tụi mình chỉ gắn link hoa hồng sau khi đã tự dùng công cụ đó. Lựa chọn 0đ và lựa chọn không trả hoa hồng vẫn được liệt kê.</p><p>Thấy giá nào đã đổi? Bấm vào nguồn ở cột cuối của bảng để xem số mới nhất.</p></div></div>
+</div></section>
+</main>
+<a id="mini" href="#paper"></a>
+<footer><div class="w">Đồ Nghề Quán, một góc của <a href="../" id="home">Nori Studio</a>. Giá kiểm tra ngày <span class="ck"></span>. Tên thương hiệu thuộc về chủ sở hữu của họ, tụi mình không đại diện cho bên nào.</div></footer>
+
+<script src="data.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id),vn=n=>Math.round(n).toLocaleString('vi-VN'),d=n=>vn(n)+'đ',P=PRICE,KEY='do-nghe-1';
+const GEAR={printer:['Máy in hóa đơn','Máy in hóa đơn 80mm'],label:['Máy in tem ly','Máy in tem dán ly'],scanner:['Máy quét mã','Máy quét mã vạch'],handheld:['Máy bán cầm tay','Máy POS cầm tay']};
+const WEB={none:'Chưa cần',free:'Trang 0đ',host:'Tự làm',nori:'Thuê làm'};
+const base=k=>({kind:k,orders:PRESET[k].orders,ticket:PRESET[k].ticket,team:PRESET[k].team>3?4:3,stock:PRESET[k].stock,gear:k=='cafe'?['printer']:[],web:'free',pick:'',chk:[]});
+let S=base('cafe');try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&PRESET[o.kind])S={...S,...o}}catch(e){}
+const isAff=k=>!!(LINKS[k].aff&&LINKS[k].tested);
+const link=(k,txt,c='')=>{const a=isAff(k),l=LINKS[k];return `<a ${c?`class="${c}"`:''} href="${a?l.aff:l.url}" target="_blank" rel="${a?'sponsored nofollow noopener':'nofollow noopener'}">${txt}</a>${a?' <span class="tag">link có hoa hồng</span>':''}`};
+const anyAff=Object.keys(LINKS).some(isAff);
+
+function options(){
+  const perY=S.orders*360,rev=perY*S.ticket*1000,inv=rev>1e9,o=[],big=S.team>3;
+  const days=Math.floor(P.s6870_quota/S.orders),ing=S.kind=='cafe'&&S.stock,NI=' Trang giá không ghi có trừ nguyên liệu theo món.';
+  {const n=['Phần mềm tặng 2 năm cho hộ kinh doanh.'];let st='ok';
+   if(inv){n.push(`Kèm 2.000 hóa đơn và 3 tháng chữ ký số.`);if(perY>P.s6870_quota){st='warn';n.push(`Với ${S.orders} đơn mỗi ngày, 2.000 hóa đơn hết sau khoảng ${days} ngày.`)}else st='warn'}
+   if(ing){st='warn';n.push('Có nhập, xuất, tồn hàng.'+NI)}
+   if(big)n.push('Trang giới thiệu không ghi giới hạn số máy.');
+   o.push({k:'sapo6870',plan:'Gói tặng hộ kinh doanh',soft:0,inv:0,soft2:0,st,note:n.join(' '),ask:inv?['Mua thêm hóa đơn giá bao nhiêu?','Chữ ký số sau 3 tháng giá bao nhiêu một năm?']:['Sau 2 năm tặng, phí mỗi tháng là bao nhiêu?']})}
+  o.push({k:'loyverse',plan:'Gói miễn phí',soft:0,inv:0,soft2:0,st:inv?'miss':ing?'warn':'ok',note:(inv?'Bảng giá không nhắc hóa đơn điện tử Việt Nam, nên bạn cần thêm một dịch vụ hóa đơn riêng. ':'')+'Có bán hàng, kho cơ bản, tích điểm. Bản miễn phí xem được số bán trong 31 ngày, nhớ xuất số mỗi tháng.'+(ing?NI:''),ask:['Xuất báo cáo tháng ra file bằng cách nào?']});
+  if(S.kind=='shop'){o.push({k:'sapo',plan:big?'Pro':'Start Up',soft:big?P.sapo_pro:P.sapo_start,inv:0,st:inv?'warn':'ok',note:(big?'Không giới hạn nhân viên, một cửa hàng.':'Tối đa 3 nhân viên, một kênh bán.')+' Có tồn kho và xuất hóa đơn.'+(inv?' Bảng giá không ghi số hóa đơn đi kèm.':''),ask:['Gói này kèm bao nhiêu hóa đơn điện tử?']})}
+  if(S.kind=='cafe'){const pro=S.team>3;o.push({k:'sapo',plan:pro?'Pro nhà hàng':'Start Up nhà hàng',soft:pro?P.sapo_fnb_pro:P.sapo_fnb_start,inv:0,st:inv?'warn':'ok',note:(pro?'Không giới hạn máy, có mã QR cho khách tự gọi món.':'Tối đa 5 máy.')+(pro?' Có quản lý giá vốn nguyên liệu.':' Quản lý được số lượng nguyên liệu, chưa có giá vốn.')+(inv?' Bảng giá không ghi số hóa đơn đi kèm.':'')+` Mua từ 2 năm thì còn ${pro?'249.000':'170.000'}đ mỗi tháng.`,ask:['Mua một năm giá bao nhiêu, có phí khởi tạo không, đã gồm VAT chưa?','Gói này kèm bao nhiêu hóa đơn điện tử?']})}
+  {const up=S.stock||big,s=up?P.pos_start:P.pos_basic,more=(b,q)=>b+Math.max(0,Math.ceil((perY-q)/P.pos_inv_step))*P.pos_inv_more,x=inv?Math.min(more(P.pos_inv,P.pos_inv_quota),more(P.pos_inv_big,P.pos_inv_big_quota)):0;
+   o.push({k:'posapp',plan:up?'Khởi đầu':'Cơ bản',soft:s,inv:x,st:'ok',note:(up?'Có kho và định lượng nguyên liệu, không giới hạn máy, có web bán hàng.':'Tối đa 3 máy, chưa có kho.')+(inv?' Đã cộng đủ hóa đơn và chữ ký số năm đầu.':'')+' Giá gồm VAT, trả theo năm.',ask:['Chữ ký số năm sau giá bao nhiêu?']})}
+  {let i=S.stock||big?1:0;while(inv&&i<2&&perY>P.kv[i][1])i++;const [s,q,nm]=P.kv[i],over=inv&&perY>q;
+   o.push({k:'kiotviet',plan:nm,soft:s,inv:0,st:over||ing?'warn':'ok',note:`Kèm ${vn(q)} hóa đơn mỗi năm và chữ ký số miễn phí.`+(i==0?' Tối đa 3 tài khoản.':' Không giới hạn tài khoản.')+(over?' Vẫn thiếu so với số đơn của bạn.':'')+(ing?NI:''),ask:['Giá trên bảng đã gồm VAT chưa?','Phải trả trước mấy tháng?']})}
+  const r={ok:0,warn:1,miss:2};o.sort((a,b)=>r[a.st]-r[b.st]||(a.soft+a.inv)-(b.soft+b.inv));
+  return {o,rev,inv,perY};
+}
+const ST={ok:'Đủ việc bạn chọn.',warn:'Dùng được, cần hỏi thêm.',miss:'Thiếu một phần.'};
+let plain='';
+function draw(){
+  const {o,rev,inv}=options(),c=o.find(x=>x.k==S.pick)||o[0];
+  $('o1').textContent=S.orders+' đơn';$('o2').textContent=d(S.ticket*1000);
+  $('yr').textContent='Khoảng '+(rev>=1e9?(rev/1e9).toLocaleString('vi-VN',{maximumFractionDigits:rev<1.01e9?3:2})+' tỷ':vn(rev/1e6)+' triệu')+' đồng một năm';
+  $('fill').style.width=Math.min(100,rev/2e7)+'%';
+  $('gt').textContent=inv?'Trên 1 tỷ: phải khai thuế và dùng hóa đơn điện tử. Phiếu đã tính phần này.':(rev>8.5e8?'Sát mốc 1 tỷ. ':'')+'Từ 1 tỷ trở xuống: không phải nộp thuế GTGT và TNCN, vẫn phải thông báo doanh thu.';
+  const L=[],un=inv&&(c.st=='miss'||(c.st=='warn'&&c.k!='kiotviet')||(c.k=='kiotviet'&&S.orders*360>P.kv[2][1]));
+  L.push([`${LINKS[c.k].name}, gói ${c.plan.replace(/^Gói /,'')}`,c.soft,'phần mềm 12 tháng']);
+  if(inv)L.push(['Hóa đơn điện tử',c.inv,c.st=='miss'?'không thấy trong gói, phải mua riêng':c.inv?`đủ cho khoảng ${vn(S.orders*360)} đơn, kèm chữ ký số`:un?'gói có kèm một phần, chưa rõ giá mua thêm':'đã kèm trong gói',un]);
+  S.gear.forEach(g=>L.push([GEAR[g][1],P[g],'mua một lần, giá tham khảo PosApp']));
+  if(S.web=='free')L.push(['Trang giới thiệu 0đ',0,'Google Maps, Zalo, LadiPage Starter']);
+  if(S.web=='host')L.push(['Hosting tự làm web',P.web_host,'AZDIGI 12 tháng, chưa VAT, chưa tên miền']);
+  if(S.web=='nori')L.push(['Thuê Nori Studio làm web',P.web_nori,'trả một lần, dịch vụ của tụi mình']);
+  const tot=L.reduce((a,x)=>a+x[1],0),y2=(c.soft2??c.soft)+c.inv+(S.web=='host'?P.web_host:0),ask=c.ask;
+  $('paper').innerHTML=`<header><b>PHIẾU TÍNH NĂM ĐẦU</b>${PRESET[S.kind].label}, ${S.orders} đơn × ${d(S.ticket*1000)}</header>`+
+    L.map(x=>`<div class="ln"><b>${x[0]}</b><span>${x[3]?'chưa rõ':d(x[1])}</span><small>${x[2]}</small></div>`).join('')+
+    `<div class="tot"><span>${un?'ÍT NHẤT':'TỔNG'}</span><strong>${d(tot)}</strong></div><div class="y2"><span>Từ năm thứ hai</span><span>${un?'chưa đủ giá để tính':'khoảng '+d(y2)}</span></div>`+
+    `<div class="ask"><b>Hỏi trước khi trả tiền</b><ul>${ask.map(x=>`<li>${x}</li>`).join('')}</ul></div>`+
+    `<div class="act">${link(c.k,'Mở trang '+LINKS[c.k].name,'btn a')}</div>`;
+  plain=[`PHIẾU TÍNH NĂM ĐẦU`,`${PRESET[S.kind].label}, ${S.orders} đơn/ngày × ${d(S.ticket*1000)}`,...L.map(x=>`- ${x[0]}: ${x[3]?'chưa rõ':d(x[1])} (${x[2]})`),`${un?'ÍT NHẤT':'TỔNG'}: ${d(tot)}`,`Từ năm thứ hai: ${un?'chưa đủ giá để tính':'khoảng '+d(y2)}`,`Nhớ hỏi: ${ask.join(' ')}`,`Giá công bố ngày ${CHECKED}, chỉ để ước tính.`].join('\n');
+  $('mini').innerHTML=`<span>${LINKS[c.k].name}</span><b>${un?'ít nhất ':''}${d(tot)}</b><u>Xem phiếu</u>`;$('sl').textContent=S.kind=='cafe'?'Trừ nguyên liệu theo món':'Tự trừ kho';
+  const mx=Math.max(...o.map(x=>x.soft+x.inv),1);
+  const had=document.activeElement?.dataset?.pick;
+  $('opts').innerHTML=o.map(x=>`<li><div class="who">${LINKS[x.k].name}<small>${x.plan}</small></div><div class="bar" aria-hidden="true"><i style="width:${x.soft/mx*100}%"></i><i style="width:${x.inv/mx*100}%"></i></div><div class="amt">${d(x.soft+x.inv)}${inv&&!x.inv&&x.k!='kiotviet'?' +':''}</div><div class="note"><span class="st ${x.st}">${ST[x.st]}</span> ${x.note}</div><button type="button" data-pick="${x.k}" aria-pressed="${x==c}">${x==c?'Đang trên phiếu':'Đưa vào phiếu'}</button></li>`).join('');
+  if(had)document.querySelector(`[data-pick=${had}]`)?.focus();
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+}
+const CHK=[['Trước 4 tuần',['Ước số đơn và tiền mỗi đơn, so với mốc 1 tỷ','Hỏi xã, phường về đăng ký hộ kinh doanh','Chụp ảnh quán, món, bảng giá bằng ánh sáng ban ngày','Giữ tên quán giống nhau trên Google, Zalo, Facebook']],['Trước 2 tuần',['Dùng thử phần mềm bằng menu thật, không dùng dữ liệu mẫu','Hỏi giá năm hai và số hóa đơn đi kèm','Thử in hóa đơn trên đúng máy in sẽ mua','Lập trang quán trên Google Maps']],['Tuần mở cửa',['Cho nhân viên bấm thử 20 đơn','Thử lúc mất mạng xem còn bán được không','Đặt mã QR menu và Zalo ở quầy','Ghi doanh thu mỗi ngày từ ngày đầu tiên']]];
+const checks=()=>{$('chk').innerHTML=CHK.map((g,i)=>`<div><h3>${g[0]}</h3><ul>${g[1].map((t,j)=>`<li><label><input type="checkbox" id="c${i}${j}" ${S.chk.includes('c'+i+j)?'checked':''}><span>${t}</span></label></li>`).join('')}</ul></div>`).join('');cnt()};
+const cnt=()=>$('done').textContent=`Xong ${S.chk.length}/12 việc.`;
+function sync(){$('orders').value=S.orders;$('ticket').value=S.ticket;$(S.team>3?'t4':'t3').checked=true;$(S.stock?'s1':'s0').checked=true;$('k_'+S.kind).checked=true;$('w_'+S.web).checked=true;Object.keys(GEAR).forEach(g=>$('g_'+g).checked=S.gear.includes(g))}
+$('kind').innerHTML=Object.entries(PRESET).map(([k,v])=>`<label><input type="radio" name="kind" id="k_${k}" value="${k}"><span>${v.label}</span></label>`).join('');
+$('gear').innerHTML=Object.entries(GEAR).map(([k,v])=>`<label><input type="checkbox" id="g_${k}" value="${k}"><span>${v[0]}</span></label>`).join('');
+$('web').innerHTML=Object.entries(WEB).map(([k,v])=>`<label><input type="radio" name="web" id="w_${k}" value="${k}"><span>${v}</span></label>`).join('');
+$('f').addEventListener('input',e=>{const t=e.target;
+  if(t.name=='kind'){S={...base(t.value),web:S.web,chk:S.chk};sync()}
+  else if(t.id=='orders'||t.id=='ticket')S[t.id]=+t.value;
+  else if(t.name=='team')S.team=+t.value;else if(t.name=='stock')S.stock=t.value=='1';else if(t.name=='web')S.web=t.value;
+  else S.gear=Object.keys(GEAR).filter(g=>$('g_'+g).checked);
+  draw()});
+$('opts').addEventListener('click',e=>{const k=e.target.dataset.pick;if(k){S.pick=k;draw()}});
+$('chk').addEventListener('change',()=>{S.chk=[...document.querySelectorAll('#chk input:checked')].map(x=>x.id);cnt();draw()});
+$('reset').addEventListener('click',()=>{S={...base(S.kind),chk:S.chk};sync();draw()});
+$('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText(plain);b.textContent='Đã chép, dán vào Zalo'}catch(e){b.textContent='Máy chặn chép, hãy chụp màn hình'}setTimeout(()=>b.textContent='Chép phiếu để gửi Zalo',2600)});
+const T=[['sapo6870','0đ trong 2 năm (chương trình tặng hộ kinh doanh)','Bạn là hộ kinh doanh, bán trên điện thoại, muốn thử không mất tiền','Mỗi ngày nhiều hóa đơn: gói tặng chỉ có 2.000 tờ'],['loyverse','0đ; thêm lịch sử quá 31 ngày 7 USD, quản lý nhân viên 25 USD, kho nâng cao 25 USD mỗi tháng','Quán dưới mốc 1 tỷ, cần máy tính tiền đơn giản','Bạn cần hóa đơn điện tử ngay trong phần mềm'],['posapp','150.000 / 220.000 / 299.000đ mỗi tháng, gồm VAT; 10.000 hóa đơn kèm chữ ký số 2.295.000đ','Quán ăn, cafe muốn trừ nguyên liệu mà gói tháng rẻ','Chỉ muốn trả từng tháng: giá này tính theo năm'],['kiotviet','270.000 / 330.000 / 490.000đ mỗi tháng mỗi chi nhánh','Doanh thu trên 1 tỷ, muốn hóa đơn và chữ ký số nằm sẵn trong gói','Quán rất nhỏ, chưa cần hóa đơn điện tử'],['sapo','Bán lẻ 170.000 / 249.000 / 449.000đ; nhà hàng 249.000 / 399.000đ mỗi tháng, mua từ 2 năm còn 170.000 / 249.000đ','Shop bán cả cửa hàng lẫn sàn, hoặc quán cần gọi món tại bàn','Bạn chưa muốn trả trước nhiều tháng']];
+document.querySelector('#tbl tbody').innerHTML=T.map(r=>`<tr><th scope="row">${LINKS[r[0]].name}</th><td data-l="Giá công bố">${r[1]}</td><td data-l="Hợp nhất khi">${r[2]}</td><td data-l="Chưa hợp khi">${r[3]}</td><td data-l="Nguồn" style="white-space:nowrap">${link(r[0],'Trang giá')}</td></tr>`).join('');
+$('ren').innerHTML=[['Hostinger Single',19900,80900,'Giá đầu áp dụng khi trả trước 48 tháng, tổng 955.200đ. Gia hạn gấp khoảng 4 lần.','hostinger','kỳ đầu','gia hạn'],['Sapo Start Up nhà hàng',170000,249000,'Muốn giá thấp phải mua từ 2 năm, tức trả khoảng 4.080.000đ. Mua ngắn hơn thì cao hơn khoảng 46%.','sapo','mua từ 2 năm','giá thường'],['AZDIGI AZ Pro 2',24800,45000,'Giá đầu dùng mã giảm giá, trả 12 tháng, chưa VAT. Gia hạn gấp khoảng 1,8 lần.','azdigi','kỳ đầu','gia hạn']].map(r=>`<div class="row"><h3>${r[0]}</h3><div><div class="b"><i style="width:calc(${(r[1]/r[2]).toFixed(3)}*var(--m))"></i><span>${d(r[1])} ${r[5]}</span></div><div class="b"><i style="width:var(--m)"></i><span>${d(r[2])} ${r[6]}</span></div><small>${r[3]} ${link(r[4],'Xem nguồn')}</small></div></div>`).join('');
+document.querySelectorAll('[data-link]').forEach(e=>e.innerHTML=link(e.dataset.link,'Xem '+LINKS[e.dataset.link].name,'btn l'));
+document.querySelectorAll('.ck').forEach(e=>e.textContent=CHECKED);
+$('disc').textContent=anyAff?'Quảng cáo: một số link trả hoa hồng cho tụi mình khi bạn mua. Những link đó có ghi rõ ngay cạnh nút. Tụi mình cũng bán dịch vụ làm web.':'Trang này do Nori Studio làm. Tụi mình bán dịch vụ làm web. Hiện chưa có link hoa hồng nào trên trang.';
+$('how').textContent=anyAff?'Khi bạn mua qua link có ghi "link có hoa hồng", nhà cung cấp trả tụi mình một phần. Thứ tự gợi ý không tính tới khoản này.':'Hiện trang chưa có link hoa hồng nào. Khi có, từng link sẽ ghi rõ "link có hoa hồng" ngay cạnh nút, và thứ tự gợi ý vẫn không tính tới khoản này.';
+sync();draw();checks();
+const seen={paper:false,tool:true},io=new IntersectionObserver(es=>{es.forEach(e=>seen[e.target.id=='paper'?'paper':'tool']=e.isIntersecting);$('mini').classList.toggle('off',seen.paper||!seen.tool)});io.observe($('paper'));io.observe($('cong-cu'));
+}
+</script>
+</body></html>
