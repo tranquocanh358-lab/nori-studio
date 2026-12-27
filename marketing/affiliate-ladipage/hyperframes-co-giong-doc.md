@@ -20,8 +20,8 @@ Giọng: "Mấy câu đó, để trang web trả lời thay bạn."
 Cảnh 3 (9-15s): trang web hình điện thoại tự ráp từ các khối "Ảnh bìa", "Menu", "Đặt bàn", "Bản đồ". Chữ "Kéo thả, không cần biết code".
 Giọng: "Bạn chọn mẫu, kéo thả từng khối. Không cần biết code."
 
-Cảnh 4 (15-20s): bức tường nhiều mẫu trang nhiều màu, rồi số rất lớn "800+" và "mẫu trang có sẵn".
-Giọng: "Có hơn tám trăm mẫu, chọn theo ngành của bạn."
+Cảnh 4 (15-20s): bức tường nhiều mẫu trang nhiều màu, rồi số rất lớn "200+" và "mẫu trong gói 0đ".
+Giọng: "Gói không đồng có hơn hai trăm mẫu, chọn theo ngành của bạn."
 
 Cảnh 5 (20-25s): "0đ" rất lớn, hai dòng "Số trang được tạo: 10" và "Lượt truy cập mỗi tháng: 1.000", chữ nhỏ "Gói Starter, giá trên ladipage.vn ngày 27/12/2026".
 Giọng: "Gói không đồng được mười trang, một nghìn lượt truy cập mỗi tháng. Quán ít khách hỏi thì vậy là đủ."

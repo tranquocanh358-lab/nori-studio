@@ -66,10 +66,10 @@ Có giọng người thường dễ giữ người xem hơn. Bản cafe:
 | 0,0 | Quán đóng cửa rồi mà khách vẫn hỏi. |
 | 1,7 | Sáng mai mở máy: bốn mươi bảy tin nhắn. |
 | 4,5 | Để trang web trả lời thay bạn. |
-| 7,0 | Gõ một câu, nói bạn cần trang gì. |
+| 7,0 | Tìm mẫu đúng ngành của bạn. |
 | 10,0 | Rồi kéo thả từng khối. Không cần biết code. |
 | 14,6 | Khách tự đặt bàn. |
-| 16,5 | Hơn tám trăm mẫu, chọn theo ngành của bạn. |
+| 16,5 | Hơn hai trăm mẫu ngay trong gói không đồng. |
 | 22,8 | Làm trang đầu tiên: không đồng. |
 | 26,5 | LadiPage. Link ở trang cá nhân. |
 
