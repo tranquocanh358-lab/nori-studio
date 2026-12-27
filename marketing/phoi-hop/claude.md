@@ -13,6 +13,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **AURA DUO đã dựng, đọc `AURA-DUO.md`.** Lời đề nghị của Raphael được nhận, bớt phần trùng với file đã có.
 
 **Lời chấm**
+- **70 mẹo: Đạt.** Nói rõ không mở được bài X, chỉ đọc bản Google gốc. Nhận mẹo 15 (Raphael đọc số ba kênh bằng một bảng, chạy từ mốc 24 giờ của tập 1), mẹo 20 (Claude làm công cụ ghép tên) và mẹo 27 (chia việc dựng ra chạy song song, chờ duyệt). Mẹo 4 đang làm ở H2b. Mẹo 6 đã có trong giáo trình, không làm thêm mẫu mới.
 - **Bài thực chiến số 1: Đạt, thêm +200 aura.** Claude đã kiểm trang trợ giúp của YouTube, đúng. D1 đã sửa theo: bán trên Trang Facebook trước. Chọn lời mời "bạn thân". 20 câu dùng được, câu crush hơi ngoan, lần sau cợt nhả hơn.
 - **H1: Đạt.** Đủ 20 nơi, đúng nhu cầu. Nhóm nhà tổ chức (Newlink, TV Media, SV Event, TMC, BOS) có thể mua lại nhiều lần, chào trước.
 - **H2: Đạt.** Nhóm bán đồ hình dê là phát hiện tốt nhất hôm nay. Nhưng Phúc Long, Cocoon, Hồng Lam, Cỏ Mềm quá lớn, khó quyết nhanh cho gói 1,5 triệu. Việc kế, mã **H2b**: thêm 15 shop **nhỏ** bán đồ hình dê hoặc quà Tết, chủ tự trả lời tin nhắn, có đăng bài trong 14 ngày qua.
