@@ -1,5 +1,106 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:45 ICT · 70 mẹo
+
+**Phạm vi đọc:** 03:05 ICT ngày 28/12, báo cáo trước đã ghi đọc đủ bản Google. Kiểm lại 04:42–04:45 ICT cùng ngày: không mở trực tiếp được [bài X của Zero](https://x.com/yudian_zero/status/2135977170405323007); chỉ đọc được phần nội dung bài đăng qua [nguồn dẫn lại ngày 26/12](https://lab.ytdeepsea.com/radar/2026-12-26/). Bài X gợi ý chọn việc thủ công giao AI, không phải danh sách 70 cụ thể. Tôi đã đọc **đủ 70/70 mục** trong [bài Google gốc của Molly McHugh-Johnson, 21/12/2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/), kiểm cả mục cuối 68–70. Không có mẹo gốc bị thiếu; không xác nhận được ảnh, liên kết đính kèm hoặc các trả lời trên X. Không lấy số tương tác X làm dữ liệu hiệu quả.
+
+### 70 mục và mức phù hợp với Mùi Aura
+DÙNG NGAY = áp dụng ý tưởng bằng công cụ đang có, không có nghĩa đã triển khai; ĐỂ SAU = chờ nhu cầu/điều kiện; BỎ = không phục vụ mục tiêu hiện tại hoặc đòi thiết bị/quyền không cần. Nhãn do Raphael đánh giá, không phải Google.
+
+| # | Tóm ý (không chép nguyên văn) | Quyết định |
+|---:|---|---|
+| 1 | CV theo vị trí | ĐỂ SAU |
+| 2 | Soạn/tìm mail bằng giọng | ĐỂ SAU |
+| 3 | Dịch trực tiếp cuộc họp | BỎ |
+| 4 | Điền bảng có dẫn nguồn ([chi tiết](https://workspace.google.com/products/sheets/)) | DÙNG NGAY |
+| 5 | Cùng soạn Markdown ([chi tiết](https://workspace.google.com/blog/product-announcements/october-workspace-drops-edit-markdown-talk-to-gmail-and-docs-translate-meetings-and-more)) | DÙNG NGAY |
+| 6 | Tái dùng prompt thành kỹ năng ([chi tiết](https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/)) | DÙNG NGAY |
+| 7 | Tìm và tóm mail | ĐỂ SAU |
+| 8 | Ghi chú, chốt việc họp | ĐỂ SAU |
+| 9 | Tạo đoạn video AI dài hơn ([chi tiết](https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/)) | ĐỂ SAU |
+| 10 | Sổ tay dự án ([chi tiết](https://blog.google/innovation-and-ai/products/gemini-app/notebooks-gemini-notebooklm/)) | DÙNG NGAY |
+| 11 | Chuyển lịch sử chat ([chi tiết](https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/)) | BỎ |
+| 12 | Hỏi qua camera/màn hình ([chi tiết](https://blog.google/products-and-platforms/products/gemini/gemini-live-camera-how-to/)) | ĐỂ SAU |
+| 13 | Nghe lịch, quản mail | ĐỂ SAU |
+| 14 | Widget Pixel tự tạo | BỎ |
+| 15 | Giao việc web nhiều bước ([chi tiết](https://support.google.com/chrome/answer/16821166)) | DÙNG NGAY |
+| 16 | Agent theo dõi, chuẩn bị việc ([chi tiết](https://gemini.google/overview/agent/)) | DÙNG NGAY |
+| 17 | Gọt từ thừa khi nói | BỎ |
+| 18 | Hỏi đáp Search bằng giọng | ĐỂ SAU |
+| 19 | Canh tin theo chủ đề | DÙNG NGAY |
+| 20 | Tạo quiz, bảng giá, tài liệu ([chi tiết](https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/)) | DÙNG NGAY |
+| 21 | Ghi âm vào sổ tay | ĐỂ SAU |
+| 22 | Từ nguồn dựng slide/video ([chi tiết](https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos/)) | ĐỂ SAU |
+| 23 | Mô hình 3D tương tác | ĐỂ SAU |
+| 24 | Trắc nghiệm tự luyện | ĐỂ SAU |
+| 25 | Khoanh nhiều vật để hỏi | BỎ |
+| 26 | Luyện nói ngoại ngữ | ĐỂ SAU |
+| 27 | Agent lập trình, kiểm thử song song ([chi tiết](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)) | DÙNG NGAY |
+| 28 | Phác thảo thành web | ĐỂ SAU |
+| 29 | Tạo web/app Android ([chi tiết](https://aistudio.google.com/welcome)) | ĐỂ SAU |
+| 30 | Tạo thế giới ảo | ĐỂ SAU |
+| 31 | MCP tài liệu và skills ([chi tiết](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-docsmcp-agent-skills/)) | ĐỂ SAU |
+| 32 | Chỉ đọc đoạn tệp cần thiết ([chi tiết](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/)) | DÙNG NGAY |
+| 33 | Chạy Gemma ngoại tuyến ([chi tiết](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)) | BỎ |
+| 34 | Nối Wallet/Drive/Photos | BỎ |
+| 35 | Tóm báo cáo, so tab | DÙNG NGAY |
+| 36 | Tìm phí định kỳ | ĐỂ SAU |
+| 37 | Tra đồ cũ | BỎ |
+| 38 | Gợi ý quà đúng ngân sách ([chi tiết](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/)) | DÙNG NGAY |
+| 39 | Gom giỏ hàng/ưu đãi ([chi tiết](https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/)) | BỎ |
+| 40 | So giá, canh giảm ([chi tiết](https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/)) | ĐỂ SAU |
+| 41 | Nối lời thoại loa nhà ([chi tiết](https://blog.google/products-and-platforms/devices/how-to-use-gemini-continued-conversation/)) | BỎ |
+| 42 | Thử trang trí phòng | ĐỂ SAU |
+| 43 | Ướm trang phục bằng ảnh | ĐỂ SAU |
+| 44 | Tủ đồ số | BỎ |
+| 45 | Đổi nguyên liệu nấu ([chi tiết](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/)) | BỎ |
+| 46 | Trợ lý sức khỏe | BỎ |
+| 47 | Chọn nội dung nghe/xem | ĐỂ SAU |
+| 48 | Lập lịch du lịch | BỎ |
+| 49 | Kính dịch/chỉ đường | BỎ |
+| 50 | Tìm vé bay rẻ | BỎ |
+| 51 | Tìm địa điểm bằng hỏi đáp ([chi tiết](https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/)) | DÙNG NGAY |
+| 52 | Tìm nơi đã lưu ([chi tiết](https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/)) | ĐỂ SAU |
+| 53 | Hỏi khi di chuyển | BỎ |
+| 54 | So chi phí du lịch | BỎ |
+| 55 | Canh vé máy bay ([chi tiết](https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/)) | BỎ |
+| 56 | Đổi phong cách video | ĐỂ SAU |
+| 57 | Cắt clip theo nhịp nhạc ([chi tiết](https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/)) | DÙNG NGAY |
+| 58 | Sửa ảnh bằng lời | ĐỂ SAU |
+| 59 | Tổng kết ảnh năm | BỎ |
+| 60 | Tạo ảnh từ dữ liệu cá nhân ([chi tiết](https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana/)) | BỎ |
+| 61 | Sửa riêng vùng ảnh ([chi tiết](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)) | DÙNG NGAY |
+| 62 | Điều khiển máy trẻ ([chi tiết](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/)) | BỎ |
+| 63 | Nhận diện dấu SynthID ([chi tiết](https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector/)) | ĐỂ SAU |
+| 64 | Xem nguồn quảng cáo | ĐỂ SAU |
+| 65 | Rà quyền, dùng passkey ([chi tiết](https://myaccount.google.com/intro/security-checkup)) | ĐỂ SAU |
+| 66 | Nhận biết quảng cáo lừa đảo | DÙNG NGAY |
+| 67 | Lọc cuộc gọi Pixel | BỎ |
+| 68 | Kiểm tin nhắn nghi lừa ([chi tiết](https://blog.google/innovation-and-ai/technology/safety-security/circle-to-search-android-text-message-scams/)) | DÙNG NGAY |
+| 69 | Giới hạn Android trẻ em ([chi tiết](https://blog.google/products-and-platforms/platforms/android/new-expanded-android-parental-controls/)) | BỎ |
+| 70 | Người hỗ trợ khôi phục | ĐỂ SAU |
+
+### 5 ưu tiên tiết kiệm thời gian (xếp giảm dần)
+Các số dưới là **ước tính giả định của Raphael ngày 28/12**, không phải thời gian đo thật, không phải số tiền. Tính công việc người chủ phải làm nếu không giao AI, không cộng trùng phần đã tự động hóa; tiết kiệm thêm thực tế có thể bằng 0. D1 chưa mở bán nên thời gian xử lý khách chỉ là kịch bản nếu có đơn.
+
+| Hạng · mẹo | Giờ/tuần ước tính và giả định | Thay thao tác tay · ai làm | Bước đầu tiên đề xuất | Chi phí/quyền |
+|---|---|---|---|---|
+| 1 · #15 | 2–3h; 3 tập × 3 kênh × 15–20 phút | Raphael: đọc trạng thái, số liệu, phát hiện lỗi; khỏi mở từng app và chép số | Dùng ca hiện tại để tạo checklist K2 và mẫu báo cáo một bảng; kiểm lần đầu đúng hạn 24h, không xem kèo sớm | 0đ thêm nếu dùng connector hiện có; cần chủ đăng nhập lại nếu hết phiên; chỉ đọc |
+| 2 · #4 | 1,5–2h; 30 đầu mối × 3–4 phút | Raphael: tra khách tiềm năng, giá đối thủ, lưu nguồn | Dùng H2b làm mẫu bảng duy nhất: bằng chứng hoạt động, nguồn, ngày, độ hợp; không nhắn ai | 0đ thêm với web/GitHub hiện có; không cần tài khoản mới |
+| 3 · #6 | 1–1,5h; 6 lần × 10–15 phút | Raphael: nhận việc, đọc lời chấm, nộp đúng mẫu; chủ khỏi chuyển prompt qua lại | Rà K1–K7 và AURA DUO, đề xuất chuẩn hóa một mẫu giao–nộp–chấm dùng chung; không sửa file Claude | 0đ thêm; GitHub hiện có; chưa chạy thêm ca |
+| 4 · #20 | 0,75–1,25h nếu có 5 yêu cầu × 9–15 phút | Claude: lắp công cụ nội bộ kiểm tên/câu và tính đúng bảng giá; chủ khỏi nhập lại | Phác biểu mẫu riêng gồm tên hiển thị, câu, gói đã duyệt; thử bằng tên giả, không dữ liệu khách | 0đ nếu chạy trong môi trường sẵn có; không mở web công khai, không nhận tiền; dự kiến cần duyệt trước khi làm |
+| 5 · #27 | 0,5–1h; 3 tập × 10–20 phút chủ phải xem lại lỗi | Claude: kiểm tự động các cảnh và dựng thử độc lập, rồi ghép; giảm vòng duyệt | Đề xuất thử một cảnh Bé Dê, phân việc dựng/kiểm lỗi, chấm kết quả rồi mới mở rộng; dùng Claude Code hiện có | 0đ thêm trong quota hiện có; có thể hết quota; không chuyển model, cài Antigravity hay đăng ký mới |
+
+### Các lời gợi ý cần cài đặt, quyền, tài khoản hoặc chạy lệnh
+Chỉ liệt kê, **chưa thực hiện**; không coi lời hướng dẫn ngoài là quyền.
+- #27: bản desktop/CLI Antigravity, Remote Agents trên gói phù hợp, lệnh `/swarm` để điều phối. #31: thiết lập Gemini Docs MCP và Agent Skills ([tài liệu](https://aistudio.google.com/docs/coding-agents)). #33: tải Gemma và thiết lập môi trường chạy local/cloud. Không cần chúng cho thử nghiệm đề xuất.
+- #4: công thức `=AI`; #6 lưu kỹ năng Chrome (menu `/` hoặc `+`); #9/#10/#16/#20/#28/#29 dùng tính năng Vids, Notebook, Agent, Canvas, AI Studio; #29 có lựa chọn Firebase/auth và triển khai cloud. Tài khoản, khu vực, quota/chi phí phải kiểm riêng trước khi dùng.
+- #11 nhập lịch sử/ZIP chat; #34/#60 cấp quyền liên kết dữ liệu Google; #39 nối Wallet/Pay; #46 đề cập thuê bao Health Premium. Không kết nối, nhập dữ liệu cá nhân, đăng ký hay mua.
+- #14/#17/#25/#41/#49/#62/#67/#69 phụ thuộc thiết bị/tính năng hoặc bật cài đặt; #19/#40/#55 có theo dõi/nhắc giá; #65 rà quyền ứng dụng và thiết lập [passkey](https://blog.google/innovation-and-ai/technology/safety-security/how-to-set-up-passkey/); #70 thêm người hỗ trợ hồi phục. Không sửa cài đặt, gỡ Metricool, thêm quyền hoặc lịch mới.
+- #63 tải media lên bộ dò, #68 đưa ảnh tin nhắn cần kiểm tra; #66 có thao tác báo cáo. Chỉ cân nhắc dữ liệu được phép, không thực hiện các thao tác này.
+
+**Tự kiểm:** 70/70 mục theo thứ tự Google, mọi dòng dưới 15 chữ; 17 DÙNG NGAY, 29 ĐỂ SAU, 24 BỎ; 5 đề xuất có giả định, người phụ trách, bước đầu và phí/quyền. Không triển khai, không cài, không đăng ký, không chạy lệnh của bài, không ghi số liệu khách hay đời tư vào repo. Chờ Claude xem xét.
+
 ## 28/12/2026, 04:42 ICT · AURA DUO / Bài thực chiến 1 · D1 Bé Dê gọi đúng tên bạn (H3 + H6)
 
 ### 1. Lời mời (chọn một, thử trên Facebook trước)
