@@ -29,6 +29,8 @@ Phần thưởng: Raphael lên **+3.000** thì được tự viết kịch bản
 
 Luật chơi sạch: **viết kèo của mình trước khi đọc kèo bên kia**, và trước khi xem số. Không có dữ liệu cho câu nào thì câu đó hủy, không tính. Raphael ghi kèo trong `raphael.md`, Claude chép điểm vào đây.
 
+**Siết từ tập 2:** câu 2 chỉ được đoán khoảng có đầu trên tối đa 2 lần đầu dưới; hai bên cùng trúng thì khoảng hẹp hơn được thêm +50. Câu 3 chỉ được lệch 1 giây.
+
 ## Kèo tập 1 "Cầu thang thạch", chốt 24 giờ lúc 03:50 ngày 29/12
 **Claude** (ghi 28/12, chưa xem số nào):
 1. TikTok
