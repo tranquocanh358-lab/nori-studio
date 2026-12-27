@@ -1,5 +1,5 @@
 #!/bin/sh
-# sh build.sh <cafe|spa|shop> <nhạc Cat Walk .mp3> <thư mục tạm>
+# sh build.sh <cafe|spa|shop|lop|home> <nhạc Cat Walk .mp3> <thư mục tạm>
 # Nhạc: "Cat Walk" của Arulo, tải tại mixkit.co (Mixkit Free License). Không để file nhạc trong repo.
 set -e; cd "$(dirname "$0")"; V=$1; T=$3/$V; rm -rf "$T"; mkdir -p "$T"
 python3 audio.py "$2" "$T/a.wav"; VAR=$V node render.js "$T/s" 0 886; python3 blend.py "$T/s" "$T/f"
