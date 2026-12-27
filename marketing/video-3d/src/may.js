@@ -40,14 +40,16 @@ export function san(o){const R=new T.WebGLRenderer({antialias:false,preserveDraw
    vec2 q=u-.5;c*=1.-dot(q,q)*(.34+toi);c=tone(c);c=mix(c*12.92,1.055*pow(max(c,0.),vec3(1./2.4))-.055,step(.0031308,c));c+=(h(gl_FragCoord.xy+f)-.5)*.014;vec4 k=texture2D(l,u);c=mix(c,k.rgb,k.a);gl_FragColor=vec4(c,1.);}`});
   const e1=new T.Vector3,e2=new T.Vector3;
   // n khung phụ: lệch thời gian (nhòe chuyển động), lệch điểm ảnh (khử răng cưa), lệch ống kính (xóa phông), lệch đèn (bóng mềm và tối góc)
-  function chup(t,n,dat,cua=.75/60,so=0){R.setRenderTarget(r2);R.setClearColor(0,1);R.clear();let ct;for(let i=0;i<n;i++){const G=j=>{let f=1,r=0,k=i+1,b=j;while(k){f/=b;r+=f*(k%b);k=Math.floor(k/b)}return r},tt=t+(i+.5)/n*cua;ct=dat(tt);
+  let r3;function chup(t,n,dat,cua=.75/60,so=0,hai){if(hai){r3=r3||r2.clone();R.setRenderTarget(r3);R.setClearColor(0,1);R.clear()}R.setRenderTarget(r2);R.setClearColor(0,1);R.clear();let ct;for(let i=0;i<n;i++){const G=j=>{let f=1,r=0,k=i+1,b=j;while(k){f/=b;r+=f*(k%b);k=Math.floor(k/b)}return r},tt=t+(i+.5)/n*cua;ct=dat(tt);
      cam.fov=ct.fov||28;cam.position.set(...ct.vi);cam.up.set(Math.sin(ct.lan||0),Math.cos(ct.lan||0),0);e1.set(...ct.nhin);cam.lookAt(e1);cam.updateMatrixWorld();const a=G(2)*6.283,r=Math.sqrt((i+.5)/n)*(ct.khau??.12);e2.set(Math.cos(a)*r,Math.sin(a)*r,0).applyQuaternion(cam.quaternion);cam.position.add(e2);cam.lookAt(e1);
      cam.setViewOffset(o.w,o.h,G(2)-.5,G(3)-.5,o.w,o.h);
      const b=G(3)*6.283,s=Math.sqrt(G(2));const cx=ct.nhin[0],cz=0;chinh.target.position.set(cx,4,cz);chinh.position.set(cx-13+Math.cos(b)*s*3,21+Math.sin(b)*s*2,19+Math.sin(b)*s*3);
      const d=G(5)*6.283,w=Math.sqrt(.04+.5*(i+.5)/n);troi.target.position.set(cx,3,cz);troi.position.set(cx+Math.cos(d)*w*30,3+Math.sqrt(1-w*w)*30+4,cz+Math.abs(Math.sin(d))*w*30-4);
-     R.setRenderTarget(r1);R.render(sc,cam);q.material=cong;cong.uniforms.w.value=1/n;R.autoClear=false;R.setRenderTarget(r2);R.render(qs,qc);R.autoClear=true}
-   lt.needsUpdate=true;q.material=cuoi;cuoi.uniforms.f.value=so%64;cuoi.uniforms.toi.value=ct.toi||0;R.setRenderTarget(null);R.render(qs,qc)}
-  return{R,sc,cam,chup,U,lop:lop.getContext('2d')}}
+     R.setRenderTarget(r1);R.render(sc,cam);q.material=cong;cong.uniforms.w.value=1/n;R.autoClear=false;R.setRenderTarget(r2);R.render(qs,qc);
+     // hai={lop,doi}: vẽ đè riêng các vật ở lớp hai.lop sau khi doi(1) đổi màu, cùng mẫu khung phụ, ra nền thứ hai để ghép chữ
+     if(hai){hai.doi(1);R.shadowMap.autoUpdate=false;cam.layers.set(hai.lop);R.setRenderTarget(r1);R.render(sc,cam);cam.layers.set(0);R.shadowMap.autoUpdate=true;hai.doi(0);R.setRenderTarget(r3);R.render(qs,qc)}R.autoClear=true}
+   ve=k=>{lt.needsUpdate=true;q.material=cuoi;cuoi.uniforms.m.value=(k?r3:r2).texture;cuoi.uniforms.f.value=so%64;cuoi.uniforms.toi.value=ct.toi||0;R.setRenderTarget(null);R.render(qs,qc)};ve(0)}let ve=()=>{};
+  return{R,sc,cam,chup,veHai:()=>ve(1),U,lop:lop.getContext('2d')}}
 
 export const bong=m=>{m.castShadow=m.receiveShadow=true;return m};
 // Hộp bo tròn đủ lưới để bẻ cong được

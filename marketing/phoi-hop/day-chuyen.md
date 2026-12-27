@@ -16,7 +16,7 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 | Hàng bán | Trạng thái | Đang ở tay |
 |---|---|---|
 | Clip mẫu cho shop | Nét | 2 máy phụ |
-| Gọi đúng tên (D1) | Viết | Xưởng 1, máy riêng |
+| Gọi đúng tên (D1) | Xong, chờ duyệt mở bán | Chủ kênh |
 | Nền LED tất niên | Viết | Xưởng 3, máy riêng |
 
 ## Cửa kiểm

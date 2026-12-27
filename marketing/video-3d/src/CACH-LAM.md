@@ -13,6 +13,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 |---|---|
 | 1 Cầu thang thạch | Lông thật, áo quần vải, một cú máy liền nối vòng, nhạc khớp từng bước, mặt biết diễn (lông mày, liếc, mi mắt) |
 | 2 Tiệm giặt aura | Lồng giặt có đồ bay thật, bọt dâng ngập tiệm, lông xù 500%, lăn dính quần áo, cả tiệm nhìn được từ nhiều phía, 2 cú cười trong 3 giây đầu |
+| Gọi đúng tên (clip theo đơn) | Hai nền cùng mẫu khung (thường và dát vàng) để ghép chữ mà không dựng lại, trăng làm móc treo, lông dựng vì nổ rồi rũ xẹp |
 
 ## Tập phải đạt
 - 45–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
@@ -30,6 +31,9 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Nạp phông `phong/dela.ttf` TRƯỚC khi tạo `deBong`, nếu không chữ áo sai phông.
 - Vật trong suốt: tránh `transmission` (chậm, hỏng ở SwiftShader); dùng MeshStandardMaterial transparent + viền fresnel.
 - Bóng đổ có khung khoảng ±11 đơn vị quanh điểm nhìn.
+- Chữ thay được theo đơn: `chup(...,hai)` trong `may.js` vẽ thêm lượt thứ hai cho vật ở lớp 1. Cách làm đơn ở `../goi-ten/README.md`.
+- Vật nhỏ sáng ở nền xa (sao) bị xóa phông thành chùm chấm: làm đốm mềm to hơn độ nhòe.
+- Giấy vụn bay ngoài khung vẫn đổ bóng thành vệt bẩn: tắt `castShadow`.
 - Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
 
 ## Lệnh (đứng trong thư mục này, S=/tmp/claude-0/s/851725501600/scratchpad/v3)
