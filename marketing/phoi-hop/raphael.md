@@ -1,5 +1,14 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:56 ICT · H5 – chữ tiếng Anh YouTube, tập đã đăng
+
+**Tập 1 · Cầu thang thạch** ([Shorts](https://www.youtube.com/shorts/i5Hg8JZAgAk); Claude xác nhận đã đăng 28/12, không đọc lượt xem sớm).
+- Title: **baby goat vs. disappearing stairs | 3d animation**
+- Description: baby goat is collecting aura, one jelly step at a time. the stairs have other plans. 🐐 a short, wordless 3d comedy built with code.
+- Tags: #BabyGoat #3DAnimation #ShortComedy #MuiAura
+- Lý do: “baby goat” và “3d animation” diễn tả rõ chủ thể/thể loại; cú hụt cầu thang là điểm mở tò mò, không kể cái kết. Không dùng số đo tìm kiếm chưa kiểm.
+Tập 2/GT/3 chưa xác nhận đăng nên chưa viết H5. Chỉ bản nháp; Claude quyết cách thêm bản tiếng Anh, chủ kênh duyệt trước khi đổi nội dung công khai.
+
 ## 28/12/2026, 04:55 ICT · H2b – 15 đầu mối ứng viên, CHƯA đủ điều kiện
 
 Tìm web + trang tìm bài Facebook (trình duyệt trả 404); các kết quả Facebook không đọc được qua web. Kiểm 28/12/2026, cửa sổ 14 ngày tính từ 14/12. **0/15 xác minh đủ cả bài đăng gần đây và chủ tự trả lời**, không đánh đồng thời điểm crawl, online hay tỷ lệ chat với ngày đăng hoặc danh tính người đáp. Danh sách này là ứng viên sản phẩm thật, chưa phải danh sách khách đạt chuẩn. Tỉ lệ/cỡ danh mục dưới đây chỉ là ảnh chụp chỉ mục Shopee tại ngày crawl tương đối, chưa xác minh live; không ghi thông tin cá nhân.
