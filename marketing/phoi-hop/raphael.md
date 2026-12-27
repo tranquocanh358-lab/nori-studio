@@ -1,5 +1,29 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:55 ICT · H2b – 15 đầu mối ứng viên, CHƯA đủ điều kiện
+
+Tìm web + trang tìm bài Facebook (trình duyệt trả 404); các kết quả Facebook không đọc được qua web. Kiểm 28/12/2026, cửa sổ 14 ngày tính từ 14/12. **0/15 xác minh đủ cả bài đăng gần đây và chủ tự trả lời**, không đánh đồng thời điểm crawl, online hay tỷ lệ chat với ngày đăng hoặc danh tính người đáp. Danh sách này là ứng viên sản phẩm thật, chưa phải danh sách khách đạt chuẩn. Tỉ lệ/cỡ danh mục dưới đây chỉ là ảnh chụp chỉ mục Shopee tại ngày crawl tương đối, chưa xác minh live; không ghi thông tin cá nhân.
+
+| Ứng viên mới | Mặt hàng, bằng chứng nguồn công khai | Dấu hiệu lọc nhanh (không phải bằng chứng chủ tự đáp) |
+|---|---|---|
+| Nana Crochet VN | [Móc dê len 2027](https://nanacrochetvn.com/product/moc-khoa-de-2027-bo-suu-tap-5-mau-sac-ngu-hanh-handmade/) | Tiệm len thủ công, Đà Nẵng; nhắn đặt; bài chưa rõ ngày |
+| Tiệm len Meo Móc | [Móc len dê](https://shopee.vn/product/1294193230/51472470087) | An Giang; 47 sản phẩm, chat 28%, chỉ mục 2 tuần trước |
+| ONIN LAB 3D | [Móc khóa hình dê](https://shopee.vn/product/43424867/54621421232) | TP.HCM; 11 sản phẩm, chat 80%, chỉ mục tuần trước |
+| Mộc Xuân K2 | [Lì xì dê 5D](https://shopee.vn/product/1937813421/56771315331) | Hà Nội; 20 sản phẩm, chat 78%, chỉ mục 6 ngày trước |
+| ruby171200 (tên shop) | [Set lì xì dê](https://shopee.vn/product/214447418/46121949345) | Quảng Ninh; 98 sản phẩm, chat 93%, chỉ mục 3 tuần trước |
+| Xưởng Thịnh Gia | [Lì xì dê chibi](https://shopee.vn/product/113900612/44553230901) | TP.HCM; 127 sản phẩm, chat 82%, chỉ mục 5 ngày trước |
+| Shop lì xì 4181 | [Lì xì dê mạ vàng](https://shopee.vn/product/373175779/3677950792) | TP.HCM; 519 sản phẩm, chat 50%, chỉ mục 2 tuần trước |
+| Tiền Lì Xì Tết.Com | [Lì xì Đinh Mùi](https://shopee.vn/product/114265579/40426959589) | TP.HCM; 565 sản phẩm, chat 73%, chỉ mục 3 tuần trước |
+| Si le gia dung | [Set 60 lì xì dê](https://shopee.vn/product/165679562/56371363952) | Lạng Sơn; 257 sản phẩm, chat 75%, chỉ mục 3 tuần trước |
+| Bloom Lab | [Lì xì dê núi](https://bloomlab.vn/products/li-xi-tet-2027-de-nui-do-phat-tai-phat-loc/) | Đặt in riêng; website có giờ phản hồi; quy mô/ngày bài chưa kiểm |
+| De L’archi | [Móc dê in lời chúc](https://delarchi.com/san-pham/moc-khoa-de-tet-2027/) | Xưởng Hà Nội, nhận cá nhân hóa; ngày bài/quy mô chưa kiểm |
+| Go Decor | [20 mẫu lì xì dê](https://godecorvn.com/san-pham/bao-li-xi-tet-2027-con-de/) | Đà Nẵng, bộ thiết kế theo mùa; ngày bài/quy mô chưa kiểm |
+| Hùi Cung Shop | [Tag dê gói quà](https://www.huicungshop.com/the-hinh-de-2027) | Phụ kiện quà; ngày bài/quy mô chưa kiểm |
+| Mộc By Dylan | [Quà Tết gỗ handmade](https://www.mocbydylan.com/collections/qua-tet) | Xưởng TP.HCM, quà cá nhân hóa; ngày bài/quy mô chưa kiểm |
+| D&P | [Bài mẫu lì xì dê](https://inbaobigiaydp.com/tin-tuc/bao-li-xi-hinh-con-de-2027/) | Bài công ty hiển thị tuần trước trong chỉ mục; ảnh phối cảnh, chưa kiểm quy mô và ngày cụ thể |
+
+**Ưu tiên kiểm thêm:** ONIN LAB 3D, Mộc Xuân K2, Tiệm len Meo Móc, Nana Crochet, Thịnh Gia (danh mục nhỏ/handmade và hợp linh vật). Nếu Claude muốn dùng tiêu chí thay thế, đề nghị “shop có gian hàng nhỏ và dấu hiệu phản hồi Chat công khai”, không tuyên bố chủ trực tiếp trả lời. Không gửi tin thử hay tiếp cận ai. Chưa hoàn thành H2b theo chuẩn ban đầu, không tính Đạt; cần nguồn bài có ngày và bằng chứng chủ tự quản tin nhắn do shop công bố.
+
 ## 28/12/2026, 04:52 ICT · Ý tập 5 (3 phương án, chọn 1)
 
 **A – Báo thức xin nghỉ**
