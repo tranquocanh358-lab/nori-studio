@@ -30,7 +30,7 @@ for c in cham:
     if b==LUN: add(bung(74,.9),b,.95); add(kick(40,5),b,.8); add(on(.4,9,60,900),b,.35); continue
     m=MEL[n%16]+(12 if 32<=b<40.4 or 80<=b<84.6 else 0); n+=1; cong(b,1,c['k'],m,1,0)
     for i in(1,2,3):
-        if 16+i<=b+i<91+i and not HUT-3<b+i<HUT+.1 and not(b<HUT<=b+i): cong(b+i,1,c['k'],m+12,.26,(-.5,.5,-.25)[i-1])
+        if 8+i<=b+i<91+i and not HUT-3<b+i<HUT+.1 and not(b<HUT<=b+i): cong(b+i,1,c['k'],m+12,.26,(-.5,.5,-.25)[i-1])
 for c in P['quay']: add(vut(.42,400,6500),c+.15,.2,-.3)
 # trống và trầm
 CH=[(45,[60,64,67,71]),(41,[60,64,69,72]),(48,[59,64,67,72]),(43,[59,62,67,69])]
@@ -58,15 +58,18 @@ add(slide(700,240,.16,9),HUT+1.2,.3); add(beee(),ROI-.25,.5)
 L=(LUN-ROI)*B; add(slide(1500,170,L)*np.linspace(1,.6,int(R*L)),ROI,.12); add(vut(L,300,4000),ROI,.4)
 for i in(1,2,3): add(beee(560+i*70,.45),ROI+i-.15,.2,(-.5,.5,-.2)[i-1]); add(bung(110+i*20,.5),LUN+i,.3,(-.5,.5,-.2)[i-1])
 # phóng lên, sao, kính râm, đáp vàng
-add(slide(90,900,.5,3,(1,.3)),PHONG,.42); add(kick(44,5),PHONG,.8); L=(VANG-PHONG)*B; w=on(L,-.5,400,9000,a=.3); add(w/np.abs(w).max()*np.linspace(0,1,len(w))**2,PHONG,.2)
-for j in range(26): add(fm(hz([81,84,86,88,91,93,96][j%7]),.4,9,3,.7),55.6+j/26*6.2,.055,np.sin(j*1.7)*.7)
+add(slide(90,900,.5,3,(1,.3)),PHONG,.42); add(kick(44,5),PHONG,.8); L=(VANG-PHONG)*B; w=on(L,-.5,400,9000,a=.3); add(w/np.abs(w).max()*np.linspace(.15,1,len(w))**1.6,PHONG,.42)
+for j in range(26): add(fm(hz([81,84,86,88,91,93,96][j%7]),.5,8,3,.7),55.6+j/26*6.2,.15,np.sin(j*1.7)*.7)
+for k,(b,ch) in enumerate(((55.5,[57,64,69,72]),(57.5,[60,67,72,76]),(59.5,[62,69,74,77]),(61,[64,71,76,80]))):
+    for j,m in enumerate(ch): add(dan(m+12,1.6)*np.minimum(1,tt(1.6)/.12),b,.12+.02*k,(j-1.5)*.4,'nhac')
+for q in range(24): add(kick(60+q*2,16),VANG-6+q*.25,.1+.018*q,0,'kick')
 for j in range(12): add(on(.05,40,1200,8000),VANG-1.5+j/8,.05+.018*j)
 add(fm(2637,.9,5,2.76,1.2,5),58.5,.13); add(tone(5274,.6,7),58.55,.05)
 add(kick(38,3.6),VANG,1.1,0,'kick'); add(on(1.6,2.6,3000,14000),VANG,.2); add(vo(),VANG,.5)
 for j,m in enumerate([57,64,69,72,76,81]): add(dan(m,2),VANG,.13,(j-2.5)*.25,'nhac')
 add(tam(33,1.1),VANG,.6,0,'bass'); add(beee(470,.5),VANG+.95,.34)
 for j in range(6): add(vo(),VANG+1.25+j/8,.12+.04*j)
-for i,b in enumerate((16.4,17.4,18.4)): add(slide(500,1300,.12,12),b,.16); add(beee(620+60*i,.3),b+.3,.12)
+for i,b in enumerate((8.4,9.4,10.4)): add(slide(500,1300,.12,12),b,.16); add(beee(620+60*i,.3),b+.3,.12)
 for b in(91.3,92.3,93.3): add(slide(1200,300,.1,14),b,.15); add(on(.06,50,800,6000),b,.12)
 # nhạc né tiếng trống, tiếng vang ngắn, cuộn đuôi
 d=np.ones(NN)
