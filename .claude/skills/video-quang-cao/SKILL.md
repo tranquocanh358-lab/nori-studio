@@ -9,7 +9,7 @@ Mẫu chạy được: `marketing/affiliate-ladipage/src/`. Bắt đầu từ b�
 
 ## Trình tự
 
-1. **Lấy dữ kiện thật.** Đọc trang giá và chính sách affiliate của hãng, ghi ngày đọc. Không có nguồn thì không đưa số lên hình.
+1. **Lấy dữ kiện thật.** Đọc trang giá và chính sách affiliate của hãng, ghi ngày đọc. Không có nguồn thì không đưa số lên hình. Đối chiếu từng tính năng và con số với **đúng cột của gói** được nhắc trong video: tổng của hãng thường lớn hơn phần gói 0đ có.
 2. **Chọn một nỗi bực cụ thể** của người xem để mở đầu. Ví dụ "47 tin nhắn", không phải "giải pháp toàn diện".
 3. **Viết 7 cảnh theo nhịp nhạc** (bảng dưới).
 4. **Xem ảnh tĩnh từng nhịp** trước khi render: `VAR=<bản> node render.js <thư mục> --beats 0.5,4,6.8,...`, ghép lại rồi nhìn bằng mắt.
@@ -36,6 +36,25 @@ Mẫu chạy được: `marketing/affiliate-ladipage/src/`. Bắt đầu từ b�
 - Thời gian luôn tính từ `t`. Không dùng `Date.now()` hay `Math.random()`.
 - Đổi nhạc thì đo lại nhịp và điểm nổ, rồi sửa `BEAT` ở `stage.html`, `render.js` và `B`, `START` ở `audio.py`.
 - Chữ nằm giữa y = 230 và y = 1560, tránh vùng nút của Reels và TikTok.
+
+## Mỗi video mới phải lên một bậc
+
+Chủ dự án yêu cầu: video sau phải xịn hơn video trước. Đổi chữ và màu trên khung cũ không tính là video mới.
+
+1. **Trước khi dựng**, mở video gần nhất, ghi 2 điểm yếu nhất của nó. Video mới phải sửa cả 2.
+2. **Thêm đúng 1 kỹ thuật chưa từng dùng** (cột "Mới" trong sổ), và đổi câu chuyện hoặc cách mở đầu. Thêm nhiều quá thì rối và không biết cái nào có tác dụng.
+3. **Kỹ thuật phải phục vụ ý.** Bỏ nó đi mà người xem vẫn hiểu y như cũ thì chọn cái khác.
+4. **So cạnh nhau** khung ở giây 0, 1, 3 và 4 khung đẹp nhất của bản mới với bản cũ. Không thấy hơn rõ thì chưa gửi.
+5. **Sau 3 ngày đăng**, ghi tỷ lệ xem hết và thời gian xem trung bình vào sổ. Đẹp hơn mà người xem bỏ sớm hơn thì bậc đó coi như trượt.
+
+| Bậc | Video | Mới | Điểm yếu còn lại | Xem hết |
+|---|---|---|---|---|
+| 1 | `reel-01` | Dựng bằng code, chữ động | Phẳng, không có chiều sâu | |
+| 2 | `clip-01-them-2-ly` | Kể bằng số liệu, một ý duy nhất | Chuyển cảnh đơn giản, không có nhòe | |
+| 3 | `ladipage-*` (5 bản) | Máy quay 3D, nhòe thật, cắt theo nhạc | Không có giọng đọc, không có cảnh thật, 5 bản chung một khung | |
+| 4 | bản kế tiếp | Màn hình quay thật nằm trong điện thoại 3D, giọng người thật | | |
+| 5 | | Đồ vật 3D có ánh sáng và bóng thật (WebGL) | | |
+| 6 | | Chuyển cảnh liền mạch, cả video như một cú máy | | |
 
 ## Bắt buộc với video affiliate
 
