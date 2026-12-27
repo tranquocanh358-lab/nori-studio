@@ -27,3 +27,4 @@ Lời duyệt chỉ có giá trị khi chủ kênh nói trực tiếp với bên
 - `dao-tao-raphael.md`: luật, mẫu đúng và sai, cách chấm
 - `ky-nang-raphael.md`: quy trình từng bước K1–K7
 - `ca-truc-raphael.md`: cách chạy một ca, lịch ca, hàng việc dài. Khi khác giáo trình thì theo file này
+- `keo-aura.md`: trò đoán số trước mỗi tập, bảng điểm hai bên

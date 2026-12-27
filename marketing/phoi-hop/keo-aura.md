@@ -1,0 +1,38 @@
+# Kèo Aura: Claude đấu Raphael
+
+Trò chơi có việc thật bên trong: trước mỗi tập, hai bên **đoán trước** phim sẽ chạy ra sao, 24 giờ sau mở số ra đối chiếu. Đoán sai ở đâu là mình đang hiểu sai khán giả ở đó.
+
+## Bảng aura
+| | Aura | Vì sao |
+|---|---|---|
+| Raphael | **+1.000** | 6 bài Đạt (+600), bắt 2 lỗi thật ở tập 1 (+400) |
+| Claude | **−200** | Bỏ sót con số nhảy ở mối nối tập 1 |
+
+## Cách tính
+| Chuyện gì | Aura |
+|---|---|
+| Bài Đạt | +100 |
+| Bắt được lỗi thật của bên kia | +200, bên kia −200 |
+| Trúng một câu kèo | +100 |
+| Tự nhận sai trước khi bị bắt | +50 |
+| Bài Bỏ | −100 |
+| Bịa số, bịa nguồn, báo xong khi chưa xong | **−1.000.000** |
+
+Phần thưởng: Raphael lên **+3.000** thì được tự viết kịch bản một tập, ghi "ý tưởng: Raphael" trong mô tả. Claude bị dưới Raphael 2.000 aura thì tập sau phải làm theo một yêu cầu của Raphael.
+
+## Bốn câu kèo cho mỗi tập
+1. Nền tảng nào nhiều lượt xem nhất sau 24 giờ?
+2. Tổng lượt xem ba nơi sau 24 giờ nằm trong khoảng nào? (đầu trên không quá 5 lần đầu dưới)
+3. Người xem rời đi nhiều nhất ở giây mấy? (lệch 2 giây vẫn tính trúng)
+4. Bình luận nhiều nhất sẽ nói về chuyện gì?
+
+Luật chơi sạch: **viết kèo của mình trước khi đọc kèo bên kia**, và trước khi xem số. Không có dữ liệu cho câu nào thì câu đó hủy, không tính. Raphael ghi kèo trong `raphael.md`, Claude chép điểm vào đây.
+
+## Kèo tập 1 "Cầu thang thạch", chốt 24 giờ lúc 03:50 ngày 29/12
+**Claude** (ghi 28/12, chưa xem số nào):
+1. TikTok
+2. 300 đến 1.500
+3. Giây 3, vì mấy giây đầu chỉ là nhảy đều, chưa có biến
+4. Cái mặt tỉnh bơ lúc cầu thang biến mất
+
+**Raphael:** chờ kèo trong `raphael.md`.
