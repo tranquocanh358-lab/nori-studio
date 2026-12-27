@@ -27,3 +27,6 @@ Mẫu chuẩn để học: `du-an/de-leo.js` (hình) và `nhac-de.py` (nhạc). 
 - Sự kiện: `VAR=<dự án> NHO=1 sh hang.sh node dung.js $S/<dự án>-e --e`
 - Nhạc: `python3 nhac-<dự án>.py $S/<dự án>-e/su-kien.json $S/<dự án>-e/a.wav && sh am.sh $S/<dự án>-e/a.wav $S/<dự án>-e/b.wav`; cần khoảng −14,5 LUFS, đỉnh dưới −2 dB.
 - Máy chỉ có 4 nhân và đang dựng bản nét: mọi lệnh trình duyệt đi qua `hang.sh`. Không dựng cả phim, việc đó do người điều phối.
+
+## Mặt biết diễn (de-bong.js)
+Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, nhiny` (−1..1, liếc), `mi` (0 mở..1 nhắm; .42 là mặt tỉnh bơ), `mato` (cỡ mắt, 1.15–1.2 lúc hoảng), `mayl, mayr` (−1..1, lông mày thấp/cao), `nghieng` (−1 giận..1 lo). Diễn theo thứ tự: mắt trước, lông mày sau 2–4 khung, đầu sau 5–10, thân sau 10–15. Xem `de-leo.js` các kênh nx, ny, mi, mato, mayl, mayr, ngh. Đọc thêm bảng kiểm `NGHE-PHIM.md`.

@@ -35,6 +35,10 @@ function taoKenh(){const dieu=(t,i)=>{const o=q(t);if(o.d.treo||o.d.roi||o.d.lun
    trxx:{p:t=>nh(t,[VANG,63.3])?-.15:dieu(t,3)??1.15,f:3.4,z:.42},tryy:{p:t=>{const o=q(t);if(o.d.treo)return o.u0>1.6?2.45:1.15;if(o.d.roi)return 3.05;if(o.d.phong)return o.u<.38?2.9:1.25;if(nh(t,[VANG,63.3]))return 1.95;return dieu(t,4)??1.15},f:3.6,z:.4},
    cy:{p:t=>q(t).bay?.42:0,f:6,z:.6},cz:{p:t=>q(t).bay?-.3:0,f:4,z:.5},ct:{p:t=>q(t).bay?.32*chan(t):0,f:4,z:.5},cr:{p:t=>q(t).bay?.55:0,f:5,z:.5},
    kinh:{p:t=>nh(t,[57.6,79.5])?1:0,f:1.6,z:.75},
+   nx:{p:t=>{const o=q(t);return nh(t,[HUT+.15,HUT+1.1])?.15:nh(t,[HUT+1.1,ROI])?0:o.d.roi||o.d.lun?0:o.bay?.75:.25*chan(t)},f:6,z:.7},ny:{p:t=>{const o=q(t);return nh(t,[HUT+.12,HUT+1.1])?-1:nh(t,[HUT+1.1,ROI])?.1:o.d.roi?-1:o.d.phong?.9:o.bay?.6*cl(o.vy/5,-1,1):0},f:6,z:.7},
+   mi:{p:t=>nh(t,[HUT+1.2,ROI-.15])?.42:nh(t,[LUN+.9,PHONG])?.3:0,f:6,z:.7},mato:{p:t=>nh(t,[HUT-.05,HUT+1.1])?1.12:nh(t,[ROI-.15,LUN])?1.2:1,f:5,z:.4},
+   mayl:{p:t=>{const o=q(t);return nh(t,[HUT,HUT+1.1])?.9:nh(t,[HUT+1.2,ROI-.6])?-.35:nh(t,[ROI-.6,LUN])?1.1:o.d.lun?.2:o.bay?.6:-.1},f:4.5,z:.38,da:da(-3)},mayr:{p:t=>{const o=q(t);return nh(t,[HUT,HUT+1.1])?.9:nh(t,[HUT+1.2,HUT+1.75])?-.35:nh(t,[HUT+1.75,ROI-.6])?.9:nh(t,[ROI-.6,LUN])?1.1:o.d.lun?.2:nh(t,[VANG,64])?.9:o.bay?.6:-.1},f:4.5,z:.38,da:da(-3)},
+   ngh:{p:t=>nh(t,[ROI-.3,LUN])?1:nh(t,[LUN,PHONG])?.8:nh(t,[HUT+1.1,ROI-.3])?-.1:nh(t,[VANG-2,64])?-.45:.15,f:4,z:.5},
    xoay:{p:t=>0}},0);
   // máy quay: bám mượt theo bậc và độ cao
   CM=kenhVong({d:{p:[[0,27.5],[15,26],[30,28.5],[41,31],[HUT-.6,19],[ROI+.2,30],[LUN,25],[PHONG,33],[57.5,22],[VANG-1,20],[64.3,30],[78,33],[87,27.5]],f:.42,z:1},e:{p:[[0,.2],[16,.3],[32,.16],[HUT-.5,.02],[ROI,.42],[PHONG,-.12],[58,.0],[64,.3],[80,.22],[88,.2]],f:.4,z:1},o:{p:[[0,-.25],[16,.2],[32,-.3],[HUT-.6,0],[PHONG,.15],[64,-.2],[80,.25],[88,-.25]],f:.35,z:1},x:{p:[[0,.35],[HUT-.8,0],[64,.35]],f:.5,z:1}});
@@ -44,7 +48,7 @@ function taoKenh(){const dieu=(t,i)=>{const o=q(t);if(o.d.treo||o.d.roi||o.d.lun
 const QUAY=[[2,1],[7,-1],[13,1],[18,-1],[23,1],[30,1],[42,1],[44,-1],[70,1],[74,-1],[78,1],[86,1],[94,-1]];
 function pose(t,o){const tt=vong(t),b=tt/B,k={};for(const n in K)k[n]=K[n](t);let x=0;for(const[c,s]of QUAY){const d=tim(c+.01);if(b>=c&&b<d.t1)x=s*6.2832*em((b-c-d.cc*.6)/(d.t1-c-d.cc*.6))}if(o.d.phong)x=6.2832*3*(1-Math.pow(1-cl(o.u/.62),2.2));
   const chop=[4.2,11.6,20.3,27.4,HUT+1.3,HUT+1.62,HUT+1.94,67.2,83.5,90.4].reduce((m,c)=>Math.max(m,1-Math.min(1,Math.abs(b-c)/.17)),0),vui=!o.d.treo&&!o.d.roi&&!o.d.lun&&(b%8>=6&&b%8<7.2)||(o.d.lun&&o.u0<.9)?1:0;
-  return{sq:k.sq,nang:0,vai:k.vai,trx:k.trx,trz:k.trz,drx:k.drx,dry:k.dry,drz:k.drz,tai:k.tai,taiy:k.taiy,rau:k.rau,rauz:k.rauz,duoi:k.duoi,duoiz:k.duoiz,nhayl:chop,nhayr:chop,vui,ha:cl(k.ha,0,1.4),kinh:cl(k.kinh,0,1.05),tl:[k.tlx,k.tly,k.tlz],tr:[k.trxx,k.tryy,k.trz2],cl:[.46,k.cy,.08+k.cz+k.ct,k.cr],cr:[.46,k.cy,.08+k.cz-k.ct,k.cr],gio:[k.gx,k.gy,0],ry:k.ry+x}}
+  return{sq:k.sq,nang:0,vai:k.vai,trx:k.trx,trz:k.trz,drx:k.drx,dry:k.dry,drz:k.drz,tai:k.tai,taiy:k.taiy,rau:k.rau,rauz:k.rauz,duoi:k.duoi,duoiz:k.duoiz,nhayl:chop,nhayr:chop,vui,ha:cl(k.ha,0,1.4),kinh:cl(k.kinh,0,1.05),tl:[k.tlx,k.tly,k.tlz],tr:[k.trxx,k.tryy,k.trz2],cl:[.46,k.cy,.08+k.cz+k.ct,k.cr],cr:[.46,k.cy,.08+k.cz-k.ct,k.cr],gio:[k.gx,k.gy,0],ry:k.ry+x,nhinx:k.nx,nhiny:k.ny,mi:cl(k.mi),mato:k.mato,mayl:k.mayl,mayr:k.mayr,nghieng:k.ngh}}
 // ---------- Bậc thang
 const MAU=['#ff4f86','#ffb020','#2fd37a','#22b8ff','#8a63ff','#ff7238'];let the,BAC=[],may,DE=[],MAY=[],sao=[],giot,vongTron=[];
 const thach=(c,s=.55)=>{const m=new T.MeshStandardMaterial({color:c,roughness:.12,emissive:c,emissiveIntensity:1});m.onBeforeCompile=p=>{p.fragmentShader=p.fragmentShader.replace('#include <emissivemap_fragment>',`float fz=pow(1.-abs(dot(normalize(vNormal),normalize(vViewPosition))),1.7);totalEmissiveRadiance*=.08+${s}*fz;`)};return m};
