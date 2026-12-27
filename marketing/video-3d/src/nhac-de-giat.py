@@ -1,6 +1,6 @@
 # python3 nhac-de-giat.py su-kien.json ra.wav   112,5 nhịp/phút: tiếng máy giặt làm bộ gõ, trầm kiểu trống gỗ trượt cao độ; nhạc nghe đục như trong lồng rồi mở ra; đuôi tiếng cuộn về đầu
 import json,sys,wave; from tieng import *
-P=json.load(open(sys.argv[1])); B=P['B']; D=P['dai']; N=int(round(R*D)); NN=N+3*R; G=globals(); G.update({k:P[k] for k in('TAT','DOI','VAT','KHOA','THA','HET','ROT','TING','BUNG','DAP','LAN','DUNG','VE','TOI','DAY','HUT','DONG','BAM','DINH','TOM','LENBE')}); BUS={k:np.zeros((2,NN)) for k in('nhac','tram','kick','may','sfx')}
+P=json.load(open(sys.argv[1])); B=P['B']; D=P['dai']; N=int(round(R*D)); NN=N+3*R; G=globals(); G.update({k:P[k] for k in('TAT','SIP','THOI','DOI','VAT','KHOA','THA','HET','ROT','TING','BUNG','DAP','LAN','DUNG','VE','TOI','DAY','HUT','DONG','BAM','DINH','TOM','LENBE')}); BUS={k:np.zeros((2,NN)) for k in('nhac','tram','kick','may','sfx')}
 def add(s,b,g=1,pan=0,bus='sfx'):
     i=int(round(b*B*R))
     if i<0: i+=N
@@ -28,9 +28,9 @@ GO=[(0,0,1,0),(.75,0,.7,0),(1.5,7,.8,-.12),(2.25,0,.9,0),(2.75,3,.7,.12),(3.5,-2
 for q in range(96*4):
     b=q/4; bar=int(b//4); r=b%4; sw=.03 if q%2 else 0
     if im(b): continue
-    kin=b<8 or b>=91; no=DAP<=b<DUNG or b>=VE; go_=16<=b<HET or no and b<HUT
+    kin=b<5 or b>=91; no=DAP<=b<DUNG or b>=VE; go_=10<=b<HET or no and b<HUT
     if q%4==0 and b>=4 and b<91: add(kick(47,8,.6),b,.62 if go_ else .45,0,'kick')
-    if q%2==0 or b>=8 and b<91: add(lac(q%4==2),b+sw,(.10,.05,.17,.06)[q%4]*(.8 if kin else 1.1),(.25,-.25)[q%2],'may' if kin else 'nhac')
+    if q%2==0 or b>=5 and b<91: add(lac(q%4==2),b+sw,(.10,.05,.17,.06)[q%4]*(.8 if kin else 1.1),(.25,-.25)[q%2],'may' if kin else 'nhac')
     if go_ and r in(1.75,3.25): add(vo(),b,.2,.15)
     if go_ and r in(.75,1.5,2.75) and bar%2: add(tone(1180 if r!=1.5 else 880,.06,50,(1,.4)),b+sw,.09,-.4)
     if no and q%8==4: add(vo(),b,.3)
@@ -39,8 +39,8 @@ for q in range(96*4):
 for bar in range(24):
     for(r,iv,g,s) in(GO2 if bar>=13 or 8<=bar<12 and bar%2 else GO):
         b=bar*4+r
-        if im(b) or b<12 or b>=88: continue
-        lo=CH[bar%4][0]+iv; lo-=12 if lo>=48 else 0; add(go(lo,.42,s),b,.44*g*(.7 if b<16 else 1),0,'tram')
+        if im(b) or b<8 or b>=88: continue
+        lo=CH[bar%4][0]+iv; lo-=12 if lo>=48 else 0; add(go(lo,.42,s),b,.44*g*(.75 if b<10 else 1),0,'tram')
 # giai điệu thổi chai: đoạn khoe cục bông và đoạn lăn
 ME=[(0,79),(.75,82),(1.5,84),(2.5,82),(3.25,79),(4,77),(4.75,79),(6,75),(6.75,74),(7.25,72)]
 for b0 in(52,64,75.99,80):
@@ -63,7 +63,11 @@ gq=np.array(P['quay']); bt=np.arange(NN)/R/B; vq=np.interp(bt,np.arange(len(gq)-
 mo=(np.sin(ph)+.5*np.sin(2*ph)+.3*np.sin(3.01*ph)+.16*np.sin(7*ph))*np.clip(vq-.12,0,2)**1.2*.17; mo[bt>=ROT]*=np.where(bt[bt>=ROT]<BAM,0,1); BUS['may']+=mo
 hi=loc(rng.standard_normal(NN),700,5200)*np.clip(vq-.4,0,2)**1.5*.17; BUS['may']+=hi
 # ---------- tiếng theo hình
-add(beee(410,.34),.55,.26,-.1); add(vut(.24,500,3500),TAT-.5,.35); add(phich(),TAT,.75); add(bot(420),3.0,.18); add(tone(990,.08,30),3.05,.08); add(slide(700,300,.25,8),6.55,.13)
+add(vut(.24,500,3500),TAT-.5,.38); add(phich(),TAT,.85); add(bot(420),TAT+.7,.2); add(tone(990,.08,30),TAT+.75,.09)
+add(vut(.3,300,3800),SIP-.6,.5,-.3); add(phich(1.1),SIP,.9); add(um(70,.3),SIP,.5); add(loc(beee(300,.3),90,620),SIP+.4,.75)                    # quần úp mặt, be bị bịt miệng
+w=on((THOI-SIP-.75)*B,-4,500,3800,a=.05); add(w/np.abs(w).max(),SIP+.7,.22)                                                             # hít vào
+t_=tt(.42); w=loc(rng.standard_normal(len(t_)),180,5200)*np.abs(np.sin(2*np.pi*(26*t_+9*t_**2)))**.7*np.exp(-t_*5)*np.minimum(1,t_/.006)*np.minimum(1,(.42-t_)/.05); add(w/np.abs(w).max(),THOI,.6)      # phì môi
+add(slide(260,1500,.34,5,(1,.2)),THOI+.02,.26,-.2); add(vut(.34,500,6500),THOI,.4,-.4); add(slide(700,300,.25,8),THOI+.25,.13,.3); add(beee(385,.2),THOI+.95,.3)
 for i,c in enumerate(DOI): add(vut(.26,600,5500),c-.5,.45,(-1)**i*.4); add(phich(.8+.03*i),c-.03,.62); add(slide(900,260,.4,7),c+.3,.09); add(fm(hz([84,87,91,94,96,99][i]),.5,7,3,.8),c+.12,.10)
 for i,c in enumerate(LENBE): add(slide(420,1300,.14,12),c-.9,.16,(i-1)*.5); add(bop(1,190),c,.3,(i-1)*.5); add(beee(600+70*i,.26),c+.25,.13,(i-1)*.5)
 for i in range(110):
@@ -111,7 +115,7 @@ d=np.ones(NN)
 for q in range(4,91):
     if not im(q): i=int(q*B*R); m=int(.24*R); d[i:i+m]=np.minimum(d[i:i+m],1-.5*np.exp(-np.arange(m)/R*13))
 BUS['tram']*=.35+.65*d; BUS['nhac']*=d
-mo_=np.interp(bt,[0,6,15.5,88,91,96,110],[.18,.18,1,1,.18,.18,.18]); BUS['nhac']=np.stack([loc(c,30,620)*(1-mo_)*1.5+c*mo_ for c in BUS['nhac']])
+mo_=np.interp(bt,[0,3.5,9.6,88,91,96,110],[.18,.18,1,1,.18,.18,.18]); BUS['nhac']=np.stack([loc(c,30,620)*(1-mo_)*1.5+c*mo_ for c in BUS['nhac']])
 def vang(x,s,w):
     n=int(R*s); m=1<<int(np.ceil(np.log2(NN+n))); o=x.copy()
     for c in(0,1): r=loc(rng.standard_normal(n),300,6500)*np.exp(-np.arange(n)/R*(6.9/s)); r/=np.sqrt((r**2).sum()); o[c]+=w*np.fft.irfft(np.fft.rfft(x[c],m)*np.fft.rfft(r,m),m)[:NN]
