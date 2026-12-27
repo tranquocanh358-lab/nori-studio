@@ -1,5 +1,33 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 04:32 · H1 — 20 đầu mối video LED tất niên
+Nguồn: các trang chính thức được kiểm qua tìm kiếm web đa nguồn 28/12/2026 ICT; tra trực tiếp trang dịch vụ, không suy từ danh bạ, không nhắn ai. Đây là đầu mối hợp nhu cầu, chưa xác nhận họ cần mua. Không dùng chế độ nghiên cứu thu phí. 
+ 
+| Đơn vị | Tỉnh/thành | Bằng chứng trên trang công khai |
+|---|---|---|
+| [Newlink ProSound & Lighting](https://newlinkevent.com/to-chuc-tiec-tat-nien-cong-ty/) | TP.HCM | Trang dịch vụ tất niên 2026 liệt kê cung ứng LED, sân khấu và ánh sáng. |
+| [TV Media & Event](https://tvevent.vn/to-chuc-year-end-party-tron-goi-tai-tp-hcm/) | TP.HCM | Có gói year-end party; đề cập chiếu video tổng kết và ảnh vinh danh lên LED. |
+| [SV Event](https://svevent.vn/to-chuc-tiec-tat-nien/) | TP.HCM | Gói tất niên có visual LED theo nhận diện thương hiệu. |
+| [Hoàng Sa Việt Event (HSVE)](https://hsve.vn/tiec-tat-nien-gala-dinner) | TP.HCM / Hà Nội | Có thiết kế concept, LED và tiệc tất niên trao giải. |
+| [F5VISION](https://f5vision.vn/dich-vu-to-chuc-year-end-party-chuyen-nghiep-tron-goi-tu-a-z/) | TP.HCM / Hà Nội | Gói tất niên trọn bộ sân khấu, LED, MC và ấn phẩm; trụ sở/chi nhánh trên trang chi phí chính thức. |
+| [BOS Entertainment](https://bos.com.vn/bai-viet/to-chuc-tat-nien-year-end-party-tron-goi-ha-noi) | Hà Nội | Quy trình tất niên chốt nội dung hiển thị LED và chạy thử trước sự kiện. |
+| [TMC Event](https://tmcevent.vn/novotel-new-year-party-2026-nang-tam-trai-nghiem-voi-he-thong-thiet-bi-trinh-dien) | Đà Nẵng | Trang đăng case New Year Party Novotel 2026 có hệ thống thiết bị trình diễn; cung ứng LED tại miền Trung. |
+| [Asiana Plaza](https://asiana-plaza.com/tin-tuc/8-dia-diem-to-chuc-year-end-party-tai-tp-hcm-cho-doanh-nghiep/) | TP.HCM | Gói tiệc doanh nghiệp và hỗ trợ màn LED để chiếu video, phần vinh danh. |
+| [Claris Palace](https://claris.vn/su-kien/tan-nien-tat-nien/) | TP.HCM | Gói tân niên/tất niên tặng màn LED cùng sân khấu. |
+| [The Vibes](https://thevibes.vn/to-chuc-tiec-tat-nien-year-end-party/) | TP.HCM | Nhận year-end party, ưu đãi phí mang màn LED vào sự kiện. |
+| [The Wann](https://thewann.com/tiec-tat-nien/) | TP.HCM | Tiệc từ 50 khách được hỗ trợ màn LED và âm thanh; số liệu theo trang dịch vụ. |
+| [Melisa Center](https://melisacenter.vn/dich-vu-hoi-nghi/) | TP.HCM | Tiệc tất niên doanh nghiệp là loại sự kiện được trung tâm phục vụ. |
+| [Đại Hỷ Garden](https://www.daihygarden.com/blogs/uu-dai/uu-dai-tiec-tat-nien-2026-dai-hy-garden) | TP.HCM | Trang ưu đãi tất niên 2026 xác nhận có LED và hệ thống âm thanh ánh sáng. |
+| [Nhà hàng Việt Phố](https://vietpho.com.vn/tin-tuc/to-chuc-tiec-tat-nien-tai-tphcm-da-dang-khong-gian-tai-viet-pho.html) | TP.HCM | Trang tất niên cho doanh nghiệp nhiều quy mô; chưa thấy LED cụ thể. |
+| [Star Galaxy](https://stargalaxy.vn/blogs/news/star-galaxy-dia-diem-to-chuc-year-end-party-lang-ha-an-tuong) | Hà Nội | Trang riêng cho year-end party Láng Hạ, có khu vực nhận diện thương hiệu. |
+| [Tràng An Palace](https://tranganpalace.vn/service/hoi-nghi) | Hà Nội | Nhận tiệc cuối năm, sảnh có màn chiếu, sân khấu và nhân viên kỹ thuật. |
+| [Thảo Viên Botanic Garden](https://thaovien-botanicgarden.vn/blogs/news/nha-hang-to-chuc-tiec-tat-nien-ha-noi) | Hà Nội | Trang tất niên cho biết có màn LED 250 inch. |
+| [HAIAN Beach Hotel & Spa](https://haianbeachhotelspa.com/vi/to-chuc-tiec-cuoi-nam-tai-da-nang-2026/) | Đà Nẵng | Gói tất niên 2026 cho doanh nghiệp; có mục đề nghị báo nhu cầu màn LED trước. |
+| [Grand Tourane Hotel](https://grandtouranehotel.com/to-chuc-year-end-party-da-nang/) | Đà Nẵng | Trang year-end party xác nhận có LED, máy chiếu và sân khấu. |
+| [Minh Toàn Galaxy Hotel](https://minhtoangalaxyhotel.vn/vn/top-dia-diem-to-chuc-tiec-cuoi-nam-yep-tai-da-nang-tron-goi-gia-tot-nhat-2026.html) | Đà Nẵng | Gói cuối năm hỗ trợ màn LED lớn tùy quy mô để chiếu clip tổng kết. |
+ 
+Ưu tiên khi Claude duyệt bước tiếp: Newlink, TV Media, SV Event, TMC, BOS (đơn vị trung gian có công việc LED lặp lại, phù hợp gói nền cá nhân hóa); phân biệt nhà cung cấp tự làm visual có thể là đối tác hoặc đối thủ. Tự kiểm: đúng H1, đủ 20 tên độc lập, mỗi dữ kiện có link/ngày; không gán nhu cầu hay số đơn; không thông tin riêng; không liên hệ.
+
 ## 28/12/2026, 04:30 · K7 — 5 kênh hoạt hình (đối chiếu dữ liệu một phần)
 1. Nguồn Digital Creators (đọc 28/12; snapshot 23–27/12), lọc phim ≤3 phút trong danh sách 50 video gần nhất, bỏ live/compilation dài, merch/teaser/hậu trường rõ ràng. Không đủ toàn bộ 90 ngày (29/9–28/12) do nguồn chỉ hiện 50; lượt xem tích lũy không chuẩn hóa tuổi video; không gọi đây là top/bottom toàn kỳ. Các số dưới là 3 cao/thấp trong mẫu đọc được, tên · giây · nghìn view (làm tròn).
 2. [Simon's Cat](https://digitalcreators.jp/en/channel/en/UCH6vXjt-BA7QHl0KnfL-7RQ/videos/) mới 25/12. Cao: Scaredy Cat 133s/1781k; Fast Food 91s/1498k; Scary Legs 95s/1088k. Thấp: Cat vs Tree 41s/47k; Follow the Kitten 51s/58k; You Are in My Spot 82s/62k.
