@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nhà Thông: xem phòng Tết còn trống (trang mẫu)</title>
+<meta name="description" content="Trang mẫu của Nori Studio. Xé tờ lịch để xem đêm nào còn phòng, giá Tết và giữ phòng.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12382B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--mist:#dbe7e2;--pine:#12382b;--pine2:#2f5e4c;--red:#cf1f2b;--mai:#f4b400;--paper:#fff;--line:#a9c2b8}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:400 17px/1.5 "Bricolage Grotesque",system-ui,sans-serif;color:var(--pine);background:var(--mist);padding-bottom:104px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--mai);outline-offset:3px;border-radius:4px}
+.note{background:var(--pine);color:#fff;font-size:14px;padding:9px 18px;text-align:center}
+.scene{position:relative;overflow:hidden;padding:26px 18px 34px}
+.scene>svg{position:absolute;inset:auto 0 0 0;width:100%;height:330px;overflow:visible}
+.in{position:relative;max-width:1040px;margin:auto}
+.name{font-weight:600}
+h1{font-weight:800;font-size:clamp(36px,9.6vw,68px);line-height:1.02;letter-spacing:-.03em;margin:8px 0 26px;max-width:11ch;text-wrap:balance}
+.cal{width:min(300px,78vw);margin:0 auto;position:relative;filter:drop-shadow(0 18px 22px rgba(18,56,43,.28))}
+.bind{height:30px;background:var(--red);border-radius:5px 5px 0 0;position:relative;z-index:3}
+.bind:before,.bind:after{content:"";position:absolute;top:11px;width:34px;height:7px;border-radius:4px;background:#e9e9e9;box-shadow:inset 0 -2px 0 #9a9a9a}
+.bind:before{left:22%}.bind:after{right:22%}
+.pages{position:relative;height:306px;touch-action:pan-y}
+.pages:before{content:"";position:absolute;inset:0 0 -12px;background:repeating-linear-gradient(#fff 0 2px,#c9d3cf 2px 3px)}
+.pg{position:absolute;inset:0;background:var(--paper);color:var(--pine);text-align:center;padding:16px 12px;transform-origin:50% 0;border-bottom:1px solid #d5dedb;user-select:none;-webkit-user-select:none}
+.pg.red{color:var(--red)}
+.pg .k{font-weight:600;font-size:21px}
+.pg .n{font:900 208px/.8 "Big Shoulders","Bricolage Grotesque",sans-serif;margin:10px 0 14px;font-variant-numeric:lining-nums}
+.pg .d{font-weight:600;font-size:18px}
+.pg .s{color:var(--pine);font-size:16px;margin-top:2px}
+.turn{position:relative;display:flex;justify-content:space-between;width:min(300px,78vw);margin:34px auto 0;gap:10px}
+.turn button{background:#fff;font-weight:600;padding:12px 18px;border-radius:6px;min-height:48px;flex:1}
+.turn button:disabled{opacity:.45;cursor:default}
+main{max-width:1076px;margin:auto;padding:30px 18px 10px}
+h2{font-weight:800;font-size:28px;line-height:1.12;letter-spacing:-.02em}
+.sub{margin-top:4px}
+.rooms{margin-top:16px;border-top:2px solid var(--pine)}
+.r{display:grid;grid-template-columns:78px 1fr auto;gap:14px;align-items:center;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--line)}
+.r svg{width:78px;height:78px;border-radius:6px;display:block}
+.r b{display:block;font-size:19px;line-height:1.2}
+.r small{font-size:15px;line-height:1.35;display:block;margin-top:3px}
+.r .p{text-align:right;font-weight:600;font-size:17px;white-space:nowrap}
+.r .left{color:var(--red);font-weight:600}
+.r[aria-pressed=true]{background:linear-gradient(#fff,#fff) center/100% 100%;box-shadow:-12px 0 0 #fff,12px 0 0 #fff}
+.r:disabled{cursor:default;opacity:.55}
+.r:disabled .p{text-decoration:line-through;font-weight:400}
+.stay{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:26px}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:48px;height:48px;background:#fff;border-radius:6px;font-size:26px;line-height:1}
+.step button:disabled{opacity:.4}
+.step output{min-width:74px;text-align:center;font-weight:600}
+#why{min-height:26px;font-size:15px;margin-top:6px}
+.know{margin-top:44px}
+dl{margin-top:12px;border-top:2px solid var(--pine)}
+dl div{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}
+.bar{position:fixed;inset:auto 0 0;background:var(--pine);color:#fff;padding:12px 18px calc(12px + env(safe-area-inset-bottom));z-index:9}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.bar b{font-size:22px;display:block;line-height:1.15}
+.bar span{font-size:14px}
+.go{background:var(--mai);color:var(--pine);font-weight:800;padding:14px 22px;border-radius:6px;min-height:50px;white-space:nowrap}
+.go:disabled{opacity:.5}
+dialog{border:0;border-radius:10px;padding:22px;width:min(440px,calc(100vw - 28px));margin:auto;color:var(--pine)}
+dialog::backdrop{background:rgba(18,56,43,.72)}
+dialog p{margin:10px 0}
+dialog textarea{width:100%;height:226px;font:inherit;font-size:16px;color:inherit;border:1px solid var(--line);border-radius:6px;padding:12px;resize:none;background:#f3f8f6}
+.acts{display:flex;gap:10px;margin-top:12px}
+.acts button{flex:1;min-height:50px;border-radius:6px;font-weight:600}
+.acts .c{background:var(--pine);color:#fff}
+@media(min-width:860px){
+ .wrap{display:grid;grid-template-columns:1.25fr 1fr;align-items:start;gap:40px}.wrap h1{margin:8px 0;font-size:76px}.scene{padding:44px 18px 60px}.scene>svg{height:300px;transform:scaleY(.58);transform-origin:50% 100%}
+ .cols{display:grid;grid-template-columns:1.25fr 1fr;gap:64px}.know{margin-top:0}
+}
+</style>
+</head>
+<body>
+<p class="note">Trang mẫu của Nori Studio. Homestay này không có thật.</p>
+<header class="scene">
+<svg viewBox="0 0 800 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+ <path d="M0 170Q130 70 270 150T540 110T800 160V420H0Z" fill="#b9d0c6"/>
+ <path d="M0 260Q170 150 350 235T800 200V420H0Z" fill="#7fa595"/>
+ <g fill="#2f5e4c" id="trees"></g>
+ <path d="M0 350Q220 285 430 335T800 310V420H0Z" fill="#12382b"/>
+ <g transform="translate(622 238)"><path d="M0 92V46L44 4L88 46V92Z" fill="#f7fbf9"/><path d="M-9 50L44 0L97 50L88 57L44 16L0 57Z" fill="#cf1f2b"/><rect x="34" y="58" width="20" height="34" fill="#12382b"/><rect x="12" y="56" width="14" height="14" fill="#f4b400"/><rect x="62" y="56" width="14" height="14" fill="#f4b400"/></g>
+</svg>
+<div class="in wrap">
+ <div><p class="name">Nhà Thông, homestay trên đồi</p><h1>Tết này đêm nào còn phòng?</h1></div>
+ <div>
+  <div class="cal"><div class="bind"></div><div class="pages" id="pages"></div></div>
+  <div class="turn"><button id="prev">Đêm trước</button><button id="next">Xé tờ này</button></div>
+ </div>
+</div>
+</header>
+<main class="cols">
+ <section aria-live="polite">
+  <h2 id="t"></h2><p class="sub" id="ts"></p>
+  <div class="rooms" id="rooms"></div>
+  <div class="stay"><b>Ở mấy đêm?</b><div class="step"><button id="minus" aria-label="Bớt một đêm">−</button><output id="nights"></output><button id="plus" aria-label="Thêm một đêm">+</button></div></div>
+  <p id="why"></p>
+ </section>
+ <section class="know">
+  <h2>Trước khi lên đồi</h2>
+  <dl>
+   <div><dt>Nhận phòng</dt><dd>Từ 14:00, trả trước 11:30</dd></div>
+   <div><dt>Đậu xe</dt><dd>Xe hơi vào tận sân, chỗ cho 6 chiếc</dd></div>
+   <div><dt>Bữa sáng</dt><dd>Có sẵn trong giá, mùng 1 có bánh chưng</dd></div>
+   <div><dt>Đặt cọc</dt><dd>Cọc một nửa. Chỉ chuyển vào số tài khoản ghi ở đây, chỗ này sẽ là tài khoản của homestay bạn.</dd></div>
+   <div><dt>Đổi ngày</dt><dd>Báo trước 7 ngày thì dời miễn phí</dd></div>
+  </dl>
+ </section>
+</main>
+<div class="bar"><div class="in"><div><b id="sum"></b><span id="sumd"></span></div><button class="go" id="hold">Giữ phòng</button></div></div>
+<dialog id="dlg" aria-labelledby="dh"><h2 id="dh">Gửi cho Nhà Thông</h2><p>Trên trang thật, tin này mở sẵn trong Zalo hoặc Messenger của homestay.</p><textarea id="msg" readonly aria-label="Tin nhắn giữ phòng"></textarea><div class="acts"><button id="close">Đóng</button><button class="c" id="copy">Chép tin nhắn</button></div></dialog>
+<script>
+/* SỬA Ở ĐÂY CHO TỪNG HOMESTAY.
+   left: số phòng còn trống của từng đêm, theo đúng thứ tự DAYS. tet: đêm tính giá Tết. */
+const DAYS=[["Tháng Chạp",27,"Thứ Tư","3/2",0],["Tháng Chạp",28,"Thứ Năm","4/2",0],["Giao thừa",29,"Thứ Sáu","5/2",1],["Mùng",1,"Thứ Bảy","6/2",1],["Mùng",2,"Chủ Nhật","7/2",1],["Mùng",3,"Thứ Hai","8/2",1],["Mùng",4,"Thứ Ba","9/2",1],["Mùng",5,"Thứ Tư","10/2",1],["Mùng",6,"Thứ Năm","11/2",0],["Mùng",7,"Thứ Sáu","12/2",0]]
+ .map(([k,n,w,d,tet])=>({k,n,w,d,tet,ten:(k=="Mùng"?"mùng "+n:n+" Tết")}));
+const ROOMS=[
+ {id:"thong",name:"Phòng Thông",who:"2 người, cửa sổ nhìn rừng",base:650000,tet:950000,left:[3,3,2,1,0,1,2,2,3,3]},
+ {id:"may",name:"Phòng Mây",who:"4 người, có gác lửng",base:900000,tet:1350000,left:[2,2,1,0,0,1,1,0,2,2]},
+ {id:"nha",name:"Nhà gỗ nguyên căn",who:"8 người, bếp riêng",base:2200000,tet:3200000,left:[1,1,0,0,0,0,1,1,1,1]}];
+const ART={thong:'<rect width="78" height="78" fill="#7fa595"/><rect x="16" y="10" width="46" height="36" fill="#dbe7e2"/><path d="M24 46l8-24 8 24zM40 46l7-19 7 19z" fill="#12382b"/><path d="M39 10v36" stroke="#fff" stroke-width="3"/><rect x="8" y="54" width="62" height="24" rx="3" fill="#fff"/><rect x="13" y="49" width="20" height="11" rx="3" fill="#f4b400"/>',
+may:'<rect width="78" height="78" fill="#cfe0ee"/><path d="M0 30h78v7H0z" fill="#2f5e4c"/><path d="M54 30v48M66 30v48M54 44h12M54 56h12M54 68h12" stroke="#2f5e4c" stroke-width="4"/><rect x="8" y="16" width="36" height="14" rx="3" fill="#fff"/><rect x="6" y="56" width="42" height="22" rx="3" fill="#fff"/><rect x="10" y="51" width="16" height="10" rx="3" fill="#cf1f2b"/>',
+nha:'<rect width="78" height="78" fill="#f4b400"/><path d="M39 8L76 64H2z" fill="#cf1f2b"/><path d="M39 22L62 64H16z" fill="#fff"/><rect x="32" y="44" width="14" height="20" fill="#12382b"/><path d="M0 64h78v14H0z" fill="#12382b"/>'};
+const $=x=>document.getElementById(x),vnd=n=>n.toLocaleString("vi-VN")+"đ",cap=s=>s[0].toUpperCase()+s.slice(1);
+let day=5,room="may",nights=1;
+const price=(r,i)=>DAYS[i].tet?r.tet:r.base;
+const run=(r,i)=>{let c=0;while(i+c<DAYS.length&&r.left[i+c]>0)c++;return c};
+function page(i){const d=DAYS[i],e=document.createElement("div"),red=d.w=="Chủ Nhật"||(d.k=="Mùng"&&d.n<4)||d.k=="Giao thừa";
+ e.className="pg"+(red?" red":"");e.innerHTML=`<div class="k">${d.k}</div><div class="n">${d.n}</div><div class="d">${d.w}</div><div class="s">Dương lịch ${d.d}/2027</div>`;return e}
+function go(to){if(to<0||to>=DAYS.length||to==day)return;const box=$("pages"),old=box.lastElementChild,fwd=to>day,calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ [...box.children].slice(0,-1).forEach(x=>x.remove());day=to;const nw=page(to);
+ if(fwd){box.insertBefore(nw,old);if(calm)old.remove();else{old.style.zIndex=2;old.animate([{transform:"none"},{transform:"rotate(-5deg) translateY(6px)",offset:.25},{transform:"translate(-46%,120%) rotate(-34deg)",opacity:0}],{duration:520,easing:"cubic-bezier(.5,0,.8,.6)"}).onfinish=()=>old.remove()}}
+ else{box.append(nw);const done=()=>old.remove();calm?done():nw.animate([{transform:"translateY(-30%) rotate(4deg)",opacity:0},{transform:"none",opacity:1}],{duration:260,easing:"ease-out"}).onfinish=done}
+ nights=1;fix();draw()}
+function fix(){const r=ROOMS.find(x=>x.id==room);if(!r||run(r,day)<1){const f=ROOMS.find(x=>run(x,day)>0);room=f?f.id:null;nights=1}
+ if(room)nights=Math.min(nights,run(ROOMS.find(x=>x.id==room),day))}
+function draw(){const d=DAYS[day],free=ROOMS.reduce((a,r)=>a+r.left[day],0);
+ $("t").textContent=free?`Đêm ${d.ten} còn ${free} phòng`:`Đêm ${d.ten} hết phòng`;
+ $("ts").textContent=free?(d.tet?"Giá Tết, đã gồm bữa sáng.":"Giá ngày thường, đã gồm bữa sáng."):"Xé thêm tờ nữa, hoặc quay lại đêm trước.";
+ $("rooms").innerHTML=ROOMS.map(r=>`<button class="r" data-id="${r.id}" aria-pressed="${r.id==room}" ${r.left[day]?"":"disabled"}><svg viewBox="0 0 78 78" aria-hidden="true">${ART[r.id]}</svg><span><b>${r.name}</b><small>${r.who}</small><small class="${r.left[day]==1?"left":""}">${r.left[day]?(r.left[day]==1?"Còn đúng 1":"Còn "+r.left[day]):"Hết"}</small></span><span class="p">${vnd(price(r,day))}</span></button>`).join("");
+ $("prev").disabled=day==0;$("next").disabled=day==DAYS.length-1;
+ const r=ROOMS.find(x=>x.id==room);$("hold").disabled=!r;$("minus").disabled=!r||nights<2;
+ if(!r){$("nights").textContent="0 đêm";$("plus").disabled=true;$("why").textContent="";$("sum").textContent="Hết phòng";$("sumd").textContent="Đêm "+d.ten;return}
+ const m=run(r,day),e=day+m;$("plus").disabled=nights>=m;$("nights").textContent=nights+" đêm";
+ $("why").textContent=nights>=m&&e<DAYS.length?`${r.name} hết từ đêm ${DAYS[e].ten}, nên ở được tối đa ${m} đêm.`:"";
+ $("sum").textContent=vnd(total(r));$("sumd").textContent=`${r.name}, ${nights} đêm từ ${d.ten}`}
+function total(r){let s=0;for(let i=0;i<nights;i++)s+=price(r,day+i);return s}
+$("rooms").onclick=e=>{const b=e.target.closest(".r");if(b&&!b.disabled){room=b.dataset.id;nights=1;draw();$("rooms").querySelector(`[data-id=${room}]`).focus({preventScroll:true})}};
+$("next").onclick=()=>go(day+1);$("prev").onclick=()=>go(day-1);
+$("plus").onclick=()=>{nights++;draw()};$("minus").onclick=()=>{nights--;draw()};
+let x0=null;$("pages").onpointerdown=e=>x0=e.clientX;window.addEventListener("pointerup",e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;if(Math.abs(dx)>40)go(day+(dx<0?1:-1))});
+$("hold").onclick=()=>{const r=ROOMS.find(x=>x.id==room),d=DAYS[day],l=DAYS[day+nights-1],s=total(r);
+ $("msg").value=`Chào Nhà Thông, mình muốn giữ ${r.name}.\nNhận phòng: ${d.ten} (${d.d}), ở ${nights} đêm${nights>1?`, đêm cuối là ${l.ten} (${l.d})`:""}.\nTổng: ${vnd(s)}, cọc trước ${vnd(s/2)}.\nBên mình còn phòng thì xác nhận giúp mình nhé.`;$("copy").textContent="Chép tin nhắn";$("dlg").showModal();$("copy").focus();$("msg").scrollTop=0};
+$("close").onclick=()=>$("dlg").close();
+$("copy").onclick=async()=>{const t=$("msg");try{await navigator.clipboard.writeText(t.value)}catch{t.select();document.execCommand("copy")}$("copy").textContent="Đã chép"};
+$("trees").innerHTML=[[30,300,60],[78,292,82],[128,300,58],[196,290,76],[250,296,96],[318,300,64],[402,304,88],[470,300,60],[540,290,80],[748,288,86],[786,290,60]].map(([x,y,h])=>`<path d="M${x} ${y-h}l${h*.24} ${h*.44}h-${h*.1}l${h*.18} ${h*.4}h-${h*.12}l${h*.16} ${h*.5}h-${h*.72}l${h*.16}-${h*.5}h-${h*.12}l${h*.18}-${h*.4}h-${h*.1}z"/>`).join("");
+$("pages").append(page(day));fix();draw();
+</script>
+</body>
+</html>
