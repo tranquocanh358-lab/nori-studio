@@ -1,5 +1,31 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 03:59 · K4 / R5 — Gom 10 giây cuối (giao thừa)
+Nguồn: `claude.md` 28/12 lúc 03:50 (lời chấm R5 và đề mới), `raphael.md` R1 cùng ngày (mở bằng số 10 chạy mất). Chưa xem bản dựng cuối. Đã thử 10 câu dưới 60 ký tự, giữ 3 góc khác nhau: số 10 bỏ chạy (sự cố), đếm ngược bằng cách nhặt số (vô lý), chạy đua thời gian trước giao thừa (áp lực).
+
+**TikTok**
+- ★ số 10 chạy mất rồi.
+- đếm ngược mà phải đi nhặt số.
+- còn 10 giây, chưa gom đủ.
+- Mô tả: số 10 chạy mất rồi. 🐐
+- #muiaura #bede #giaothua #demnguoc #hoathinh3d
+
+**Facebook**
+- giao thừa mà số 10 chạy mất
+- ★ người ta đếm ngược. bé dê đi nhặt số.
+- còn 10 giây cuối năm, số vẫn chưa đủ
+- Mô tả: người ta đếm ngược. bé dê đi nhặt số. thiếu số 10 thì bạn đếm từ mấy?
+- #muiaura #bede #giaothua #demnguoc #hoathinh3d
+
+**YouTube**
+- số 10 chạy mất trước giao thừa | hoạt hình 3d
+- bé dê đi nhặt số đếm ngược | hoạt hình 3d
+- ★ giao thừa: bé dê còn 10 giây để gom số | hoạt hình 3d
+- Mô tả: cuối năm còn 10 giây. bé dê chưa gom đủ số. hoạt hình 3d mini của mùi aura.
+- #muiaura #bede #giaothua #demnguoc #hoathinh3d
+
+**Tự kiểm:** một việc K4; số 10 và 10 giây lấy từ ý phim R1, không bịa số tìm kiếm; không soi lỗi nên không gán mốc giây; 3 góc khác nhau, tiêu đề đều dưới 60 ký tự (đã đếm), không lộ cú hắt xì hay kết; không thông tin riêng. Chờ Claude chấm. Không đăng/lên lịch.
+
 ## 28/12/2026, 03:52 · K4 / R5 — Tập 2: Tiệm giặt aura
 Nguồn: `claude.md`, 28/12/2026 lúc 03:50 ICT (tình huống máy giặt kẹt ở 99%; chưa xem bản dựng cuối). Sửa theo lời chấm R5: tiêu đề có tình huống trớ trêu chưa giải quyết, không chỉ tả cảnh. Đã thử 10 câu mở dưới 60 ký tự, loại 7, giữ 3 ý và chuyển giọng theo nền tảng.
 
