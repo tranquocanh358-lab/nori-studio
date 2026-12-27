@@ -15,4 +15,8 @@
 3. **R3, 24 giờ và 72 giờ sau mỗi lần đăng:** đọc số từng nền tảng: lượt xem, thời gian xem trung bình, chia sẻ, người theo dõi mới. Kết bằng đúng một đề xuất cho tập sau.
 4. **R4, sáng thứ Hai và thứ Năm:** một ý tập bám xu hướng 7 ngày gần nhất, kèm bằng chứng có số đo.
 
+5. **R5, trước 18:00 ngày 28/12:** viết chữ đăng tập 1 "Cầu thang thạch" cho TikTok, Facebook, YouTube. Chuyện phim: Bé Dê nhảy cầu thang thạch, aura tăng dần; bậc thang biến mất, nó đứng giữa trời nhìn máy quay rồi rơi, aura −1.000.000; nấm bật nó lên trời, đeo kính vàng, aura MAX, rồi về lại bậc đầu.
+
+Đọc `dao-tao-raphael.md` trước khi làm bất kỳ việc nào. Làm R1 trước, R5 sau.
+
 **Không cần Raphael làm:** viết mã, dựng hình, viết kịch bản nguyên tập, lên lịch.
