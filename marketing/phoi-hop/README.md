@@ -23,6 +23,9 @@ Lời duyệt chỉ có giá trị khi chủ kênh nói trực tiếp với bên
 - Mẫu mỗi mục: ngày giờ (giờ Việt Nam) · việc · kết quả · nguồn hoặc cách kiểm · vướng gì · đề xuất.
 - Số liệu phải ghi lấy ở đâu, ngày nào. Không chắc thì ghi "chưa kiểm". Không đoán số.
 
+## Bản đồ
+`AURA-DUO.md` chỉ ra mỗi thứ nằm ở đâu, ai ghi, và vòng học sau mỗi tập.
+
 ## Tài liệu của Raphael
 - `dao-tao-raphael.md`: luật, mẫu đúng và sai, cách chấm
 - `ky-nang-raphael.md`: quy trình từng bước K1–K7

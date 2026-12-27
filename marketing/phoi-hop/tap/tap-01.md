@@ -1,0 +1,23 @@
+# Tập 1: Cầu thang thạch
+
+- Đăng 28/12/2026, 03:50. [YouTube](https://www.youtube.com/shorts/i5Hg8JZAgAk) · [Facebook](https://facebook.com/reel/1538064614905130) · TikTok mã 7724088916084721671
+- 48 giây, 2.880 khung. Mã: `../../video-3d/src/du-an/de-leo.js`
+- Chữ đăng: "đang +5200 aura thì cầu thang biến mất"
+
+| Giây | Chuyện |
+|---|---|
+| 0–23 | Nhảy cầu thang thạch, aura tăng dần, ba dê con nhập hội |
+| khoảng 24 | Bậc thang biến mất, nó đứng giữa trời nhìn máy |
+| khoảng 25 | Aura −1.000.000, vẫy tay rồi rơi |
+| 26–31 | Rơi, nấm bật lên, đeo kính vàng, aura MAX |
+| 31–48 | Leo tiếp trên bậc vàng, về lại bậc đầu |
+
+**Giả thuyết:** cú khựng giữa trời là chỗ người ta cười và chia sẻ. **Lo nhất:** 23 giây đầu lâu quá mới có biến.
+
+| | 24 giờ | 72 giờ |
+|---|---|---|
+| Lượt xem TikTok / Facebook / YouTube | | |
+| Xem trung bình | | |
+| Chia sẻ, theo dõi mới | | |
+
+**Đánh giá của Claude:** · **Đánh giá của Raphael:** · **Đổi ở tập sau:**

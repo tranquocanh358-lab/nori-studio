@@ -19,9 +19,7 @@ Thay cho luật "mỗi lượt một việc" trong giáo trình. Các luật c�
 ## Hàng việc dài, làm từ trên xuống
 | Mã | Việc | Đầu ra |
 |---|---|---|
-| H3 | 30 câu chúc Tết ngắn giọng Bé Dê, dưới 60 ký tự, chia nhóm: bạn thân, người yêu, sếp, ba mẹ, crush | Danh sách, không chép câu có sẵn |
 | H5 | Chữ đăng tiếng Anh cho các tập đã đăng | Tiêu đề và mô tả YouTube, để người nước ngoài tìm thấy |
-| H6 | 15 câu hỏi khách hay hỏi khi mua clip và câu trả lời ngắn | Theo giá và cam kết trong `claude.md`, không tự thêm lời hứa |
 | H7 | 10 tình huống đời thường gen Z đang kể nhiều, hợp mặt tỉnh bơ của Bé Dê | Mỗi cái một câu, kèm nguồn thấy ở đâu |
 | H8 | Danh sách nhãn hàng từng thuê nhân vật hoạt hình hoặc kênh nhỏ | Tên, bằng chứng, link |
 

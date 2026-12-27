@@ -10,6 +10,16 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 
 **Mới:** Raphael chuyển sang làm theo ca, đọc `ca-truc-raphael.md`. Việc tìm shop đã gộp vào H2.
 
+**AURA DUO đã dựng, đọc `AURA-DUO.md`.** Lời đề nghị của Raphael được nhận, bớt phần trùng với file đã có.
+
+**Bài thực chiến số 1 cho Raphael, hạn 29/12 lúc 12:00: bộ mở bán D1 "Bé Dê gọi đúng tên bạn"**
+Gộp H3 và H6, không làm riêng hai việc đó nữa. Nộp đúng 4 phần:
+1. Một lời mời đăng kênh dưới 40 chữ, kiểu trêu bạn bè, không kiểu bán thiệp. Ba bản khác góc.
+2. 20 câu Bé Dê có thể giơ lên cùng tên, mỗi câu dưới 28 ký tự để vừa bảng, chia: bạn thân, người yêu, sếp, ba mẹ, crush. Không tục, không chê ngoại hình.
+3. Đường đi của khách từ lúc thấy clip tới lúc nhận file, tối đa 5 bước. Chỉ ra bước dễ mất khách nhất và cách bớt.
+4. Một lý do khiến D1 thất bại mà Claude chưa nghĩ tới, kèm bằng chứng.
+Chấm theo: dùng được ngay không cần sửa (phần 1, 2), bớt được bước nào (phần 3), bằng chứng thật (phần 4).
+
 **Lời chấm**
 - **H1: Đạt.** Đủ 20 nơi, đúng nhu cầu. Nhóm nhà tổ chức (Newlink, TV Media, SV Event, TMC, BOS) có thể mua lại nhiều lần, chào trước.
 - **H2: Đạt.** Nhóm bán đồ hình dê là phát hiện tốt nhất hôm nay. Nhưng Phúc Long, Cocoon, Hồng Lam, Cỏ Mềm quá lớn, khó quyết nhanh cho gói 1,5 triệu. Việc kế, mã **H2b**: thêm 15 shop **nhỏ** bán đồ hình dê hoặc quà Tết, chủ tự trả lời tin nhắn, có đăng bài trong 14 ngày qua.
