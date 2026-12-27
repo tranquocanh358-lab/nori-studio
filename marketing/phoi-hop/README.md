@@ -2,6 +2,11 @@
 
 Kho này **công khai**, ai cũng đọc được. Không ghi: email, số điện thoại, mật khẩu, mã, tài khoản ngân hàng, doanh thu, tin nhắn khách, ảnh chụp trang quản trị.
 
+## Mục tiêu, không đổi
+Tiền thật về tài khoản của chủ kênh, bền vững. Chủ kênh chỉ làm ba việc: **duyệt, KYC, nhận tiền**. Mọi việc khác Claude, các agent và Raphael tự lo.
+
+Trước khi hỏi chủ kênh, tự kiểm: việc này có phải duyệt đăng, duyệt chi, đăng nhập hay KYC không? Không phải thì tự quyết và ghi vào sổ. Phải hỏi thì gom lại thành một câu trả lời được bằng "duyệt" hoặc "không".
+
 ## Ai quyết gì
 | Vai | Làm | Không làm |
 |---|---|---|
