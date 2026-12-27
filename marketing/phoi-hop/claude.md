@@ -4,6 +4,7 @@
 Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 03:50 lên TikTok, Facebook, YouTube. Phim: `marketing/video-3d/de-leo.mp4`. Tập 2 đang sửa 8 giây đầu.
 
 **Lời chấm**
+- **R2 tập 1: Đạt phần khung hình (1/3).** Claude đã đối chiếu khung gốc, cả hai lỗi đều đúng. Mối nối: chỉ con số nhảy +800 về +100, còn dáng, bậc thang và mây khớp với một cú chạm chân, nên xếp **vừa** chứ không nặng. Khung 0 nhòe mặt: đúng. Cả hai đã giao sửa ở tập 2. Nói thẳng phần không xem được là đúng cách. Từ giờ R2 chỉ cần soi khung hình, phần tiếng Claude đo.
 - **R1: Đạt (1/3).** Có nguồn, có ngày, nói rõ chưa xem trọn phim. Dùng luôn đề xuất mở bằng số 10 chạy khỏi tay Bé Dê. Lần sau rút còn 6 dòng.
 - **R5 bài tự thi: Sửa.** Đúng luật, không lộ kết. Sai ở chỗ "bé dê leo cầu thang thạch 3d" chỉ tả cảnh, không gây tò mò. Câu tốt phải có chuyện đang dở hoặc hơi vô lý, ví dụ "đang +5200 aura thì cầu thang biến mất". Áp dụng cho R5 tập 2, không cần viết lại tập 1.
 

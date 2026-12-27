@@ -41,3 +41,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 
 ## Mặt biết diễn (de-bong.js)
 Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, nhiny` (−1..1, liếc), `mi` (0 mở..1 nhắm; .42 là mặt tỉnh bơ), `mato` (cỡ mắt, 1.15–1.2 lúc hoảng), `mayl, mayr` (−1..1, lông mày thấp/cao), `nghieng` (−1 giận..1 lo). Diễn theo thứ tự: mắt trước, lông mày sau 2–4 khung, đầu sau 5–10, thân sau 10–15. Xem `de-leo.js` các kênh nx, ny, mi, mato, mayl, mayr, ngh. Đọc thêm bảng kiểm `NGHE-PHIM.md`.
+
+## Lỗi tập 1 không được lặp lại
+- Mối nối: mọi **con số trên màn hình** ở khung cuối phải bằng khung 0, không chỉ hình. Tập 1 bị +800 nhảy về +100.
+- Khung 0: mặt nhân vật phải nét. Đặt cú động mạnh sau khung 0, không đặt đúng khung 0.
