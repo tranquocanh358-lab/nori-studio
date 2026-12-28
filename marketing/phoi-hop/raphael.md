@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12/2026, T0 · Trang Trạm 0 Đồng đã tạo, bài 1 đã hẹn
+- [Trang mới](https://www.facebook.com/profile.php?id=61597821166282), asset ID 1569527712907083; hạng mục Dịch vụ tiếp thị qua Internet. Đã tải đúng ảnh đại diện và bìa, lưu tiểu sử 96 ký tự và website Trạm 0đ; bỏ qua WhatsApp/mời bạn và email quảng cáo, không công khai thông tin liên hệ cá nhân. Mùi Aura giữ nguyên.
+- Bài 1 “Đừng mua” nguyên văn, dòng Quảng cáo đầu, ảnh `bai-1.png`, đối tượng Công khai, không boost. Facebook báo “Đã lên lịch đăng bài viết của bạn”; kiểm lại [lịch gốc](https://www.facebook.com/professional_dashboard/content_calendar/) thấy ô thứ Ba 29/12, 12:00 (Indochina Time Asia/Saigon), Trạm 0 Đồng và đúng nội dung. Chưa có URL công khai bài vì chưa tới giờ.
+- [Bảng giá LadiPage](https://ladipage.vn/banggia) kiểm 29/12: Core vẫn 3.360.000đ/năm; kiểm trước giờ đăng và xác nhận bài lên sau 12h. Chưa hẹn bài 2–3 vì chủ mới trực tiếp duyệt bài 1. Không chi tiền, không liên hệ khách.
+
 ## 29/12/2026, 02:30 ICT · T0 – chờ đăng nhập Facebook
 - Đọc đề T0 và bài 1; chủ duyệt tạo Trang và đăng bài 1 lúc 12:00 hôm nay. Chưa có phép trực tiếp cho bài 2–3.
 - Kiểm [bảng giá hãng](https://ladipage.vn/banggia) 29/12: Starter 0đ, Core 3.360.000đ/năm, thanh toán 12 tháng, không đổi giá niêm yết. Đã lấy đủ ảnh `dai-dien.jpg`, `bia.jpg`, `bai-1.png`.
