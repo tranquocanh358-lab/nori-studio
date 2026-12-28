@@ -40,7 +40,7 @@ Giờ đông theo Metricool cho tuần này: TikTok 10:00, 18:00, 12:00; Faceboo
 
 | Ngày | Giờ | Đăng gì | Điều kiện |
 |---|---|---|---|
-| 28/12 | 12:00 | Tập 2, ba kênh | **Đã duyệt, đã hẹn giờ** |
+| 28/12 | 12:00 | Tập 2, ba kênh | **Đã đăng** |
 | 28/12 | 18:00 | Clip gọi tên 49k, Trang Facebook | **Đã duyệt, đã hẹn giờ** |
 | 29/12 | 10:00 | Tập 4, ba kênh | Bản nét đạt, chờ duyệt |
 | 29/12 | 12:00 | Nền LED 490k, Trang Facebook | **Đã duyệt, đã hẹn giờ** |

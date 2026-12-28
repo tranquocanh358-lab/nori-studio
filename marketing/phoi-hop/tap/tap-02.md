@@ -1,6 +1,7 @@
 # Tập 2: Tiệm giặt aura
 
 - Chủ kênh duyệt 28/12, hẹn đăng 12:00 28/12 lên TikTok, Facebook, YouTube. Ảnh bìa: giây 25. Bản nét: `../../video-3d/de-giat.mp4`
+- **Đã đăng 12:00 28/12**, cả ba kênh báo Published. Mã bài: TikTok `7724215726789102855`, Facebook `1950459789701617`, YouTube `VEMP53gDbPE`
 - 51,2 giây, 3.072 khung. Mã: `../../video-3d/src/du-an/de-giat.js`
 
 | Giây | Chuyện |
