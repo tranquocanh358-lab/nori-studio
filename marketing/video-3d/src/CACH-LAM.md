@@ -76,3 +76,5 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Chữ nổ phải ép trọn trong khung và né mặt bằng tọa độ màn hình (`datNo` trong `du-an/baothuc-do.js`), đừng canh bằng tay.
 - Tiếng nổ nhiều âm cao làm AAC vượt đỉnh sau khi nén: cắt trên 14,5 kHz trước khi chặn đỉnh, rồi đo lại trên file đã nén.
 - Dựng lại vài đoạn: dựng vào thư mục mới rồi ghép với khung cũ, khỏi phải xóa.
+- **Cú nhún theo phách không viết `exp(-(b%1)*k)` trần:** đúng phách nó nhảy từ 0 lên đỉnh trong một khung, mắt thấy giật, `kiem-het.sh` báo hỏng. Dùng `phach(co,k)` trong `du-an/de-5phut.js`: đi xuống trong 4 khung cuối trước phách, chạm đáy đúng tiếng.
+- **Điều kiện hai nửa vòng phải kín mép:** `b>40` với `b<40` bỏ sót đúng nhịp 40, chữ "6:00" lóe một khung giữa phim. Viết `>=` với `<`, rồi soi bảng ảnh cả khung đúng phách.

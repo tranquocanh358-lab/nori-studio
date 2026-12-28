@@ -40,9 +40,9 @@ E8=lambda x,m=1:x/np.abs(x).max()*m
 tha=lambda b:32<=b<52
 # ---------- đồ vật làm nhạc cụ
 for i,b in enumerate(den):
-    k('Đèn bàn bật tắt: trống nền',bup(50 if i%4==0 else 53),b,.92 if tha(b) else .8,0,'trong'); add(cong_tac(1),b,.30 if b<16 else .18,.35,'do_'); add(cong_tac(0),b+.5,.20 if b<16 else .10,.35,'do_')
+    k('Đèn bàn bật tắt: trống nền',bup(50 if i%4==0 else 53),b,.95 if tha(b) else .68,0,'trong'); add(cong_tac(1),b,.30 if b<16 else .18,.35,'do_'); add(cong_tac(0),b+.5,.20 if b<16 else .10,.35,'do_')
 for i,b in enumerate(dep_): k('Đôi dép giậm: vỗ tay',dep(i%3),b,(.62 if b%1==0 else .34)*(1.1 if tha(b) else 1),-.12,'do_',1)
-for i,(b,m) in enumerate(ngan): k('Ngăn tủ thò thụt: trống lẫy',ngan_vo(m),b,(.40 if b<28 else .30)*(1 if i%7 in(0,3,5) else .7),.25,'do_',1); add(ngan_ra(),b-.17,.22 if b<28 else .10,.25,'do_')
+for i,(b,m) in enumerate(ngan): k('Ngăn tủ thò thụt: trống lẫy',ngan_vo(m),b,(.68 if b<28 else .40)*(1 if i%7 in(0,3,5) else .7),.25,'do_',1); add(ngan_ra(),b-.17,.22 if b<28 else .10,.25,'do_')
 for b,m in ga_: k('Gà cao su: hát chính',ga(m,.2 if b%1==0 else .15),b,.40 if b<52 else .34,-.22,'do_',1)
 for b,m,d in am_: k('Ấm nước rít: hát đáp',am(m,d),b,.24 if b<28 else .15,.3,'do_',1)
 for b,m,d in sao_: k('Đồng hồ huýt sáo gọi hội',miu(m,d),b,.24 if b<32 else .12,.15,'do_',1)
