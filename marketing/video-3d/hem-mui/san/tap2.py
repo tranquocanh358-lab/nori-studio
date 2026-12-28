@@ -43,9 +43,8 @@ def ghe(x,y,r,m,ten='ghe-tap2'):
         V_=[[bm.verts.new((*p,z))for p in vg(a,c)]for a,z,c in pr]
         for A,B,(a,z,_),(a2,z2,_)in zip(V_,V_[1:],pr,pr[1:]):
             for i in range(n):
-                j=(i+1)%n;P=[(A[i].co+A[j].co)/2,(B[i].co+B[j].co)/2];zm=(z+z2)/2;t=min(abs(P[0].x+P[1].x),abs(P[0].y+P[1].y))/2/((a+a2)/2)
-                mo=.72 if zm<.255 else .72*math.sqrt(max(0,1-((zm-.255)/.062)**2))
-                if zm<.33 and t<mo:continue
+                j=(i+1)%n
+                if (z+z2)/2<.30 and abs(((i+.5)+12)%24-12)<6:continue            # khoét bốn mặt theo đúng cột lưới, mép chân thẳng
                 bm.faces.new((A[i],B[i],B[j],A[j]))
         for q in[q for q in bm.verts if not q.link_faces]:bm.verts.remove(q)
         for s in(-1,1):
@@ -75,6 +74,28 @@ def van_bat(go,thep):
     y,z=pr[-1];S.ong('mep-bat',[(x0-.005,y,z+.008),(x1+.005,y,z+.008)],.0125,thep);S.vat(hop('nep-chan',B['rong'],.10,.004,thep,.001),(B['x'],B['chan']+.03,.004),(2,0,0))
     for x in(-.42,-.2,.02,.24,.42):
         for j in(3,8,13,18):q=S.vat(tron_xoay('vit',[(.007,0),(.006,.0015),(.001,.002)],thep,10,'z'),(B['x']+x,pr[j][0],pr[j][1]+.0125));q.rotation_euler=(math.radians(B['goc'])*j/n,0,0)
+def _hien(v):
+    n=v.n('Value');n.name='toi-dau';n.outputs[0].default_value=0.;x=v.n('SeparateXYZ',{0:v.n('TexCoord').outputs['UV']}).outputs;return x,v.dai(v.toan('SUBTRACT',n.outputs[0],x[0]),0,.004)
+def _vl_ngoc():
+    v=V('vet-ngoc');x,h=_hien(v);r=v.toan('ABSOLUTE',v.toan('SUBTRACT',v.toan('ADD',x[1],v.toan('MULTIPLY',v.toan('SUBTRACT',v.on(1.6,3,v.toado('UV',(26,1,1))),.5),.10)),.5));loi=v.dai(r,.035,.075,1,0);soi=v.toan('MULTIPLY',v.dai(v.on(3,6,v.toado('UV',(5,46,1)),.7),.50,.60),v.dai(r,.05,.17,1,0));quang=v.toan('MULTIPLY',v.toan('POWER',v.dai(r,.02,.5,1,0),3.),.30)
+    a=v.toan('MAXIMUM',v.toan('MAXIMUM',loi,v.toan('MULTIPLY',soi,.75)),quang);return v.dat(Base_Color=(0,0,0,1),Emission_Color=v.tron(loi,lin('#12f0cf'),lin('#c8fff2')),Emission_Strength=v.toan('ADD',v.toan('MULTIPLY',loi,9.),5.),Alpha=v.toan('MULTIPLY',a,h),Roughness=1.)
+def _vl_bac():
+    v=V('vet-bac');x,h=_hien(v);A=_hinh(v,'vet-bac.png');return v.dat(Base_Color=v.tron(.25,A[0],lin('#cfd6de')),Alpha=v.toan('MULTIPLY',A[1],h),Metallic=.55,Roughness=.24,Emission_Color=lin('#f3f7ff'),Emission_Strength=.22)
+_MOC=[(0,0),(1,1)]
+def vet(t,loai='ngoc',khung=None):
+    """vệt trên cột hiện tới chỗ Dê đang đứng ở giây t của duong_de; t=99 là đủ, t=0 là chưa có"""
+    if t<_MOC[0][0]:u=0.
+    else:
+        i=max(k for k,q in enumerate(_MOC)if q[0]<=t);a,b=_MOC[i],_MOC[min(i+1,len(_MOC)-1)];u=a[1]+(b[1]-a[1])*((t-a[0])/(b[0]-a[0])if b[0]>a[0]else 1)
+    o=bpy.data.materials['vet-'+loai].node_tree.nodes['toi-dau'].outputs[0];o.default_value=min(u,1)*1.01
+    for q in bpy.data.objects:
+        if q.name.startswith('vet-'+loai)and khung is None:q.hide_render=u<=0
+    if khung is not None:o.keyframe_insert('default_value',frame=khung)
+def an(nhom,co=True):
+    """giấu đồ theo khung: 'bat' ván bật, 'ghe' ba ghế đỏ, 'quay' quầy trà"""
+    for o in list(bpy.data.objects):
+        if o.name.startswith({'bat':('mat-bat','hong-bat','mep-bat'),'ghe':('ba-ghe',),'quay':('quay-tra',)}[nhom])or(nhom=='bat'and o.get('bat')):
+            for c in[o,*o.children_recursive]:c.hide_render=co
 def _vet(ten,m,bx,P,L0,LT,rong,doan):
     H=[];U=[];l=L0
     for i,(p,n)in enumerate(P):
@@ -85,18 +106,22 @@ def _vet(ten,m,bx,P,L0,LT,rong,doan):
             H[-1].append(q);U[-1].append((l/LT,j/8))
     return luoi(ten,H,U,m)
 def them(go,thep):
-    import nha;nha.quanh()
-    van_bat(go,thep);do=vl_ghe('ghe-tap2-do','#e0202c','#c0141f');rd=random.Random(3)
-    for i,(x,y)in enumerate(D.GHE):ghe(x+rd.uniform(-.012,.012),y,rd.uniform(-5,5),do,f'ghe-{i+1}')
+    import nha,do_san;nha.quanh();Q=D.QUAY;do_san.quay_tra(Q['x'],Q['y'],Q['rong'],Q['sau']);nho=do_san.nho_vat()
+    cu=set(bpy.data.objects);van_bat(go,thep)
+    for o in set(bpy.data.objects)-cu:o['bat']=1
+    do=vl_ghe('ghe-tap2-do','#e0202c','#c0141f');rd=random.Random(3)
+    for i,(x,y)in enumerate(D.GHE):ghe(x+rd.uniform(-.012,.012),y,rd.uniform(-5,5),do).name=f'ba-ghe-{i+1}'
     d=D.DOC;n=26;xt=d['chan'];P=[[(xt-(d['R']-.004)*math.sin(a),y,d['R']-(d['R']-.004)*math.cos(a)+.012)for y in(d['y0'],d['y1'])]for a in(d['a']*i/n for i in range(n+1))]
     luoi('chu-mat-doc',P,[[(j,i/n)for j in(0,1)]for i in range(n+1)],vl_dan('son-mat-doc','mat-doc.png',nh=.42))
-    # vệt dạ quang: trên sàn từ chân dốc tới cột, trên cột theo vòng leo
-    dq=vl_dan('son-da-quang','da-quang.png','#c9f7a8',.6);E=D.DE;san=[((*p[:2],.004),(0,0,1))for p,k in zip(E.p,E.k)if k=='luot_san'][::2];r=D.COT[2]+.004;cot=[]
-    for p,k in list(zip(E.p,E.k))[::3]:
-        if k=='len_cot':a=math.atan2(p[1]-D.COT[1],p[0]-D.COT[0]);cot.append(((D.COT[0]+r*math.cos(a),D.COT[1]+r*math.sin(a),max(.34,p[2])),(math.cos(a),math.sin(a),0)))
-    L=lambda P:sum(math.dist(a[0],b[0])for a,b in zip(P,P[1:]));l1,l2=L(san),L(cot);san=[q for q in san if q[0][0]<2.72]
-    _vet('vet-dq-san',dq,.004,san,0,l1+l2,.62,'san');_vet('vet-dq-cot',dq,.004,cot,l1,l1+l2,.62,'cot')
-    o=_vet('vet-mam-cot',vl_dan('vet-mam','vet-mam.png',nh=.35),.006,cot,0,l2,.34,'cot');o.hide_render=o.hide_viewport=True   # bật sau giây 46
+    # vệt dạ quang sơn sẵn: mũi tên trên sàn từ chân dốc tới cột và nửa vòng đầu trên cột
+    dq=vl_dan('son-da-quang','da-quang.png','#c9f7a8',.6);E=D.DE;san=[((*p[:2],.004),(0,0,1))for p,k in zip(E.p,E.k)if k=='luot_san'][::2];r=D.COT[2]+.004;cot=[];gio=[]
+    for t,p,k in list(zip(E.t,E.p,E.k))[::2]:
+        if k=='len_cot':a=math.atan2(p[1]-D.COT[1],p[0]-D.COT[0]);cot.append(((D.COT[0]+r*math.cos(a),D.COT[1]+r*math.sin(a),max(.30,p[2])),(math.cos(a),math.sin(a),0)));gio.append(t)
+    L=lambda P:sum(math.dist(a[0],b[0])for a,b in zip(P,P[1:]));l1,l2=L(san),L(cot);san=[q for q in san if q[0][0]<2.72];n=next(i for i in range(len(cot))if L(cot[:i+1])>3.1)
+    _vet('vet-dq-san',dq,.004,san,0,l1+4.5,.62,'san');_vet('vet-dq-cot',dq,.004,cot[:n],l1,l1+4.5,.50,'cot')
+    # vệt mâm: 'ngoc' đang cháy trong tối, 'bac' là vệt xước còn lại. vet(t) cho hiện tới đâu theo giờ của duong_de
+    global _MOC;_MOC=[(gio[i],L(cot[:i+1])/l2)for i in range(len(cot))]
+    _vet('vet-ngoc',_vl_ngoc(),.010,cot,0,l2,.46,'cot');_vet('vet-bac',_vl_bac(),.008,cot,0,l2,.26,'cot');vet(0,'ngoc');vet(0,'bac')
     a0,a1=math.radians(226),math.radians(264);z0,z1=.86,1.34;luoi('phan-47',[[(D.COT[0]+(D.COT[2]+.003)*math.cos(a0+(a1-a0)*i/16),D.COT[1]+(D.COT[2]+.003)*math.sin(a0+(a1-a0)*i/16),z)for z in(z0,z1)]for i in range(17)],[[(i/16,j)for j in(0,1)]for i in range(17)],vl_dan('phan','phan47.png',nh=.9))
 # ----- cúp điện
 CHU_KY=2.9
@@ -109,14 +134,15 @@ def dung_cup():
     """thêm bộ đèn cúp điện bên cạnh bộ đèn đang có; gọi một lần, sau khi đã dựng đèn 'dem'"""
     for o in bpy.data.objects:
         if o.type=='LIGHT':o['co_dien']=o.data.energy
-    _dien('cup-troi-trai','AREA',(-7.5,-3,5.2),(.5,0,.6),620,'#5468ff',4.5);_dien('cup-troi-phai','AREA',(7.5,-1,5.0),(-.5,.5,.8),420,'#8a78ff',4.);_dien('cup-tuong','AREA',(0,3.0,5.6),(0,5,2.2),150,'#5566ff',5.)
-    _dien('cup-vien','AREA',(0,4.3,5.9),(0,-1.5,.6),520,'#7fa4ff',3.2);_dien('cup-xe-1','SPOT',(-8,-9,6),(0,2,1),0,'#ffe3b5',.12,40,.35);_dien('cup-xe-2','SPOT',(-8,-9,6),(0,2,1),0,'#ffe3b5',.12,40,.35)
+    _dien('cup-troi-trai','AREA',(-7.5,-3,5.2),(.5,0,.6),400,'#4f74ff',4.5);_dien('cup-troi-phai','AREA',(7.5,-1,5.0),(-.5,.5,.8),330,'#6f7cff',4.);_dien('cup-tuong','AREA',(0,3.0,5.6),(0,5,2.2),42,'#5c74ff',5.)
+    _dien('cup-vien','AREA',(0,4.3,5.9),(0,-1.5,.6),620,'#86b4ff',3.2);_dien('cup-xe-1','SPOT',(-8,-9,6),(0,2,1),0,'#ffe3b5',.12,40,.35);_dien('cup-xe-2','SPOT',(-8,-9,6),(0,2,1),0,'#ffe3b5',.12,40,.35)
     W=bpy.context.scene.world;W['co_dien']=W.node_tree.nodes['Background'].inputs[1].default_value
     for m in bpy.data.materials:
         if m.use_nodes:
             for n in m.node_tree.nodes:
-                if n.type=='BSDF_PRINCIPLED'and m.name.split('.')[0]in('neon-hong','neon-ngoc','neon-vang','bong-den'):
+                if n.type=='BSDF_PRINCIPLED'and m.name.split('.')[0]in('neon-hong','neon-ngoc','neon-vang','bong-den')or n.type=='BSDF_PRINCIPLED'and m.name.startswith('kinh-#'):
                     m['co_dien']=n.inputs['Emission Strength'].default_value;n.inputs['Base Color'].default_value=[c*.22 for c in n.inputs['Emission Color'].default_value[:3]]+[1];n.inputs['Roughness'].default_value=.2
+                if n.type=='BSDF_PRINCIPLED'and(m.name.startswith('cs')or m.name=='nha-den'):m['co_dien']=n.inputs['Emission Strength'].default_value;m['con']=.12
                 if n.type=='EMISSION'and m.name.startswith('luong'):m['co_dien']=1.;m['mau']=list(n.inputs[0].default_value)
     nguon(0);den_xe(.75)
 def nguon(muc,khung=None):
@@ -124,12 +150,12 @@ def nguon(muc,khung=None):
     for o in bpy.data.objects:
         if o.type=='LIGHT':
             if'co_dien'in o:o.data.energy=o['co_dien']*muc;k(o.data,'energy')
-            elif'xe'not in o.name:o.data.energy=o['cup']*(1-muc);k(o.data,'energy')
-    b=bpy.context.scene.world.node_tree.nodes['Background'].inputs[1];b.default_value=bpy.context.scene.world['co_dien']*muc+1.15*(1-muc);k(b,'default_value')
+            elif'cup'in o and'xe'not in o.name:o.data.energy=o['cup']*(1-muc);k(o.data,'energy')
+    b=bpy.context.scene.world.node_tree.nodes['Background'].inputs[1];b.default_value=bpy.context.scene.world['co_dien']*muc+1.25*(1-muc);k(b,'default_value')
     for m in bpy.data.materials:
         if'co_dien'in m:
             for n in m.node_tree.nodes:
-                if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=m['co_dien']*muc;k(n.inputs['Emission Strength'],'default_value')
+                if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=m['co_dien']*(m.get('con',0)+(1-m.get('con',0))*muc);k(n.inputs['Emission Strength'],'default_value')
                 if n.type=='EMISSION':n.inputs[0].default_value=[c*muc for c in m['mau'][:3]]+[1];k(n.inputs[0],'default_value')
     for ten,s in(('son-da-quang',5.),):
         m=bpy.data.materials.get(ten)
@@ -141,5 +167,5 @@ def den_xe(t,khung=None):
     """một xe chạy ngang mỗi CHU_KY giây: hai đèn pha trôi từ trái qua phải, bóng cột quét qua sân và tranh tường"""
     u=(t%CHU_KY)/CHU_KY;s=max(0,math.sin(math.pi*min(1,u/.72)))**1.3 if u<.72 else 0;x=-9+u/.72*18
     for i in(1,2):
-        o=bpy.data.objects[f'cup-xe-{i}'];o.location=(x+(i-1)*1.5,-10.5,4.6);den=Vector((x*.38+(i-1)*.5,3.,1.7));o.rotation_euler=(den-o.location).to_track_quat('-Z','Y').to_euler();o.data.energy=16000*s*(1-bpy.context.scene.get('nguon',0))
+        o=bpy.data.objects[f'cup-xe-{i}'];o.location=(x+(i-1)*1.5,-10.5,4.6);den=Vector((x*.38+(i-1)*.5,3.,1.7));o.rotation_euler=(den-o.location).to_track_quat('-Z','Y').to_euler();o.data.energy=4200*s*(1-bpy.context.scene.get('nguon',0))
         if khung is not None:o.keyframe_insert('location',frame=khung);o.keyframe_insert('rotation_euler',frame=khung);o.data.keyframe_insert('energy',frame=khung)

@@ -16,10 +16,10 @@ def vl_son(ten,f,nen='#8f877d',troc=.62,nh=.55,xam=.14):
     v=V(ten);o=v.toado('Object');A=v.n('HueSaturation',{'Saturation':1.25,'Value':1.,'Color':anh(v,f)}).outputs[0];k=v.on(1.6,10,o,.68);h=v.dai(k,troc,troc+.03);c=v.tron(xam,A,lin(nen));c=v.tron(h,c,v.tron(v.dai(v.on(4,8,o),.3,.7),lin(nen),lin('#6d665f')))
     c=v.tron(v.dai(v.on(.7,7,o,.6),.4,.75,0,.4),c,lin('#463b3a'),'MULTIPLY');b=v.on(14,8,o,.7)
     return v.dat(Base_Color=c,Roughness=v.dai(k,.3,.7,nh,nh+.3),Normal=v.bump(v.toan('SUBTRACT',v.toan('MULTIPLY',b,.5),v.toan('MULTIPLY',h,.8)),.5,.02))
-def vl_san():
-    v=V('san-son');o=v.toado('Object');A=v.n('HueSaturation',{'Saturation':1.25,'Value':.55,'Color':anh(v,'san.jpg')}).outputs[0];k=v.on(.55,9,o,.6);uot=v.dai(k,.53,.6);mon=v.dai(v.on(2.4,10,o,.7),.5,.62,0,.55);c=v.tron(mon,A,lin('#4a454f'));c=v.tron(v.dai(v.on(.9,8,o,.65),.35,.7,0,.45),c,lin('#5b5058'),'MULTIPLY')
+def vl_san(uot=.53,uot_nh=.05):
+    v=V('san-son');o=v.toado('Object');A=v.n('HueSaturation',{'Saturation':1.25,'Value':.55,'Color':anh(v,'san.jpg')}).outputs[0];k=v.on(.55,9,o,.6);uot=v.dai(k,uot,uot+.07);mon=v.dai(v.on(2.4,10,o,.7),.5,.62,0,.55);c=v.tron(mon,A,lin('#4a454f'));c=v.tron(v.dai(v.on(.9,8,o,.65),.35,.7,0,.45),c,lin('#5b5058'),'MULTIPLY')
     nut=v.dai(v.n('TexVoronoi',{'Vector':v.tron(.32,o,v.n('TexNoise',{'Vector':o,'Scale':1.1,'Detail':9.}).outputs[1]),'Scale':.55},feature='DISTANCE_TO_EDGE').outputs[0],0,.006,1,0);c=v.tron(v.toan('MULTIPLY',nut,.45),c,lin('#241d24'));c=v.tron(v.toan('MULTIPLY',uot,.5),c,lin('#1b1622'))
-    return v.dat(Base_Color=c,Roughness=v.dai(uot,0,1,.5,.05),Normal=v.bump(v.toan('MULTIPLY',v.toan('SUBTRACT',v.on(16,8,o,.7),nut),v.dai(uot,0,1,1,.04)),.35,.015))
+    return v.dat(Base_Color=c,Roughness=v.dai(uot,0,1,.5,uot_nh),Normal=v.bump(v.toan('MULTIPLY',v.toan('SUBTRACT',v.on(16,8,o,.7),nut),v.dai(uot,0,1,1,.04)),.35,.015))
 def vl_bt(ten='be-tong',a='#7c7681',b='#a09aa0'):
     v=V(ten);o=v.toado('Object');k=v.on(1.1,10,o,.65);vet=v.dai(v.on(2.2,8,v.toado('Object',(3,3,.18)),.6),.5,.75,0,.55);c=v.tron(vet,v.tron(v.dai(k,.3,.7),lin(a),lin(b)),lin('#3a343d'));return v.dat(Base_Color=c,Roughness=.85,Normal=v.bump(v.on(12,9,o,.7),.4,.02))
 def vl_go(ten,a,b,doc=(.8,9,9)):
@@ -38,11 +38,11 @@ def ong(ten,pts,r,m,kin=False,cyc=False):
 def vong(a,b,trung,n=24): return[(a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t-trung*4*t*(1-t))for t in(i/n for i in range(n+1))]
 def dung(gio='chieu',tap=None):
     """gio: chieu | dem | cup_dien. tap=2: thêm đồ và chỗ diễn của tập 2 (xem tap2.py, duong.py)"""
-    import duong as DG,tap2
-    t2=tap==2;cup=gio=='cup_dien';gio='dem'if cup else gio;by0,by1=(DG.BE['y0'],DG.BE['y1'])if t2 else(-2.2,.4)
+    import duong as DG,tap2,do_san
+    t2=tap==2;cup=gio=='cup_dien';gio='dem'if cup else gio;by0,by1=-2.2,.4
     bt=vl_bt();den=vl_nhua('nhua-den','#1d1a24',.45);tim=vl_nhua('mang-tim','#7a35d8',.35);thep=van.vl_kl('thep-ong','#b4b6c0',.25);go=vl_go('go-dan','#a9753f','#d9ab6c');gd=vl_go('go-thung','#4a2c1d','#84532f');vang=van.vl_kl('kl-vang','#e8b13a',.25);bia=vl_nhua('bia-cung','#b98a5a',.85,.6)
     H_=vl_sang('neon-hong','#ff2f86',16);N_=vl_sang('neon-ngoc','#19e6cc',12);B_=vl_sang('bong-den','#ffb45a',26)
-    tam('san',[(-7,-7,0),(7,-7,0),(7,13,0),(-7,13,0)],vl_san());tam('san-xa',[(-30,-20,-.01),(30,-20,-.01),(30,30,-.01),(-30,30,-.01)],bt)
+    tam('san',[(-7,-7,0),(7,-7,0),(7,13,0),(-7,13,0)],vl_san(*((.45,.10)if t2 else())));tam('san-xa',[(-30,-20,-.01),(30,-20,-.01),(30,30,-.01),(-30,30,-.01)],bt)
     tam('tuong',[(-8,5,0),(8,5,0),(8,5,5),(-8,5,5)],vl_son('tranh-tuong','tuong.jpg',troc=.66,xam=.05));hop('mu-tuong',16.2,.4,.16,bt,.02,(0,5.1,5.05))
     # ----- cầu vượt
     hop('mat-cau',9.6,30,.5,bt,.05,(0,0,8.1))
@@ -75,11 +75,12 @@ def dung(gio='chieu',tap=None):
     for yy in(y0+.1,(y0+y1)/2,y1-.1):ong('lan-can',[(xc-1.05,yy,zc),(xc-1.05,yy,zc+.85)],.024,thep)
     ong('lan-can',[(xc-1.05,y0+.1,zc+.85),(xc-1.05,y1-.1,zc+.85)],.024,thep)
     # ----- bệ mài và thanh trượt bên phải
-    sb=vl_son('son-be','hong.jpg','#8f8890',.6);o=hop('be-mai',.62,by1-by0,.42,sb,.015);u=o.data.uv_layers.new()
-    for p in o.data.polygons:
-        for i in p.loop_indices:c=o.data.vertices[o.data.loops[i].vertex_index].co;u.data[i].uv=((c.y+1.3)/2.6 if abs(p.normal.x)>.5 else(c.x+c.y)/2.6+.4,(c.z+.21)/.9+(.2))
-    vat(o,(2.35,(by0+by1)/2,.21))
-    for x in(-.31,.31):vat(hop('nep-thep',.05,by1-by0,.05,thep,.006),(2.35+x,(by0+by1)/2,.405))
+    if not t2:
+        sb=vl_son('son-be','hong.jpg','#8f8890',.6);o=hop('be-mai',.62,by1-by0,.42,sb,.015);u=o.data.uv_layers.new()
+        for p in o.data.polygons:
+            for i in p.loop_indices:c=o.data.vertices[o.data.loops[i].vertex_index].co;u.data[i].uv=((c.y+1.3)/2.6 if abs(p.normal.x)>.5 else(c.x+c.y)/2.6+.4,(c.z+.21)/.9+(.2))
+        vat(o,(2.35,(by0+by1)/2,.21))
+        for x in(-.31,.31):vat(hop('nep-thep',.05,by1-by0,.05,thep,.006),(2.35+x,(by0+by1)/2,.405))
     ong('thanh-truot',[(1.42,-3.4,0),(1.42,-3.4,.36),(1.42,-3.3,.42),(1.42,-.3,.42),(1.42,-.2,.36),(1.42,-.2,0)],.03,van.vl_kl('ong-vang','#f0b21c',.35,1.5,.35))
     # ----- bục DJ
     for i,x in enumerate((-1.2,0,1.2)):
@@ -134,11 +135,11 @@ def dung(gio='chieu',tap=None):
         o=xong('luong',bm,v.m);o.location=a;o.rotation_euler=(Vector(b)-Vector(a)).to_track_quat('Z','Y').to_euler();o.visible_shadow=o.visible_diffuse=o.visible_glossy=False
     k_=.1 if gio=='chieu'else .3
     for a,b,r_,h in(((-2.7,2.4,5.0),(.6,-1.2,0),1.7,'#ff2f86'),((2.7,2.4,5.0),(-.7,-1,0),1.7,'#19e6cc'),((0,.9,5.7),(0,2.8,1.2),.95,'#b58aff'),((-1.4,4.4,2.5),(-3.6,-1,6.2),.9,'#ff8a3a'),((1.4,4.4,2.5),(3.4,-1,6.2),.9,'#ff2f86')):
-        luong(a,b,r_,h,k_);vat(tron_xoay('den-san',[(.001,-.2),(.1,-.19),(.12,-.02),(.13,.0),(.1,.01)],den,24,'z'),a);bpy.context.scene.collection.objects[-1].rotation_euler=(Vector(b)-Vector(a)).to_track_quat('Z','Y').to_euler()
+        luong(a,b,r_,h,k_);do_san.den_roi(a,b,vl_sang('kinh-'+h,h,3))
     # ----- mic đứng, đèn rọi
     ong('chan-mic',[(.0,1.35,.03),(0,1.35,1.2),(0,1.2,1.32)],.013,thep);vat(tron_xoay('de-mic',[(.15,0),(.15,.02),(.03,.035)],den,40,'z'),(0,1.35,0));o=vat(tron_xoay('mic',[(.018,-.16),(.026,0),(.045,.02),(.05,.055),(.038,.09),(.01,.105)],thep,28,'z'),(0,1.12,1.37),(62,0,0));ong('day-mic',[(.0,1.33,1.15),(.05,1.33,.6),(.1,1.25,.05),(.35,1.0,.012),(.15,.7,.012),(.6,.75,.012),(.9,1.5,.012),(1.0,2.2,.012)],.009,den)
     # bìa cứng nhảy breakdance, dán băng keo
-    for x,y,r in(DG.BIA if t2 else((-.45,-1.35,8),(.5,-1.75,-11),(.1,-2.35,30))):hop_=vat(hop('bia',1.15,.85,.012,bia,.003),(x,y,.012+abs(r)*.0006),(0,0,r));[vat(hop('keo',.3,.07,.003,ke[3],.0),(sx*.55,sy*.3,.008),cha=hop_)for sx in(-1,1)for sy in(-1,1)]
+    for i,(x,y,r)in enumerate(DG.BIA if t2 else((-.45,-1.35,8),(.5,-1.75,-11),(.1,-2.35,30))):do_san.bia(i,x,y,r,.002+i*.008)
     # cát-sét
     g=nhom('cat-set',(-1.05,-3.75,.2),(0,0,24));vat(hop('c',.62,.2,.32,den,.03),cha=g)
     for x in(-.19,.19):
@@ -158,8 +159,8 @@ def dung(gio='chieu',tap=None):
     vat(hop('dai',.075,.075,.05,ke[0],.01),(0,0,.4),cha=g)
     k=van.dung();k.rotation_mode='XYZ';k.matrix_world=Matrix.Translation((1.98,-2.32,.425))@Matrix.Rotation(math.radians(68),4,'Z')@Matrix.Rotation(math.radians(0),4,'Y')@Matrix.Rotation(math.radians(-72),4,'X')@Matrix.Scale(.101,4)
     k.matrix_world=Matrix.Translation((1.79,-2.7,.2))@Matrix.Rotation(math.radians(-18),4,'Z')@Matrix.Rotation(math.radians(-14),4,'X')@Matrix(((0,1,0,0),(0,0,1,0),(1,0,0,0),(0,0,0,1)))@Matrix.Scale(.101,4);k.location.z=.42
-    for i in range(26):vat(tron_xoay('chai-son',[(.031,0),(.033,.01),(.033,.15),(.026,.17),(.012,.175),(.013,.2),(.001,.2)],ke[i%4]if i%5 else thep,18,'z'),((-2.9+rd.random()*.9,2.1+rd.random()*.6,0)if i<12 else(2.0+rd.random()*.7,-1.9+rd.random()*(1.88 if t2 else 2),.435)if i<17 else(rd.uniform(-1.9,1.9),rd.uniform(1.4,2.0),.033)),(0,0,0)if i<17 else(90,0,rd.random()*360))
-    for i in range(90):x,y=rd.uniform(-3.5,3.5),rd.uniform(-6,4.5);la=tam('la',[(-.035,0,0),(0,-.018,.008),(.035,0,.002),(0,.018,.01)],ke[2]if i%3 else gd);vat(la,(x,y,.012),(0,0,rd.random()*360),rd.uniform(.7,1.4))
+    for i in range(26):vat(tron_xoay('chai-son',[(.031,0),(.033,.01),(.033,.15),(.026,.17),(.012,.175),(.013,.2),(.001,.2)],ke[i%4]if i%5 else thep,18,'z'),((-2.9+rd.random()*.9,2.1+rd.random()*.6,0)if i<12 else((3.3+rd.random()*.4,-2.2+rd.random()*1.2,0)if t2 else(2.0+rd.random()*.7,-1.9+rd.random()*2,.435))if i<17 else(rd.uniform(-1.9,1.9),rd.uniform(1.4,2.0),.033)),(0,0,0)if i<17 else(90,0,rd.random()*360))
+    for i in range(90):x,y=rd.uniform(-3.5,3.5),rd.uniform(-6,4.5);la=do_san.la(i,ke[2]if i%3 else gd);vat(la,(x,y,.012),(0,0,rd.random()*360),rd.uniform(.7,1.4))
     # ----- dây đèn, dây vắt giày
     for a,b,t in(((-2.9,1.2,5.4),(2.9,1.2,5.4),.75),((-2.9,1.2,5.5),(.6,4.9,5.0),.5),((2.9,1.2,5.5),(-.8,4.9,5.0),.5),((-3.2,-6.8,5.7),(2.9,1.2,5.6),.9)):
         p=vong(a,b,t,30);ong('day-den',p,.008,den)
@@ -167,11 +168,7 @@ def dung(gio='chieu',tap=None):
     p=vong((-3,-1.2,6.0),(3.2,.2,6.2),.5,30);ong('day-giay',p,.006,den);trang=vl_nhua('de-trang','#eee6da',.5)
     for i,m in((11,ke[1]),(17,ke[0]),(21,ke[2])):
         for s in(-1,1):
-            x,y,z=p[i];g=nhom('giay',(x+s*.07,y,z-.5-.08*s),(s*8,58,s*25),1.25);ong('day',[(0,0,.42),(0,0,.1)],.004,trang);bpy.context.view_layer.update();col().unlink(bpy.context.scene.collection.objects[-1]) if False else None
-            bm=bmesh.new();V_=[]
-            for t,w,h in((-.13,.03,.13),(-.11,.042,.17),(-.05,.043,.17),(0,.042,.12),(.06,.047,.085),(.12,.045,.065),(.15,.025,.045)):V_.append([bm.verts.new((t,w*math.cos(a),.025+h*.5*(1+math.sin(a))))for a in(k/14*math.tau for k in range(14))])
-            for A,B in zip(V_,V_[1:]):[bm.faces.new((A[k],A[(k+1)%14],B[(k+1)%14],B[k]))for k in range(14)]
-            bm.faces.new(V_[0]);bm.faces.new(V_[-1]);xong('mu-giay',bm,m).parent=g;vat(hop('de',.31,.1,.035,trang,.014),(.01,0,.02),cha=g);ong('day-buoc',[(x,y,z),(x+s*.07,y,z-.42)],.004,trang)
+            x,y,z=p[i];g=do_san.giay(m,trang,ke[(i+1)%4]);vat(g,(x+s*.075,y+s*.02,z-.50-.09*s),(s*10,60,s*28),1.3);bpy.context.view_layer.update();ong('day-buoc',[(x,y,z),(x+s*.05,y,z-.2),tuple(g.matrix_world@Vector((.012,0,.163)))],.004,trang)
     # ----- đèn
     def dien(ten,k,loc,den_,e,mau,co=.3,goc=50,mo=.5):
         l=bpy.data.lights.new(ten,k);l.energy=e;l.color=lin(mau)[:3]

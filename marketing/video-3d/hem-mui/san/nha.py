@@ -67,3 +67,13 @@ def quanh():
     rao(7.6,-9,5.1,2.5,1);rao(-7.6,-9,5.1,2.4,-1);R=random.Random(8)
     for s in(-1,1):
         for i in range(8):nha(s*(11.2+R.random()*1.2),-10+i*2.25,R.choice((5.6,6.4,7.6,8.8)),2.15,3.2,-90*s,hat=i*3+(s>0)*5+1,sang=.45)
+    sat=_bo()['sat'];bt=S.vl_bt('be-tong-cot');R=random.Random(4)          # cột điện và bó dây hai bên
+    for s in(-1,1):
+        Y=(-11.5,-3.6,3.9,11.);X=s*8.7
+        for y in Y:
+            g=Gom();g.tru((0,0,0),(0,0,7.6),.15,bt,14,.10)
+            for z in(7.2,6.6):g.hop(0,0,z,1.3,.09,.09,sat);[g.tru((a,0,z+.04),(a,0,z+.20),.035,_bo()['khung'],10,.02)for a in(-.55,-.2,.2,.55)]
+            g.hop(-s*.02,-.24,2.6,.42,.24,.6,_bo()['khung']);g.tru((0,-.16,5.6),(0,-.16,5.9),.16,sat,14);S.vat(g.xong('cot-dien'),(X,y,0),(0,0,R.uniform(-4,4)))
+        for a,b in zip(Y,Y[1:]):
+            for k in range(11):dx=(-.55,-.2,.2,.55)[k%4]if k<8 else R.uniform(-.1,.1);z=7.4 if k<4 else 6.8 if k<8 else 5.7-.12*(k-8);S.ong('day-dien',S.vong((X+dx,a,z),(X+dx,b,z+R.uniform(-.05,.05)),R.uniform(.25,.75),18),.011 if k<8 else .02,bpy.data.materials['nhua-den'])
+            S.ong('day-dien',S.vong((X,b,5.8),(s*4.6,b+R.uniform(-2,2),7.3),.6,18),.014,bpy.data.materials['nhua-den'])
