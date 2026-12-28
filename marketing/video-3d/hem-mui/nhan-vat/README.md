@@ -1,0 +1,51 @@
+# Nhân vật Hẻm Mùi, dựng thẳng trong Blender
+
+| File | Để làm gì |
+|---|---|
+| `chung.py` | Bộ khung chung: khối, lông, xương, khuỷu gối tự gập, mắt, miệng, lò xo, chất liệu, cảnh chụp thử |
+| `be_de.py` | Bé Dê. Mẫu để chép khi dựng bạn khác |
+| `thu.py` | Chụp thử một dáng |
+
+Cần `pip install bpy==5.1.2 numpy scipy scikit-image pillow` (Python 3.13).
+
+```
+python thu.py ra.png --goc 34,chinh --long 1 --ti .5 --mau 16 --p "mieng=(.95,.12,0),miT=.1,miP=.1"
+```
+Góc: `chinh 34 34t nghieng mat mat0 tay`. Lông: 0 không, 1 cảnh rộng, 2 cận.
+
+## Dùng trong cảnh
+```python
+from chung import *; import be_de
+d = be_de.dung(long=1)
+def dien(k): return dict(goc=(0,0,0,.3), mieng=SAU_HINH['A'], nhin=(.4,0))
+d.dien(dien, 0, 240, fps=24)   # tính trước tai, đuôi, mặt dây văng theo người
+d.khung(57)                    # đặt đúng khung 57, khung nào trước cũng được
+```
+Hoặc `d.dat(khung, **thông_số)` nếu không cần đồ văng.
+
+## Thông số
+z lên trời, nhân vật nhìn về -y, bên trái của nó (T) là +x. Không truyền thì về dáng nghỉ của nhân vật.
+
+| Nhóm | Thông số |
+|---|---|
+| Thân | `goc`(x,y,z,xoay) · `hong bung nguc co dau`(3 góc rad, x dương là gập tới trước) · `nen` (-.2 bẹp, .2 dãn) · `dich_hong`(x,y,z): **ngồi, nhún thì hạ cái này**, đừng hạ `goc` |
+| Tay chân | `tayT tayP chanT chanP`: điểm đích (x,y,z) theo gốc nhân vật, hoặc `('dau',(x,y,z))` để tay dính vào đầu · chân thêm (gập mũi, xoay mũi) · `khuyuT khuyuP goiT goiP`: hướng khuỷu chĩa · `cotayT cotayP` · `bantayT bantayP` 0 xòe, 1 nắm |
+| Mắt | `nhin`(ngang,dọc -1..1) · `miT miP` 0 mở, 1 nhắm · `miduoi` mí dưới đẩy lên · `tron` trợn |
+| Mày | `mayT mayP` -1..1 · `nghieng` dương là lo, âm là quạu |
+| Miệng | `mieng`(mở, ngang, chu), có sẵn `SAU_HINH` · `cuoi` -1..1 · `lech` · `ma` phồng má |
+| Khác | `tai` -1..1 · `gio`(x,y,z) · `cam_day` 1 tay cầm dây tai nghe, 0 dây thả vào túi |
+
+Gắn đồ: `d.diem('tayT')`, `'tayP'`, `'lung'`, `'dau'` trả về vị trí sau khi `dat`.
+
+## Dựng bạn khác
+1. Chép `be_de.py`. Sửa khớp trong `s.J`, đổi các hàm `*_sdf` (đầu, thân, quần).
+2. `s.gan(lưới, 'tên xương')` cho món cứng, `s.gan(lưới, trong_so(...))` cho món mềm.
+3. `s.them_long(lưới, dai, day, chai, mau)`. Mặt trơn như Trâu, Rùa thì bỏ.
+4. Đồ văng: khai `s.keo['tên']=(xương, gốc, ngọn, LoXo(tần số, tắt dần))` rồi dùng `uon()`.
+5. `DauMieng` chỉ cần đầu nhìn từ tâm ra không bị khuất. Mỏ thì dựng hai lưới riêng, mỏ dưới quay bằng `s.dm.ham(mở)`.
+
+## Bẫy đã gặp
+- Sợi lông gốc dài 0 vẫn mọc: phải bỏ gốc ngắn hơn .003, không thì có sợi trắng lạc ngang mặt.
+- Vân dệt sọc nhỏ hơn hai điểm ảnh thành vòng đồng tâm. Dùng nhiễu mịn.
+- Mặt nạ hàm phẳng thì miệng há thành cái hộp. Độ há phải theo hình elip.
+- Hốc mắt: gộp mềm nhãn cầu vào đầu trước, rồi cho mí lặn xuống dưới da, mới hết vành kính.
