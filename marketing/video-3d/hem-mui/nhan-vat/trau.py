@@ -546,7 +546,8 @@ class Trau:
 
     # ---- miệng: khoang tối, môi, răng, lưỡi; dựng lại mỗi khi đổi hình ----
     def _mieng(s,mo,ngang,chu,cuoi):
-        khoa=(round(mo,3),round(ngang,3),round(chu,3),round(cuoi,3))
+        lech=getattr(s,'lech',0)
+        khoa=(round(lech,3),round(mo,3),round(ngang,3),round(chu,3),round(cuoi,3))
         if khoa==s.mieng_cu:return
         s.mieng_cu=khoa
         for o in s.mieng_vat:
@@ -558,7 +559,7 @@ class Trau:
             if h[0] is None:h=s.cay_mom.find_nearest(C+V((x,-.95,z)))
             return h[0]+V((0,-lop,0))
         def mep(u,tren): # u từ -1 tới 1 dọc miệng
-            x=u*w;cong=cuoi*.055*(u*u-.35)
+            x=u*w;cong=cuoi*.055*(u*u-.35)+lech*.034*(u*abs(u)+.25*u)
             tron_=math.sqrt(max(0,1-u*u))**(1.0 if chu>.5 else .8)
             return x,z0+cong+(cao*.22*tron_+chu*.02*tron_ if tren else -cao*.88*tron_-chu*.02*tron_)
         N=28;U=[-1+2*i/N for i in range(N+1)]
