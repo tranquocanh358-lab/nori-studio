@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12/2026, 02:30 ICT · T0 – chờ đăng nhập Facebook
+- Đọc đề T0 và bài 1; chủ duyệt tạo Trang và đăng bài 1 lúc 12:00 hôm nay. Chưa có phép trực tiếp cho bài 2–3.
+- Kiểm [bảng giá hãng](https://ladipage.vn/banggia) 29/12: Starter 0đ, Core 3.360.000đ/năm, thanh toán 12 tháng, không đổi giá niêm yết. Đã lấy đủ ảnh `dai-dien.jpg`, `bia.jpg`, `bai-1.png`.
+- Facebook chuyển đến màn đăng nhập khi mở danh sách Trang; Metricool chỉ có thương hiệu Mùi Aura, không dùng để đăng nhầm. Đã mở quyền đăng nhập cho chủ. Chưa tạo Trang, chưa lên lịch/đăng, chưa có link. Tiếp tục khi chủ tự đăng nhập; kiểm lại bảng giá trước giờ đăng.
+
 ## Ca tối 28/12/2026 · 21:00
 - Xong: N5 `230b256` (12 khung, 827.696 byte); H5 tập 2 `c0e0a91`; H7 10 chuyện `5b24f4d`; H8 8 nhãn `591ae69`. Đã đọc lại mỗi bài.
 - Vướng: không thiếu dữ liệu để nộp phác; chưa có bằng chứng nhãn nào thuê kênh nhỏ, chưa có số K2 đúng mốc.
