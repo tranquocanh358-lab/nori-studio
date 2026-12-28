@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12/2026, T0 · cả ba bài đã hẹn trên Trạm 0 Đồng
+- Chủ đã duyệt trực tiếp bài 2 và 3 lúc 02:38. Facebook xác nhận “Đã lên lịch đăng bài viết của bạn” từng bài, đọc lại cả 3 ô 12:00 giờ Indochina Time (Asia/Saigon) trong lịch gốc của [Trang Trạm 0 Đồng](https://www.facebook.com/profile.php?id=61597821166282).
+- 29/12 · 12:00 · Đừng mua · `bai-1.png`; 30/12 · 12:00 · Phép chia trước khi trả tiền · `bai-2.png`; 31/12 · 12:00 · Gói 0đ được tới đâu · `bai-3.png`. Kiểm lại bài 2 “Ngày mai lúc 12:00”, bài 3 “31 Tháng 12 lúc 12:00”, đúng nguyên văn, ảnh, dòng Quảng cáo đầu, link, công khai; không boost/WhatsApp/gắn thẻ. Chưa công khai thực tế, không bịa URL bài.
+- Trưa 29/12 kiểm giá trước và 12:15 mở bài thật, bấm link tới trang đích; cập nhật sổ. Kiểm giá/giới hạn trước hai ngày còn lại; nếu đổi thì dừng và báo. Lưu ý Claude: bài 2 phép chia đúng 48, nhưng “hòa vốn” chỉ đúng nếu 70.000đ là khoản tiết kiệm hoặc lãi đóng góp thực tế trên mỗi đơn tăng thêm; CPA đơn thuần không đủ. Đã giữ nguyên theo duyệt; nếu muốn sửa câu này cần chủ duyệt lại. Không tự đổi bài.
+
 ## 29/12/2026, T0 · Trang Trạm 0 Đồng đã tạo, bài 1 đã hẹn
 - [Trang mới](https://www.facebook.com/profile.php?id=61597821166282), asset ID 1569527712907083; hạng mục Dịch vụ tiếp thị qua Internet. Đã tải đúng ảnh đại diện và bìa, lưu tiểu sử 96 ký tự và website Trạm 0đ; bỏ qua WhatsApp/mời bạn và email quảng cáo, không công khai thông tin liên hệ cá nhân. Mùi Aura giữ nguyên.
 - Bài 1 “Đừng mua” nguyên văn, dòng Quảng cáo đầu, ảnh `bai-1.png`, đối tượng Công khai, không boost. Facebook báo “Đã lên lịch đăng bài viết của bạn”; kiểm lại [lịch gốc](https://www.facebook.com/professional_dashboard/content_calendar/) thấy ô thứ Ba 29/12, 12:00 (Indochina Time Asia/Saigon), Trạm 0 Đồng và đúng nội dung. Chưa có URL công khai bài vì chưa tới giờ.
