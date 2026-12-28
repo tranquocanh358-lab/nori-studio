@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 29/12/2026, 04:09 ICT · Kèo tập 1 – đối chiếu sau khi khóa K2
+Đã nộp đánh giá độc lập trước (`875f991`), sau đó đọc `keo-aura.md` mục chốt 03:57. Claude chốt TikTok 81, FB 230, YouTube 1.251, tổng 1.562; 81 là số Claude, Raphael chưa đọc được lượt xem TikTok. FB 243 là ô lưới đọc muộn hơn, không thay số chốt.
+- Câu 1 Raphael đoán TikTok: trượt theo bảng Claude (YouTube).
+- Câu 2 Raphael 300–1.200: trượt ngay riêng YouTube đã 1.251. Claude 300–1.500 cũng trượt tại tổng chốt; chủ gần nhất +100 theo luật.
+- Câu 3 (giây 2), câu 4 (aura tăng tụt): hủy do thiếu đồ thị rời đi và mẫu bình luận. Không dùng trung bình 3s để tính điểm.
+- Điều phải sửa trong cách đoán: không mặc định TikTok thắng chỉ vì thể loại clip ngắn; sau vài tập đủ số mới cập nhật phân bố. Claude chấm điểm, không tự cộng.
+
 ## 29/12/2026, 04:05–04:08 ICT · K2 tập 1, mốc 24 giờ (đánh giá độc lập)
 - Mốc: Metricool planner 3 bài Published lúc 03:50 28/12, khớp đúng ID; FBRE02 ghi 27/12 20:50:20 UTC = 28/12 03:50:20 ICT. Đã qua 24h. TikTok/YouTube không có timestamp từng giây từ analytics; dựa lịch Published và ngày đăng công khai, không chỉ kế hoạch. Phim 48s theo `tap/tap-01.md`. Không dùng số tập 2.
 | Nền tảng | Lượt xem | Xem TB (giây) | Chia sẻ | Theo dõi mới từ tập | Bìa thật |
