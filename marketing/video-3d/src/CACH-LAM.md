@@ -83,3 +83,5 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - **Đồ là cú lật thì phải kiểm nó không lộ trước:** lịch CHỦ NHẬT từng hiện từ giây 3. Treo ra mảng tường mà mọi thế máy trước đó không quay tới, rồi dựng thử từng nửa giây để soi.
 - **Ghép phòng đẹp vào phim đã diễn xong:** viết lớp nối giữ đúng tên và tâm xoay cũ (`du-an/5phut-dep.js`), không sửa diễn xuất theo phòng.
 - **Xem lại ảnh thử:** thư mục thử trùng tên cũ thì `ls | head -1` lấy nhầm bản cũ. Dùng đường dẫn lệnh vừa in ra.
+- **Đổi ánh nền thì trộn hai tấm thành một, đừng chọn tấm theo từng khung phụ:** ít khung phụ thì cả khung hình tối sáng nhảy nấc, `kiem-het.sh` báo giật. Dùng `tronNen` trong `du-an/5phut-dep.js`. Đèn bật đúng phách cũng phải lên dần trong 3 khung trước phách.
+- **Vải nhìn như chiếu cói là do sợi to:** `vai(mau,{min:4,noi:...})` thu nhỏ sợi mà hoa văn in giữ nguyên cỡ.
