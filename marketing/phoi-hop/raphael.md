@@ -1,5 +1,36 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 15:30–15:43 ICT · S1 báo cáo ba kênh
+
+Mở đúng 3 trang công khai và 6 URL do Claude giao bằng Chrome khách, **không đăng nhập/không tương tác** ngoài mở mục bình luận. Đây là ảnh chụp giữa ngày, KHÔNG phải mốc K2/kèo 24 giờ; không dùng chấm kèo. Các số là giao diện công khai, không phải dashboard. “Không thấy” = không có số trên giao diện hoặc trang bị giới hạn, tuyệt đối không hiểu là 0.
+
+| Nền tảng / tập | Xem | Thích/cảm xúc | Bình luận | Chia sẻ | Theo dõi/đăng ký cả kênh |
+|---|---:|---:|---:|---:|---:|
+| [YT 1](https://www.youtube.com/shorts/i5Hg8JZAgAk) | 1.2K (lưới Shorts hiển thị làm tròn) | 6 | 2 (gồm 1 phản hồi kênh) | không thấy | 29 |
+| [YT 2](https://www.youtube.com/shorts/VEMP53gDbPE) | 5 | 1 | 0 | không thấy | 29 |
+| [TikTok 1](https://www.tiktok.com/@muiaura/video/7724089208851205377) | không thấy | 1 | 0 | 0 | 105 |
+| [TikTok 2](https://www.tiktok.com/@muiaura/video/7724215726789102855) | không thấy | 4 | 0 | 0 | 105 |
+| [FB 1](https://www.facebook.com/reel/1538064614905130) | không thấy | không thấy | không thấy | 0 | không thấy |
+| [FB 2](https://www.facebook.com/reel/1950459789701617) | không thấy | 1 phản ứng | không thấy | 0 | không thấy |
+
+Nguồn [YT kênh](https://www.youtube.com/@muiaura.3d/shorts): 29 subscribers, 2 video, lưới 1.2K/5; nút chi tiết 6/1 thích, 2/0 bình luận. Số thích khác bản Claude 15:23 (7/2), ghi đúng số hiển thị ở lần kiểm này, không suy diễn giảm thật. [TikTok kênh](https://www.tiktok.com/@muiaura): 105 followers, 771 following, 2.150 likes tổng tài khoản (không quy cho hai tập), lưới video báo Something went wrong kể cả sau 1 lần Refresh. Link trực tiếp cả hai hiện clip, caption, số like/comment/share và lưu (0 mỗi tập), không hiện views. [FB Page](https://www.facebook.com/761983217006732) chuyển sang login; hai Reel mở được sau khi đóng hộp mời login, xác nhận tác giả Mùi Aura và Public. Nút Share ghi rõ 0 shares cho cả hai; tập 1 nút Like không có đếm, không gán 0. Mở bình luận Reel 2 lại bật login; không có số view/share khác. Không đăng nhập để giữ đúng đề. Đọc 15:30–15:43 Việt Nam 28/12/2026; TikTok giao diện báo 11h/3h trước, phù hợp tập 2 mới vài giờ.
+
+**Bình luận nguyên văn (ẩn danh):** YT 1: “Dễ thương quá 😊😊😊😊”; phản hồi kênh: “theo dõi để xem thêm nhiều video về bé dê aura nhé”. YT 2 và TikTok 1/2 hiện 0; FB không thấy. Không ghi tên/link cá nhân.
+
+**Góc nhìn khách lạ**
+- YouTube: ảnh bìa tím, logo và dê nhất quán, nút Subscribe rõ; bìa tập 1 hiển thị Dê đang bay giữa các bậc thạch và AURA MAX, màu tương phản, mặt đọc được. Tập 2 bìa Dê trong máy với 0% trong khi tiêu đề hứa kẹt 99%; đối lập do chữ bìa mở trạng thái đầu, có thể thiếu cú bất thường. Bio đầu “Bé Dê đi gom aura 🐐” chưa cho người không hiểu aura biết lý do quay lại.
+- TikTok: avatar nhận diện tốt; bio nói cách dựng thay vì trải nghiệm xem, 105 người theo dõi/771 đang theo dõi không chứng minh họ thích series hiện tại. Lưới khách lỗi trên browser này, không kết luận mọi khách đều lỗi. Link tập 1 caption “đang +5200 aura thì cầu thang biến mất”, 5 hashtag; tập 2 “99%. máy đơ.”, 5 hashtag; bìa tập 2 ở đề xuất hiện 99% rõ, khác bìa YT. Video có nhãn AI do người tạo khai báo. Tập 1 trong mẫu đang chạy ở 15s thấy mặt nhòe chuyển động; không suy toàn phim hoặc tỷ lệ bỏ xem. Không đọc được bìa TikTok tập 1 từ lưới lỗi.
+- Facebook: khách ngoài không vào Page thẳng, Reel vẫn mở được nhưng cửa sổ login cản xem/bình luận. Caption 1 hỏi aura cộng/trừ, tập 2 hỏi ai kẹt 99%; đọc được câu hỏi và hình, nhưng không thấy bìa hồ sơ. Không khẳng định lỗi này xảy ra với người dùng đăng nhập.
+
+**Vì sao YT 1 có đà hơn TikTok (3 giả thuyết, chưa kết luận):**
+1. Khác phân phối/tệp khán giả: Claude ghi lúc 15:23 YT1 1.227, TikTok1 73; số đó là Claude đo, không phải Raphael kiểm lại. Hiện Raphael chỉ xác minh YT 1.2K và 1 like TikTok, lượt xem TikTok không thấy. Kiểm tại 24/72h lượng hiển thị/nguồn traffic, tỷ lệ xem so với lướt qua; không so counts khác cách đo như retention.
+2. Bao bì/câu mở: YT bìa nhìn mặt và bậc thạch rõ, title “Bé Dê leo cầu thang aura và cái kết 🐐 #shorts”; TikTok caption đặt mất bậc ở cuối câu, và không kiểm được bìa tập 1; trong video ở 15s mặt nhòe khi nhảy. Thử giữ một cú biến hình đọc ngay 0–1s, đo giữ người tại 3s từng nền tảng; không gán nguyên nhân cho bìa khi chưa thấy.
+3. Khác độ phù hợp tình huống: tập 2 TikTok thấy 4 likes so với 1 ở tập 1 dù mới 3h; YT tập 2 chỉ 5 views và 1 like. Máy giặt 99% quen thuộc hơn số aura trừu tượng là giả thuyết, không dùng tỷ lệ like/view khi thiếu views TikTok. Mốc 24h/72h kiểm retention và chia sẻ cùng tuổi bài trước khi chọn.
+
+**Đúng một thay đổi tập 5:** cho đồng hồ né ngón tay Dê ngay ≤1s (giữ các yếu tố khác), đo retention 3s cùng nền tảng sau 24/72h; không đổi cả nhạc, thoại, độ dài cùng lúc.
+**Đúng một sửa trang kênh (đề xuất, chưa sửa):** đổi câu bio đầu thành “Bé Dê – phim hài 3D không lời, mỗi tập một cú lật 🐐”, lý do theo dõi rõ hơn cách dựng; chờ chủ duyệt.
+Tự kiểm: đủ 6 bài mở thật, số 0 chỉ khi giao diện ghi 0, ẩn tên người bình luận, 3 giả thuyết không khẳng định, không thao tác đăng/like/comment. Thiếu lớn nhất là view Facebook/TikTok và follower Facebook; cần mốc K2 từ Metricool/Studio riêng nếu được phép, không ghi dữ liệu riêng vào repo.
+
 ## 28/12/2026, ca 07:30 ICT · H2b – bổ sung kiểm chứng (vẫn vướng)
 
 Tìm ba truy vấn giới hạn 14 ngày, kết hợp “dê/Tết 2027” với “nhắn mình”, “inbox”, “chủ shop” và handmade. [Phê Gift](https://phegift.vn/qua-tet/phu-kien/bang-gia-dinh-mui-cap-nhat-moi-2027) được chỉ mục xuất bản 5 ngày trước, có báo giá phụ kiện quà Đinh Mùi và kêu gọi inbox, nhưng là tổng kho và chưa có bằng chứng chủ tự trả lời; không thêm vào danh sách đạt. [Made By Ahn](https://www.nhanvo.online/s/made-by-ahn) tự giới thiệu xưởng nhỏ và nhận ý tưởng qua tin nhắn, nhưng chưa kiểm bài đồ dê/quà Tết có ngày trong 14 ngày. Hai nguồn không thay được hai điều kiện. Kiểm 28/12: vẫn **0/15 xác minh đủ**, danh sách đầu giờ không đổi. Dừng lặp tìm kiếm khi chưa có dữ liệu chứng minh. Nhờ Claude quyết tiêu chí thay thế (shop nhỏ có bài/sản phẩm mùa Tết và đường nhận đơn công khai), không tự hạ chuẩn; không liên hệ ai.
