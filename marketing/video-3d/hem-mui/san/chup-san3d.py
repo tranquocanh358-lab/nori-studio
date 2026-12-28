@@ -15,9 +15,14 @@ for q in V[6].split():
     elif k=='lua':import do_san;d=duong.duong_de(float(x));do_san.tia_lua(float(x),(d.p[0],d.p[1],d.p[2]+.01),d.h)
     elif k=='bac':import tap2;tap2.vet(float(x),'bac')
     elif k=='an':import tap2;tap2.an(x)
+    elif k=='phan':import phan;a,b=x.split('=');phan.ve('phan-'+a,float(b))
+    elif k=='cho':
+        for ai in(x.split(',')if x else may.CHO[goc]):
+            X,Y,h=may.CHO[goc][ai];h=math.radians(h);getattr(nguoi,ai)((X,Y,0),(-math.sin(h),math.cos(h),0))
     elif k=='dung':nguoi.de([float(e)for e in x.split(',')])
 print('dựng khối',round(time.time()-t,1),len(bpy.data.objects))
 a,b,f=MAY[goc];c=bpy.data.cameras.new('c');c.lens=f;C=bpy.data.objects.new('c',c);S.collection.objects.link(C);C.location=a;C.rotation_euler=(Vector(b)-Vector(a)).to_track_quat('-Z','Y').to_euler();S.camera=C
+if goc in may.NET:c.dof.use_dof=True;c.dof.focus_distance,c.dof.aperture_fstop=may.NET[goc]
 R=S.render;R.engine='CYCLES';y=S.cycles;y.samples=mau;y.use_denoising=True;y.max_bounces=5;y.diffuse_bounces=3;y.sample_clamp_indirect=6;R.resolution_x=int(1080*tl);R.resolution_y=int(1920*tl);R.threads_mode='FIXED';R.threads=2;S.view_settings.view_transform='AgX';S.view_settings.look='AgX - Medium High Contrast';S.view_settings.exposure=.1
 R.filepath=ra;t=time.time();bpy.ops.render.render(write_still=True);
 import numpy as np;from PIL import Image,ImageFilter

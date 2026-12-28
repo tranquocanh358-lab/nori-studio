@@ -28,3 +28,18 @@ def vit(p,h=(0,1,0),n=(0,0,1),van=True):
         for x in(-.1,.1):
             for y in(-.2,.2):_cau(g,(x,y,.03),(.018,.03,.03),mo)
     return _dat(g,p,h,n)
+def _kieu(cao,than,dau,phu,them):
+    """khối người đơn giản theo chiều cao, để giữ chỗ và bóng dáng"""
+    def f(p,h=(0,-1,0),n=(0,0,1)):
+        a=S.vl_nhua('nv-'+than,than,.8);b=S.vl_nhua('nv-'+dau,dau,.8);c=S.vl_nhua('nv-'+phu,phu,.6);g=S.nhom('nv');k=cao
+        for s in(-1,1):_cau(g,(s*.12*k,0,.13*k),(.075*k,.08*k,.15*k),c);_cau(g,(s*.24*k,.03*k,.47*k),(.05*k,.055*k,.15*k),a,(0,s*-25,0))
+        _cau(g,(0,0,.44*k),(.20*k,.17*k,.22*k),a);_cau(g,(0,.03*k,.80*k),(.14*k,.14*k,.15*k),b);_cau(g,(0,.17*k,.77*k),(.08*k,.09*k,.055*k),c);them(g,k,a,b,c);return _dat(g,p,h,n)
+    return f
+def _sung(g,k,a,b,c):
+    for s in(-1,1):S.ong('nv',[(s*(.10+.24*math.sin(t))*k,0,(.88+.10*(1-math.cos(t)))*k)for t in(i/10*2.2 for i in range(11))],.026*k,c).parent=g
+def _mao(g,k,a,b,c):
+    m=S.vl_nhua('nv-mao','#e0242c',.7)
+    for i in range(4):_cau(g,(0,(.10-.07*i)*k,(.97-.02*abs(i-1))*k),(.022*k,.045*k,.065*k),m)
+    for i in range(5):_cau(g,(0,-.26*k,(.40+.07*i)*k),(.02*k,.16*k,.03*k),m,(-20-15*i,0,0))
+def _mai(g,k,a,b,c):_cau(g,(0,-.13*k,.45*k),(.23*k,.13*k,.26*k),c);_cau(g,(0,-.04*k,.97*k),(.06*k,.06*k,.05*k),S.vl_nhua('nv-toc','#d8d6da',.8))
+trau=_kieu(1.9,'#24513a','#5b5a66','#33323c',_sung);ga=_kieu(1.5,'#a52430','#d9702c','#f0a020',_mao);rua=_kieu(1.0,'#7a4a90','#8fae5c','#66703c',_mai)

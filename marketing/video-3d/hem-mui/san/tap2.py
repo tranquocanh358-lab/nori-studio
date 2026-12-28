@@ -122,7 +122,7 @@ def them(go,thep):
     # vệt mâm: 'ngoc' đang cháy trong tối, 'bac' là vệt xước còn lại. vet(t) cho hiện tới đâu theo giờ của duong_de
     global _MOC;_MOC=[(gio[i],L(cot[:i+1])/l2)for i in range(len(cot))]
     _vet('vet-ngoc',_vl_ngoc(),.010,cot,0,l2,.46,'cot');_vet('vet-bac',_vl_bac(),.008,cot,0,l2,.26,'cot');vet(0,'ngoc');vet(0,'bac')
-    a0,a1=math.radians(226),math.radians(264);z0,z1=.86,1.34;luoi('phan-47',[[(D.COT[0]+(D.COT[2]+.003)*math.cos(a0+(a1-a0)*i/16),D.COT[1]+(D.COT[2]+.003)*math.sin(a0+(a1-a0)*i/16),z)for z in(z0,z1)]for i in range(17)],[[(i/16,j)for j in(0,1)]for i in range(17)],vl_dan('phan','phan47.png',nh=.9))
+    import phan;phan.tren_san();phan.tren_cot()
 # ----- cúp điện
 CHU_KY=2.9
 def _dien(ten,k,loc,den,e,mau,co=.3,goc=50,mo=.5):
@@ -144,6 +144,14 @@ def dung_cup():
                     m['co_dien']=n.inputs['Emission Strength'].default_value;n.inputs['Base Color'].default_value=[c*.22 for c in n.inputs['Emission Color'].default_value[:3]]+[1];n.inputs['Roughness'].default_value=.2
                 if n.type=='BSDF_PRINCIPLED'and(m.name.startswith('cs')or m.name=='nha-den'):m['co_dien']=n.inputs['Emission Strength'].default_value;m['con']=.12
                 if n.type=='EMISSION'and m.name.startswith('luong'):m['co_dien']=1.;m['mau']=list(n.inputs[0].default_value)
+    # bớt sáng, bớt rực màu sơn phía sau khi cúp điện: (độ rực, độ sáng) lúc muc=0
+    for ten,(sa,va)in{'tranh-tuong':(.62,.20),'son-ban':(.62,.20),'son-cot':(.75,.50),'ket0':(.65,.24),'ket1':(.65,.24),'ket2':(.65,.24),'ket3':(.65,.24)}.items():
+        m=bpy.data.materials.get(ten)
+        if not m:continue
+        t=m.node_tree;b=next(n for n in t.nodes if n.type=='BSDF_PRINCIPLED').inputs['Base Color'];h=t.nodes.new('ShaderNodeHueSaturation');h.name='toi'
+        if b.links:t.links.new(b.links[0].from_socket,h.inputs['Color'])
+        else:h.inputs['Color'].default_value=b.default_value
+        t.links.new(h.outputs[0],b);m['toi']=(sa,va)
     nguon(0);den_xe(.75)
 def nguon(muc,khung=None):
     k=lambda o,p:khung is None or o.keyframe_insert(p,frame=khung)
@@ -157,6 +165,9 @@ def nguon(muc,khung=None):
             for n in m.node_tree.nodes:
                 if n.type=='BSDF_PRINCIPLED':n.inputs['Emission Strength'].default_value=m['co_dien']*(m.get('con',0)+(1-m.get('con',0))*muc);k(n.inputs['Emission Strength'],'default_value')
                 if n.type=='EMISSION':n.inputs[0].default_value=[c*muc for c in m['mau'][:3]]+[1];k(n.inputs[0],'default_value')
+        if'toi'in m:
+            h=m.node_tree.nodes['toi']
+            for i,x in zip(('Saturation','Value'),m['toi']):h.inputs[i].default_value=x+(1-x)*muc;k(h.inputs[i],'default_value')
     for ten,s in(('son-da-quang',5.),):
         m=bpy.data.materials.get(ten)
         if m:

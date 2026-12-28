@@ -58,10 +58,10 @@ def dung(gio='chieu',tap=None):
                 for i,q in zip(p.loop_indices,a):u.data[i].uv=(q*1.4,me.vertices[me.loops[i].vertex_index].co.z/6.1)
             vat(o,(x,y,0))
     # nhà ống sau tường
+    import nha
     for i in range(9):
-        h=5.6+rd.random()*3.4;x=-9+i*2.2;hop('nha',2.0,3,h,vl_nhua(f'nha{i}',['#d98a5a','#8a6bb0','#d9707f','#5f9a96','#e0b060'][i%5],.8),.02,(x,9.5+rd.random()*3,h/2))
-        for k in range(2):
-            if rd.random()<.75:hop('cua-so',.5,.05,.7,vl_sang(f'cs{i}{k}','#ffcf80',2.2),.0,(x-.45+k*.9,7.95,h-1.1))
+        h=5.6+rd.random()*3.4;x=-9+i*2.2;y=9.5+rd.random()*3;nha.nha(x,y,h,2.06,3.,0,hat=i*2+1,sang=.6)
+        for k in range(2):rd.random()
     # ----- dốc cong bên trái
     R=2.1;n=26;y0,y1=-2.9,.7;xt=-1.2;pr=[(xt-R*math.sin(a),R-R*math.cos(a))for a in(i/n*1.33 for i in range(n+1))];xc,zc=pr[-1];bm=bmesh.new();l=bm.loops.layers.uv.new();A=[bm.verts.new((x,y0,z+.012))for x,z in pr];B=[bm.verts.new((x,y1,z+.012))for x,z in pr]
     for i in range(n):
