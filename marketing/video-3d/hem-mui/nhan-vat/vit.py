@@ -368,10 +368,10 @@ class Vit:
         day = vl('2B2622', .8, .3, 300)
         for b in (-1, 1):
             tren = []
-            for x, y, z in [(.195, .01, .915), (.20, .01, .84), (.18, -.025, .76), (.125, -.07, .71), (.06, -.10, .685), (0, -.11, .678)]:
+            for x, y, z in [(.19, .045, .915), (.195, .045, .84), (.175, .01, .755), (.125, -.055, .708), (.06, -.095, .685), (0, -.108, .678)]:
                 p, n, *_ = s.bvh.find_nearest(V((b * x, y, z)))
                 tren.append(p + n * .012)
-            s.quai.append(ong('quai', tren, [.0055] * len(tren), day, 8))
+            s.quai.append(ong('quai', tren, [.0045] * len(tren), day, 8))
         s.khoa = khoi('khoa', [((0, s._mat_da(0, .69).y - .012, .69), (.022, .012, .016))], s.den, .004)
 
     # --- tay chân ---
@@ -576,9 +576,10 @@ class Vit:
             h = V((nhin[0] * .45 - b * .06, -1, nhin[1] * .4)).normalized()
             q = h.to_track_quat('Z', 'Y').to_matrix().to_4x4()
             e['trong'].matrix_world = e['nguoi'].matrix_world = D @ T(*c) @ q
+            e['dom'].hide_render = mi > .7
             e['dom'].matrix_world = D @ T(*(c + h * r * 1.01 + V((-.016, -.002, .018))))
             # mí trên: trục chỏm ngả từ sau đầu (mở) tới phủ kín (nhắm)
-            a = math.radians(-42 + 98 * min(1, mi + ma * .08))   # góc trục kể từ thẳng đứng, + là ngả ra trước
+            a = math.radians(-42 + 82 * min(1, mi + ma * .06))   # góc trục kể từ thẳng đứng, + là ngả ra trước
             xeo = math.radians(-b * 16 * max(0, -may))             # cau mày thì mí xếch
             F = D @ T(*c) @ M.Rotation(xeo, 4, 'Y') @ M.Rotation(a, 4, 'X')
             e['mitren'].matrix_world = e['vien'].matrix_world = F
@@ -588,7 +589,7 @@ class Vit:
             for i in range(9):
                 t = i / 8                                     # 0 = đầu trong
                 x = c.x + b * (-.052 + .118 * t)
-                z = c.z + r * 1.04 + .018 * math.sin(PI * t) + may * .022 + min(0, may) * .045 * (1 - t) + max(0, may) * .012
+                z = c.z + r * .97 + .016 * math.sin(PI * t) + min(0, may) * (.014 + .042 * (1 - t)) + max(0, may) * (.012 + .008 * (1 - t))
                 p = s._mat_da(x, z)
                 y = min(p.y if p else c.y - r, c.y - math.sqrt(max(0, (r * 1.09) ** 2 - (x - c.x) ** 2 - (z - c.z) ** 2))) - .010
                 pts.append(V((x, y, z)))
@@ -601,14 +602,19 @@ class Vit:
             R = s._vong_mo(phia, ngang, chu)
             o.data.vertices.foreach_set('co', [c for v in R for p in v for c in p])
             o.data.update()
-        K = D @ T(*s.khop) @ Q((38 * mo, 0, 0))          # +X: mũi hàm dưới hạ xuống
+        K = D @ T(*s.khop) @ Q((40 * mo, 0, 0))          # +X: mũi hàm dưới hạ xuống
         s.moduoi.matrix_world = K @ T(*(-s.khop))
-        s.luoi.matrix_world = K @ T(0, -.005, .004)
+        U = D @ T(*s.khop) @ Q((-11 * mo, 0, 0)) @ T(*(-s.khop))     # mỏ trên hếch theo
+        for o in [s.motren, *s.mui]:
+            o.matrix_world = U
+        s.hong_mieng.matrix_world = D @ T(0, -.15, .766) @ M.Diagonal((1 - .5 * chu, 1, .45 + .9 * mo, 1)) @ T(0, .15, -.766)
+        s.luoi.matrix_world = K @ T(0, -.022, .006)
         s.luoi.hide_render = mo < .06
 
 
 # ---------- chụp thử ----------
-def phong_chup(f, w=720, h=1280, mau=48, ti=1.):
+def phong_chup(f, w=720, h=1280, mau=48, ti=1., may=(-.42, -3.3, 1.02), nhin=(-.045, 0, .575), goc_may=24.5):
+    """Dựng phòng chụp (một lần mỗi cảnh) rồi chụp."""
     sc = bpy.context.scene
 
     def den(vi, nhin, co, nl, m=(1, 1, 1)):
@@ -618,6 +624,24 @@ def phong_chup(f, w=720, h=1280, mau=48, ti=1.):
         sc.collection.objects.link(o)
         o.location = vi
         o.rotation_euler = (V(nhin) - V(vi)).to_track_quat('-Z', 'Y').to_euler()
+    if sc.camera is None:
+        _phong(sc, den)
+    o = sc.camera
+    cam = o.data
+    o.location = may
+    o.rotation_euler = (V(nhin) - o.location).to_track_quat('-Z', 'Y').to_euler()
+    cam.sensor_fit = 'VERTICAL'
+    cam.angle = math.radians(goc_may)
+    c = sc.cycles
+    c.device, c.samples, c.use_adaptive_sampling, c.adaptive_threshold = 'CPU', mau, True, .02
+    c.use_denoising, c.denoiser = True, 'OPENIMAGEDENOISE'
+    c.max_bounces, c.diffuse_bounces, c.glossy_bounces = 6, 3, 3
+    sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = w, h, int(ti * 100)
+    sc.render.filepath = f
+    bpy.ops.render.render(write_still=True)
+
+
+def _phong(sc, den):
     den((-1.6, -2.0, 2.2), (0, 0, .6), 1.4, 55, (1, .95, .88))
     den((2.0, -1.4, 1.0), (0, 0, .6), 2.0, 18, (.85, .9, 1))
     den((.9, 1.5, 1.8), (0, 0, .8), .8, 45, (1, .9, .85))
@@ -638,19 +662,49 @@ def phong_chup(f, w=720, h=1280, mau=48, ti=1.):
     o = bpy.data.objects.new('may', cam)
     sc.collection.objects.link(o)
     sc.camera = o
-    o.location = (-.42, -3.3, 1.02)
-    o.rotation_euler = (V((-.045, 0, .575)) - o.location).to_track_quat('-Z', 'Y').to_euler()
-    cam.sensor_fit = 'VERTICAL'
-    cam.angle = math.radians(24.5)
     sc.render.engine = 'CYCLES'
-    c = sc.cycles
-    c.device, c.samples, c.use_adaptive_sampling, c.adaptive_threshold = 'CPU', mau, True, .02
-    c.use_denoising, c.denoiser = True, 'OPENIMAGEDENOISE'
-    c.max_bounces, c.diffuse_bounces, c.glossy_bounces = 6, 3, 3
+    sc.render.use_persistent_data = True
     sc.view_settings.view_transform = 'Khronos PBR Neutral'
-    sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = w, h, int(ti * 100)
-    sc.render.filepath = f
-    bpy.ops.render.render(write_still=True)
+
+
+# ---------- bộ có sẵn cho người diễn ----------
+MIENG = {'nghi': (0, .15, 0), 'A': (.9, .35, 0), 'EI': (.35, 1., 0), 'O': (.65, -.1, .7), 'U': (.28, -.2, 1.), 'MBP': (0, -.1, .15)}
+
+MAT = {
+    'tinh': dict(miT=.25, miP=.25),
+    'venh': dict(miT=.34, miP=.3, mayT=.1, mayP=-.8, mieng=(.45, .8, 0), ma=.3),
+    'cuoi': dict(miT=.2, miP=.2, mayT=.4, mayP=.4, mieng=(.75, 1., 0), ma=.9),
+    'gian': dict(miT=.32, miP=.32, mayT=-1., mayP=-1., mieng=(.55, .6, 0)),
+    'ngac': dict(miT=0., miP=0., mayT=1., mayP=1., mieng=(.6, -.2, .75), nhin=(0, .1)),
+    'buon': dict(miT=.45, miP=.45, mayT=.55, mayP=.55, nghieng=9, mieng=(.08, -.5, .2), nhin=(.1, -.7)),
+    'nghi_ngo': dict(miT=.55, miP=.15, mayT=-.45, mayP=.8, nhin=(.75, 0), mieng=(0, -.4, .3)),
+    'dau': dict(miT=1., miP=1., mayT=-.7, mayP=-.7, mieng=(.7, .9, 0), ma=.8),
+}
+
+
+def dung_khong(t):
+    """Tật đứng không (t tính bằng giây, lặp mỗi 2 giây): gõ chân trái, thở, chớp."""
+    go = 22 * max(0, math.sin(t * 2 * PI * 2)) ** .6
+    tho = math.sin(t * PI)
+    chop = max(0, 1 - abs((t % 2) - 1.3) / .08)
+    return dict(goc=(0, 0, 0, -6), hong=(0, -3, 0), dau=(-3 + tho, 6, 17), nen=1 + .008 * tho, goT=go,
+                chanT=(.135, -.045, .006), tayP=(-.275, -.075, .71), tayT=(.20, -.035, .39), bantayP=.75, bantayT=.7,
+                nhin=(-.25, 0), miT=.34 + .66 * chop, miP=.3 + .7 * chop, mayT=.1, mayP=-.8, mieng=(.45, .8, 0), ma=.3)
+
+
+def di_bo(pha):
+    """Một vòng đi bộ lạch bạch tại chỗ, pha 0..1."""
+    w = pha * 2 * PI
+    d = dict(goc=(0, 0, .014 * abs(math.cos(w)) - .006, 0), hong=(0, 7 * math.sin(w), 6 * math.sin(w)),
+             nguc=(4, -4 * math.sin(w), -8 * math.sin(w)), dau=(-2 * math.cos(2 * w), -3 * math.sin(w), 3 * math.sin(w)),
+             duoi=(6 * math.sin(2 * w), -14 * math.sin(w)), miT=.28, miP=.28)
+    for ten, b, p in (('T', 1, w), ('P', -1, w + PI)):
+        nhac = max(0, math.cos(p))
+        d['chan' + ten] = (b * .095, -.075 * math.sin(p), .06 * nhac)
+        d['go' + ten] = -22 * nhac * math.sin(p)
+        d['tay' + ten] = (b * .235, .10 * math.sin(p), .39 + .025 * max(0, -math.sin(p)))
+        d['bantay' + ten] = .25
+    return d
 
 
 def dung():
@@ -662,7 +716,8 @@ def dung():
 if __name__ == '__main__':
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument('ra')
+    ap.add_argument('ra', help='ảnh, hoặc thư mục khi dùng --bang')
+    ap.add_argument('--bang', choices=['mat', 'mieng', 'di', 'khong'])
     ap.add_argument('--long', type=int, default=1)
     ap.add_argument('--mau', type=int, default=48)
     ap.add_argument('--ti', type=float, default=1.)
@@ -671,10 +726,21 @@ if __name__ == '__main__':
     t0 = time.time()
     vit = dung()
     vit.long(a.long)
-    # dáng đứng không: tay phải tì ván, tay trái chống hông, chân trái gõ, mặt vênh
-    vit.dat(0, goc=(0, 0, 0, -6), hong=(0, -3, 0), dau=(-3, 6, 17), tayP=(-.275, -.075, .71), tayT=(.20, -.035, .39),
-            bantayP=.75, bantayT=.7, chanT=(.135, -.045, .006), goT=20, nhin=(-.25, 0), miT=.34, miP=.3,
-            mayT=.1, mayP=-.8, mieng=(.5, .8, 0), ma=.3)
-    t1 = time.time()
-    phong_chup(a.ra, mau=a.mau, ti=a.ti)
-    print('DUNG %.1fs  CHUP %.1fs' % (t1 - t0, time.time() - t1))
+    print('DUNG %.1fs' % (time.time() - t0))
+    can = dict(w=360, h=360, may=(-.1, -2.2, .93), nhin=(0, -.05, .865), goc_may=15.5)
+    than = dict(w=360, h=640)
+    if not a.bang:
+        ds = [(a.ra, dung_khong(.12), {})]
+    elif a.bang == 'mat':
+        ds = [('%s/%s.png' % (a.ra, k), dict(v), can) for k, v in MAT.items()]
+    elif a.bang == 'mieng':
+        ds = [('%s/%s.png' % (a.ra, k), dict(mieng=v, miT=.25, miP=.25), can) for k, v in MIENG.items()]
+    elif a.bang == 'di':
+        ds = [('%s/di%d.png' % (a.ra, i), dict(di_bo(i / 8), goc=di_bo(i / 8)['goc'][:3] + (-35,), van=T(0, 0, -5)), than) for i in range(8)]
+    else:
+        ds = [('%s/khong%d.png' % (a.ra, i), dung_khong(i / 16), than) for i in range(8)]
+    for i, (f, dang, may) in enumerate(ds):
+        t1 = time.time()
+        vit.dat(i, **dang)
+        phong_chup(f, mau=a.mau, ti=a.ti, **may)
+        print('KHUNG %d %.1fs' % (i, time.time() - t1))
