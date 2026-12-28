@@ -2,6 +2,8 @@
 
 Tra nguồn 28/12/2026. **[Đọc]**: mở bản gốc. **[Trích]**: chỉ thấy đoạn trích qua tìm kiếm. Không phải tư vấn pháp lý.
 
+**Sửa chiều 28/12 sau khi có số thật:** Raphael quét vLance, freelancer và nhóm công khai, **0 bài Việt Nam đủ chuẩn trong 7 ngày**. Rủi ro số 1 bên dưới đã xảy ra. Vì vậy đảo thứ tự: **bài đăng công khai là kênh chính**, trả lời người tìm thợ là kênh phụ, quét thêm mỗi ngày một lần tới 31/12 rồi mới kết luận. Thêm gói vào cửa rẻ hơn: **sửa đường từ quảng cáo tới đăng ký** trên trang khách đang có, không bắt mua nền tảng mới. Giá thị trường tìm được: khởi điểm 1 tới 2 triệu, trung vị 1,5 triệu.
+
 **Claude chốt 28/12:** ngừng nhắn người lạ, chọn nhóm bán khóa học, dùng lời mời bên dưới. **Còn chờ chủ kênh duyệt:** giá công khai (sau bảng giá A1), chữ của bài 1, và đưa trang mẫu lên web. Claude gửi chữ thật rồi mới hỏi.
 
 ## Luật đổi cách bán: không nhắn lạ, không email lạ
