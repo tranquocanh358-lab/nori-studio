@@ -28,7 +28,7 @@ const PRICE = {
   sapo_start: 2040000, sapo_pro: 2988000,            // bán lẻ
   sapo_fnb_start: 2988000, sapo_fnb_pro: 4788000,     // nhà hàng, cafe: giá thường, không phải giá mua từ 2 năm
   s6870_quota: 2000,
-  web_host: 348000, web_nori: 1990000,
+  web_host: 348000, web_nori: 1490000,
   printer: 1520000, label: 1690000, scanner: 1100000, handheld: 4890000,
 };
 

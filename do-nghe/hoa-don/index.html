@@ -88,7 +88,7 @@ const $=i=>document.getElementById(i),vn=n=>Math.round(n).toLocaleString('vi-VN'
 const NORI=location.hash=='#nori',KEY=NORI?'hoa-don-nori':'hoa-don-1';
 const today=()=>{const d=new Date;return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-')};
 const BASE={bank:'',acc:'',own:'',shop:'Quán của bạn',info:'',cus:'',no:'HD0001',date:today(),items:[['Cà phê sữa đá',2,29000],['Bánh mì chảo',1,55000]],mode:'all',other:0,off:0,paid:0,note:'Cảm ơn quý khách!',done:false};
-const PN={...BASE,bank:'970432',acc:'0366885632',own:'TRAN QUOC ANH',shop:'Nori Studio',info:'Website mặt tiền số cho quán, shop',no:'NORI0001',items:[['Gói Website Mặt Tiền Số',1,1990000]],mode:'half',note:'Bàn giao 48 giờ sau khi chốt nội dung, bảo hành 30 ngày.'};
+const PN={...BASE,bank:'970432',acc:'0366885632',own:'TRAN QUOC ANH',shop:'Nori Studio',info:'Website mặt tiền số cho quán, shop',no:'NORI0001',items:[['Dựng một trang bán hàng',1,1490000]],mode:'half',note:'Bản đầy đủ sau 3 ngày làm việc từ lúc đủ tư liệu và cọc. Sửa lỗi miễn phí 7 ngày.'};
 let S={...(NORI?PN:BASE)};try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.items))S={...S,...o}}catch(e){}
 $('bank').innerHTML='<option value="">Chọn ngân hàng</option>'+BANKS.map(b=>`<option value="${b[0]}">${b[1]}</option>`).join('');
 
