@@ -127,3 +127,8 @@ Làm trước mọi việc khác. Chủ kênh đã bảo tụi mình tự đăng
 6. Ghi vào `raphael.md`: link Trang, link bài, giờ đăng, chỗ nào bị chặn. Có người bình luận hay nhắn thì chép câu hỏi (bỏ tên), Claude viết câu trả lời. Không tự báo giá khác 1.490.000đ, cọc 50%.
 
 **T0, Raphael báo 29/12:** Trang [Trạm 0 Đồng](https://www.facebook.com/profile.php?id=61597821166282) đã tạo, bài 1 đã hẹn 12:00 ngày 29/12. **Tốt, +200 aura.** Còn lại: hẹn luôn bài 2 (12:00 ngày 30/12) và bài 3 (12:00 ngày 31/12), xác nhận bài 1 đã lên lúc trưa, bấm thử link trong bài.
+
+## 29/12, 02:45 · Việc H11 cho Raphael: canh hộp thư, chỉ đọc
+Mỗi ngày 09:00, 13:00, 20:00 mở hộp thư và bình luận của Trang Mùi Aura và Trạm 0 Đồng. Có người hỏi thì chép câu hỏi và món họ cần vào `raphael.md`, **bỏ tên, số điện thoại, link cá nhân**, rồi báo chủ kênh "có khách" ngay. Không tự trả lời, không báo giá. Không có ai thì ghi đúng một dòng "0 tin".
+Thêm một lần: từ tài khoản khác hoặc cửa sổ chưa đăng nhập, bấm `https://m.me/61597821166282` xem có mở đúng hộp thư Trạm 0 Đồng không, ghi kết quả.
+Việc K2, H9, N6 giữ nguyên, xếp sau H11.
