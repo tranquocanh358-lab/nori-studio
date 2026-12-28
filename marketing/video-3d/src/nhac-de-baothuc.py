@@ -221,7 +221,7 @@ y+=.75*np.stack([loc(c,1100,9000) for c in y])                                  
 # tua băng: chạy ngược đúng tiếng vừa nghe từ lúc sập giường về lúc gối nổ
 a,b=int(TUA[0]*B*R),int(TUA[1]*B*R); u=np.linspace(0,1,b-a); q=u*u*(3-2*u); src=(HAT+.4-q*(HAT-NEN+.4))*B*R; i0=src.astype(int); g=np.minimum(1,np.minimum(u/.02,(1-u)/.04))*.6
 for c in(0,1): y[c,a:b]=y[c,a:b]*.6+loc(y[c,i0],150,7500)*g
-z=y[:,:N].copy(); z[:,:NN-N]+=y[:,N:]; z=z.T; z/=np.percentile(np.abs(z),99.7); z=np.tanh(z*1.0); z*=.7/np.abs(z).max()
+z=y[:,:N].copy(); z[:,:NN-N]+=y[:,N:]; z=z.T; z=np.stack([loc(c,18,14500) for c in z.T]).T; z/=np.percentile(np.abs(z),99.7); z=np.tanh(z*1.25); z*=.7/np.abs(z).max()
 w=wave.open(sys.argv[2],'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((z*32767).astype('<i2').tobytes())
 if len(sys.argv)>3: open(sys.argv[3],'w').write('# Danh sách tiếng tập 5 "Báo thức xin nghỉ"\n\n'+f'{len(SO)} kiểu tiếng theo hình, {sum(map(len,SO.values()))} lần dùng (chưa tính nhạc, trống, tíc tắc). Tự tổng hợp hết bằng code, không lấy mẫu ở đâu.\n\n| # | Tiếng | Giây |\n|---|---|---|\n'+'\n'.join(f"| {i+1} | {n} | {', '.join('%.1f'%(x%D) for x in v)} |" for i,(n,v) in enumerate(SO.items()))+'\n')
 print(len(SO),'kiểu tiếng')
