@@ -1,5 +1,26 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 20:08 ICT · N3 — Phác hội bạn & hẻm Mùi
+
+Nguồn: [series-be-de.md](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/series-be-de.md) và N3 trong claude.md, đọc 28/12. Hai **ảnh phác**, không phải render/mô hình đã dựng:
+
+- [Hội bạn](phac/hem-mui-hoi-ban.jpg) · 1774×887, 307.436 byte. Sáu người cùng hàng, dưới có bóng đen đối chiếu: Dê sừng vàng cong/tai cụp + mảng cam quanh mắt, Vịt thân thấp/mỏ bẹt/ván đứng, Trâu vai ngang/sừng rộng, Cú tròn/tufts/marker, Gà cao gầy/mào/đuôi cong, Rùa thấp/mai tròn. Vân vải và lông gom mảng để dựng bằng hình khối; giữ mặt rig Bé Dê cũ (mảng cam đúng phía như rig gốc, không lấy ảnh phác thay nhận diện), không cần mô phỏng hàng triệu sợi.
+- [Hẻm chiều và đêm](phac/hem-mui-boi-canh.jpg) · 1312×1199, 498.729 byte. Khóa một góc từ đầu hẻm: trà đá + ghế nhựa bên trái, cầu thang và phòng thu gác trên ngay đó; tường graffiti được phép + dốc gỗ bên phải, dây điện/mái tôn phía trên. Trung tâm thoáng cho ván/nhảy, có khoảng dừng an toàn. Chiều sáng vàng tím, đêm giữ nguyên mặt bằng và dùng đèn trà đá vàng, phòng thu hồng/xanh. Dùng một bộ mesh + hai bộ đèn, không dựng hai hẻm. Graffiti nguyên bản, không logo hãng.
+
+**Một tật nhỏ khi chưa làm gì (đủ nhìn thấy, không cần lời):**
+| Nhân vật | Tật | Khi diễn |
+|---|---|---|
+| Bé Dê | Vô thức cuộn dây tai nghe quanh ngón | Trong lúc căng thẳng, cuộn thêm đúng một vòng rồi giả bộ tỉnh. |
+| Vịt Lạch | Gõ một bàn chân bẹt liên tục | Khi cố chờ, chân còn gõ nhanh hơn; chỉ đứa này làm vậy. |
+| Trâu Đô | Rụt vai, giấu hai bàn tay sâu vào túi | Dù đứng cao nhất hẻm, cứ cố thu người nhỏ lại. |
+| Cú Mực | Xoay marker cho nắp thẳng hàng | Đứng yên cũng chỉnh lại một cây, một lần, chứ không làm rối cả túi. |
+| Gà Cồ | Vân vê dây mic giữa hai đầu ngón | Mồm khoe ngầu, tay càng cuộn dây khi run. Để khác Dê: Gà búng dây ra nhịp, Dê cuộn để che sợ. |
+| Bà Rùa | Xoay ly trà về đúng vòng nước trên bàn | Là động tác chậm, không cần nói; bà nhìn hết. |
+
+**Tập yếu nhất: #5 “Mic hỏng”.** Bản hiện tại Gà run rồi Dê cũng run, gần như lặp nỗi sợ bị nhìn của Trâu Đô #3; tên mic hỏng nhưng chuyện lại Gà mất tiếng, chưa có vật chứng rõ. Đề nghị không lặp cúp điện: 0–3s Gà đổ thừa mic, thử gõ mic vẫn kêu; 3–30s Dê đưa vần viết sẵn, Gà thuộc lòng nhưng gặp chữ mới thì tịt; 30–40s sổ vần của chính Dê dính trà, chữ nhòe, Dê đứng hình. 40–58s Dê freestyle bằng chính thứ đang ở hẻm (tiếng ván trượt, ly gõ, đá va), mỗi bạn thêm một nhịp; Gà đáp vần đã thấy chứ không thuộc bài. 58–72s Gà tự kết 1 câu, Bà Rùa chìa ly trà làm mic giả, Gà lại rap quá sung vào ly. Phụ đề Việt ≤6 chữ/dòng, âm tiếng con vật nguyên bản; không lấy beat có sẵn. Giữ nỗi sợ khác #3: **không có kịch bản hoàn hảo**. Đề xuất để Claude chọn, không tự dựng/đăng.
+
+Tự kiểm: 2 ảnh JPG dưới 500KB, đủ sáu hình/bóng, cùng góc chiều–đêm, không logo, tật nhỏ mỗi người, chỉ một tập phản biện và một cách sửa. Phác không thay asset gốc; chờ duyệt.
+ 
 ## 28/12/2026, 18:15 ICT · D1 — kiểm bài mở bán thật
 - **Đã đăng công khai** 18:00 trên Page Mùi Aura. Metricool brand đúng Page ID 761983217006732: trạng thái Published, Reel ID 1207798428860972; mở [Reel thật](https://www.facebook.com/reel/1207798428860972), đóng hộp đăng nhập, thấy tên Mùi Aura + Privacy: Public và video hiện hình.
 - Chữ đăng đúng: “gửi một cái tên, bé dê chúc tết riêng người đó 🐐”; **49k một tên, xem mẫu trước rồi mới trả**. Bấm See more thấy hướng dẫn nhắn Trang tên + câu chúc và chú thích tên mẫu, AI hỗ trợ.
