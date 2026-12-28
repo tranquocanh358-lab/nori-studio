@@ -7,6 +7,7 @@
 | `thu.py` | Chụp thử một dáng |
 | `bang.py` | Bảng nét mặt, bảng miệng |
 | `dong.py` | Dựng thử một chuyển động ra chuỗi ảnh |
+| `khung_02b.py` | Dựng lại bốn khung 2, 4, 7, 9 của `phac/hem-mui-02b.jpg` để so với đích hình |
 | `do_thu.py` | Chổi và mâm tạm để thử dáng. Vào phim dùng đồ thật |
 
 Cần `pip install bpy==5.1.2 numpy scipy scikit-image pillow` (Python 3.13).
@@ -32,8 +33,8 @@ d.khung(57)                    # đặt đúng khung 57, khung nào trước cũ
 Hoặc `d.dat(khung, **thông_số)` nếu không cần đồ văng.
 
 ## Bé Dê có sẵn
-- `NET`: tinh_bo, nghi_ngo, bat_ngo, so_giau, que, khoai, buon, quyet_tam, dang_song, ngap. Trộn bằng `tron_net(a,b,t)`.
-- `TU_THE`: nghi, chong_choi, quet, dung_mam, chong_tay. Ghép: `d.dat(k, **{**TU_THE['chong_choi'], **NET['ngap']})`.
+- `NET`: tinh_bo, nghi_ngo, bat_ngo, so_giau, que, khoai, buon, quyet_tam, dang_song, ngap, quyet (lườm, mày chéo), cuoi_het (cười hết cỡ, lưỡi). Trộn bằng `tron_net(a,b,t)`.
+- `TU_THE`: nghi, chong_choi, quet, dung_mam, chong_tay, ngap_choi (khung 2), do_mam (4), keo_non (7), ngoi_mam (9). Ghép: `d.dat(k, **{**TU_THE['chong_choi'], **NET['ngap']})`.
 - Hàm theo giây: `di_bo`, `dung_khong`, `quet_san` (trả thêm `choi`, lấy ra trước khi `dat`, xem `dong.py`).
 - `CHOI`, `CHOI_QUET`: hai đầu cây chổi khớp với tay ở từng tư thế.
 
@@ -67,3 +68,7 @@ Gắn đồ: `d.diem('tayT')`, `'tayP'`, `'lung'`, `'dau'` trả về vị trí 
 - Mô phỏng vải của Blender đã thử: ra sần sùi hoặc xẹp mất phồng, không ra nếp lớn. Nặn bằng `cuon()`.
 - Lông mặt dài quá 2 phần trăm thì khối mặt thành cục bông. Mặt .019, chỉ mái, gáy, tai mới dài.
 - Lông chân áo khác màu nền áo thì áo lấm tấm. Để gần cùng màu.
+- Mõm nhô quá .10 ngoài má thì dê thành voi con, nhất là lúc há. Mõm chỉ nhú, `goc_ham` .40, `be_ham` .21 để hàm mở không kéo cả má.
+- Tai xòe bản rộng cũng ra voi. Tai dê hẹp, rủ dọc má, mặt lông quay ra ngoài.
+- Nón phải trùm lúc dựng dáng kéo nón: `non` giữa 0 và 1 chỉ dùng để chuyển, không dừng ở đó.
+- Bé Dê quay đầu về bên phải của nó thì mảng cam (mắt trái) quay vào máy. Cận mặt thì ưu tiên hướng này.
