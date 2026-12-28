@@ -17,12 +17,14 @@
 |---|---|---|---|
 | **Nhập HTML** (HTML To LadiPage): tải file `.html`, `.zip` hoặc dán link | Hãng ghi "trải nghiệm miễn phí", không nêu gói nào được dùng. **Chưa rõ, thử T1** | Dán link hay chọn file có vẻ làm được. **Chưa rõ, thử T1** | [Đọc] [HTML To LadiPage](https://ladipage.vn/html-to-ladipage) |
 | **Mời Nori làm thành viên** | Không. Starter và Core chỉ có 1 thành viên. Grow 3, Max 5 | Chưa rõ màn hình mời trên điện thoại | [Đọc] [bảng giá](https://ladipage.vn/banggia), [MCP cho agency](https://ladipage.vn/p/ladipage-mcp-danh-cho-ai) |
-| **File `.ladipage`** | Không, cả hai đầu. Starter không tải xuống được [Đọc], cũng không tải lên được [Trích] | Bỏ qua | [Đọc] [bảng giá](https://ladipage.vn/banggia), [Trích] [Export file](https://helpv3.ladipage.vn/quan-ly-landingpage/export-file.ladipage) |
+| **File `.ladipage`** | **Nguồn nói ngược nhau.** Bảng giá: Starter không tải xuống landing page được [Đọc]. Nhưng bài 26/08/2025 của hãng ghi cả 4 gói, kể cả Starter, tải được từng trang từ **Website Builder** rồi tải lên thành landing page [Đọc]. Trang trợ giúp bản cũ: Starter không tải lên được [Trích] | Chưa rõ | [Bảng giá](https://ladipage.vn/banggia), [bài Website Builder](https://ladipage.vn/p/website-builder-cap-nhat-2-tinh-nang-moi-nhat-dinh-ban-nen-thu), [Trích] [Export file](https://helpv3.ladipage.vn/quan-ly-landingpage/export-file.ladipage) |
 | **Sao chép hoặc chia sẻ mẫu sang tài khoản khác** | Không thấy tài liệu nào nói có | Không rõ | Đã tìm, không ra |
 | **Bán hoặc sang tên cả tài khoản** | **Cấm** | | [Đọc] [điều khoản, phần 2](https://ladipage.vn/dieukhoandichvu) |
 | **Khách đưa mật khẩu cho Nori** | **Không làm.** Hãng cấm chia sẻ tài khoản, luật nhà cũng cấm | | [Đọc] như trên |
 
 Gói nguồn là HTML Nori tự viết, không phải file xuất từ LadiPage, nên không vướng giới hạn tải xuống của gói 0đ.
+
+Đường dự phòng: dựng trang trong Website Builder, bấm "Export .ladipage", gửi file cho khách gói Core trở lên tải lên. Chính hãng gợi ý gửi file này cho khách hàng. Chưa rõ website do Claude dựng qua MCP có nút đó không, thử ở T1.
 
 Đường có thể tiện hơn cho khách chỉ có điện thoại: trang hỏi đáp của hãng ghi có **dùng thử gói Max 14 ngày** [Đọc] ([câu 6](https://ladipage.vn/cauhoithuonggap)). Nếu còn thật, khách bật dùng thử, mời Nori, Claude dựng thẳng rồi khách chọn gói. Chưa rõ còn áp dụng không và hết 14 ngày trang ra sao.
 
@@ -147,9 +149,9 @@ Thời hạn và tiền cọc theo [goi-dung-trang.md](goi-dung-trang.md). Lễ 
 ## Phải thử trước khi nhận cọc
 Cả ba đều cần chủ kênh duyệt. Chưa làm cái nào.
 
-- **T1, trên iPhone chủ kênh, dùng trang mẫu bánh chưng:** mở HTML To LadiPage trong Safari, nhập bằng file `.zip`, rồi thử lại bằng cách dán link. Ghi lại: gói 0đ có cho không, có trừ credit không, đặt được nơi nhận form trên điện thoại không, cuối trang có logo hãng không. Tốn 1 tới 2 trong 10 trang.
+- **T1, trên iPhone chủ kênh, dùng trang mẫu bánh chưng:** mở HTML To LadiPage trong Safari, nhập bằng file `.zip`, rồi thử lại bằng cách dán link. Ghi lại: gói 0đ có cho không, có trừ credit không, đặt được nơi nhận form trên điện thoại không, cuối trang có logo hãng không, nút tải lên tệp `.ladipage` có mở cho gói 0đ không. Tốn 1 tới 2 trong 10 trang.
 - **T2, hỏi hỗ trợ của hãng, chép nguyên:**
   > Chào LadiPage, mình làm dịch vụ dựng landing page. Cho mình hỏi: (1) Tài khoản Starter vượt 1.000 lượt một tháng thì trang bị khóa, hiện cảnh báo, hay vẫn chạy? (2) Starter gắn 1 tên miền riêng thì có HTTPS không? (3) Trên trang Starter có hiện logo LadiPage không? (4) Starter có dùng được HTML To LadiPage không? (5) Còn dùng thử gói Max 14 ngày không, hết hạn thì trang đã xuất bản ra sao? (6) Mình là affiliate, khách thuê mình dựng trang rồi tự mua gói qua link của mình thì có được tính hoa hồng không? (7) Mình dựng trang rồi chuyển sang tài khoản riêng của khách thì cách nào đúng quy định?
 - **T3:** tìm chỗ để ảnh khách không công khai mà LadiPage vẫn lấy được. Có công cụ tải ảnh lên LadiPage nhưng chưa thử cho landing page.
 
-T1 hỏng thì đường dự phòng là khách nhập trên máy tính, hoặc khách mua Grow rồi mời Nori. Không quay về cách mượn mật khẩu.
+T1 hỏng thì đường dự phòng là khách nhập trên máy tính, dùng file `.ladipage` từ Website Builder, hoặc khách mua Grow rồi mời Nori. Không quay về cách mượn mật khẩu.
