@@ -2,6 +2,8 @@
 
 Tài khoản affiliate đã được xác thực (chủ kênh báo 28/12). Claude đọc lại trang gốc của hãng chiều 28/12: [chương trình](https://ladipage.vn/affiliate), [điều khoản](https://ladipage.vn/chinhsachaffiliate), [bảng giá](https://ladipage.vn/banggia), [LadiPage MCP](https://ladipage.vn/ladipage-mcp).
 
+**Link giới thiệu:** `https://ladipage.vn/?ref=donghequan`. Luôn nói mình có hoa hồng trước khi gửi. Nhắc khách mở bằng tab thường, không ẩn danh.
+
 ## Số thật
 | | |
 |---|---|

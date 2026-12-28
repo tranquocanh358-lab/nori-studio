@@ -15,7 +15,7 @@ const LINKS = {
   sapo:     { name: "Sapo",      url: "https://www.sapo.vn/bang-gia.html",            aff: "", tested: "" },
   posapp:   { name: "PosApp",    url: "https://posapp.vn/phi-dich-vu",                aff: "", tested: "" },
   kiotviet: { name: "KiotViet",  url: "https://www.kiotviet.vn/phi-dich-vu",          aff: "", tested: "" },
-  ladipage: { name: "LadiPage",  url: "https://ladipage.vn/banggia",                  aff: "", tested: "" },
+  ladipage: { name: "LadiPage",  url: "https://ladipage.vn/banggia",                  aff: "https://ladipage.vn/?ref=donghequan", tested: "" },
   azdigi:   { name: "AZDIGI",    url: "https://azdigi.com/hosting-gia-re",            aff: "", tested: "" },
   hostinger:{ name: "Hostinger", url: "https://www.hostinger.com/vn/web-hosting",     aff: "", tested: "" },
   vietnix:  { name: "Vietnix",   url: "https://vietnix.vn/web-hosting/",              aff: "", tested: "" },
