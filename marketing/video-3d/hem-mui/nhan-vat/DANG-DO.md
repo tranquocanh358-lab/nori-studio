@@ -1,0 +1,1 @@
+Đang dở (28/12): Vịt bản fa58e10 đã có lông tơ, ván van.py, mỏ mới; CHƯA làm: so với phac/hem-mui-02.jpg, áo mô phỏng vải, dáng tập 2 bản 2 (bay xa, hoảng, bị xách cổ áo, tạo dáng ngơ ngác); Gà vẫn mốc 1.
