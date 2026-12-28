@@ -43,6 +43,7 @@ class Ga(vit.Vit):
         s._duoi_ga()
         s._mic()
         s._chi_tiet()
+        s.van = None
         s._muc = None
         s.to = {}
         s.long(1)
@@ -138,8 +139,10 @@ class Ga(vit.Vit):
         s.khop = V((0, -.15, .785))
         s.motren = loft('motren', s._vong_mo(1, 0, 0), s.cam)
         s.moduoi = loft('moduoi', s._vong_mo(-1, 0, 0), s.cam)
-        s.luoi = khoi('luoi', [((0, -.045, -.012), (.028, .045, .01))], vl('D4525A', .4, sss=.3), .005)
-        s.hong_mieng = cau('trongmieng', (.055, .035, .028), vl('4A0E14', .7), (0, -.15, .768))
+        s.luoi = khoi('luoi', [((0, -.03, 0), (.032, .04, .013)), ((0, -.065, .002), (.026, .035, .014)), ((0, -.092, 0), (.015, .02, .009))],
+                      moi.vl('FF6F86', 'E84A68', (.25, .45), 40, .5, 220, .003, sss=.4, ten='luoi'), .004)
+        s.hong_mieng = cau('trongmieng', (1, 1, 1), moi.vl('3A060C', '52101A', (.7, .9), 20, 0, ten='hong'), (0, 0, 0), 40)
+        vit.long_mieng(s.moduoi, moi.vl('5A0E18', '7A1A24', (.6, .85), 30, 0, ten='long-mieng'), s.khop, .062, .085)
         s.mui = [cau('lomui', (.006, .01, .004), vl('8A3D05', .6), (b * .028, -.23, .84)) for b in (-1, 1)]
 
     def _vong_mo(s, phia, ngang, chu):
@@ -147,7 +150,7 @@ class Ga(vit.Vit):
         k = s.khop
         for i in range(15):
             t = i / 14
-            dai = (.21 if phia > 0 else .15) * (1 - .12 * chu)
+            dai = (.20 if phia > 0 else .16) * (1 - .12 * chu)
             w = .09 * (1 - t ** 1.6 * .86) * (1 + .22 * ngang - .35 * chu)
             day = (.070 * (1 - t ** 1.5 * .82)) if phia > 0 else (.034 * (1 - t * .7))
             moc = -.050 * t ** 3 if phia > 0 else .006 * t          # mỏ trên khoằm xuống
@@ -157,7 +160,7 @@ class Ga(vit.Vit):
                 a = j / 28 * 2 * PI
                 cx, sn = math.cos(a), math.sin(a)
                 x = w * math.copysign(abs(cx) ** .9, cx)
-                z = day * sn if sn * phia > 0 else day * .14 * sn
+                z = day * sn if sn * phia > 0 else day * .14 * sn + (0 if phia > 0 else .012 * abs(cx) ** 4)
                 v.append(V((k.x + x, k.y - t * dai + .02, k.z + z + moc + goc * (abs(cx) ** 3 - .4) * (1 - t) + phia * .004)))
             ra.append(v)
         return ra
@@ -251,9 +254,11 @@ class Ga(vit.Vit):
     def dat(s, khung, goc=(0, 0, 0, 0), hong=(0, 0, 0), bung=(0, 0, 0), nguc=(0, 0, 0), co=(0, 0, 0), dau=(0, 0, 0), nen=1.,
             tayT=(.215, -.20, 1.34), tayP=(-.20, -.13, .91), chanT=(.13, -.01, 0), chanP=(-.13, .01, 0),
             bantayT=.9, bantayP=.7, nhin=(0, 0), miT=.3, miP=.3, mayT=0., mayP=0., nghieng=0., mieng=(0, 0, 0), ma=0.,
-            goT=0., goP=0., xoay_chanT=18., xoay_chanP=-18., duoi=(0, 0), mic=True, day=0.):
+            goT=0., goP=0., xoay_chanT=18., xoay_chanP=-18., duoi=(0, 0), mic=True, day=0.,
+            nga=(0, 0), vuon=1., xoe=.25, cai=False, vuong=False, van=None):
         """Như Vit.dat. mic=False thì giấu mic; day: độ búng dây mic, -1..1."""
-        G = T(*goc[:3]) @ Q((0, 0, goc[3])) @ M.Diagonal((nen ** -.5, nen ** -.5, nen, 1))
+        vit.thao(s)
+        G = T(*goc[:3]) @ Q((0, 0, goc[3])) @ T(0, 0, .9) @ Q((nga[0], nga[1], 0)) @ T(0, 0, -.9)
 
         def khop(cha, p, a):
             return cha @ T(*p) @ Q(a) @ T(*(-V(p)))
@@ -275,14 +280,23 @@ class Ga(vit.Vit):
             o.matrix_world = DD
         s.duoi.matrix_world = H @ T(0, .07, .80) @ Q((duoi[0], 0, duoi[1])) @ T(0, -.07, -.80)
         s._mat_dat(DD, nhin, miT, miP, mayT, mayP, ma)
-        s._mo_dat(DD, (mieng[0] * 1.35, mieng[1], mieng[2]))          # mỏ gà ngắn nên há rộng hơn
+        mo = min(1, mieng[0])
+        s._mo_dat(DD, (mo * 1.45, mieng[1], mieng[2]))          # hàm dưới xoay tới gần 50 độ
+        k = s.khop
+        h = .004 + .048 * mo
+        zc = k.z - h * .9
+        mat = s.bvh.ray_cast(V((0, -1, zc)), Y)[0]
+        y = min(mat.y if mat else k.y, k.y) - .002
+        s.hong_mieng.matrix_world = DD @ T(0, y + .012, zc) @ M.Diagonal((.046 * (1 + .2 * mieng[1] - .4 * mieng[2]), .022, h, 1))
+        s.hong_mieng.hide_render = mo < .1
+        s.luoi.hide_render = mo < .22
 
         goc_R = G.to_3x3().normalized()
         cam = {}
         for d, dich, nam in zip(s.tay, (tayP, tayT), (bantayP, bantayT)):
             b = d['b']
             vai = N @ V((b * .155, .012, 1.125))
-            khuyu, co_tay = ik(vai, G @ V(dich), s.CANH, s.CANG, goc_R @ V((b, .35, -.5)))
+            khuyu, co_tay = ik(vai, G @ V(dich), s.CANH * vuon, s.CANG * vuon, goc_R @ V((b, .35, -.5)))
             h = (co_tay - khuyu).normalized()
             cua = co_tay - h * .025
             doi_ong(d['ao'], [vai.lerp(khuyu, t) for t in (-.06, .12, .3, .5, .7, .88)] + cong(khuyu, khuyu.lerp(cua, .25), khuyu.lerp(cua, .5), 2)[1:] +
@@ -303,10 +317,13 @@ class Ga(vit.Vit):
                     h0, L = (h * .5 + canh * b * -.8 + trong * .3).normalized(), .06
                 else:
                     g0 = co_tay + h * .04 + canh * (i - 1) * .025
-                    h0, L = (h + canh * (i - 1) * .25).normalized(), .095 - abs(i - 1) * .008
+                    h0, L = (h + canh * (i - 1) * xoe).normalized(), .095 - abs(i - 1) * .008
+                cong_ = nam
+                if cai and b > 0 and i == 3:          # giơ ngón cái
+                    h0, L, cong_ = (goc_R @ V((0, -.15, 1))).normalized(), .12, 0
                 p, hh, pts = g0.copy(), h0.copy(), [g0]
                 for j in range(5):
-                    hh = (hh + trong * nam * .72).normalized()
+                    hh = (hh + trong * cong_ * .72).normalized()
                     p = p + hh * L / 5
                     pts.append(p)
                 doi_ong(o, pts, [.019, .019, .018, .016, .013, .009])
@@ -338,15 +355,55 @@ class Ga(vit.Vit):
         ra = G.to_3x3() @ V((day * .12, -.10, 0))
         d1 = bez(a, a - huong * .22, p + G.to_3x3() @ V((.20, -.05, .22)) + ra, p, 20)
         d2 = bez(p, p + G.to_3x3() @ V((-.10, -.02, -.20)), G @ V((-.30 + day * .06, -.12, .30)), G @ V((-.04, .06, .55)), 19)[1:]
-        doi_ong(s.daymic, d1 + d2, [.0075] * 40)
+        if vuong:                    # dây quấn hai vòng quanh cổ chân trái rồi kéo căng ra sau
+            f = s.chan[1]
+            co_chan = f['ban'].matrix_world @ V((0, -.01, .16))
+            vong = [co_chan + V((.10 * math.cos(t), .10 * math.sin(t), -.05 + .10 * i / 23)) for i, t in enumerate(i / 23 * 4 * PI for i in range(24))]
+            dau_ = bez(a, a + V((.15, -.25, -.2)), vong[0] + V((.25, -.2, .1)), vong[0], 7)
+            cuoi = bez(vong[-1], vong[-1] + V((-.2, .1, 0)), V((-.7, .2, .03)), V((-1.1, .35, .02)), 8)[1:]
+            d1, d2 = dau_ + vong, cuoi
+            doi_ong(s.daymic, (d1 + d2)[:40], [.0085] * 40)
+        else:
+            doi_ong(s.daymic, d1 + d2, [.0075] * 40)
+        if van is not None:
+            if s.van is None:
+                s.van = moi.VAN.dung()
+            s.van.matrix_world = van
         for f in s.to.get(s._muc, []):
             f.o.matrix_world = f.da.matrix_world
+        vit.neo(s, goc, nen)
 
 
 def dung():
     vit._VL.clear()
     moi._VL.clear()
-    return Ga()
+    truoc = set(bpy.data.objects)
+    s = Ga()
+    s._cua_toi = [o for o in bpy.data.objects if o not in truoc and o.parent is None]
+    s._neo = None
+    return s
+
+
+def _van(x, y, z, q, ty=.085):
+    return T(x, y, z) @ Q(q) @ M.Scale(ty, 4)
+
+
+# bốn dáng của tập 2
+DANG = {
+    # giật ván giơ cao: "coi anh nè"
+    'coi-anh-ne': dict(goc=(0, 0, 0, -10), nga=(-8, 4), nen=1.08, hong=(0, 12, 0), nguc=(-10, -12, 8), co=(8, 0, 0), dau=(-14, 14, -20), xoe=.6, vuon=1.2,
+                       tayP=(-.40, -.12, 1.62), tayT=(.10, -.30, 1.02), bantayP=.85, bantayT=.75, chanT=(.22, -.12, 0), chanP=(-.20, .05, 0),
+                       mic=False, miT=.35, miP=.1, mayT=-.6, mayP=.7, mieng=(.9, 1., 0), ma=.3, van=_van(-.46, -.14, 1.72, (12, -22, 0))),
+    'te-soai': dict(goc=(.0, .0, -.62, 58), nga=(-80, 6), hong=(0, 10, 0), dau=(30, -14, 10), xoe=.8, vuon=1.15,
+                    tayT=(.55, -.05, 1.32), tayP=(-.50, -.20, .90), bantayT=0, bantayP=0, chanT=(.30, -.42, .42), chanP=(-.12, -.20, .12),
+                    goT=30, goP=10, mic=False, miT=1, miP=.85, mayT=.8, mayP=.8, mieng=(.85, -.1, 0), duoi=(30, 0), van=_van(.75, -.35, .06, (0, 0, 40))),
+    'vuong-day': dict(goc=(0, 0, .02, -30), nga=(20, -10), nen=1.12, hong=(-10, 14, 10), nguc=(12, -14, -12), co=(10, 0, 0), dau=(-24, 16, 8), xoe=.85, vuon=1.3,
+                      tayT=(.44, -.30, 1.45), tayP=(-.52, .02, 1.28), bantayT=.6, bantayP=0, chanT=(.34, .34, .34), chanP=(-.10, -.18, 0),
+                      goT=-30, vuong=True, miT=0, miP=0, mayT=1, mayP=1, mieng=(1., -.1, .2), duoi=(22, 16)),
+    'khong-sao': dict(goc=(0, 0, 0, 14), hong=(0, -10, 0), nguc=(-6, 9, -6), dau=(-6, -12, -22), xoe=.2, cai=True, mic=False,
+                      tayT=(.30, -.34, 1.16), tayP=(-.24, .02, .90), bantayT=1., bantayP=.3, chanT=(.20, -.08, 0), chanP=(-.14, .02, 0),
+                      miT=.55, miP=.15, mayT=.6, mayP=-.3, nhin=(-.3, 0), mieng=(.6, .9, 0), ma=.5),
+}
 
 
 def dung_khong(t):
@@ -376,7 +433,7 @@ if __name__ == '__main__':
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument('ra', help='ảnh, hoặc thư mục khi dùng --bang')
-    ap.add_argument('--bang', choices=['mat', 'mieng', 'di', 'khong'])
+    ap.add_argument('--bang', choices=['mat', 'mieng', 'di', 'khong', 'dang'])
     ap.add_argument('--long', type=float, default=1)
     ap.add_argument('--mau', type=int, default=20)
     ap.add_argument('--ti', type=float, default=1.)
@@ -395,6 +452,8 @@ if __name__ == '__main__':
         ds = [('%s/%s.png' % (a.ra, k), dict(mat_bang, **v), can) for k, v in MAT.items()]
     elif a.bang == 'mieng':
         ds = [('%s/%s.png' % (a.ra, k), dict(mat_bang, mieng=v, miT=.25, miP=.25), can) for k, v in MIENG.items()]
+    elif a.bang == 'dang':
+        ds = [('%s/%s.png' % (a.ra, k), dict(v), dict(w=720, h=1280, may=(-.3, -5.6, 1.7), nhin=(-.05, 0, .95), goc_may=25)) for k, v in DANG.items()]
     elif a.bang == 'di':
         ds = [('%s/di%d.png' % (a.ra, i), dict(di_bo(i / 8), goc=di_bo(i / 8)['goc'][:3] + (-35,)), than) for i in range(8)]
     else:

@@ -171,6 +171,38 @@ def T(*c):
     return M.Translation(c)
 
 
+def _vat(s):
+    to = getattr(s, 'to', {})
+    return getattr(s, '_cua_toi', []) + [f.o for f in getattr(s, 'to_tay', [])] + [f.o for l in (to.values() if isinstance(to, dict) else [to]) for f in l]
+
+
+def long_mieng(o, m, k, w, dai):
+    """Sơn tối lòng hàm dưới (chừa viền và đầu mỏ) để há miệng là thấy họng."""
+    o.data.materials.append(m)
+    for p in o.data.polygons:
+        if p.normal.z > .5 and abs(p.center.x) < w and k.y - p.center.y < dai:
+            p.material_index = 1
+
+
+def thao(s):
+    """Tháo neo trước khi đặt dáng (matrix_world của con không giữ được độ xiên)."""
+    for o in _vat(s):
+        o.parent = None
+    bpy.context.view_layer.update()         # không thì lông đọc nhầm ma trận của dáng trước
+
+
+def neo(s, goc, nen):
+    """Nén/dãn cả nhân vật, giữ thể tích. Phải qua vật cha: nhét tỉ lệ lệch vào
+    matrix_world từng vật thì Blender bỏ độ xiên, mắt và mỏ lệch khỏi đầu."""
+    if getattr(s, '_neo', None) is None:
+        s._neo = bpy.data.objects.new('neo', None)
+        bpy.context.collection.objects.link(s._neo)
+    p = V(goc[:3])
+    s._neo.matrix_world = T(*p) @ M.Diagonal((nen ** -.5, nen ** -.5, nen, 1)) @ T(*(-p))
+    for o in _vat(s):
+        o.parent = s._neo
+
+
 def Q(a):
     return Euler([math.radians(x) for x in a]).to_matrix().to_4x4()
 
