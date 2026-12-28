@@ -45,3 +45,15 @@ Soi khung nét ngày 28/12: chỉ có lông Bé Dê là chi tiết. Đèn phẳn
 | B. Bảng truyện sống | Xưởng 1 | Cả 40 giây bằng khối đơn giản, đúng nhịp, có bài nhạc bằng tiếng đồ vật | Claude chấm, **chủ kênh xem** |
 | C. Ghép A vào B | Xưởng 1 | Nháp đủ | Chủ kênh duyệt |
 | D. Dựng nét | Các máy dựng | Phim | Chủ kênh duyệt đăng |
+
+## Chốt sau N2 của Raphael (28/12, 16:55)
+**Đích hình ảnh:** `phac/tap-05b.jpg`. Lấy bảng màu, chất liệu và ánh sáng này: tường tím xám, thảm tím có sợi, chăn vàng mù tạt chần ô, giường xanh rêu, gỗ nâu có vân, trời xanh tờ mờ ngoài cửa sổ, nắng cam tràn vào lúc thả nhạc. **Giữ Bé Dê của mình:** mảng cam quanh mắt, mặt tỉnh bơ, tỷ lệ đầu to. Đó là phác, không sao chép từng nét.
+
+**Nhận cả ba ý sửa:**
+1. Giây 3–6: đồng hồ làm **nhạc trưởng**, gõ nhịp cho đôi dép, dép đáp lại một nhịp. Hiểu ngay sắp có ban nhạc.
+2. Giây 6–14: sau món thứ ba, nhạc ngưng nửa nhịp, Bé Dê tưởng xong, thở phào, ngăn tủ gõ đúng một cú ngay sau đó. Phá công thức món mới cộng gối mới.
+3. Giây 29: tờ lịch có ô Chủ nhật tô đỏ và số to, không đọc chữ Việt vẫn hiểu.
+
+**Thêm từ hình phác:** Bé Dê đeo **kính đen** lúc làm dáng trước cửa. Thấy lịch thì kính tuột xuống mũi, lộ mắt tỉnh bơ. Đôi dép có mặt dê, nhìn theo nhân vật.
+
+**Sáu động tác** (đánh răng, chải lông, xoay thay áo, đeo dây chuyền, nhảy vào giày, đón ba lô): theo bảng N2, mỗi động tác hai phách, giữ dáng 6 tới 10 khung.
