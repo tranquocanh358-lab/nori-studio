@@ -4,7 +4,7 @@
 import json,sys,wave; from tieng_hoat_hinh import *
 B=.5; D=40; N=R*D; NN=N+3*R
 # ---------- mốc và nhịp (đơn vị: nhịp, 2 nhịp = 1 giây)
-DAP=2; MAY=6.5; BANG=8; GOI_HOI=10; VAO=dict(den=12,dep=16,ngan=20,ga=24,am=26); GOI4=[15,19,23,27]; TAT=28; THA=32; VIEC=dict(bay=32,rang=34,luoc=36,ao=38,day=40,giay=42,balo=44,hoi=46); DI=52; DANG=54; NAM=56; LICH=58; NHINLICH=59; NHINMAY=60; BICH=62; LEN=64; VAN=67; DO=70; NGA=72; CHUI=[73,73.5,74,74.5]; MO=76; RENG=80
+DAP=2; MAY=6.5; BANG=8; GOI_HOI=10; VAO=dict(den=12,dep=16,ngan=20,ga=24,am=26); GOI4=[15,19,23,27]; TAT=28; THA=32; VIEC=dict(bay=32,rang=34,ao=37,day=40,giay=42,balo=44,hoi=46); DI=52; DANG=54; NAM=56; LICH=58; NHINLICH=59; NHINMAY=60; BICH=62; LEN=64; VAN=67; DO=70; NGA=72; CHUI=[73,73.5,74,74.5]; MO=76; RENG=80
 CAU=[[(0,72),(.5,72),(.75,74),(1.25,72),(1.5,69),(2.5,65),(2.75,67),(3.25,69)],[(0,72),(.5,72),(.75,74),(1.25,77),(1.5,74),(2.5,72),(2.75,69),(3.25,67)],[(0,74),(.5,74),(.75,77),(1.25,74),(1.5,70),(2.5,72),(2.75,74),(3.25,77)],[(0,79),(.75,77),(1.25,76),(1.5,72),(2.5,72),(2.75,74),(3.25,76)]]
 HOA=[(41,[57,60,64,69]),(38,[57,60,65,69]),(34,[58,62,65,69]),(36,[58,62,64,67])]
 nh=lambda b,x,y:x<=b<y
@@ -97,11 +97,10 @@ k('Bấm nút thu đỏ',nl((0,go_(420)*1.2),(0,moc(150)*.6),(.03,tone(1760,.10,
 k('Đèn thu còn nháy dưới gối',tone(1760,.07,20,(1,.25)),78,.07,.2)
 # ---------- thả nhạc: mỗi việc hai nhịp
 k('Núi gối nổ tung',nl((0,phich(1.6)),(0,moc(80)),(0,on(.6,6,500,7000)*.7)),THA,1.0); k('Bé Dê bay ra',sao(320,1500,.5),THA+.1,.18); k('Đáp xuống sàn',nl((0,phich(1.3)),(0,moc(110))),34,.7)
-for i in range(6): k('Đánh răng sột soạt đúng phách',ban_chai(i%2),34.25+i*.25,.40*(1 if i%2 else .75),.15,'le',1)
+for i in range(7): k('Đánh răng sột soạt đúng phách',ban_chai(i%2),34.25+i*.25,.40*(1 if i%2 else .75),.15,'le',1)
 k('Bọt phồng thành râu',nl((0,buphoi(.2)),(.02,nut(500))),35.75,.5)
-for i,b in enumerate((36.5,37)): k('Lược chải rẹt rẹt',luoc(9+i*2,.20),b,.36,(-.3,.3)[i])
-k('Lông xù bung ra',nl((0,loxo(300,.3,20)),(0,buphoi(.12))),36.02,.42); k('Vuốt lông bóng loáng',nl((0,vut(.14,900,8000)),(.12,tone(2637,.3,12,(1,.3)))),37.5,.4)
-k('Xoay thay áo',nl((0,vut(.42,400,7000)),(0,.35*sao(400,1700,.42))),38.05,.6); k('Áo GOAT bung nếp',nl((0,vo8()),(0,phich(.9))),39,.6); k('Đổi đồ lấp lánh',nl(*[(.04*i,tone(hz(84+[0,4,7,12,16][i]),.25,12,(1,.2))) for i in range(5)]),39.05,.14)
+k('Bọt kem đánh răng nổ thành râu',nl((0,buphoi(.12)),(.03,tone(2637,.3,12,(1,.3)))),36.02,.42); k('Phun phì râu bọt',nl((0,buphoi(.10)),(.02,vut(.14,900,8000)*.6)),36.84,.34)
+k('Xoay thay áo',nl((0,vut(.42,400,7000)),(0,.35*sao(400,1700,.42))),37.02,.6); k('Áo GOAT bung nếp',nl((0,vo8()),(0,phich(.9))),38,.6); k('Đổi đồ lấp lánh',nl(*[(.04*i,tone(hz(84+[0,4,7,12,16][i]),.25,12,(1,.2))) for i in range(5)]),38.05,.14)
 k('Dây chuyền rơi vào cổ',nl((0,sao(1800,900,.24)*.5),(.25,day_(.5))),40.5,.46); k('Chuông cổ kêu keng',tone(hz(96),.6,6,(1,.4,.2)),41.02,.22)
 k('Nhún rồi nhảy vào giày',nl((0,loxo(180,.25,16)),(.05,sao(300,900,.3)*.4)),42.45,.42); k('Hai chiếc giày ngoạm chân',nl((0,moc(170)),(0,phich(1.1)),(.05,moc(210)*.6)),43.5,.7)
 k('Ba lô bay tới',vut(.35,250,5000),44.3,.5,.4); k('Ba lô đập vào lưng',nl((0,phich(1.4)),(0,moc(120)*.6)),45,.75); k('Kéo khóa ba lô',khoa(.26),45.4,.34)

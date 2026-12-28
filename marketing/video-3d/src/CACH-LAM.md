@@ -78,3 +78,8 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Dựng lại vài đoạn: dựng vào thư mục mới rồi ghép với khung cũ, khỏi phải xóa.
 - **Cú nhún theo phách không viết `exp(-(b%1)*k)` trần:** đúng phách nó nhảy từ 0 lên đỉnh trong một khung, mắt thấy giật, `kiem-het.sh` báo hỏng. Dùng `phach(co,k)` trong `du-an/de-5phut.js`: đi xuống trong 4 khung cuối trước phách, chạm đáy đúng tiếng.
 - **Điều kiện hai nửa vòng phải kín mép:** `b>40` với `b<40` bỏ sót đúng nhịp 40, chữ "6:00" lóe một khung giữa phim. Viết `>=` với `<`, rồi soi bảng ảnh cả khung đúng phách.
+- **Giữ dáng phải đo, không ước bằng mắt:** `VAR=<dự án> node do-giu-dang.js <từ> <tới>`. Lần đầu đo tập 5, sáu động tác chỉ một cái đủ 6 khung vì cú nhún theo phách chạy suốt. Cách sửa: bỏ bớt một động tác, cho riêng nhân vật chậm gần như đứng rồi đuổi kịp nhạc (`giu(b)` trong `du-an/de-5phut.js`), tắt nhún quanh đó. Đồ vật xung quanh vẫn nhảy nên phim không đứng hình.
+- **Muốn nới một đoạn mà không dời cả bảng mốc:** uốn giờ bằng bảng `UON` do file nhạc xuất ra, hình và tiếng đọc chung (`T(b)` trong nhạc, `kb(r)` trong hình). Nới đoạn này thì rút đoạn khác bù lại, tổng nhịp giữ nguyên.
+- **Đồ là cú lật thì phải kiểm nó không lộ trước:** lịch CHỦ NHẬT từng hiện từ giây 3. Treo ra mảng tường mà mọi thế máy trước đó không quay tới, rồi dựng thử từng nửa giây để soi.
+- **Ghép phòng đẹp vào phim đã diễn xong:** viết lớp nối giữ đúng tên và tâm xoay cũ (`du-an/5phut-dep.js`), không sửa diễn xuất theo phòng.
+- **Xem lại ảnh thử:** thư mục thử trùng tên cũ thì `ls | head -1` lấy nhầm bản cũ. Dùng đường dẫn lệnh vừa in ra.
