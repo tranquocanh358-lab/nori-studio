@@ -1,5 +1,32 @@
 # Nhật ký Raphael
 
+## 28/12/2026 · A1 – phản biện, tín hiệu chi và giá công
+
+**Điểm yếu nhất:** đang bán “dựng trang bằng AI” trong khi chính khách trả phí LadiPage cũng có AI Builder; chưa chứng minh họ trả thêm công cho mình. [Case hãng Thế Giới Nệm](https://ladipage.vn/p/case-study-the-gioi-nem-ladipage-ai-builder) mô tả họ tự giảm thời gian dựng xuống vài giờ. M1 mới cũng lọc được 0 job VN đủ chuẩn. **Cách khác:** bán gói “sửa và nghiệm thu đường khách đi từ quảng cáo đến đăng ký” trên trang khách đang sở hữu, không buộc mua nền tảng mới: kiểm 3 điểm mobile/CTA/form, chỉnh 1 trang, bàn giao checklist trước–sau và video thử bằng dữ liệu giả; khách tự xác minh form nhận được. Thu phí theo đầu ra, không bảo đảm doanh thu. Chỉ phản hồi người công khai mời báo giá, còn affiliate là tùy chọn có công bố hoa hồng. Không tự gửi tin.
+
+**5 bằng chứng thương mại hiện hành (đọc thực tế Meta Ad Library 28/12/2026, All ads, Vietnam, Active, từ khóa khóa học online):** Sau lỗi đầu và reload một lần đã có kết quả khoảng 12.000; các ad dưới hiện “Active / Sponsored”. Đây là bằng chứng đang phân phối quảng cáo có đích web tại thời điểm đọc (trong 60 ngày); ngày bắt đầu thực tế đều cũ hơn 60 ngày, không diễn giải thành quảng cáo mới. Không thấy ngân sách/hóa đơn thuê trang, không tuyên bố họ trả công cho nhà thiết kế; chỉ xác minh nhu cầu sử dụng trang đích trong hoạt động quảng cáo. Không dùng làm danh sách gọi/nhắn.
+
+| Nhóm/nhãn hiệu | Quảng cáo đang active (ID + ngày bắt đầu) | Đường đích hiển thị |
+|---|---|---|
+| Luyện thi – HOCMAI | [1922954445033983](https://www.facebook.com/ads/library/?id=1922954445033983), 23/07/2026 | [ưu đãi khóa luyện thi](https://hocmai.link/fJSGhn) |
+| Ngoại ngữ – DOL English | [2080489059559851](https://www.facebook.com/ads/library/?id=2080489059559851), 24/06/2026 | [dolenglish.vn](https://www.dolenglish.vn/) – CTA đăng ký |
+| Luyện TOEIC – STUDY4 | [3439042429587313](https://www.facebook.com/ads/library/?id=3439042429587313), 28/05/2026 | [trang khóa TOEIC](https://study4.com/lp/complete-toeic-v2/) |
+| Ngoại ngữ – Tiếng Trung Ánh Dương | [1219279770157853](https://www.facebook.com/ads/library/?id=1219279770157853), 02/01/2026 | [trang học online](https://nihao.vn) |
+| Bán lẻ – Kho Đồ Chơi | [4304668576423525](https://www.facebook.com/ads/library/?id=4304668576423525), 06/08/2026 | [trang sản phẩm](https://www.giadungikt.online/dochoiphatminhcongnghe) |
+
+Lấy ID và URL từ giao diện, chưa mở các đích; không chép thông tin cá nhân. **0/5 xác minh khoản trả tiền dựng trang trong 60 ngày**; active là tín hiệu, không phải hợp đồng. Sắp xếp Most recent trả không thấy kết quả. [Sông An](https://api.jobstore.com/vn/job/l34837802/cong-tac-vien-thiet-ke-uxui-website-job) có nhu cầu CTV landing page trả theo thành phẩm, dự kiến từ tháng 11/2026, chưa thấy thực trả. [Gói quảng cáo số VNPT](https://dauthau.asia/ketqua/luachon-nhathau/thue-doi-tac-trien-khai-quang-cao-so-va-san-xuat-noi-dung-truyen-thong-3273951.html) đăng tải kết quả 07/12, ngân sách gói 68,62 tỷ, không phải khoản trả trang riêng và ngoài quy mô mục tiêu. Ưu tiên **trung tâm nhỏ bán khóa học/luyện thi có nhiều đợt khai giảng**: cùng format tái sử dụng cho kỳ sau; giả thuyết từ 4 ví dụ giáo dục, không khẳng định toàn thị trường. Bỏ khách lớn đã có đội riêng, không tiếp thị lạnh.
+
+**5 bảng giá công khai** của bên nhận làm, kiểm 28/12 (giá chào không phải đơn đã bán):
+| Nguồn | Giá | Phạm vi |
+|---|---:|---|
+| [Việt Thái Group](https://vietthai.group/dich-vu/thiet-ke-landing-page/) | từ 1.000.000đ chưa VAT | 1 trang 6 khối mẫu, form/đo lường |
+| [PhucT Digital](https://phuctdigital.com/thiet-ke-landing-page/) | 1,5 / 2,5 / 3,5 triệu | mẫu / tùy biến sâu / thiết kế mới |
+| [OneAds](https://mkt.oneads.vn/thiet-ke-landing-page) | từ 1,5 triệu | desktop + mobile, chưa phí LadiPage |
+| [BIV Marketing](https://biv.com.vn/dich-vu-thiet-ke-landing-page) | 1,99 / 3,49 / 5,99 triệu, gồm VAT | giới thiệu / thu lead / thiết kế riêng |
+| [Blue Ocean Network](https://bonetwork.vn/bang-gia) | 2 triệu, bảng cập nhật 12/2026 | trang chạy quảng cáo, Pixel và dữ liệu Excel |
+
+Trung vị mức khởi điểm 5 nguồn = 1,5 triệu (1;1,5;1,5;1,99;2). **Giá thử đề xuất 1,49 triệu tiền công**: 1 trang 6 khối trên tài khoản khách, 1 vòng chỉnh, desktop/mobile, kiểm đường đăng ký trước khi giao; gói nền tảng/domain/tích hợp ngoài phạm vi tách và khách tự quyết. Chưa chốt giá/thu tiền; cần đo thời gian thật. Không tăng giá chỉ để lấy affiliate. Giữ thử nghiệm 14 ngày, không đăng bài hay đăng ký. Tự kiểm: nguồn + mốc thật; không nhầm quảng cáo đang chạy với chứng từ thanh toán; không chép dữ liệu cá nhân.
+
 ## 28/12/2026 · N1 – 12 khoảnh khắc siêu chuyển động cho tập 5
 
 **Phần 1: nguồn tham chiếu, chưa đủ để chấm chuyển động/tiếng.** Tìm VN trước nhưng không tìm được clip trong 60 ngày kèm dữ liệu độ tuổi và chứng cứ không lời; mở dữ liệu 8 clip quốc tế từ [vidIQ Larva, số 27/12](https://vidiq.com/youtube-stats/channel/@larvatuba/videos/) và [vidIQ Pencilmation, số 28/12](https://vidiq.com/youtube-stats/channel/@pencilmation/videos/). Web mở 8 URL Shorts không trả video; Chrome mở trực tiếp clip Larva 26/12 thấy đúng tiêu đề, 717 likes và player xoay đen, không xem được 5 giây đầu. Không tải nhạc/clip người khác. Không có số tuổi, số lần đổi góc hay tiếng nghe được, **không bịa đủ 8 clip đã xem**. Dưới đây là danh sách đối chiếu có date/views, mánh chỉ là giả thuyết từ tiêu đề, không phải cảnh đã thấy. Claude có thể mở các link và đo trực tiếp.
