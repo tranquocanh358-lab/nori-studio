@@ -2,6 +2,8 @@
 
 Mẫu chuẩn để học: `du-an/de-leo.js` (hình) và `nhac-de.py` (nhạc). Đọc cả hai cùng `may.js`, `de-bong.js`, `tieng.py` trước khi viết.
 
+**Từ tập 5 đọc thêm `SIEU-CHUYEN-DONG.md`: mức chuyển động và tiếng bắt buộc.**
+
 ## Luật số 1: tập sau phải hơn tập trước
 Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Trước khi viết: đọc sổ nâng cấp bên dưới, xem ảnh các tập trước, ghi ra 3 điểm sẽ hơn (ít nhất 1 về hình, 1 về diễn xuất, 1 về tiếng hoặc nhịp).
@@ -16,9 +18,10 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 | Gọi đúng tên (clip theo đơn) | Hai nền cùng mẫu khung (thường và dát vàng) để ghép chữ mà không dựng lại, trăng làm móc treo, lông dựng vì nổ rồi rũ xẹp |
 
 ## Tập phải đạt
-- 45–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
+- 40–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
 - Mọi chuyển động có lấy đà, quá đà và lắng lại bằng lò xo (`kenh`, `lx`). Không có gì đứng chết, trừ khoảng lặng cố ý dưới 1,2 giây.
 - Hành động chính rơi đúng phách. Mỗi va chạm có tiếng riêng, lấy mốc từ `window.suKien`, không gõ tay mốc lần hai trong file nhạc.
+- Không quá 4 giây mà chuyện không leo thang. Tập 2 bị đều từ giây 4 tới 10.
 - 3 giây đầu đã có chuyện đang xảy ra, có một cú cười. Có một khoảng im bất ngờ rồi cú lật.
 - Bé Dê luôn đọc được mặt ở cảnh chính, không bị vật che, không ra khỏi khung. Chữ to nằm trong y 150–420 và x 90–990; chừa 340 điểm ảnh dưới cùng và 140 bên phải cho nút của app.
 - Khác tập trước ít nhất 4 thứ: bối cảnh, trò vật lý, góc máy, bảng màu, nhạc, cú kết.
@@ -44,6 +47,10 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Lộn nhào thì quay quanh trục nhìn của máy (`rz`), đừng lộn về trước (`rx`): lộn về trước là mất mặt, nhất là khi đầu đang đội gì đó.
 - Tay với xa: truyền `voi` lớn hơn 1.2 cho `dat`, tay tự cong và lộ lông.
 - Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
+- Phim nối vòng: vật rời cảnh bằng lò xo phải ra **hẳn** ngoài khung trước mối nối. Máy kiểm vẫn báo ĐẠT, phải nhìn các khung quanh mối nối mới thấy.
+- Tiếng sau khi nén AAC có thể nhô thêm tới 0,6 dB. `kiem-het.sh` chê đỉnh thì **không ghép lại hình**: `ffmpeg -i phim.mp4 -i b.wav -map 0:v -map 1:a -c:v copy -af volume=-0.6dB -c:a aac -b:a 224k -shortest`, vài giây là xong.
+- Đừng vừa dựng khung vừa nén hai phim cùng lúc: nén giao thừa mất 8 phút thay vì 2.
+- Phim ngang cho màn LED: dùng `may-led.js`, `dung-led.js`, `kiem-led.py`, xem `../led/README.md`. Đừng sửa `may.js`.
 
 ## Lệnh (đứng trong thư mục này, S=/tmp/claude-0/s/851725501600/scratchpad/v3)
 - Gói: `sh goi.sh <dự án> $S`

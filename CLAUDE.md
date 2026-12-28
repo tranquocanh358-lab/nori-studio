@@ -10,6 +10,7 @@ Tiếng Việt thân mật, ngắn, đọc trên điện thoại, không hứa t
 
 ## Luật cứng
 - Không đăng công khai, mở bán, nhắn khách hay chi tiền khi chủ kênh chưa duyệt đúng thứ đó. Phim mới: gửi xem trước, duyệt rồi mới lên lịch.
+- Ngoại lệ chủ kênh cho phép ngày 28/12: agent lễ tân được trả lời khách **đã nhắn tới Trang trước**, theo đúng `marketing/le-tan/README.md`. Chỉ giao bản sạch khi chủ kênh báo đã nhận tiền.
 - Chủ kênh tự đăng nhập, nhập OTP, CCCD, ngân hàng. Không bao giờ xin những thứ đó.
 - Không bịa đánh giá, khách hàng, con số. Không nhắn hàng loạt, không nhiều tài khoản, không dùng nhân vật hay nhạc của người khác.
 - Không đẩy lên `main` khi chưa được phép: `main` là trang web đang chạy.
@@ -23,11 +24,12 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 | Vai trò, quy ước, việc của Raphael | `marketing/phoi-hop/README.md` |
 | Dựng tập phim: lệnh, bẫy, sổ nâng cấp | `marketing/video-3d/src/CACH-LAM.md` |
 | Soi phim trước khi nộp | `marketing/video-3d/src/NGHE-PHIM.md` |
-| Chào hàng, trả lời khách, đặt giá | skill `kiem-khach` |
+| Chào hàng, đặt giá | skill `kiem-khach` |
+| Trả lời khách trong hộp thư Trang, giao hàng | `marketing/le-tan/README.md` |
 
 ## Phim
 - Tập sau phải hơn tập trước. Chất lượng trước số lượng.
-- Đăng tối đa 2 tập mỗi ngày, 10:00 và 18:00 giờ Việt Nam, qua Metricool. Có nhãn AI, "không dành cho trẻ em".
+- Đăng tối đa 2 tập mỗi ngày qua Metricool, vào giờ đông nhất 10:00, 12:00 hoặc 18:00 giờ Việt Nam. Phim duyệt xong lên ngay giờ đông gần nhất. Có nhãn AI, "không dành cho trẻ em".
 - File phim dưới 95 MB (GitHub giới hạn 100 MB mà Metricool lấy phim từ đây).
 
 ## Học sau mỗi việc
