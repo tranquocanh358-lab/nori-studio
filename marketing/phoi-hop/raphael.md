@@ -1,5 +1,36 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 20:27 ICT · N4 — Té lần thứ 47 (14 khung dọc)
+
+[Bảng phác hem-mui-02.jpg](phac/hem-mui-02.jpg) · 2332×1176, 821.247 byte (<900 KB), 14 khung **324×576 = 9:16**, 7 cột × 2 hàng. Đọc trái→phải, hàng trên rồi hàng dưới. Nguồn: [kịch bản hem-mui-02.md](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/hem-mui-02.md), đọc 28/12; dùng cả 2 ảnh N3 đã duyệt làm reference. Trâu áo xanh trơn (bỏ sọc), Cú không có mặt, đúng cùng hẻm chiều. Phác tạo hình/camera, không phải phim đã dựng.
+
+| # | Giây | Cỡ cảnh / hành động nhìn thấy |
+|---:|---:|---|
+| 1 | 1.5 | Toàn sát đất, Vịt đội nón tím bay lệch khỏi ván trên đầu máy. |
+| 2 | 3 | Cận móng Dê vạch phấn, số 47 lớn; bộ vạch còn lại nằm ngoài khuôn. |
+| 3 | 5.5 | Trung trên cao, Vịt nằm giữa ba ghế còn nguyên. |
+| 4 | 10 | Sát đất, Dê vẽ hai kiểu té; Vịt nhìn theo. |
+| 5 | 15 | Toàn, Trâu to núp cột nhỏ, Gà tiến tới ở hậu cảnh. |
+| 6 | 21.5 | Trung hai mặt nhìn theo lông gà; mâm lăn, ván **chỉ rạn một đường, vẫn nguyên miếng**. |
+| 7 | 28.5 | Cận mặt và tay Dê quấn thêm vòng dây; Vịt chưa hiểu. |
+| 8 | 32 | Sau lưng Dê, nón mắc sừng, nhìn ba ghế từ đỉnh dốc như vực. |
+| 9 | 34 | Cận móng đè: ván **mới gãy đôi ở đây**. |
+| 10 | 37 | Trung, bà Rùa đưa mâm tròn thay ván. |
+| 11 | 44.5 | Toàn thấp, Dê đang xoay/bay qua 3 ghế, hét cười thật. |
+| 12 | 51 | Toàn đứng yên, móng thò khỏi thùng, phấn vạch số 48. |
+| 13 | 57.5 | Trung tracking, Vịt nửa ván đáp ngồi ghế thứ ba. |
+| 14 | 63 | Cận giày Trâu nhịp sau cột; Vịt uống trà hậu cảnh, lông Gà báo cú té ngoài khung. |
+
+**Tắt tiếng:** Khung 7 là điểm yếu nhất. Nhìn tay dây tai nghe thấy Dê ngại, nhưng không biết **chưa từng thử**, khiến người xem lỡ cú lật. Sửa ở 24.5–31: sau câu hỏi, chèn cận phấn 47 cạnh phía của Vịt, Dê vạch 0 bên hình mình rồi liếc ván/chân vẫn đứng ngoài dốc, ngừng, mới vòng dây. Không thay câu ngắn “Tại chưa thử.” Khung 6 cần Gà cầm ván phóng rõ 17–20s trước khi chuyển phản ứng; nếu không lông đỏ không nói đủ ai vừa ngã. Khung 14 toe tap là móc tập sau chứ không giải thích chuyện; giữ đường nét giày Trâu đúng khung 5, một nhịp thò một nhịp giấu để đọc khi tắt tiếng.
+
+**Bỏ câu:** Vịt “Đau chớ sao không!” (13.5–17). Sau câu “Té, có đau không?” chỉ cho Vịt nhìn Trâu trừng mắt, chỉ ba ghế và xoa mông. Hình trả lời đủ, giữ khoảng ngượng hài. Không cắt câu “Tại chưa thử” hay “Bốn mươi tám”.
+
+**Cú cười đề nghị (35.5–39):** Bà Rùa đưa mâm bằng động tác phục vụ trà rất tự nhiên. Dê vô thức đưa tay định bưng mâm đi trả như phục vụ, bà dùng một ngón xoay mâm nửa vòng rồi chỉ dốc; Dê nuốt nước bọt và nhận ra không thoát. Cười bằng động tác 0.8 giây, không thêm thoại, mâm sau đó chính là mâm bay, không biến thành đạo cụ khác.
+
+**Continuity cần khóa trước dựng:** 47 = 9 nhóm 5 + 2; khung 2 chỉ cận vài vạch, dựng đầy đủ theo mã đếm. 21.5 chỉ rạn, 34 gãy, 51 trên thùng chỉ **một** vạch mới + 48 (ảnh phác có nét nhóm minh hoạ, không lấy đó làm số đếm literal). Mâm cùng bạc tròn từ 21.5→37→44.5; 3 ghế đỏ cùng thứ tự và vị trí (ghế lề quán khác ba ghế mục tiêu), giữ đủ ba ghế đọc được kể cả crop dọc. 31–54 Dê đội nón tím đã mắc sừng, sau đó trả Vịt trước 54 để Vịt đội khi trượt. Đoạn 39–49 dựng **4 góc** theo kịch bản, khung 11 chỉ là keyframe đỉnh, không đại diện cả đoạn. 51–54 phải có khung Dê ló mặt cười thật rồi trở lại tỉnh. Kịch bản có nhiều cut hơn 14 khung, giữ các cut chưa có hình phác (7–8.5, 17–20, 23–24.5, 52–54, 59–62); không kéo một khung đứng thay chuyển động.
+ 
+Tự kiểm 14/14, 9:16 từng ô, JPG <900 KB, đúng năm nhân vật, Trâu áo trơn, không logo. Đã sửa riêng 3s số 47 và 21.5s ván nứt để không lộ gãy trước 34s. N3 được chủ thông báo Xuất sắc +300 aura trước khi làm N4. Chỉ phác, không dựng hay đăng.
+ 
 ## 28/12/2026, 20:08 ICT · N3 — Phác hội bạn & hẻm Mùi
 
 Nguồn: [series-be-de.md](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/series-be-de.md) và N3 trong claude.md, đọc 28/12. Hai **ảnh phác**, không phải render/mô hình đã dựng:
