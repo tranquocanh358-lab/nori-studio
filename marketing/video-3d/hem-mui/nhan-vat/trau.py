@@ -487,8 +487,9 @@ class Trau:
         s._cung(moi_vat('am',bm,M['uot']),'dau')
         cam=s._moi('cam',lambda bm:cd(bm,(0,-.58,-.41),(.24,.26,.11)),M['mom'],.018,4)
         lo=lambda p:any((p-t(k*.19,-.34,.05)).length<.17 for k in(-1,1))
-        s._cung(long_ngan(so,5200,.030,1,M['long_da'],lo),'dau');s._cung(long_ngan(mo,700,.014,2,M['long_da'],lambda p:p.y<C.y-.90),'dau');s._cung(long_ngan(cam,500,.045,5,M['toc']),'dau')
-        for o in(so,mo,cam):s._cung(o,'dau')
+        s._cung(long_ngan(so,5200,.030,1,M['long_da'],lo),'dau');s._cung(long_ngan(mo,700,.014,2,M['long_da'],lambda p:p.y<C.y-.90),'dau');s._cung(long_ngan(cam,500,.045,5,M['toc']),'ham')
+        for o in(so,mo):s._cung(o,'dau')
+        s._cung(cam,'ham')
         bm=bmesh.new()
         for o in(mo,cam):bm.from_mesh(o.data)
         s.cay_mom=BVHTree.FromBMesh(bm);bm.free();s.mieng_vat=[];s.mieng_cu=None
@@ -506,7 +507,7 @@ class Trau:
             def chom(bm,r,muc,tren):
                 a0=math.asin(muc);a1=math.pi/2 if tren else -math.pi/2;Rg=[vong(bm,tam+V((0,0,r[2]*math.sin(a))),V((1,0,0)),V((0,1,0)),r[0]*math.cos(a),r[1]*math.cos(a),32) for a in(a0+(a1-a0)*j/10 for j in range(10))];noi(bm,Rg,(False,True))
             s._cung(s._moi('mitren',lambda bm:chom(bm,(.141,.131,.141),.08,True),M['da']),'mi'+h)
-            s._cung(s._moi('miduoi',lambda bm:chom(bm,(.138,.127,.138),-.60,False),M['da']),'dau')
+            s._cung(s._moi('miduoi',lambda bm:chom(bm,(.138,.127,.138),-.60,False),M['da']),'mid'+h)
             mi=Toc()
             for i in range(26):
                 a=-math.pi/2+(i-12.5)*.078;p=tam+V((math.cos(a)*.141,math.sin(a)*.131,0));d=V((math.cos(a)*.3+k*.12,math.sin(a),0))
@@ -596,6 +597,7 @@ class Trau:
         dx,dy,dz=p.get('dau',(3,0,0))
         dau=than@quay((0,0,2.75),p.get('co',(0,0,0)))@quay(TAM_DAU+V((0,.1,-.2)),(dx,dy+p.get('nghieng',0),dz))
         K.update(hong=hong,than=than,dau=dau)
+        K['ham']=dau@Matrix.Translation((0,.012,-.085*max(0,p.get('mieng',(0,1,0))[0]-.15)))
         rut=V((0,0,.012*math.sin(khung/60*math.tau/5.2)))
         def khuc(a,b,a2,b2,nen_):
             """Đưa đoạn a-b (đã quay theo nen_) tới a2-b2"""
@@ -622,9 +624,10 @@ class Trau:
             K['nhin'+h]=dau@quay(tam,(ny*22,0,nx*30))
             mo=p.get('mi'+h,.22);K['mi'+h]=dau@quay(tam,(-50+mo*80,0,0))
             may=p.get('may'+h,0)
+            K['mid'+h]=dau@quay(tam,(-30*max(0,p.get('ma',0)),0,0))
             K['may'+h]=dau@Matrix.Translation((0,0,may*.05-max(0,mo-.3)*.02))
         ma=p.get('ma',0)
-        for k,h in((1,'T'),(-1,'P')):K['ma'+h]=dau@Matrix.Translation((k*.035*ma,-.025*ma,.05*ma))
+        for k,h in((1,'T'),(-1,'P')):K['ma'+h]=dau@Matrix.Translation((k*.035*ma,-.03*ma,.075*ma))
         mieng=p.get('mieng',(0,1,0));s._mieng(*mieng,p.get('cuoi',.6))
         for h in('T','P'):
             an=bool(p.get('tui'+h,False))
@@ -671,7 +674,7 @@ TUI=dict(tayT=(.64,-.46,1.66),tayP=(-.64,-.46,1.66),tuiT=True,tuiP=True)
 MIENG={'nghi':(0,1,0),'A':(1,1,0),'EI':(.38,1.32,0),'O':(.72,.80,.6),'U':(.36,.62,1),'MBP':(0,.68,.35)}
 # tám nét mặt
 NET={'hien':dict(cuoi=.6),
-     'vui':dict(mieng=(.55,1.3,0),cuoi=1,ma=1,miT=.34,miP=.34,mayT=.3,mayP=.3),
+     'vui':dict(mieng=(.55,1.3,0),cuoi=1,ma=1,miT=.42,miP=.42,mayT=.3,mayP=.3),
      'buon':dict(cuoi=-1,miT=.42,miP=.42,nhin=(0,-.8),mayT=.5,mayP=.5,dau=(14,0,0)),
      'ngac':dict(mieng=MIENG['O'],miT=0,miP=0,mayT=1.6,mayP=1.6,cuoi=0),
      'so':dict(mieng=(.3,1.2,0),cuoi=-.8,miT=0,miP=0,mayT=1.4,mayP=1.4,nhin=(-.7,0)),
@@ -696,9 +699,10 @@ def di_bo(khung,fps=60,nhip=1.1,buoc=.34):
         q=(f+pha)%1
         if q<.62:return(k*.47,-buoc+2*buoc*q/.62,0)          # chân trụ lùi đều, không trượt
         t=(q-.62)/.38;return(k*.47,buoc-2*buoc*(t*t*(3-2*t)),.16*math.sin(math.pi*t))
-    nhun=-.045*abs(math.cos(a))
-    return dict(TUI,goc=(.045*math.sin(a),0,nhun,0),hong=(0,3.5*math.sin(a),5*math.cos(a)),nguc=(5,-2.5*math.sin(a),-6*math.cos(a)),
-                dau=(3+2*math.cos(2*a),-2*math.sin(a),2*math.cos(a)),chanT=chan(1,0),chanP=chan(-1,.5))
+    nhun=-.095*(.5+.5*math.cos(2*a-1.1))**2                  # rơi người ngay sau khi chân chạm đất rồi mới gượng lên
+    def giu(c):return(c[0],c[1],c[2]-nhun)                    # thân nhún, bàn chân vẫn đứng trên đất
+    return dict(TUI,goc=(.06*math.sin(a),0,nhun,0),hong=(0,4*math.sin(a),8*math.cos(a)),nguc=(5-55*nhun,-4*math.sin(a),-18*math.cos(a)),
+                dau=(3-45*nhun,-2*math.sin(a),8*math.cos(a)),chanT=giu(chan(1,0)),chanP=giu(chan(-1,.5)))
 def dung_khong(khung,fps=60):
     """Đứng không, vòng 5,2 giây: rụt vai (trong dat), dồn chân, liếc, chớp"""
     a=khung/fps/5.2*math.tau;t=khung/fps%5.2
