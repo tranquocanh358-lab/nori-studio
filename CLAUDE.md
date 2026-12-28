@@ -27,7 +27,7 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 
 ## Phim
 - Tập sau phải hơn tập trước. Chất lượng trước số lượng.
-- Đăng tối đa 2 tập mỗi ngày, 10:00 và 18:00 giờ Việt Nam, qua Metricool. Có nhãn AI, "không dành cho trẻ em".
+- Đăng tối đa 2 tập mỗi ngày qua Metricool, vào giờ đông nhất 10:00, 12:00 hoặc 18:00 giờ Việt Nam. Phim duyệt xong lên ngay giờ đông gần nhất. Có nhãn AI, "không dành cho trẻ em".
 - File phim dưới 95 MB (GitHub giới hạn 100 MB mà Metricool lấy phim từ đây).
 
 ## Học sau mỗi việc

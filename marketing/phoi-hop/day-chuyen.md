@@ -34,3 +34,18 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 
 ## Kho dùng lại
 `may.js` (máy quay, lò xo, ánh sáng), `de-bong.js` (Bé Dê, mặt diễn), `tieng.py` (tiếng), `chu-bia.js` (ảnh bìa), `may-dung.sh` (chia máy). Tập nào làm ra đồ dùng lại được thì tách vào kho, **trừ** khi tách ra khiến các tập nhìn giống nhau: bối cảnh, trò chính, góc máy, màu và nhạc luôn phải mới.
+
+## Lịch đăng rút ngắn (đề nghị 28/12, từng bài vẫn phải chờ chủ kênh duyệt)
+Giờ đông theo Metricool cho tuần này: TikTok 10:00, 18:00, 12:00; Facebook 10:00, 12:00.
+
+| Ngày | Giờ | Đăng gì | Điều kiện |
+|---|---|---|---|
+| 28/12 | 12:00 | Tập 2, ba kênh | Duyệt trước giờ |
+| 28/12 | 18:00 | Clip gọi tên 49k, Trang Facebook | Duyệt, ô nhắn tin mở được |
+| 29/12 | 10:00 | Tập 3, ba kênh | Bản nét đạt và duyệt |
+| 29/12 | 12:00 | Nền LED 490k, Trang Facebook | Duyệt, ô nhắn tin mở được |
+| 29/12 | 18:00 | Tập 4, ba kênh | Bản nét đạt và duyệt |
+| 30/12 | 12:00 | Gói clip cho shop, Trang Facebook | Duyệt |
+| 31/12 | 10:00 | Tập giao thừa, ba kênh | Bản nét đạt và duyệt; lên sáng để có cả ngày chạy trước giao thừa |
+
+Tập nào chưa đạt thì lùi sang giờ đông kế tiếp, không đăng bản kém.
