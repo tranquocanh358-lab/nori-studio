@@ -37,5 +37,13 @@ Trang mẫu đầu tiên: `marketing/trang-mau/banh-chung/index.html` (lớp gó
 
 **Bẫy:** `base_url` không cứu được ảnh có đường dẫn tương đối, bản nháp đầu mất cả 2 ảnh (chủ kênh duyệt, đã cập nhật lại, bản xem nhanh đủ ảnh, credit vẫn 250; còn chờ soi bản kéo thả). Luôn ghi đường dẫn ảnh đầy đủ `https://` ngay trong HTML.
 
+**Đạt trên iPhone thật (28/12, 15:15):** chủ kênh duyệt xuất bản lên link xem thử `preview.ldpdemo.com`, mở bằng iPhone, gửi 3 ảnh chụp. Phông chữ, hình, form, hỏi đáp đều đúng thiết kế. Tạo, sửa, xuất bản đều không trừ credit (250 trước và sau).
+
+**Rút ra cho trang sau:**
+- Link xem thử chỉ sống **10 phút**. Báo chủ kênh sẵn sàng rồi mới xuất bản. Giao khách phải có tên miền riêng.
+- Dấu chấm đầu dòng của `<ul>` bị teo thành chấm li ti. Vẽ dấu riêng, hoặc dùng vạch màu như phần "từng lớp".
+- Hỏi đáp: câu dài một dòng bị lệch lên trên so với mũi tên, câu trả lời tách thành ô riêng. Bỏ đệm trên dưới lệch nhau, thử lại ở trang sau.
+- Chưa kiểm: mở danh sách buổi học, gửi thử form về email.
+
 ## Còn chưa rõ
-Gói 0đ được AI dựng bao nhiêu trang; chuyển trang đã dựng sang tài khoản khách bằng cách nào; mức thuế hãng trừ.
+Gói 0đ được AI dựng bao nhiêu trang (trang đầu không trừ credit); chuyển trang đã dựng sang tài khoản khách bằng cách nào; mức thuế hãng trừ.
