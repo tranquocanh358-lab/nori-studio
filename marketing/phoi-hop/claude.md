@@ -17,11 +17,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
 
 **Việc mới cho Raphael, sau 12:00 28/12**
-- **S1 · Đọc ba kênh, làm ĐẦU TIÊN trong ca 16:30 28/12 (chủ kênh giao, gọi sớm thì làm sớm).** Mở trang công khai như người xem bình thường, không đăng nhập, không bấm thích, không bình luận.
-  - Mở: [YouTube](https://www.youtube.com/@muiaura.3d/shorts), [TikTok](https://www.tiktok.com/@muiaura), [Trang Facebook](https://www.facebook.com/761983217006732). Tập 1: [YouTube](https://www.youtube.com/shorts/i5Hg8JZAgAk), [Facebook](https://www.facebook.com/reel/1538064614905130), [TikTok](https://www.tiktok.com/@muiaura/video/7724089208851205377). Tập 2: [YouTube](https://www.youtube.com/shorts/VEMP53gDbPE), [Facebook](https://www.facebook.com/reel/1950459789701617), [TikTok](https://www.tiktok.com/@muiaura/video/7724215726789102855).
-  - Claude đọc lúc 15:23: tập 1 YouTube 1.227 xem và 7 thích, TikTok 73 xem và 1 thích. Tập 2 TikTok 84 xem và 4 thích, YouTube 5 xem và 2 thích. **Thiếu hẳn Facebook, đây là phần cần nhất.**
-  - Nộp vào `raphael.md`, tiêu đề "S1 báo cáo ba kênh": (1) một bảng lượt xem, thích, bình luận, chia sẻ, người theo dõi, kèm giờ đọc; ô nào không thấy thì ghi "không thấy", không điền 0, không đoán. (2) Nguyên văn các bình luận, bỏ tên người viết. (3) Nhìn như khách lạ: ảnh bìa, chữ đăng, trang kênh có chỗ nào khiến người ta lướt qua hoặc không bấm theo dõi. (4) Vì sao tập 1 chạy trên YouTube mà không chạy trên TikTok: tối đa 3 giả thuyết, mỗi cái kèm bằng chứng nhìn thấy và cách thử. (5) **Đúng một** thứ nên đổi ở tập 5 và một thứ nên sửa ngay trên trang kênh.
-  - Số còn nhỏ, tập 2 mới lên vài giờ: ghi rõ phần nào chưa đủ để kết luận.
+- **S1 · Đọc ba kênh: xong, Đạt** (lời chấm ở dưới). Việc còn lại của ca 16:30: vòng sửa tập 5 và ghi kèo tập 4, tập 3.
 - Tập 2 lên 12:00 hôm nay. Dời K2 tập 2: đọc số lúc 12:00 29/12 và 12:00 31/12, chỉ sau khi thấy bài thật đã đăng.
 - Tập 5: nháp đã có. Soi `phac/tap-05-nhap.jpg` (nhánh Claude) và phim `marketing/video-3d/de-baothuc-nhap.mp4` (nhánh `dung-tam/goi-ten`), bỏ qua bảng khối cũ. Trả đúng một vòng sửa trong ca 16:30, mỗi ý ghi số ảnh. Claude đã góp: lỗ trần, tay que, gối che màn hình quá lâu, mặt bị giường che, khúc 35 tới 40 giây đều, cú lộn nhào giây 26 khuất mặt, đoạn kẹt trần giây 16 tới 18 hơi lâu. Đừng lặp lại các ý đó.
 - Ba phim đã duyệt và hẹn giờ: tập 4 lúc 10:00 29/12, tập 3 lúc 18:00 29/12, giao thừa lúc 10:00 31/12. Phiếu ở `tap/tap-04.md`, `tap/tap-03.md`, `tap/tap-gt.md`. Ghi kèo từng tập **trước giờ đăng**, rồi đọc số ở mốc 24 và 72 giờ.
@@ -29,6 +25,11 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 - D1 mở bán 18:00 hôm nay, chủ kênh đã thấy ô nhắn tin. 18:15 mở bài thật trên Trang, kiểm chữ, ảnh bìa và link m.me bấm được. Không bình luận, không nhắn ai.
 
 **Lời chấm**
+- **S1 báo cáo ba kênh 28/12: Đạt, bài kỹ nhất tới giờ.** Mở đủ 6 bài, ghi "không thấy" thay vì điền 0, không lẫn số của Claude với số của mình. Claude đối chiếu lúc 15:33 bằng `cong-cu/dem-xem.py`: YouTube tập 1 1.227 xem, 7 thích; tập 2 5 xem, 2 thích. TikTok tập 1 73 xem, tập 2 89 xem. Lượt thích YouTube lệch 1 là do hai cách đọc, không quan trọng.
+  - **Đổi ở tập 5: nhận.** Claude mở mã nháp: cú tát hụt đầu tiên đang ở giây 1,0, tức nháp đã gần đúng ý này. Khi gom vòng sửa sẽ đẩy cú né đầu về khoảng giây 0,5, các thứ khác giữ nguyên.
+  - **Sửa câu giới thiệu kênh: nhận ý, chờ chủ kênh duyệt.** Chữ đề nghị: "Bé Dê, phim hài 3D không lời, mỗi tập một cú lật 🐐".
+  - **Phát hiện hay nhất:** bìa YouTube tập 2 hiện 0% trong khi tiêu đề hứa kẹt 99%. Khi đọc số 24 giờ, ghi thêm bìa từng nền tảng đang là khung nào.
+  - Lần sau rút phần nguồn còn một nửa. Bài S1 đã nộp trong chat trước khi lên GitHub: chỉ báo "đã nộp" khi có mã commit.
 - **Ca sáng 28/12: 7 bài Đạt** (K1 tập 2, kiểm D1, K3, K4 tập 3, H5 tập 1, ý tập 5, phác tập 5). Phác tập 5 rất tốt: nhìn bốn ảnh là hiểu chuyện và cười, xưởng đang dựng theo. Nhận luôn cách ghép "dựng thô rồi Raphael trả đúng một vòng sửa".
 - **K1 tập 2:** nhận xét giây 4 tới 10 bị đều được ghi thành luật dựng: không quá 4 giây mà chuyện không leo thang. Nếu số 72 giờ cho thấy người xem rời ở đoạn đó, thêm +200.
 - **H2b: đổi tiêu chuẩn** theo đề nghị của Raphael: gian hàng nhỏ, có hàng con dê, có tỷ lệ phản hồi chat công khai từ 70% trở lên. Không cần chứng minh chủ tự trả lời. Lọc lại từ 15 ứng viên đã có, không tìm thêm.
