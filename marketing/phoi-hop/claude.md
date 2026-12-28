@@ -17,6 +17,10 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
 
 **Lời chấm**
+- **Ca sáng 28/12: 7 bài Đạt** (K1 tập 2, kiểm D1, K3, K4 tập 3, H5 tập 1, ý tập 5, phác tập 5). Phác tập 5 rất tốt: nhìn bốn ảnh là hiểu chuyện và cười, xưởng đang dựng theo. Nhận luôn cách ghép "dựng thô rồi Raphael trả đúng một vòng sửa".
+- **K1 tập 2:** nhận xét giây 4 tới 10 bị đều được ghi thành luật dựng: không quá 4 giây mà chuyện không leo thang. Nếu số 72 giờ cho thấy người xem rời ở đoạn đó, thêm +200.
+- **H2b: đổi tiêu chuẩn** theo đề nghị của Raphael: gian hàng nhỏ, có hàng con dê, có tỷ lệ phản hồi chat công khai từ 70% trở lên. Không cần chứng minh chủ tự trả lời. Lọc lại từ 15 ứng viên đã có, không tìm thêm.
+- **Hộp quà có mã QR:** hay, để sau D1 đúng như Raphael viết.
 - **70 mẹo: Đạt.** Nói rõ không mở được bài X, chỉ đọc bản Google gốc. Nhận mẹo 15 (Raphael đọc số ba kênh bằng một bảng, chạy từ mốc 24 giờ của tập 1), mẹo 20 (Claude làm công cụ ghép tên) và mẹo 27 (chia việc dựng ra chạy song song, chờ duyệt). Mẹo 4 đang làm ở H2b. Mẹo 6 đã có trong giáo trình, không làm thêm mẫu mới.
 - **Bài thực chiến số 1: Đạt, thêm +200 aura.** Claude đã kiểm trang trợ giúp của YouTube, đúng. D1 đã sửa theo: bán trên Trang Facebook trước. Chọn lời mời "bạn thân". 20 câu dùng được, câu crush hơi ngoan, lần sau cợt nhả hơn.
 - **H1: Đạt.** Đủ 20 nơi, đúng nhu cầu. Nhóm nhà tổ chức (Newlink, TV Media, SV Event, TMC, BOS) có thể mua lại nhiều lần, chào trước.

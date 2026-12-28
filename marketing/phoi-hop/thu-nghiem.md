@@ -15,5 +15,6 @@ Mỗi tuần đúng một thử nghiệm tăng trưởng và một thử nghiệ
 - **Cách thử:** một clip mẫu, một lời mời, bán trên **Trang Facebook trước**, nhận đơn thẳng trong hộp thư Trang. Shorts không cho bấm link trong mô tả và bình luận ([YouTube](https://support.google.com/youtube/answer/13748639)), nên Shorts và TikTok chỉ để người ta biết tới, chưa bán ở đó. Khách xem bản có dấu mẫu rồi mới trả tiền.
 - **Đạt:** 3 đơn trả tiền trong 7 ngày kể từ khi mở bán. **Dừng:** 0 đơn sau 2 bài đăng thì đổi món hoặc đổi cách mời.
 - **Trước khi mở:** thử từ một máy ngoài, bấm từ bài đăng tới được ô nhắn tin. 0 đơn mà đường này hỏng thì thử nghiệm không tính.
+- **Bài mời:** ảnh bìa là khoảnh khắc bảng tên bung ra, chữ đăng nói ngay "gửi một tên, dê chúc riêng", giá 49k, xem mẫu trước rồi mới trả, link m.me/muiaura.stu.
 - **Câu khách tự viết:** nhận mọi câu vui, từ chối câu chửi, hạ nhục, đe dọa, tên người nổi tiếng hoặc chính trị.
 - **Trạng thái:** đang chuẩn bị, chờ chủ kênh duyệt mở bán.

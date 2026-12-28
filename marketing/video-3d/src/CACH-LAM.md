@@ -19,6 +19,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - 45–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
 - Mọi chuyển động có lấy đà, quá đà và lắng lại bằng lò xo (`kenh`, `lx`). Không có gì đứng chết, trừ khoảng lặng cố ý dưới 1,2 giây.
 - Hành động chính rơi đúng phách. Mỗi va chạm có tiếng riêng, lấy mốc từ `window.suKien`, không gõ tay mốc lần hai trong file nhạc.
+- Không quá 4 giây mà chuyện không leo thang. Tập 2 bị đều từ giây 4 tới 10.
 - 3 giây đầu đã có chuyện đang xảy ra, có một cú cười. Có một khoảng im bất ngờ rồi cú lật.
 - Bé Dê luôn đọc được mặt ở cảnh chính, không bị vật che, không ra khỏi khung. Chữ to nằm trong y 150–420 và x 90–990; chừa 340 điểm ảnh dưới cùng và 140 bên phải cho nút của app.
 - Khác tập trước ít nhất 4 thứ: bối cảnh, trò vật lý, góc máy, bảng màu, nhạc, cú kết.
