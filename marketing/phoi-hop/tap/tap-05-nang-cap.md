@@ -1,21 +1,47 @@
-# Tập 5 "Báo thức xin nghỉ": đề nâng cấp 28/12
+# Tập 5, bản viết lại 28/12: "5 phút nữa"
 
-Chuyện giữ nguyên, nó hay rồi: đồng hồ né, phá phòng, hai đứa đổi vai. Sửa cách kể. Đọc `marketing/video-3d/src/SIEU-CHUYEN-DONG.md` trước.
+Chủ kênh xem nháp siêu chuyển động: "quá đơn giản và hơi rối", hình "chưa được chi tiết lắm, chau chuốt lại", "chưa có sự thích thú khi xem ngoài chuyển động rối".
+**Rút ra:** chuyển động không phải là chuyện. Người ta thích vì **đoán được rồi bị lừa**, vì **hình ăn khớp với tiếng tới mức đã tai**, và vì có thứ đẹp để ngắm.
 
-**Rút còn 40 tới 44 giây** (số nhịp chẵn, mối nối vẫn khép), để không còn khúc chờ. Mốc dưới là giây trong nháp cũ.
+## Một câu
+Đồng hồ gọi mãi Bé Dê không dậy, bèn rủ cả phòng làm thành một ban nhạc. Nhạc cuốn quá, Bé Dê vừa nhảy vừa chuẩn bị đi học, bảnh bao ra tới cửa mới thấy tờ lịch: **CHỦ NHẬT**.
 
-| Nháp cũ | Bệnh | Làm thành |
-|---|---|---|
-| 0–3 | Cú tát hụt đầu ở giây 1,0 | Né ở **giây 0,5 trở xuống** (ý Raphael). Tát ba cái liền, mỗi cái đồng hồ né một kiểu: rút cổ, ngả ngửa chậm, tách đôi hai chuông. Tay nhân ba, máy quất theo |
-| 5 | Vải che kín màn hình | Còn dưới 0,25 giây, dùng làm cú chuyển góc |
-| 7–10 | Bốn giây gần cùng một khung | Đập chuột chũi thành trận: máy lao theo cục chăn, đập càng lúc càng nhanh đúng tiếng trống, mỗi cú một kiểu nổ hình và một nốt |
-| 12–18 | Kẹt trần lâu, máy đứng yên | Cắt nửa thời gian. Máy lộn ngược theo cú bay, trần nứt lan, đồng hồ réo thổi bẹp mặt |
-| 19–26 | Giường quậy nhưng khung hình đứng | **Màn lớn của tập:** giường lao vòng quanh phòng như xe đua bò tót, máy rượt sát, sượt gầm bàn, leo tường. Loa, đĩa vàng, bóng rổ, xe đồ chơi sống dậy nhảy theo nhịp thả của nhạc. Vẫn đọc được mặt Bé Dê |
-| 27–35 | Đứng 8 giây, chuyển động 1 tới 6 | Im đúng 1 giây, rồi máy lao vào mắt tỉnh bơ, đồng hồ tắt nụ cười, ngáp hút cả rèm và lông vũ vào miệng, chui chăn |
-| 36–37 | Tua ngược | Giữ. Thêm cả phòng tự lắp lại, tiếng rê đĩa ngược |
-| 38–42 | Bé Dê đứng réo một chỗ | Réo hết cỡ: sóng tiếng 3D xé rèm, chữ "BEEE" bật ra xếp thành hàng, đồng hồ bịt tai rồi tát trúng ngay phát đầu |
-| 43–47 | **Gần như đứng hình** | Nệm hất như bàn bật, đồng hồ bay vòng về đúng tủ, đáp xuống là réo luôn: rơi thẳng vào khung 0 |
+Tiếng động không còn là đồ trang trí. **Tiếng động chính là bài nhạc**, xếp từng lớp, người xem hóng món tiếp theo.
 
-Lỗi cũ phải hết: lỗ trần trông giả, tay như que, mặt bị giường che, cú lộn nhào khuất mặt.
-Tiếng: từ 40 kiểu, ba lớp ở mọi cú chính. Chuông đồng hồ có tính cách, réo theo tâm trạng.
-Nộp: nháp cả phim có tiếng, bảng ảnh mỗi giây, số của `nang-luong.py`, danh sách tiếng. Chưa dựng nét.
+## Nhịp (120 nhịp/phút, 40 giây, một cú máy, khung cuối nối khung đầu)
+| Giây | Chuyện | Người xem cảm thấy | Máy quay |
+|---|---|---|---|
+| 0–3 | 6:00. RENG. Bé Dê không mở mắt, móng thò ra khỏi chăn đập trúng ngay. Im. Mỉm cười ngủ tiếp, bong bóng mũi phập phồng | "Tao mỗi sáng" | Gần, đứng yên |
+| 3–6 | Đồng hồ gỡ mình khỏi mặt tủ, dán băng cá nhân, liếc khán giả, huýt sáo gọi hội | Nó tính làm gì | Lùi ra một nhịp |
+| 6–14 | Mỗi 2 giây **một món** vào nhạc: đèn bàn bật tắt (trống nền), đôi dép giậm (nhịp hai), ngăn tủ thò ra thụt vào (trống lẫy), ấm nước rít và gà cao su kêu (giai điệu). Bé Dê chồng thêm một cái gối lên đầu sau mỗi món: 1, 2, 3, 4 | Hóng món tiếp | Mỗi món một khung gọn, trượt theo phách |
+| 14–16 | **Nhạc tắt cái rụp.** Cả phòng nhìn núi gối. Chỉ còn một cái chân thò ra, vẫn gõ nhịp. Tụi nó nhìn cái chân. Cái chân nhận ra, đứng lại | **Cú cười số 1** | Lao chậm vào cái chân |
+| 16–26 | **Thả nhạc.** Núi gối nổ tung. Nhảy mà thành chuẩn bị đi học, mỗi việc hai nhịp, trúng phách: đánh răng (bọt thành râu), chải lông (bay rồi vuốt), xoay một vòng đồ ngủ thành áo GOAT, đeo dây chuyền, xỏ giày bằng một cú nhảy, ba lô bay tới sau lưng. Cả phòng nhảy đều một động tác sau lưng | **Đã mắt, đã tai** | Bốn khung rõ, đổi đúng phách mạnh |
+| 26–29 | Dáng siêu sao trước cửa, tay nắm cửa sáng lên, nhạc dâng | Đỉnh rồi | Vòng nửa vòng, chậm |
+| 29–32 | Tờ lịch ngay cửa: **CHỦ NHẬT**. Đĩa nhạc rê đứt. Bé Dê nhìn lịch, nhìn khán giả, mặt tỉnh bơ. **Im 1 giây.** Ba lô rơi "bịch" | **Cú cười số 2** | Khựng, nhích vào mặt |
+| 32–35 | Sau lưng, cả bọn rón rén về chỗ. Đồng hồ mồ hôi hột, tự vặn kim giả vờ như chưa có gì | Cười thêm | Đứng yên, chuyện ở hậu cảnh |
+| 35–40 | Bé Dê đổ vào giường, cả bọn chui vào chung, thở cùng nhịp. Từng món nhảy về chỗ cũ trong mơ. Kim nhích tới 6:00. RENG = khung 0 | Ấm, rồi lại từ đầu | Về đúng khung đầu |
+
+**Đồ giấu để xem lần hai:** giấy dán "mai dậy sớm" chồng năm lớp; hộp dưới giường đựng ba đồng hồ cũ bó bột; tờ lịch **đã thấy được mờ mờ từ giây 0**; con gà cao su không bao giờ về đúng chỗ; đồ ngủ in hình đồng hồ ngủ.
+
+## Luật đọc được
+- Mỗi lúc **một** thứ để nhìn. Món mới vào thì món cũ chỉ nhún nhỏ.
+- Mỗi trò có đủ: lấy đà, làm, **giữ dáng 6 tới 10 khung**, rồi mới qua trò sau.
+- Máy quay đổi khung trên phách mạnh, giữa hai lần đổi thì êm. Không quất vô cớ.
+- Khói, sao, tia: chỉ ở 5 cú to nhất. Chữ nổ: tối đa 3 lần cả phim. Mặt chính luôn nét, không bị che.
+- Nhìn bảng ảnh thu nhỏ còn 180 điểm ảnh, khung nào không nói được chuyện gì trong một giây thì vẽ lại.
+
+## Hình: từ nhựa trơn thành đồ thật
+Soi khung nét ngày 28/12: chỉ có lông Bé Dê là chi tiết. Đèn phẳng, tường trống, chăn như đất nặn, gỗ không vân, tủ không tuổi.
+1. **Ánh sáng kể giờ:** đầu phim xanh tờ mờ, một vệt nắng cam lọt qua cửa sổ có bóng khung cửa đổ lên giường và tường, bụi bay trong nắng. Lúc thả nhạc nắng tràn cả phòng. Có vùng tối thật, không rọi đều. Chỗ hai vật chạm nhau phải tối lại.
+2. **Chất liệu, tự vẽ bằng code (vân, độ nhám, gồ ghề):** gỗ có vân và cạnh sờn sáng; chăn bông có đường chỉ may, vải dệt, nếp nhăn; giường sắt sơn có chỗ tróc nhỏ; đồng hồ kim loại xước mịn, mặt kính phản chiếu cửa sổ; thảm len thấy sợi; giấy tường in nổi.
+3. **Mắt Bé Dê:** tròng có vân và chuyển màu, viền ướt, ánh cửa sổ trong mắt. Mi mắt cùng lông với mặt. Móng, vành tai không xuyên vào vật khác.
+4. **Phòng có người ở:** khung ảnh, dây đèn, kệ sách, truyện xếp lệch, loa, bóng rổ, ly nước, vớ chiếc rơi chiếc treo, cây nhỏ. Dày ở rìa, thoáng quanh mặt nhân vật.
+5. **Màu có chủ ý:** nền dịu lại một bậc, để Bé Dê và món đang diễn nổi nhất khung.
+
+## Cách làm: đẹp một khung trước, rồi mới tới cả phim
+| Bước | Ai | Nộp | Cửa |
+|---|---|---|---|
+| A. Khung đẹp | Xưởng 2 | Một khung nét 1080×1920 ở giây 1, một khung ở giây 20, kèm bộ chất liệu và phòng `phong-ngu.js` | Claude chấm, **chủ kênh xem** |
+| B. Bảng truyện sống | Xưởng 1 | Cả 40 giây bằng khối đơn giản, đúng nhịp, có bài nhạc bằng tiếng đồ vật | Claude chấm, **chủ kênh xem** |
+| C. Ghép A vào B | Xưởng 1 | Nháp đủ | Chủ kênh duyệt |
+| D. Dựng nét | Các máy dựng | Phim | Chủ kênh duyệt đăng |

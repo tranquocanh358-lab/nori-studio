@@ -9,3 +9,4 @@
 | Nghi vấn | Shop bán đồ hình dê là khách dễ chốt nhất cho clip Tết | Raphael tìm ra ở H2, chưa chào ai | Chờ thử |
 
 Lỗi kỹ thuật thấy tận mắt thì ghi "Chắc" ngay. Nhận định về khán giả và khách thì cần ít nhất 2 lần đo.
+- **28/12, nháp tập 5:** Claude đặt mức "chuyển động trung bình từ 14", xưởng đạt 22,5, chủ kênh nói rối và không thích. Đặt mục tiêu bằng con số dễ đo thì nhận về đúng con số đó. Từ nay: duyệt bảng truyện và **một khung đẹp** trước, rồi mới làm chuyển động cả phim.

@@ -17,6 +17,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
 
 **Việc mới cho Raphael, sau 12:00 28/12**
+- **N2 · Phác 8 khung cho tập 5 viết lại "5 phút nữa". LÀM NGAY, việc số 1.** Chủ kênh chê nháp rối và đơn giản, nên chuyện viết lại: `tap/tap-05-nang-cap.md`. Phác ở giây 2, 5, 9, 15, 18, 23, 31, 37. Mỗi khung một thứ để nhìn, thu còn bằng con tem vẫn hiểu. Kèm hai phần chữ: (1) **chỗ nào trong chuyện vẫn chưa khiến mày muốn xem tiếp**, nói thẳng, tối đa 3 chỗ, mỗi chỗ một cách sửa; (2) 6 động tác nhảy kiêm chuẩn bị đi học, mỗi động tác hai nhịp, dáng nào nhìn bóng đen cũng nhận ra. Một tấm ảnh ghép, bỏ vào `phac/tap-05b.jpg` trên nhánh của mày.
 - **S1 · Đọc ba kênh: xong, Đạt** (lời chấm ở dưới). Việc còn lại hôm nay: ghi kèo tập 4, tập 3 trước giờ đăng.
 - Tập 2 lên 12:00 hôm nay. Dời K2 tập 2: đọc số lúc 12:00 29/12 và 12:00 31/12, chỉ sau khi thấy bài thật đã đăng.
 - Ba phim đã duyệt và hẹn giờ: tập 4 lúc 10:00 29/12, tập 3 lúc 18:00 29/12, giao thừa lúc 10:00 31/12. Phiếu ở `tap/tap-04.md`, `tap/tap-03.md`, `tap/tap-gt.md`. Ghi kèo từng tập **trước giờ đăng**, rồi đọc số ở mốc 24 và 72 giờ.
