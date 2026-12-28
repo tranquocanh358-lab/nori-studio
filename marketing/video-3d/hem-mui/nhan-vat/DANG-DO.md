@@ -1,1 +1,1 @@
-Đang dở: Vịt mốc 4 xong (5 dáng tập 2); đang làm Gà theo cách của Vịt. Chưa làm: áo mô phỏng vải, hàm lò xo đuôi.
+Vịt mốc 4 và Gà mốc 2 đã xong, chờ chấm. Chưa làm: áo mô phỏng vải, hàm lò xo đuôi, ghép nhan-vat/chung.py.

@@ -4,7 +4,8 @@ import bpy, math, sys, time
 from mathutils import Vector as V, Matrix as M
 from mathutils.bvhtree import BVHTree
 import goc as vit
-from goc import (PI, X, Y, Z, T, Q, vl, vat, khoi, cau, ong, loft, doi_ong, cong, ik, phu_long, _nuong, MIENG, MAT)
+import vit as moi                      # đồ nghề đời mới: vật liệu loang, lông tơ sợi thật
+from goc import (PI, X, Y, Z, T, Q, vl, vat, khoi, cau, ong, loft, doi_ong, cong, ik, _nuong, MIENG, MAT)
 
 
 def bez(a, b, c, d, n):
@@ -14,22 +15,26 @@ def bez(a, b, c, d, n):
 class Ga(vit.Vit):
     DUI, ONG = .345, .345
     CANH, CANG = .25, .23
-    CO_DAU = .9                    # cỡ đầu so với đầu dựng gốc
-    CHO_DAU = V((0, -.05, 1.575))  # tâm đầu trong hệ thân
+    CO_DAU = .98                    # cỡ đầu so với đầu dựng gốc
+    CHO_DAU = V((0, -.05, 1.52))  # tâm đầu trong hệ thân
 
     def __init__(s):
-        s.vang = vl('F6B21B', .55, .2, 120, sss=.2)        # mỏ, chân
-        s.cam = vl('F2A516', .4, .2, 90, sss=.2)
-        s.long_co = vl('F1D9A6', .7, .2, 90, sss=.2, nhung=.3)
-        s.long_tay = vl('D9601C', .7, .2, 90, sss=.2, nhung=.3)
-        s.do = vl('C81E1E', .55, .25, 80, sss=.25)
-        s.mi = vl('D8452A', .55, .2, 100, sss=.2)
-        s.ao = vl('7C1730', .85, .5, 260, nhung=.25)
-        s.kem = vl('EDE3CF', .85, .4, 260)
-        s.trang = vl('F1EEE8', .85, .35, 280)
-        s.jean = vl('3F5578', .9, .7, 420, nhung=.2)
-        s.lai = vl('7E93B0', .9, .7, 420)
+        v = moi.vl
+        s.vang = v('F6B21B', 'FFC93A', (.4, .65), 24, .4, 130, .005, sss=.25, ten='ga-chan')
+        s.cam = v('F2A516', 'FFBE35', (.3, .55), 22, .3, 160, .004, ban=('A85A08', .6, 30), sss=.25, ten='ga-mo')
+        s.long_co = v('F1D9A6', 'F8E8C2', (.6, .85), 18, .4, 200, sss=.2, nhung=.3)
+        s.long_tay = v('D9601C', 'E8772A', (.6, .85), 18, .4, 200, sss=.2, nhung=.3)
+        s.do = v('C81E1E', 'E0352A', (.4, .65), 20, .7, 110, .006, ban=('7A0E12', .7, 16), sss=.3, ten='ga-mao')
+        s.mi = v('D8452A', 'E55C36', (.45, .7), 30, .4, 200, .004, sss=.2, ten='ga-mi')
+        s.ao = v('7C1730', '962140', (.7, .95), 10, .8, 300, .005, ban=('4A0C1C', .7, 6), nhung=.35, ten='ga-ao')
+        s.kem = v('EDE3CF', 'DCCFB2', (.6, .9), 14, .8, 320, .004, ban=('A8957A', .5, 9), ten='ga-kem')
+        s.trang = v('F1EEE8', 'E4DED2', (.75, .95), 12, .6, 340, .003, ban=('B9AC98', .45, 6), ten='ga-thun')
+        s.jean = v('2F4668', '56739A', (.8, .98), 7, .9, 420, .004, ban=('7C92B0', .3, 9), nhung=.2, ten='ga-jean')
+        s.lai = v('7E93B0', '9DB0C8', (.8, .95), 18, .9, 420, .004, ten='ga-lai')
+        s.chi = v('E0A23C', 'C98A2E', (.6, .8), 60, 0, ten='ga-chi')
+        s.kl = v('B9BCC2', '8E9096', (.2, .45), 30, .2, kim=1., ten='ga-kl')
         s.den = vl('17130F', .45)
+        bpy.context.scene.cycles_curves.shape = 'RIBBONS'
         s._than()
         s._dau()
         s._mat()
@@ -37,8 +42,9 @@ class Ga(vit.Vit):
         s._tay_chan()
         s._duoi_ga()
         s._mic()
+        s._chi_tiet()
         s._muc = None
-        s._long = {}
+        s.to = {}
         s.long(1)
         s.dat(0)
 
@@ -74,8 +80,8 @@ class Ga(vit.Vit):
         s.coao = ong('coao', [(.088 * math.cos(a), .012 + .078 * math.sin(a), 1.228) for a in (-PI / 2 + .55 + (2 * PI - 1.1) * i / 30 for i in range(31))], [.017] * 31, s.ao, 10)
         s.mong = khoi('mong', [((0, .005, .73), (.135, .10, .09))], s.jean, .01)
         s.that = ong('that', [(.138 * math.cos(a), .005 + .103 * math.sin(a), .775) for a in (i / 40 * 2 * PI for i in range(42))], [.012] * 42, vl('2E3F5C', .9, .6, 400), 8)
-        s.cokho = khoi('co', [((0, .012, 1.20), (.085, .075, .07)), ((0, .006, 1.29), (.068, .064, .08)), ((0, -.015, 1.37), (.060, .060, .08)),
-                             ((0, -.035, 1.45), (.064, .062, .07))], s.long_co, .009)
+        s.cokho = khoi('co', [((0, .012, 1.20), (.108, .092, .07)), ((0, .006, 1.28), (.088, .082, .075)), ((0, -.014, 1.35), (.074, .072, .07)),
+                             ((0, -.035, 1.42), (.074, .072, .06))], s.long_co, .009)
 
     def _dau(s):
         s.dau = khoi('dau', [((0, .01, .85), (.185, .165, .175)), ((0, -.02, .80), (.165, .155, .13)), ((0, -.03, .73), (.10, .11, .09)), ((0, .02, .68), (.085, .085, .08))],
@@ -99,6 +105,34 @@ class Ga(vit.Vit):
         s.mao = khoi('mao', mao, s.do, .007, 4, .35)
         s.yem = [khoi('yem', [((b * .032, -.135, .71 - .02 * i), (.022 + .004 * i, .018 + .002 * i, .026)) for i in range(4)] + [((b * .03, -.13, .73), (.02, .02, .03))],
                       s.do, .005) for b in (-1, 1)]
+
+    def _mat(s):
+        super()._mat()
+        for e in s.mat:
+            for k in ('trong', 'nguoi'):
+                bpy.data.objects.remove(e[k])
+            e['trong'] = vit.chom('trongmat', e['r'] * 1.012, math.radians(27), moi.vl('8A4A10', 'C07A1E', (.08, .2), 260, 0, phu=1))
+            e['nguoi'] = vit.chom('nguoi', e['r'] * 1.022, math.radians(14), s.den)
+
+    def _chi_tiet(s):
+        """Đường chỉ, khuy bấm, miếng vá chữ G tự vẽ."""
+        s.may_ao = []
+        for b in (-1, 1):
+            a = -PI / 2 + b * .46
+            for i in range(20):
+                z = .80 + i * .019
+                rx = .152 + .03 * max(0, math.sin((z - .9) * 6))
+                ry = .118
+                p = V((rx * math.cos(a), ry * math.sin(a) - .006, z))
+                s.may_ao.append(ong('chi', [p, p + V((0, 0, .011))], [.0017] * 2, s.chi, 5))
+        for z in (.83, .91, .99, 1.07):
+            a = -PI / 2 + .34
+            s.may_ao.append(cau('khuy', (.011, .007, .011), s.kl, (.168 * math.cos(a), .12 * math.sin(a) - .006, z), 20))
+        x, z = -.105, 1.075
+        y = -.112
+        s.may_ao.append(cau('va', (.042, .011, .046), s.kem, (x, y, z), 32))
+        s.may_ao.append(ong('chu-g', [(x + .022 * math.cos(t), y - .012, z + .025 * math.sin(t)) for t in (math.radians(40 + 290 * i / 18) for i in range(19))] + [(x + .004, y - .012, z - .002)],
+                            [.0058] * 20, s.ao, 8))
 
     def _mo(s):
         s.khop = V((0, -.15, .785))
@@ -150,7 +184,7 @@ class Ga(vit.Vit):
         """Giày vải đỏ đế kem; gót ở gốc."""
         g = bpy.data.objects.new('giay', None)
         bpy.context.scene.collection.objects.link(g)
-        do = vl('B4202A', .7, .35, 240)
+        do = moi.vl('B4202A', 'D0333C', (.6, .9), 20, .8, 300, .004, ban=('6E5048', .65, 25), ten='giay')
         ds = [khoi('than', [((0, .0, .062), (.062, .065, .05)), ((0, -.07, .048), (.064, .085, .038)), ((0, -.125, .042), (.056, .05, .03))], do, .006),
               khoi('de', [((0, .005, .02), (.074, .072, .022)), ((0, -.07, .02), (.078, .09, .022)), ((0, -.135, .022), (.064, .055, .024))], s.kem, .005),
               khoi('mui', [((0, -.14, .045), (.050, .040, .026))], s.kem, .004)]
@@ -197,21 +231,22 @@ class Ga(vit.Vit):
         if muc == s._muc:
             return
         s._muc = muc
-        if muc and muc not in s._long:
-            k, co = (1, 1) if muc == 1 else (2.2, .72)
+        for m, ds in s.to.items():
+            for f in ds:
+                f.o.hide_render = f.o.hide_viewport = m != muc
+        if not muc or muc in s.to:
+            return
+        k, day = {.5: (.35, 1.7), 1: (.8, 1.1), 2: (2.4, .6)}[muc]
 
-            def chua(p):
-                if any((p - e['c']).length < .115 for e in s.mat):
-                    return False
-                return not (p.y < -.09 and abs(p.x) < .09 and p.z < .84)
-            ds = phu_long(s.cokho, int(420 * k), .075 * co, (0, .15, -1), hat=3, mau=('F1D9A6', 'EBC67E', 'E8A94A'))
-            ds += phu_long(s.dau, int(380 * k), .045 * co, (0, .7, -.6), lambda p: .55 if p.y < 0 else 1.2, chua, 4, ('F3DFB2', 'EFD39A', 'EBC67E'))
-            for i, d in enumerate(s.tay):
-                ds += phu_long(d['ban'], int(40 * k), .034 * co, (0, 0, -1), hat=6 + i, mau=('D9601C', 'E0701F', 'C85217'))
-            s._long[muc] = ds
-        for m, ds in s._long.items():
-            for o in ds:
-                o.hide_render = o.hide_viewport = m != muc
+        def mat_loc(p):
+            if any((p - e['c']).length < .09 for e in s.mat) or (p.y < -.09 and abs(p.x) < .095 and p.z < .85):
+                return 0
+            return .5 if p.y < 0 else 1.3
+        ds = [moi.To(s.cokho, int(9000 * k), .06, (0, .12, -1), None, 3, 'E8A23C', 'FFF0C4', .00115 * day, .3),
+              moi.To(s.dau, int(14000 * k), .02, (0, .7, -.6), mat_loc, 4, 'F0CE88', 'FFF4D4', .00075 * day, .4)]
+        for i, d in enumerate(s.tay):
+            ds.append(moi.To(d['ban'], int(1200 * k), .016, (0, 0, -1), None, 6 + i, 'C85217', 'FF9A3C', .0008 * day))
+        s.to[muc] = ds
 
     def dat(s, khung, goc=(0, 0, 0, 0), hong=(0, 0, 0), bung=(0, 0, 0), nguc=(0, 0, 0), co=(0, 0, 0), dau=(0, 0, 0), nen=1.,
             tayT=(.215, -.20, 1.34), tayP=(-.20, -.13, .91), chanT=(.13, -.01, 0), chanP=(-.13, .01, 0),
@@ -233,6 +268,8 @@ class Ga(vit.Vit):
         for o in [s.thanao, s.aothun, *s.nep, *s.bo]:
             o.matrix_world = B
         s.coao.matrix_world = N
+        for o in s.may_ao:
+            o.matrix_world = B
         s.cokho.matrix_world = C
         for o in [s.dau, s.mao, *s.matna, *s.yem]:
             o.matrix_world = DD
@@ -284,7 +321,7 @@ class Ga(vit.Vit):
             co_chan = F @ V((0, .0, .10))
             goi, that = ik(ben, co_chan, s.DUI, s.ONG, G.to_3x3() @ V((b * .1, -1, 0)))
             duong = [ben.lerp(goi, i / 4) for i in range(5)] + [goi.lerp(that, i / 6) for i in range(1, 7)]
-            doi_ong(f['ong'], duong, [.084, .086, .084, .082, .084, .090, .096, .104, .112, .116, .112])
+            doi_ong(f['ong'], duong, [.084, .088, .084, .082, .087, .087, .096, .100, .114, .110, .115])
             h = (that - goi).normalized()
             u = h.orthogonal().normalized()
             w = h.cross(u)
@@ -302,10 +339,13 @@ class Ga(vit.Vit):
         d1 = bez(a, a - huong * .22, p + G.to_3x3() @ V((.20, -.05, .22)) + ra, p, 20)
         d2 = bez(p, p + G.to_3x3() @ V((-.10, -.02, -.20)), G @ V((-.30 + day * .06, -.12, .30)), G @ V((-.04, .06, .55)), 19)[1:]
         doi_ong(s.daymic, d1 + d2, [.0075] * 40)
+        for f in s.to.get(s._muc, []):
+            f.o.matrix_world = f.da.matrix_world
 
 
 def dung():
     vit._VL.clear()
+    moi._VL.clear()
     return Ga()
 
 
@@ -337,8 +377,8 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('ra', help='ảnh, hoặc thư mục khi dùng --bang')
     ap.add_argument('--bang', choices=['mat', 'mieng', 'di', 'khong'])
-    ap.add_argument('--long', type=int, default=1)
-    ap.add_argument('--mau', type=int, default=40)
+    ap.add_argument('--long', type=float, default=1)
+    ap.add_argument('--mau', type=int, default=20)
     ap.add_argument('--ti', type=float, default=1.)
     a = ap.parse_args()
     bpy.ops.wm.read_factory_settings(use_empty=True)
