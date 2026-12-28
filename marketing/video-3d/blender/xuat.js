@@ -1,0 +1,8 @@
+// node xuat.js <thư mục ra> <fps> <khung,khung,...|từ-đến> [cửa sập 0..1, mặc định .5] [đè diễn xuất dạng JSON]
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');const [,,ra,fps,kh,cua='.5',ep='']=process.argv;fs.mkdirSync(ra,{recursive:true});const goc=path.join(__dirname,'../src');
+const L=/^\d+-\d+$/.test(kh)?(([a,b])=>[...Array(b-a+1).keys()].map(i=>i+a))(kh.split('-').map(Number)):kh.split(',').map(Number);
+const sv=http.createServer((q,r)=>{const f=path.join(goc,path.normalize(decodeURIComponent(q.url.split('?')[0])));if(!f.startsWith(goc)||!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.html')?'text/html; charset=utf-8':f.endsWith('.js')?'text/javascript; charset=utf-8':'application/octet-stream'});fs.createReadStream(f).pipe(r)}).listen(0,'127.0.0.1',async()=>{
+ const br=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await br.newPage({viewport:{width:540,height:960}});p.setDefaultTimeout(120000);p.on('pageerror',e=>{console.error('ERR',e.message,(e.stack||'').slice(0,500));process.exit(1)});
+ await p.goto(`http://127.0.0.1:${sv.address().port}/khung.html?da=xuat-bl&nho`);await p.evaluate(()=>window.ready);await p.evaluate(e=>{window.ep=e?JSON.parse(e):null;mo()},ep);
+ for(const k of L){const t0=Date.now(),s=await p.evaluate(([t,d])=>xuat(t,d),[k/fps,cua/fps/2]);fs.writeFileSync(`${ra}/${String(k).padStart(5,'0')}.json`,s);console.log(k,(s.length/1e6).toFixed(1)+' MB',(Date.now()-t0)+' ms')}
+ await br.close();sv.close();process.exit(0)});
