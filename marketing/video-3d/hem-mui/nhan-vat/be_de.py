@@ -145,10 +145,10 @@ class BeDe(NhanVat):
         if muc:s.them_long(L,dai=dai2,day=lambda P:70000+260000*(P[:,1]<-.02),chai=chai,mau=mau,muc=muc,hat=1,lon=5200,chum=.42,nga=.93,nang=.35,cong=.20,xu=.20,bk=.00068)
         # mái: lọn dài mọc giữa hai sừng, đổ xuống trán
         if muc:
-            def mai(P):x,y,z=P.T;return (.27+.12*nhieu(P,14,5)+.05*ss(-.05,-.16,y))*(1-.52*ss(.05,.20,np.abs(x-.02)))*ss(1.835,1.87,z)*ss(.26,.18,np.abs(x))*ss(.16,.05,y)
-            s.them_long(L,dai=mai,day=300000,chai=lambda P,N:np.stack([P[:,0]*1.2-.55+.55*nhieu(P,8,6),-1+0*P[:,0],.25+.20*nhieu(P,9,8)],1),mau=lambda P:np.tile(KEM*1.02,(len(P),1)),muc=muc,hat=3,lon=110,chum=.74,nga=.86,nang=2.3,cong=.13,xu=.15,bk=.00085,n=10,tranh=dau_sdf)
+            def mai(P):x,y,z=P.T;return (.33+.16*nhieu(P,10,5)+.05*ss(-.05,-.16,y))*(1-.42*ss(.08,.24,np.abs(x-.02)))*ss(1.815,1.85,z)*ss(.30,.23,np.abs(x))*ss(.20,.08,y)
+            s.them_long(L,dai=mai,day=300000,chai=lambda P,N:np.stack([P[:,0]*1.9-.45+.85*nhieu(P,7,6),-1+0*P[:,0],.42+.30*nhieu(P,9,8)],1),mau=lambda P:np.tile(KEM*1.02,(len(P),1)),muc=muc,hat=3,lon=62,chum=.86,nga=.74,nang=2.2,cong=.20,xu=.12,bk=.00085,n=10,tranh=dau_sdf)
         for x in next((q[2] for q in s.mon if q[0] is L),[]):
-            G=(L.V0[x.F[x.t]]*x.b[...,None]).sum(1);yy=np.interp(G[:,2],[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.17,-.14,-.05,.00,-.01,-.075,-.135,-.15]);che=ss(-.05,.02,G[:,1]-yy)*.8;x.ep=lambda p,che=che:None if p['non']<.12 else 1-che*min(1,p['non'])
+            G=(L.V0[x.F[x.t]]*x.b[...,None]).sum(1);yy=np.interp(G[:,2],[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.21,-.20,-.13,-.075,-.085,-.165,-.240,-.250]);che=ss(.13,.26,G[:,1]-yy)*.8;x.ep=lambda p,che=che:None if p['non']<.12 else 1-che*min(1,p['non'])
         # nhãn cầu, mí
         for q,M,e in zip((1,-1),mat_,'TP'):
             V,F,g,t=M.cau_mat();B=Luoi('mat'+e,V,F,m['mat'],gocmat=g,vong=t);M0=M;s.gan(B,'dau');B.bien=(lambda M0,V:lambda p:ap(M0.nhin(*p['nhin']),V))(M0,V)
@@ -173,14 +173,14 @@ class BeDe(NhanVat):
             # lông mày: mảnh cong bám trán, lông nâu dày
             u=np.linspace(-1,1,17);nen=np.array([tren_dau(q*(.195+.082*k),1.732-.014*k*k-.006*k*1.) for k in u]);V,F=ong_cong(nen+A(0,-.004,0),.0155*(1-np.abs(u)**2.4*.80),14,det=(1.,.6));tam=nen[8]
             Y=Luoi('may'+e,V,F,m['da'],mau=np.tile(NAU,(len(V),1)))
-            def bien(p,V=V,tam=tam,e=e,q=q):
+            def bien(p,V=V,tam=tam,e=e,q=q,nen=nen):
                 k=p['may'+e];W=tam+(V-tam)@quay(A(0,-1,0),-q*(p['nghieng']*.42+.0)).T;W=W+A(0,0,.052)*k;C=tam+(np.repeat(nen,14,0)-tam)@quay(A(0,-1,0),-q*p['nghieng']*.42).T+A(0,0,.052)*k;C=np.r_[C,C[:1],C[-14:-13]]
-                for _ in range(3):W=(lambda d:W-d)(np.stack([0*C[:,0],dd_:=.004-dau_sdf(C),0*C[:,0]],1));C=C-np.stack([0*dd_,dd_,0*dd_],1)
+                for _ in range(9):W=(lambda d:W-d)(np.stack([0*C[:,0],dd_:=.006-dau_sdf(C),0*C[:,0]],1));C=C-np.stack([0*dd_,dd_,0*dd_],1)
                 return W
             Y.bien=bien;s.gan(Y,'dau')
             if muc:s.them_long(Y,dai=.024,day=420000,chai=lambda P,N,q=q:np.stack([0*P[:,0]+q*1.,0*P[:,0],.25+0*P[:,0]],1),mau=lambda P:np.tile(NAU,(len(P),1)),muc=muc,hat=9+q,lon=3000,chum=.5,nga=.95,bk=.0007,n=5)
         # mũi
-        V,F=luoi_sdf(mui_sdf,(-.1,-.58,1.34),(.1,-.40,1.46),.005);N=Luoi('mui',V,F,m['mui']);N.bien=lambda p,V=V:V+A(0,-.018*p['mieng'][2],.016*p['mieng'][0]+.006*p['cuoi']);s.gan(N,'dau')
+        V,F=luoi_sdf(mui_sdf,(-.1,-.58,1.34),(.1,-.40,1.46),.005);N=Luoi('mui',V,F,m['mui']);N.bien=lambda p,V=V:V+A(0,-.020*p['mieng'][2],.016*p['mieng'][0]*(1-p['mieng'][2])-.010*p['mieng'][2]+.006*p['cuoi']);s.gan(N,'dau')
         # răng trên, lưỡi
         g=np.linspace(-1,1,60);R=[]
         kh=np.abs(np.sin(g*PI*3));for_=[(-.0,1.),(.012,1.),(.014,.5),(.012,.0),(-.004,.0),(-.004,1.)]
@@ -192,7 +192,7 @@ class BeDe(NhanVat):
         for q,e in((1,'T'),(-1,'P')):
             V,F,tr,D=tai_luoi(q);C=mix(np.tile(KEM,(len(V),1)),mix(lin('#d98682'),lin('#efb9ac'),u_(V,D)[:,None]),tr[:,None]);E=Luoi('tai'+e,V,F,m['da'],mau=C);goc,ngon=D[0],D[-1];s.keo['tai'+e]=('dau',goc,ngon,LoXo(2.3,.30));u=cl(((V-goc)@(ngon-goc))/((ngon-goc)@(ngon-goc)))
             def bien(p,V=V,goc=goc,ngon=ngon,e=e,q=q,u=u):
-                W=uon(V,goc,ngon,s.lx.get('tai'+e,np.zeros(3)),u=u)+A(-.055*q,-.105,-.015)*(min(1,p['non'])*(1-.35*u))[:,None];k=p['tai'];return goc+np.einsum('nij,nj->ni',quay(A(0,-1,0),-q*k*.8*(.45+.55*u)),W-goc) if k else W
+                W=uon(V,goc,ngon,s.lx.get('tai'+e,np.zeros(3)),u=u)+A(-.030*q,-.175,-.03)*(min(1,p['non'])*(1-.35*u))[:,None];k=p['tai'];return goc+np.einsum('nij,nj->ni',quay(A(0,-1,0),-q*k*.8*(.45+.55*u)),W-goc) if k else W
             E.bien=bien;s.gan(E,'dau')
             if muc:
                 from scipy.spatial import cKDTree;kd=cKDTree(V)
@@ -264,11 +264,11 @@ class BeDe(NhanVat):
         s.gan(Luoi('day_chuyen',np.concatenate(Vs),np.concatenate(Fs),m['vang']),'nguc');p=v[0]+A(0,-.010,-.062);f=lambda P:gop(np.maximum(np.abs(P[:,1])-.008,np.hypot(P[:,0],P[:,2])-.052),np.hypot(np.hypot(P[:,0],P[:,2])-.049,P[:,1])-.0095,np.hypot(np.hypot(P[:,0],P[:,2]-.060)-.012,P[:,1])-.004,cau(P,(0,-.008,-.006),(.016,.010,.024)),*[ong(P,A(q*.009,-.009,.012),A(q*.026,-.008,.026),.006,.004) for q in(1,-1)],*[cau(P,(q*.024,-.008,.004),(.012,.006,.006)) for q in(1,-1)],k=.004)
         V,F=luoi_sdf(f,(-.07,-.03,-.07),(.07,.03,.085),.003,1);L=Luoi('mat_day',V+p,F,m['vang']);goc,ngon=p+A(0,0,.07),p+A(0,0,-.05);s.keo['mat_day']=('nguc',goc,ngon,LoXo(3.,.2));L.bien=lambda q,V=V+p:uon(V,goc,ngon,s.lx.get('mat_day',np.zeros(3)),mu=0);s.gan(L,'nguc')
         # tai nghe quàng cổ
-        g=np.linspace(-.12,PI+.12,60);D=np.c_[.250*np.cos(g),.0+.250*np.sin(g),1.125+.05*np.sin(g)];V,F=ong_cong(D,.022,16,det=(1.5,.62));s.gan(Luoi('quai',V,F,m['nhua']),'nguc');V,F=ong_cong(D[8:-8]*A(.97,1,1)+A(0,-.012,0),.024,14,det=(1.25,.7));s.gan(Luoi('quai_dem',V,F,m['mut']),'nguc')
+        g=np.linspace(-.12,PI+.12,60);D=np.c_[.275*np.cos(g),-.02+.275*np.sin(g),1.130+.05*np.sin(g)];V,F=ong_cong(D,.022,16,det=(1.5,.62));s.gan(Luoi('quai',V,F,m['nhua']),'nguc');V,F=ong_cong(D[8:-8]*A(.97,1,1)+A(0,-.012,0),.024,14,det=(1.25,.7));s.gan(Luoi('quai_dem',V,F,m['mut']),'nguc')
         for q,e in((1,'T'),(-1,'P')):
-            c=A(q*.238,-.115,1.075);R=xoay(.12,0,0)@xoay(0,q*(PI/2-.22),0)@np.eye(3);R=np.stack([chuan(np.cross(A(0,0,1),A(q*.93,-.34,.10))),A(0,0,1),chuan(A(q*.93,-.34,.10))],1);R[:,1]=np.cross(R[:,2],R[:,0]);t=np.arange(72)/72*2*PI
+            c=A(q*.262,-.150,1.070);R=xoay(.12,0,0)@xoay(0,q*(PI/2-.22),0)@np.eye(3);R=np.stack([chuan(np.cross(A(0,0,1),A(q*.93,-.34,.10))),A(0,0,1),chuan(A(q*.93,-.34,.10))],1);R[:,1]=np.cross(R[:,2],R[:,0]);t=np.arange(72)/72*2*PI
             def tien(ten,pf,vl_,nhan=0):
-                V=np.concatenate([np.c_[r*np.cos(t)*.92,r*np.sin(t)*1.08,np.full(72,z)]*1.34*(1+nhan*.016*np.sin(t*23+2*np.sin(t*5))*(abs(z+.02)<.03))[:,None] for r,z in pf]);F=luoi_o(len(pf),72)
+                V=np.concatenate([np.c_[r*np.cos(t)*.92,r*np.sin(t)*1.08,np.full(72,z)]*1.72*(1+nhan*.016*np.sin(t*23+2*np.sin(t*5))*(abs(z+.02)<.03))[:,None] for r,z in pf]);F=luoi_o(len(pf),72)
                 L=Luoi(ten+e,V@R.T+c,F[:,::-1],vl_);s.gan(L,'nguc')
             tien('chup',[(.0005,.052),(.050,.052),(.064,.047),(.072,.036),(.074,.012),(.070,-.004)],m['nhua']);tien('vong',[(.040,.0515),(.041,.0560),(.047,.0560),(.049,.0515)],m['vang']);tien('nho',[(.0005,.0585),(.014,.0580),(.016,.050)],m['vang']);tien('dem',[(.066,.002),(.078,-.002),(.086,-.013),(.088,-.027),(.083,-.041),(.070,-.049),(.055,-.050),(.044,-.040)],m['mut'],1);tien('ranh',[(.0755,.001),(.0785,-.0005),(.0765,-.003)],m['nhua']);tien('vien',[(.0735,.018),(.0765,.015),(.0765,.009),(.0735,.006)],m['vang'])
         # dây tai nghe: từ chụp phải thả xuống tay, vòng một vòng rồi về tay kia
@@ -287,11 +287,11 @@ class BeDe(NhanVat):
             for i in range(39):u=abs(i/19-1);r=np.minimum(r,ong(P,D[i],D[i+1],.040+.050*(1-u**2),.040+.050*(1-(abs((i+1)/19-1))**2)))
             f=gop(r,cau(P,(0,.265,1.02),(.185,.085,.155)),k=.09);return khoet(f,cau(P,(0,.17,1.24),(.17,.12,.10)),k=.05)
         V,F=luoi_sdf(xep,(-.36,-.27,.80),(.36,.42,1.32),.0115);N=huong_sdf(xep,V);g=np.arctan2(V[:,0],V[:,1]+.02);w=.012*np.sin(V[:,2]*62+3*np.cos(g*1.5)+3*nhieu(V,5,9))*(.5+.5*nhieu(V,4,3))-.022*np.exp(-((V[:,2]-1.165-.02*np.cos(g*2))/.012)**2)*(V[:,1]>-.1);V=V+N*w[:,None];s.non0=s.gan(Luoi('non_xep',V,F,m['ao']),'nguc')
-        mep=lambda x,z:np.interp(z,[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.17,-.14,-.05,.00,-.01,-.075,-.135,-.15])
+        mep=lambda x,z:np.interp(z,[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.21,-.20,-.13,-.075,-.085,-.165,-.240,-.250])
         def trum(P):
-            f=gop(cau(P,(0,.045,1.575),(.435,.42,.385)),cau(P,(0,.06,1.38),(.40,.36,.25)),cau(P,(0,.28,1.80),(.20,.20,.18)),k=.12);f=gop(f,ong(P,(0,.0,1.12),(0,.0,1.25),.24,.30),k=.10);return f
-        def vo(P):v=np.abs(trum(P)-.066)-.019;e=mep(P[:,0],P[:,2])-P[:,1];v=gop(v,np.hypot(trum(P)-.066,e)-.034,k=.018);return np.maximum(np.maximum(v,e-.02),1.09-P[:,2])
-        V,F=luoi_sdf(vo,(-.56,-.42,1.05),(.56,.58,2.10),.014,1);N=huong_sdf(trum,V);w=.016*np.sin(V[:,2]*30+4*nhieu(V,3.5,5)+2*V[:,1])*ss(1.62,1.25,V[:,2])*ss(-.1,.1,V[:,1]-mep(V[:,0],V[:,2]))+.012*nhieu(V,5,7);V=V+N*w[:,None];w=ss(1.12,1.34,V[:,2]);L=s.non1=Luoi('non_trum',V,F,m['ao'],vong=V[:,2]*0)
+            f=gop(cau(P,(0,.02,1.575),(.440,.44,.390)),cau(P,(0,.06,1.38),(.40,.36,.25)),cau(P,(0,.28,1.80),(.20,.20,.18)),k=.12);f=gop(f,ong(P,(0,.0,1.12),(0,.0,1.25),.24,.30),k=.10);return f
+        def vo(P):v=np.abs(trum(P)-.066)-.019;e=mep(P[:,0],P[:,2])-P[:,1];v=gop(v,np.hypot(trum(P)-.070,e)-.040,k=.020);return np.maximum(np.maximum(v,e-.02),1.09-P[:,2])
+        V,F=luoi_sdf(vo,(-.58,-.50,1.05),(.58,.58,2.12),.014,1);N=huong_sdf(trum,V);w=.016*np.sin(V[:,2]*30+4*nhieu(V,3.5,5)+2*V[:,1])*ss(1.62,1.25,V[:,2])*ss(-.1,.1,V[:,1]-mep(V[:,0],V[:,2]))+.012*nhieu(V,5,7);V=V+N*w[:,None];w=ss(1.12,1.34,V[:,2]);L=s.non1=Luoi('non_trum',V,F,m['ao'],vong=V[:,2]*0)
         def bien(p,V=V):
             k=p['non'];g=(1-min(1,k))*1.75;W=V+A(0,-.10,-.06)*(max(0,k-1)/.3*ss(1.5,1.9,V[:,2]))[:,None]
             if g>0:q=A(0,.12,1.17);W=q+np.einsum('nij,nj->ni',quay(A(1,0,0),-g*ss(1.10,1.40,V[:,2])),W-q)*mix(A(.62,.7,.55),A(1,1,1),min(1,k))
