@@ -19,7 +19,7 @@ Mỗi tuần đúng một thử nghiệm tăng trưởng và một thử nghiệ
 - **Câu khách tự viết:** nhận mọi câu vui, từ chối câu chửi, hạ nhục, đe dọa, tên người nổi tiếng hoặc chính trị.
 - **Trạng thái:** **mở bán 18:00 28/12**, chủ kênh đã duyệt và đã thấy ô nhắn tin của Trang. Đếm 7 ngày tới 18:00 4/1.
 
-## Đề nghị cho tuần 4/1 (chờ chủ kênh chọn)
+## Chủ kênh duyệt hướng làm chiều 28/12 (từng phim, từng clip vẫn xem trước rồi mới đăng)
 
 ### T2 · Tăng trưởng: Bé Dê réo tên người bình luận
 - **Cách làm:** cuối chữ đăng của tập 5 mời "bình luận một cái tên, bé dê réo cho nghe". Chọn một cái tên, làm clip 10 giây bằng bộ ghép tên có sẵn, đăng lại lên cùng kênh.

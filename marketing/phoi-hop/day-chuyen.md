@@ -12,6 +12,9 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 | 3 Trà sữa nhảy | Hẹn giờ 18:00 29/12 | Metricool | Raphael: ghi kèo trước giờ đăng |
 | 4 Đổ cả phố | Hẹn giờ 10:00 29/12 | Metricool | Raphael: ghi kèo trước giờ đăng |
 | 5 Báo thức xin nghỉ | Nháp đạt | Raphael | Trả đúng một vòng sửa theo `phac/tap-05-nhap.jpg`, ca 16:30 |
+| 6 Bảng mục tiêu 2027 | Ý đã duyệt | Claude viết | Raphael phác 4 khung sau khi có kịch bản |
+| Tết: Ngựa bàn giao năm cho Dê | Ý đã duyệt, đăng sát 6/2 | Claude viết | |
+| T2 Réo tên người bình luận | Đã duyệt, chạy cùng tập 5 | Claude | |
 
 | Hàng bán | Trạng thái | Đang ở tay |
 |---|---|---|
