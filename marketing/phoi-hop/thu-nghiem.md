@@ -18,3 +18,15 @@ Mỗi tuần đúng một thử nghiệm tăng trưởng và một thử nghiệ
 - **Bài mời:** ảnh bìa là khoảnh khắc bảng tên bung ra, chữ đăng nói ngay "gửi một tên, dê chúc riêng", giá 49k, xem mẫu trước rồi mới trả, link m.me/muiaura.stu.
 - **Câu khách tự viết:** nhận mọi câu vui, từ chối câu chửi, hạ nhục, đe dọa, tên người nổi tiếng hoặc chính trị.
 - **Trạng thái:** **mở bán 18:00 28/12**, chủ kênh đã duyệt và đã thấy ô nhắn tin của Trang. Đếm 7 ngày tới 18:00 4/1.
+
+## Đề nghị cho tuần 4/1 (chờ chủ kênh chọn)
+
+### T2 · Tăng trưởng: Bé Dê réo tên người bình luận
+- **Cách làm:** cuối chữ đăng của tập 5 mời "bình luận một cái tên, bé dê réo cho nghe". Chọn một cái tên, làm clip 10 giây bằng bộ ghép tên có sẵn, đăng lại lên cùng kênh.
+- **Vì sao:** cả hai tập đầu gần như không có bình luận. Clip réo tên cũng là bản mẫu sống của gói 49.000đ, không cần quảng cáo.
+- **Luật:** chỉ dùng tên gọi, không họ, không tên tài khoản, không câu trêu ác ý. Mỗi clip chờ chủ kênh duyệt. Không trả lời bình luận bằng máy.
+- **Đạt:** từ 10 bình luận có tên trong 72 giờ, cộng ba kênh. **Dừng:** dưới 3.
+
+### Ý tập phim
+- **Bảng mục tiêu 2027** (Raphael, K3 28/12): dán ba giấc mơ lên bảng, ba tấm hình sống dậy ép Bé Dê đi làm. Cho đầu tháng 1.
+- **Ngựa bàn giao năm cho Dê** (Claude): 2026 là năm Ngọ, 2027 là năm Mùi, Tết 6/2. Con Ngựa kiệt sức giao chìa khóa năm mới, Bé Dê ký nhận tỉnh bơ rồi mới thấy đống việc phía sau. Dựng sớm trong tháng 1, thay cho ý "Giao thừa đếm ngược" cũ đã dùng cho Tết dương.
