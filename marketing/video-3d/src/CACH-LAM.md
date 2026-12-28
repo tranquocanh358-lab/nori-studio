@@ -32,6 +32,9 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Bóng đổ có khung khoảng ±11 đơn vị quanh điểm nhìn.
 - Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
 
+- Phim nối vòng: vật rời cảnh bằng lò xo phải ra **hẳn** ngoài khung trước mối nối. Kính ở nền LED từng lơ lửng ở mép trên rồi biến mất, máy kiểm vẫn báo ĐẠT, phải nhìn các khung quanh mối nối mới thấy.
+- Phim ngang cho màn LED: dùng `may-led.js`, `dung-led.js`, `kiem-led.py`, xem `../led/README.md`. Đừng sửa `may.js`.
+
 ## Lệnh (đứng trong thư mục này, S=/tmp/claude-0/s/851725501600/scratchpad/v3)
 - Gói: `sh goi.sh <dự án> $S`
 - Xem thử: `VAR=<dự án> NHO=1 TAB=1 sh hang.sh node dung.js $S/<dự án>-x --s 0.5,3,...` (tối đa 8 mốc mỗi lần, ra b000.jpg...). Ghép bảng bằng ffmpeg rồi mở bằng Read mà nhìn thật.

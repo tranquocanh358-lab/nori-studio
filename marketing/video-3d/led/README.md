@@ -18,6 +18,7 @@ python3 kiem-led.py ban-chinh.mp4                                               
 - Xem nhanh một khung: thêm `--anh 1`. Đổi dòng dưới: `--dong "..."`. Tự ngắt dòng tên: gõ `|` giữa hai dòng.
 - Logo tối màu tự được đặt trên tấm kem viền vàng; ép bằng `--nen-logo co` hoặc `khong`.
 - File của khách và logo thật **không** để trong kho này, kho công khai.
+- Ghép một đơn mất chừng một phút trên máy 4 nhân, không cần card đồ họa.
 - Cần máy có `ffmpeg` và `pip install numpy scipy pillow`.
 
 ## Dựng lại nền (chỉ khi đổi cảnh)

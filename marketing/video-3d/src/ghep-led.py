@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ghép tên công ty và logo lên nền LED tất niên. Không dựng lại 3D, mỗi đơn chừng nửa phút.
+"""Ghép tên công ty và logo lên nền LED tất niên. Không dựng lại 3D, mỗi đơn chừng một phút.
 
   python3 ghep-led.py --ten "CÔNG TY MẪU ABC" [--logo logo.png] [--dong "..."] [--mau] [--ra file.mp4]
 
@@ -166,7 +166,7 @@ def ong(f,dang,cn):
         b=p.stdout.read(W*H*cn);return np.frombuffer(b,np.uint8).reshape((H,W,3) if cn==3 else (H,W)) if len(b)==W*H*cn else None
     return doc
 def main():
-    P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--ten',required=True);A('--logo');A('--nen-logo',choices=['co','khong']);A('--dong',default='TẤT NIÊN 2026 · CHÀO XUÂN ĐINH MÙI 2027');A('--mau',action='store_true');A('--giu-chu',action='store_true');A('--ra',default='led-ra.mp4');A('--anh',type=float);A('--nen',default=os.path.join(LED,'nen-tat-nien.mp4'));A('--mat-na',default=os.path.join(LED,'mat-na-be-de.mp4'));A('--crf',default='16');o=P.parse_args();t0=time.time()
+    P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--ten',required=True);A('--logo');A('--nen-logo',choices=['co','khong']);A('--dong',default='TẤT NIÊN 2026 · CHÀO XUÂN ĐINH MÙI 2027');A('--mau',action='store_true');A('--giu-chu',action='store_true');A('--ra',default='led-ra.mp4');A('--anh',type=float);A('--nen',default=os.path.join(LED,'nen-tat-nien.mp4'));A('--mat-na',default=os.path.join(LED,'mat-na-be-de.mp4'));A('--crf',default='13');o=P.parse_args();t0=time.time()
     for f in(o.nen,o.mat_na,o.logo):
         if f and not os.path.exists(f):sys.exit('Không thấy file '+f)
     if not o.ten.strip():sys.exit('Tên đang trống.')
