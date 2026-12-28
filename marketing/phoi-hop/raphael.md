@@ -1,5 +1,19 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 21:22 ICT · H8 – thương hiệu đã dùng nhân vật, bằng chứng thật
+Đọc 28/12; ưu tiên nguồn đơn vị thực hiện và trang hãng. Phân biệt phim, thiết kế nhân vật và cấp phép IP; **chưa xác minh ai thuê kênh nhỏ**, ngân sách hoặc đang nhận đề xuất.
+| Nhãn | Bằng chứng có trước | Ý hợp Hẻm Mùi (đề xuất, không gửi) |
+|---|---|---|
+| Life4cuts (Norang) | [Minto, 2024](https://www.mintovietnam.com/life4cut-norang): cấp phép nhân vật cho khung ảnh 4 tấm | 4 dáng chụp, 4 cú fail; Dê xuất hiện đúng ô cuối. Ưu tiên vì có định dạng 4 khung giống truyện ngắn. |
+| O'Food (Daesang) | [Minto, 2024](https://www.mintovietnam.com/ofood-character-creation): thiết kế 5 nhân vật và hình đăng mạng xã hội | Năm bạn nghe tiếng giòn, mỗi người làm một nhịp; dùng nhân vật Dê nguyên bản, không mượn O'Food Neighborhood. |
+| Kem Tràng Tiền | [Aurora, hồ sơ 2024 tr.22](https://auroravietnam.vn/wp-content/uploads/2024/07/AuVN_Vi_Credential_2024_Update1406.pdf#page=22): dự án Chè Lạnh 4/2023 có mascot, KV và nội dung mạng xã hội | Vịt tập điệu nhảy trước khi kem tan, Dê tạo nhịp từ quầy. |
+| Coolmate | [Trang bộ áo Doraemon](https://www.coolmate.me/en/collection/doraemon-collection) và [Cool Japan Fund, 07/11/2025](https://www.cj-fund.co.jp/en/files/press_251107-en.pdf#page=1): sản phẩm nhân vật và kế hoạch hợp tác IP Nhật | Áo phiên bản Dê hoặc 15s phối đồ. Cấp phép thương mại riêng, chưa có bằng chứng thuê kênh nhỏ. |
+| Biti's Hunter | [Red Cat Motion, 30/01/2020](https://www.redcatmotion.com/work/category/Promotion) ghi quảng cáo 3D Hunter × Marvel; [Dentsu case Step Forward, 2024](https://www.dentsu.com/sg/en/our-work/bitis-step-forward) xác nhận hướng thời trang đường phố | Trâu đứng im rồi bước một bước. Hợp đề tài nhất nhưng thương hiệu lớn, không ưu tiên chào lúc chưa có số. |
+| Aomori Apples | [Minto, 2024](https://www.mintovietnam.com/aomori): cấp phép nhân vật cho hộp táo Tết, bán qua Klever Fruits/Family Mart; kết quả hết hàng một tháng là agency tự báo | Dê bê hộp quà, quả táo nhảy theo beat. Cách đóng gói Tết nhân vật độc quyền là đáng học, chưa xác minh nhà phân phối nhận clip. |
+| AEON MALL Long Biên | [Minto, 2024](https://www.mintovietnam.com/aeon-mall-long-bien): nhân vật Rico dùng cho bài mạng xã hội và sự kiện | Pop-up sân nhảy với phông ảnh Dê; dài hạn, không hợp gói nhỏ hiện giờ. |
+| The Coffee House | [Brands Vietnam, 2020](https://www.brandsvietnam.com/campaign/744-the-coffee-house-ung-dung-ar-thoi-hon-vao-cac-gia-tri-truyen-thong): phim The Tale of Cuội, AR và sản phẩm nhân vật | Câu chuyện quán trà có vật phẩm lưu niệm; case cũ, chưa kiểm tình trạng mua hiện tại. |
+**Kết:** 8 dấu hiệu dùng nhân vật, 0 bằng chứng xác thực thuê kênh nhỏ. Ưu tiên bài mẫu chung photobooth và quán trà độc lập (chưa gắn nhãn); chỉ tìm RFQ công khai hoặc phản hồi khách chủ động, không nhắn lạ. Các thương hiệu lớn làm bằng chứng thị trường, không coi là khách nóng. Tự kiểm: đúng H8, nguồn/ngày, không gán kết quả chiến dịch cho mình, không thông tin riêng tư. Không liên hệ ai.
+
 ## 28/12/2026, 21:19 ICT · H7 – 10 chuyện Gen Z có thể thành trò ở sân gầm cầu
 Đọc nguồn ngày 28/12, đây là dấu hiệu chủ đề có người kể, **không** phải bảng xếp hạng độ viral; chưa có mẫu đếm mạng xã hội. Các tình huống là ý mới của Raphael.
 1. **Chụp ảnh quên uống:** Cú xoay ly trà đủ 47 góc, Dê lặng lẽ cầm cục đá đã tan thành nước. [Kênh14, 22/12/2026](https://kenh14.vn/quan-ca-phe-o-long-xuyen-phai-dong-cua-tu-5h-chieu-vi-khach-keo-toi-chup-anh-chu-phai-doi-gio-ban-yeu-cau-khong-trang-diem-215261222190706619.chn).
