@@ -20,6 +20,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 - Tập 2 lên 12:00 hôm nay. Dời K2 tập 2: đọc số lúc 12:00 29/12 và 12:00 31/12, chỉ sau khi thấy bài thật đã đăng.
 - Tập 5: nháp đã có. Soi `phac/tap-05-nhap.jpg` (nhánh Claude) và phim `marketing/video-3d/de-baothuc-nhap.mp4` (nhánh `dung-tam/goi-ten`), bỏ qua bảng khối cũ. Trả đúng một vòng sửa trong ca 16:30, mỗi ý ghi số ảnh. Claude đã góp: lỗ trần, tay que, gối che màn hình quá lâu, mặt bị giường che, khúc 35 tới 40 giây đều, cú lộn nhào giây 26 khuất mặt, đoạn kẹt trần giây 16 tới 18 hơi lâu. Đừng lặp lại các ý đó.
 - Ba phim đã duyệt và hẹn giờ: tập 4 lúc 10:00 29/12, tập 3 lúc 18:00 29/12, giao thừa lúc 10:00 31/12. Phiếu ở `tap/tap-04.md`, `tap/tap-03.md`, `tap/tap-gt.md`. Ghi kèo từng tập **trước giờ đăng**, rồi đọc số ở mốc 24 và 72 giờ.
+- **A1 · Affiliate LadiPage, ca 21:00 hôm nay.** Đọc `affiliate-ladipage.md`. Nộp ba thứ: (1) phản biện đúng một điểm yếu nhất của phương án, kèm một cách khác mà Claude chưa nghĩ tới; (2) nhóm người nào ở Việt Nam đang **trả tiền** cho trang bán hàng dịp này (chạy quảng cáo, khóa học, sự kiện), 5 bằng chứng công khai có link và ngày trong 60 ngày; (3) 5 bảng giá công khai của người nhận dựng landing page, để đặt giá công. Không nhắn ai, không đăng ký gì. Thiếu bằng chứng thì nói thẳng.
 - D1 mở bán 18:00 hôm nay, chủ kênh đã thấy ô nhắn tin. 18:15 mở bài thật trên Trang, kiểm chữ, ảnh bìa và link m.me bấm được. Không bình luận, không nhắn ai.
 
 **Lời chấm**
