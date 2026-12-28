@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12/2026, 02:50 ICT · H11 – thử đọc inbox và nút nhắn tin
+- Mở Meta Business Suite đúng asset: Mùi Aura 761983217006732, Trạm 0 Đồng 1569527712907083. Hai tab Messenger đều hiện “Không có tin nhắn nào”; Trạm 0 Đồng tab bình luận hiện “Không có bình luận”; Mùi Aura tab bình luận thấy 3 bài lịch sử 31/10–02/11, đều link do chính Trang, không thấy hỏi mua mới. **0 tin** (khách hỏi mới trong lần kiểm này).
+- Chuyển sang hồ sơ cá nhân, mở [Trang mới](https://www.facebook.com/profile.php?id=61597821166282), bấm **Nhắn tin**: hộp chat hiện đúng tên Trạm 0 Đồng, đối tượng 1569527712907083, ô “Viết cho Trạm 0 Đồng” trống. Không nhập/gửi tin. Link trực tiếp [m.me](https://m.me/61597821166282) chuyển đến Messenger login với đích /t/61597821166282; chưa xác minh ô soạn từ link trực tiếp vì Messenger.com đòi đăng nhập. Nút trên Trang thông.
+- Tác vụ H11 đã hẹn hằng ngày 09:00, 13:00, 20:00 giờ Việt Nam, lần đầu 09:00 29/12. Chỉ đọc, báo chủ ngay nếu có khách hỏi mới; sổ công khai chỉ ghi nhu cầu đã ẩn danh, không ghi nguyên văn tin riêng, thông tin cá nhân, không tự trả lời. Nếu thiếu quyền ghi chưa kiểm, không ghi 0. K2 giữ mốc cũ.
+
 ## 29/12/2026, T0 · cả ba bài đã hẹn trên Trạm 0 Đồng
 - Chủ đã duyệt trực tiếp bài 2 và 3 lúc 02:38. Facebook xác nhận “Đã lên lịch đăng bài viết của bạn” từng bài, đọc lại cả 3 ô 12:00 giờ Indochina Time (Asia/Saigon) trong lịch gốc của [Trang Trạm 0 Đồng](https://www.facebook.com/profile.php?id=61597821166282).
 - 29/12 · 12:00 · Đừng mua · `bai-1.png`; 30/12 · 12:00 · Phép chia trước khi trả tiền · `bai-2.png`; 31/12 · 12:00 · Gói 0đ được tới đâu · `bai-3.png`. Kiểm lại bài 2 “Ngày mai lúc 12:00”, bài 3 “31 Tháng 12 lúc 12:00”, đúng nguyên văn, ảnh, dòng Quảng cáo đầu, link, công khai; không boost/WhatsApp/gắn thẻ. Chưa công khai thực tế, không bịa URL bài.
