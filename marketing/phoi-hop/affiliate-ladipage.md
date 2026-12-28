@@ -22,7 +22,7 @@ Quán nhỏ dùng gói 0đ là đủ, nên giới thiệu cho họ gần như kh
 3. **Hai đường tiền từ một khách.** Khách trả công dựng trang cho mình. Khách nào thật sự cần gói trả phí thì đăng ký qua link, mình có thêm hoa hồng và **nói rõ điều đó trước khi gửi link**.
 4. Khách tự đứng tên tài khoản LadiPage của họ. Không đăng ký hộ, không tự mua qua link của mình khi hãng chưa trả lời là được.
 
-## Thử nghiệm A1, bắt đầu 4/1 sau khi D1 đủ 7 ngày
+## Thử nghiệm A1, bắt đầu 29/12 (chủ kênh muốn làm ngay, chạy song song D1 vì khác khách, khác chỗ bán)
 - **Trước đó:** dựng xong 1 trang mẫu thật bằng gói 0đ, quay lại quá trình.
 - **Đạt:** 1 khách trả công dựng trang, hoặc 1 đơn gói trả phí, trong 14 ngày. **Dừng:** 14 ngày không có ai hỏi.
 - Không giành giờ dựng phim của Mùi Aura.
