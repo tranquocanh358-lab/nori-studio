@@ -7,6 +7,12 @@ description: Thiết kế gói bán, viết tin nhắn mời khách, tin nhắc 
 
 Rút gọn và chỉnh cho chủ quán nhỏ ở Việt Nam, nhắn tay qua Facebook và Zalo. Nguồn: hai skill `offers` và `cold-email` trong [marketingskills](https://github.com/coreyhaines31/marketingskills) của Corey Haines (giấy phép MIT), đọc ngày 27/12/2026. Số liệu gốc là email tiếng Anh gửi cho doanh nghiệp nên chỉ để tham khảo.
 
+## Trước hết: không nhắn người lạ
+
+Đọc bản gốc ngày 28/12/2026: Luật Quảng cáo Điều 24.1.a chỉ cho gửi tin nhắn, email quảng cáo khi người nhận **đồng ý trước**. Nghị định 330/2026 phạt cá nhân 10 tới 20 triệu (Điều 37.1.a), hoặc 25 tới 50 triệu khi gửi tin thương mại vào địa chỉ điện tử (Điều 20.1.a). Chưa chắc Messenger và Zalo có thuộc hai điều này không, nên coi như có.
+
+Chỉ dùng phần "Tin đầu tiên" để **trả lời người đã công khai mời báo giá hoặc đã nhắn tới trước**. Chụp lại bài mời của họ. Bài đăng công khai phải ghi rõ là quảng cáo.
+
 ## Sửa gói bán trước, sửa câu chữ sau
 
 Giá trị khách thấy = (điều họ muốn × mức tin là sẽ được) ÷ (thời gian chờ × công sức họ bỏ ra). Chấm từng phần từ 1 đến 10, sửa phần thấp nhất trước, mỗi lần một phần.
