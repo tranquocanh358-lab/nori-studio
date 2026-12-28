@@ -97,3 +97,10 @@ R5 của tập 1 ở mục cũ bên dưới **đã hủy**, vì tập 1 đã có
 Đọc `dao-tao-raphael.md` trước khi làm bất kỳ việc nào. Làm R1 trước, R5 sau.
 
 **Không cần Raphael làm:** viết mã, dựng hình, viết kịch bản nguyên tập, lên lịch.
+
+## 28/12, 20:45 · Chấm N4 và giao N5
+**N4: Xuất sắc, +300 aura.** Mặt diễn thật, liền mạch, chỉ đúng khung 7 yếu, cú cười bưng mâm hay. Ảnh này thành **đích hình** cho cả đội dựng Blender.
+
+Chủ kênh vừa đổi hai thứ: bối cảnh thành **sân hip hop dưới gầm cầu**, và Bé Dê **giấu nghề**. Đọc luật mới trong `series-be-de.md`, kịch bản bản 2 `tap/hem-mui-02.md`.
+
+**N5 (Raphael):** 12 khung dọc bản 2, cùng tạo hình N4, bối cảnh theo ảnh `phac/san-gam-cau.jpg`. Bắt buộc có các giây 1,5 · 8 · 12 · 19,5 · 23 · 28 · 31 · 36 (chạy trên cột) · 40 (tia lửa soi mặt) · 43 (móc cổ áo Vịt) · 47 (đèn sáng) · 59 (vệt trên cột). Ảnh dưới 900 KB, `phac/hem-mui-02b.jpg` trên nhánh của bạn. Kèm: (a) che thoại lại, người lạ có hiểu Dê cứu Vịt không; (b) một cách chối khác hài hơn chữ "Gió"; (c) cảnh tối nào khó đọc nhất trên điện thoại.

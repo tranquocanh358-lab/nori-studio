@@ -1,37 +1,31 @@
-# Hẻm Mùi, tập "Té lần thứ 47"
+# Hẻm Mùi, tập "Té lần thứ 47" (bản 2, giấu nghề, chờ chủ kênh duyệt)
 
-Khoảng 64 giây, dọc 9:16. Chiều. Nhân vật: Vịt, Bé Dê, Trâu, Gà, Bà Rùa. Chưa có Cú.
+Khoảng 63 giây, dọc 9:16, sân gầm cầu, chiều sập tối. Vịt, Bé Dê, Trâu, Gà, bà Rùa. Bản 1 (Dê chưa từng trượt) đã bỏ vì trái luật giấu nghề; giữ cú té mở đầu, vạch phấn, cái mâm.
 
-**Muốn:** Vịt muốn bay qua ba cái ghế đỏ trước quán trà đá.
-**Vướng:** té 47 lần. Dưới đó: sợ té trước mặt mọi người nghĩa là mình dở.
-**Lật:** đứa đi khuyên thật ra chưa té lần nào, **vì chưa thử lần nào**.
-**Ai đổi:** Bé Dê té lần đầu và cười lần đầu. Vịt bay qua được, theo kiểu chẳng giống ai.
-**Món cài sẵn:** cái mâm nhôm của bà Rùa. Giây 21 nó lăn leng keng làm trò cười, giây 37 nó thành ván trượt.
+**Muốn:** Vịt muốn bay qua ba ghế đỏ. **Vướng:** 47 lần té, mắt toàn ngó cái ghế. **Lật:** bay qua được rồi mới biết mình không biết thắng. **Dê:** phải cứu mà không được lộ.
+**Cài sẵn:** mâm nhôm (giây 18 rồi 33), dây điện của Gà (17 rồi 27), sơn dạ quang trên cột (thấy từ giây 9, sáng lên ở 34).
 
 | Giây | Cỡ cảnh | Hình | Thoại và tiếng |
 |---|---|---|---|
-| 0–2,5 | Toàn, thấp sát đất | Vịt lao khỏi dốc, bay, trượt chân ngay trên đầu ống kính, ra khỏi khung. Cái nón tím nảy lại một mình | Bánh ván, gió, **RẦM** |
-| 2,5–4 | Cận tay | Móng dê vạch thêm một vạch phấn lên tường đầy vạch | Phấn "két" |
-| 4–7 | Trung, từ trên xuống | Vịt nằm dang tay giữa ba cái ghế đỏ còn nguyên | Vịt: "Thôi, thôi! Nghỉ! Cái ván này nó ghét tao." |
-| 7–8,5 | Cận mặt | Bé Dê ngồi ghế nhựa, tỉnh bơ | Dê: "Bốn mươi bảy." |
-| 8,5–13,5 | Cận đất, tay vẽ rồi ngước lên | Phấn vẽ hai con vịt que: té sấp, té ngửa. Nét phấn nhúc nhích minh họa | Dê: "Bốn mươi bảy lần té. Mà có đúng hai kiểu. Thiếu sáng tạo." |
-| 13,5–17 | Toàn hai đứa | Trâu núp sau cột điện nhỏ hơn mình nhiều lần, giơ tay xin nói | Trâu: "Xin lỗi, cho Trâu hỏi. Té, có đau không?" Vịt: "Đau chớ sao không!" |
-| 17–20 | Trung, máy lia theo | Gà giật ván, mặt ngầu, phóng | Gà: "Tránh ra! Gà Cồ đây! Coi anh biểu diễn nè!" |
-| 20–23 | Mặt Bé Dê và Vịt cùng nhìn theo, không thấy cú té | Mắt hai đứa đi từ trái qua phải rồi khựng. Lông gà bay vô. Mâm nhôm lăn qua, xoay, nằm im. Ván lăn về, **có vết nứt** | Trượt dài, **RẦM**, leng keng |
-| 23–24,5 | Cận tay | Vẽ con gà que cắm đầu | Dê: "Kiểu thứ ba." |
-| 24,5–27 | Cận Vịt, đang cười thì ngừng | Vịt nhìn sang | Vịt: "Ủa. Còn mày té mấy lần rồi?" Dê: "Không lần nào." |
-| 27–31 | Tiến rất chậm vào mặt Dê | Vịt: mắt sáng rỡ. Dây tai nghe trên tay Dê cuộn thêm **một vòng** | Vịt: "Giỏi dữ!" **Nhạc tắt.** Im một nhịp dài. Dê, nhỏ: "Tại chưa thử." |
-| 31–33 | Toàn từ sau lưng Dê trên đỉnh dốc | Vịt úp nón tím lên đầu Dê, kẹt giữa hai sừng. Nhìn xuống: cái dốc thấp tè bỗng sâu như vực | Gió, tim đập |
-| 33–35,5 | Cận chân, rồi mặt | Đặt chân lên ván: ván gãy đôi. Mặt Dê nhẹ nhõm quá lộ | **Rắc.** Dê: "Gãy rồi. Tiếc ghê." |
-| 35,5–39 | Trung, Dê quay lưng đi thì khựng | Cánh tay xanh thò vô khung, chìa cái mâm nhôm. Dê nhìn mâm, nhìn bà, nuốt nước bọt | Rùa: "Đi, con." |
-| 39–49 | **Đoạn đã mắt.** Bốn cảnh: đỉnh dốc, máy chạy cùng tốc độ, nhìn từ trên, chậm lại giữa không trung | Mâm lao xuống, xoay tròn. Dê từ co rúm tới giang chân xoay trên lưng như breakdance, tia lửa nhỏ, lá cuốn theo. Bay qua ba ghế đỏ. Giữa không trung **mặt nó vỡ ra: vừa hét vừa cười** | Nhạc vào lại trọn dàn, gõ bằng chính tiếng ván, tiếng phấn, tiếng mâm. "Be e e e e!" |
-| 49–52 | Toàn, đứng yên | Cắm vô đống thùng giấy. Im. Một cái móng thò lên, cầm phấn, gạch một vạch lên thùng | **RẦM.** Im. Dê: "Bốn mươi tám." |
-| 52–54 | Cận | Dê ló mặt ra, nón lệch, **cười thật**, rồi nhớ ra, tỉnh bơ lại | Cả hẻm cười |
-| 54–59 | Máy chạy theo Vịt | Vịt chộp nửa miếng ván: đi một chân trên nửa ván, chao đảo, bay qua ghế, **đáp ngồi gọn lên cái ghế thứ ba**, xoay ba vòng, dừng đúng trước bàn | Vịt: "Tới tao!" |
-| 59–62 | Trung | Bà Rùa đặt ly xuống đúng vòng nước. Vịt gác chân, húp một cái, ngầu | Rùa: "Trà đá, không con?" |
-| 62–64 | Cận chân Trâu ở góc khung | Mũi giày Trâu nhịp theo nhạc. Nó thấy mọi người nhìn, giấu chân sau cột. Xa xa: **RẦM** | Gà, ngoài khung: "Kiểu thứ tư nè!" |
+| 0–2,5 | Toàn, sát đất | Vịt bay trật khỏi ván ngay trên ống kính. Nón tím nảy lại một mình | Bánh ván, gió, **RẦM** |
+| 2,5–4 | Cận tay | Móng dê gạch thêm một vạch lên cột: 47 | Phấn "két" |
+| 4–7 | Từ trên xuống | Vịt nằm dang tay giữa ba ghế còn nguyên. Cây chổi thò vô khung, quét vòng quanh nó như quét rác | Vịt: "Thôi, nghỉ! Cái ván này nó ghét tao." |
+| 7–9 | Trung | Bé Dê trùm nón áo, ngáp, chống chổi | Dê: "Nhấc chân lên. Quét." |
+| 9–14 | Cận đất rồi ngước | Cán chổi vẽ lên bụi: con vịt que, mũi tên từ mắt tới cái ghế, rồi xóa, vẽ mũi tên qua khỏi ghế | Dê: "Mày toàn ngó cái ghế. Ngó đâu, tới đó." |
+| 14–16,5 | Hai đứa | Vịt nheo mắt nghi | Vịt: "Ủa, mày biết trượt hả?" Dê: "Biết quét." Bà Rùa hắng giọng |
+| 16,5–18 | Lia theo | Gà giật ván phóng, chân vướng dây loa | Gà: "Tránh ra! Coi anh nè!" |
+| 18–21 | Trung Dê, không thấy cú té | Mâm nhôm bay tới. Dê không ngoái lại, hất chân, mâm xoay một vòng sau lưng rồi nằm gọn trong tay. Nó khựng, liếc quanh, **thả rớt mâm cho giống đứa vụng**. Bà Rùa nhìn thấy hết | **RẦM**, lông gà. Leng keng. Dê: "Ui. Rớt." |
+| 21–25 | Theo Vịt, chậm dần | Vịt lên dốc, mắt ngó thật xa. Bay. Ba cái ghế trôi qua dưới bụng. **Đáp được** | Nhạc nín rồi nổ |
+| 25–27 | Cận Vịt | Sướng một giây, rồi thấy tường loa cao ngất lao tới | Vịt: "Thắng sao? THẮNG SAO?!" |
+| 27–29 | Toàn | Gà lồm cồm dậy, dây điện quấn chân kéo bật phích. **Cả sân tối thui** | Phụp. Nhạc chết. Trâu: "Ơ." |
+| 29–33 | Rất cận | Mắt Dê trong tối. Thở ra một hơi. Kéo nón áo xuống. Tay buông chổi, cây chổi **đứng yên một mình** | Im. Tiếng tim. Một cú nhịp |
+| 33–46 | **Đoạn đã mắt**, năm cảnh | (1) Mâm rơi xuống dốc, chân đạp lên. (2) Sơn dạ quang và tia lửa vẽ ra đường nó chạy, vòng lên cột, ngang người với mặt đất. (3) Mâm nghiến thanh vàng, tia lửa soi mặt nó từng nhịp: không ngáp nữa, **đang sống**. (4) Chống một tay trên tấm bìa, hai chân xoay, móc cổ áo Vịt đang bay, xoay nó thêm một vòng. (5) Gót chân đỡ cái loa đang đổ, đẩy lại chỗ cũ, tay kia ném phích cắm vô ổ | Nhịp dựng bằng tiếng mâm, tiếng nghiến, tiếng thở. Vịt nhắm tịt mắt la nhỏ dần |
+| 46–48,5 | Toàn, đứng yên | **Đèn sáng.** Vịt đứng thẳng trên ván, cách loa một gang tay, dáng cực ngầu. Góc kia Dê đang quét sân. Cây chổi chưa kịp đổ | Im phắc |
+| 48,5–53 | Máy lao vô đám đông | Cả sân nổ. Trâu nhấc Vịt lên trời | Vịt: "Tao… làm được hả?" Dê, không ngẩng: "Ờ. Có té đâu." |
+| 53–57 | Hai người | Dê trả mâm. Mâm trầy nát, còn bốc khói. Bà nhìn mâm, nhìn nó | Rùa: "Gió mạnh ha, con." Dê: "Dạ. Gió." |
+| 57–61 | Từ Trâu ngước lên | Vệt mâm chạy dài lên cột, cao gấp đôi đầu người. Cả hội ngửa cổ | Trâu: "Gió… chạy lên tới đó luôn hả?" |
+| 61–63 | Cận Dê | Quét chậm lại. Khóe miệng nhếch đúng một chút. Kéo nón áo xuống | Xa xa **RẦM**. Gà: "Không sao!" |
 
-Khoảng 80 tiếng thoại. Không ai nói bài học. Ai trượt cũng đội nón, riêng Dê nón kẹt sừng là trò cười.
-
-**Móc sang tập sau:** cái chân của Trâu.
-**Giọng máy yếu ở:** "Be e e" và tiếng cười. Dùng tiếng tổng hợp của mình, không ép máy đọc.
+Khoảng 65 tiếng thoại. Tắt tiếng vẫn hiểu: chổi, mâm, bóng tối, vệt trên cột. Vịt đội nón lúc trượt.
+**Móc bình luận tự nhiên:** ai cũng muốn mách Vịt. **Móc tập sau:** vệt trên cột.
+**Dựng bóng tối cho rõ:** không đen kịt. Trời chàm hắt vô, đèn xe trên cầu quét qua từng đợt, sơn dạ quang, tia lửa. Hình bóng Bé Dê phải đọc được trên điện thoại ngoài nắng.

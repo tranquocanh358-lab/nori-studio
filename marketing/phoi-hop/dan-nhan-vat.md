@@ -30,8 +30,12 @@ Bé Dê cuộn dây tai nghe. Vịt gõ một bàn chân. Trâu rụt vai, tay t
 
 Mắt là nhãn cầu trong hốc, mí ôm sát. Miệng có hàm dưới, lưỡi, răng khối; sáu hình miệng: A, E/I, O, U, M/B/P, nghỉ. Mỏ vịt, mỏ gà: mỏ dưới mở, khóe mỏ co giãn.
 
-## Con hẻm
-Một bộ hình khối, hai bộ đèn (chiều, đêm). Chia mảnh để bật tắt theo cảnh: quán trà đá, phòng thu trên gác, tường graffiti, dốc ván, dãy nhà cuối hẻm, dây điện, cây. Khung phim là **dọc 9:16**, nên khoảng giữa phải đủ trống cho nhảy và trượt, và từng mảnh phải đẹp khi quay cận. Đặt sẵn 10 góc máy dọc có tên.
+## Sân gầm cầu (thay con hẻm, chủ kênh chê hẻm "lỏ quá" 28/12)
+Mã: `marketing/video-3d/hem-mui/san/san.py`, tranh `ve-san.html`, chụp `chup-san3d.py`. Mét, tường ở y=5. Hai bộ đèn: chiều, đêm. Có: dốc cong, bệ mài, thanh trượt, vòng nhảy ca rô trải bìa, mic đứng, bục DJ hai mâm đĩa, tường loa màng tím, graffiti kín tường và cột, giày treo dây, dây đèn, cát-sét, **cây chổi của Bé Dê**. Giữ khoảng giữa trống cho diễn.
+Bài học: bối cảnh phải nói ngay đây là phim gì. Hẻm đẹp mà không có hip hop thì vẫn là sai.
+
+## Đích hình nhân vật
+`phac/hem-mui-02.jpg` (Raphael, 28/12): lông tơ có hướng, mặt biết diễn, áo dày có nếp. Nhân vật Blender phải tới được mức này, đặt cạnh mà thua xa thì chưa nộp.
 
 ## Cửa nhận
 Đặt cạnh phác, nhìn trên khổ điện thoại phải nhận ra ngay. Xuất kèm bảng 8 nét mặt, 6 hình miệng, một vòng đi bộ, một vòng đứng không. Thời gian dựng một khung ghi rõ.
