@@ -30,7 +30,7 @@ def vit_tren_van(s,quay_mat,thap,**k):
     VT.dat(0,goc=(*G.translation,g),chanP=c(.125),chanT=c(-.125),xoay_chanT=8,xoay_chanP=-8,tayP=(-ta,-.05,cao+lac),tayT=(ta,-.03,cao-lac),dau=(k.pop('cui',0),0,quay_mat),van=van@M.Scale(.085,4),**k);return tam
 def trau_dat(x,y,g,t,**k):CHA.location=(x,y,0);TR.dat(round(t*60),goc=(0,0,0,g),**k)
 def canh(t):
-    bat_den(0 if t<CAT else 1)
+    bat_den(0 if t<CAT else 1);may.cua(.35 if t<CAT else .5)
     if t<CAT:
         s=DG.VIT.moc('bay')[0]-.22+t*.66;bay=m(t,.3,.55)*(1-m(t,1.2,1.4));rung=.02*math.sin(t*31)
         q=vit_tren_van(s,-52,.045*(1-bay)+.05*m(t,1.28,1.4),hong=(8-10*bay,0,-8),nguc=(4,-5*bay,-10),lac=.07*bay+rung,ta=.25+.05*bay,cao=.36+.16*bay,bantayT=.15,bantayP=.15,miT=.12,miP=.12,mayT=.5,mayP=.5,mieng=(.25+.5*bay,.5,.1),nhin=(-.45,.2),duoi=(18*bay,6*math.sin(t*20)),cui=-6*bay)

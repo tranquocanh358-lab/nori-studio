@@ -4,10 +4,11 @@
   python may-dung.py ke   canh.py ra                    xem máy chia cảnh thế nào, chưa dựng gì
   python may-dung.py thu  canh.py ra 12,40,77           dựng vài khung lẻ
   python may-dung.py dung canh.py ra --may 1/5          dựng phần 1 trong 5 máy. Đứt thì gõ lại y vậy, nó làm tiếp
+  python may-dung.py dung tap/te47 ra --may 1/5         cả tập: mọi c_*.py trong thư mục, chia đều cho 5 máy
   python may-dung.py goi  canh.py ra --may 1/5          gói phần vừa dựng thành một tệp mkv nhỏ để chuyển máy
   python may-dung.py ghep canh.py phim.mp4 ra ra2 ...   phóng 1080, tỏa sáng, phụ đề, tiếng, dưới 95 MB
 
-File cảnh là một file python có:
+File cảnh theo quy ước của tập: KHUNG=(t0,t1), dung(), dat(t) với t là giây thật của phim; nhân vật nằm dưới các vật trống tên cum_*. Hoặc kiểu ngắn gọn:
   DAI, FPS          số giây; khung mỗi giây (không ghi thì 30)
   dung()            dựng sân và nhân vật một lần. Nhân vật dựng qua may.nhan_vat(vit.dung) để máy biết đâu là nhân vật
   canh(t)           đặt nhân vật và máy quay ở giây t. Chỉ phụ thuộc t. Máy quay: may.quay(vị_trí, nhìn_vào, tiêu_cự)
@@ -36,14 +37,30 @@ class May:
         d=c.data;d.lens=tieu_cu;d.clip_start=.02;d.clip_end=200;d.dof.use_dof=net is not None
         if net is not None:d.dof.focus_distance=net;d.dof.aperture_fstop=khau
         bpy.context.scene.camera=c;return c
+    def cua(s,k=.5):
+        """độ nhòe: cửa mở mấy phần của một khung. .5 như máy quay phim, .35 cho cú nhanh mà vẫn đọc được mặt, 0 là không nhòe. Gọi trong canh(t), đổi giữa hai cảnh được"""
+        import bpy;bpy.context.scene.render.motion_blur_shutter=max(k,.01)
 def nap(p):
     q=importlib.util.spec_from_file_location('canh_phim',os.path.abspath(p));m=importlib.util.module_from_spec(q);m.may=May();q.loader.exec_module(m)
-    m.FPS=getattr(m,'FPS',30);m.N=round(m.DAI*m.FPS);return m
+    m.FPS=getattr(m,'FPS',30);m.T0=0;m.tap='KHUNG'in vars(m)
+    if m.tap:m.T0=round(m.KHUNG[0]*m.FPS);m.N=round(m.KHUNG[1]*m.FPS)-m.T0;m.DAI=m.N/m.FPS;m.canh=lambda t:m.dat(m.T0/m.FPS+t)
+    m.N=round(m.DAI*m.FPS);return m
+def khung_cua(p):
+    """KHUNG của một file cảnh mà không phải chạy nó: (khung đầu, khung cuối)"""
+    import ast
+    for n in ast.parse(open(p).read()).body:
+        if isinstance(n,ast.Assign)and getattr(n.targets[0],'id','')=='KHUNG':return tuple(round(x*30)for x in ast.literal_eval(n.value))
+def ca_tap(d):
+    r=[(khung_cua(p),p)for p in glob.glob(os.path.join(d,'c_*.py'))];r=sorted((k,p)for k,p in r if k)
+    for(a,p),(b,q)in zip(r,r[1:]):
+        if a[1]!=b[0]:in_(f'chú ý: {os.path.basename(p)} hết ở khung {a[1]}, {os.path.basename(q)} bắt đầu ở {b[0]}')
+    return r
 
 # ---------- dựng khối, chỉnh máy ----------
 def mo(p,A):
     import bpy
-    bpy.ops.wm.read_factory_settings(use_empty=True);C=nap(p);S=bpy.context.scene;t=time.time();C.dung();chinh(S,A,C);C.canh(0.);S.view_layers[0].update()
+    bpy.ops.wm.read_factory_settings(use_empty=True);sys.path.insert(0,os.path.dirname(os.path.abspath(p)));t=time.time();C=nap(p);C.dung();S=bpy.context.scene;chinh(S,A,C);C.canh(0.);S.view_layers[0].update()
+    if C.tap:C.may.vat=[o for e in S.objects if e.type=='EMPTY'and e.name.startswith('cum_')for o in e.children_recursive]
     in_(f'dựng khối {time.time()-t:.1f} giây, {len(S.objects)} vật, {len(C.may.vat)} vật của nhân vật');return C,S
 def chinh(S,A,C):
     R=S.render;R.engine='CYCLES';y=S.cycles;y.device='CPU';y.samples=A.mau;y.adaptive_threshold=A.nguong or .01;y.adaptive_min_samples=8;y.use_adaptive_sampling=A.nguong>0;y.use_denoising=True;y.denoiser='OPENIMAGEDENOISE';y.denoising_input_passes='RGB_ALBEDO_NORMAL'
@@ -51,7 +68,8 @@ def chinh(S,A,C):
     if A.gi:y.use_fast_gi=True;y.fast_gi_method='REPLACE';y.ao_bounces=y.ao_bounces_render=1;S.world.light_settings.distance=3.
     S.cycles_curves.shape='RIBBONS';R.use_persistent_data=A.giu;R.fps=C.FPS;R.resolution_x,R.resolution_y=RONG,CAO;R.resolution_percentage=round(A.ti*100)
     if A.luong:R.threads_mode='FIXED';R.threads=A.luong
-    v=S.view_settings;v.view_transform='AgX';v.look='AgX - Medium High Contrast';v.exposure=getattr(C,'PHOI_SANG',.1)
+    v=S.view_settings;v.view_transform='AgX';v.look='AgX - Medium High Contrast'
+    if not C.tap or hasattr(C,'PHOI_SANG'):v.exposure=getattr(C,'PHOI_SANG',.1)
     R.motion_blur_position='START';R.motion_blur_shutter=.5;R.use_motion_blur=False;R.image_settings.file_format='PNG';R.image_settings.color_mode='RGB';R.image_settings.compression=30
 
 # ---------- chữ ký: cái gì đổi, đổi lúc nào ----------
@@ -81,11 +99,16 @@ class Dau:
             if n not in s.nho or o in s.doi:a=_co(o);s.nho[n]=_bam(b''if a is None else a.round(5).tobytes())
             r[n]=_bam(_mt(o),o.hide_render,s.nho[n])
         s.doi=set();return r
-    def may(s):c=s.S.camera;d=c.data;return _bam(_mt(c),round(d.lens,4),d.dof.use_dof and(round(d.dof.focus_distance,3),d.dof.aperture_fstop))
-    def den(s):
+    def may(s):c=s.S.camera;d=c.data;return _bam(_mt(c),round(d.lens,4),round(s.S.render.motion_blur_shutter,3),d.dof.use_dof and(round(d.dof.focus_distance,3),d.dof.aperture_fstop))
+    def den(s,rieng=True):
+        """rieng=False: bỏ qua đèn chỉ rọi nhân vật (light linking), vì nó không đụng tới nền"""
         import bpy
         if not hasattr(s,'_n'):s._n=[(n,[i for i in n.inputs if not i.is_linked and i.type in('VALUE','RGBA','VECTOR')])for g in[m.node_tree for m in bpy.data.materials if m.node_tree]+[s.S.world.node_tree]for n in g.nodes]
-        r=[(o.name,_mt(o),round(o.data.energy,4),tuple(o.data.color),o.hide_render)for o in s.S.objects if o.type=='LIGHT']
+        r=[(o.name,_mt(o),round(o.data.energy,4),tuple(o.data.color),o.hide_render)for o in s.S.objects if o.type=='LIGHT'and(rieng or not o.light_linking.receiver_collection)]
+        if not rieng:return _bam(*r,s._vl())
+        return _bam(*r,s._vl())
+    def _vl(s):
+        r=[]
         for n,I in s._n:
             for i in I:v=i.default_value;r.append(round(v,5)if i.type=='VALUE'else tuple(v))
         return _bam(*r)
@@ -101,13 +124,13 @@ def ke_hoach(p,A,ra,C=None,S=None):
         K=json.load(open(f))
         if K['moc']==moc and(C is None or K['ma']==nguon_ma(C,p)):return K
     if C is None:C,S=mo(p,A)
-    t0=time.time();d=Dau(S,C.may.vat);V,M,L,O=[],[],[],[]
-    for k in range(C.N):C.canh(k/C.FPS);S.view_layers[0].update();V.append(d.vat());M.append(d.may());L.append(d.den());v=vung(S,S.camera,C.may.vat,0);O.append(round((v[2]-v[0])*(v[3]-v[1]),3))
+    t0=time.time();d=Dau(S,C.may.vat);V,M,L,O,LN=[],[],[],[],[]
+    for k in range(C.N):C.canh(k/C.FPS);S.view_layers[0].update();V.append(d.vat());M.append(d.may());L.append(d.den());LN.append(d.den(False));v=vung(S,S.camera,C.may.vat,0);O.append(round((v[2]-v[0])*(v[3]-v[1]),3))
     d.thoi()
     nv=[o.name for o in C.may.vat];doan=[];k=0
     while k<C.N:
         e=k
-        while e<C.N and M[e]==M[k]and L[e]==L[k]and V[e].keys()==V[k].keys():e+=1
+        while e<C.N and M[e]==M[k]and LN[e]==LN[k]and V[e].keys()==V[k].keys():e+=1
         n=e-k;dong=[]
         if n>1:dong=[x for x in V[k]if any(V[i][x]!=V[k][x]for i in range(k+1,e))]
         loi=sum(1-min(1,O[i]*1.25)for i in range(k,e))*A.mau-A.mau_nen          # tiết kiệm được bao nhiêu so với tiền dựng nền
@@ -119,7 +142,7 @@ def ke_hoach(p,A,ra,C=None,S=None):
     # nhòe theo hướng chạy nên khung giống nhau mà vận tốc khác nhau vẫn là hai khung khác nhau: lấy cả dáng khung kế
     ky=[_bam(ma,cai,M[k],L[k],sorted(V[k].items()),M[min(k+1,C.N-1)]if A.nhoe else'',sorted(V[min(k+1,C.N-1)].items())if A.nhoe else'')for k in range(C.N)]
     for q in doan:
-        if q['kieu']!='thang':a=q['tu'];g=set(q['dong']);q['nen']=_bam(ma,cai,A.mau_nen,M[a],L[a],sorted((x,y)for x,y in V[a].items()if x not in g))
+        if q['kieu']!='thang':a=q['tu'];g=set(q['dong']);q['nen']=_bam(ma,cai,A.mau_nen,M[a],LN[a],sorted((x,y)for x,y in V[a].items()if x not in g))
     K=dict(moc=moc,ma=ma,fps=C.FPS,n=C.N,doan=doan,ky=ky,o=O);json.dump(K,open(f+f'.{os.getpid()}','w'));os.replace(f+f'.{os.getpid()}',f);in_(f'đọc {C.N} khung trong {time.time()-t0:.1f} giây');return K
 def bpy_ban():import bpy;return bpy.app.version_string
 def chia(K,A):
@@ -136,7 +159,7 @@ class Nhoe:
         s.C,s.S,s.bat=C,S,bat;s.kh=None
         if bat:bpy.app.handlers.frame_change_pre.clear();bpy.app.handlers.frame_change_pre.append(s.goi)
     def goi(s,S,*_):
-        if s.kh is not None:s.C.canh(min(max(S.frame_current_final,s.kh),s.kh+.5)/s.C.FPS)
+        if s.kh is not None:s.C.canh(min(max(S.frame_current_final,s.kh),s.kh+S.render.motion_blur_shutter)/s.C.FPS)
     def dat(s,k):
         C,S=s.C,s.S;f=C.FPS;S.render.use_motion_blur=s.bat
         if s.bat:
@@ -236,7 +259,7 @@ def xong(ra,k,ky,tin=False):
     return os.path.exists(f)and os.path.exists(g)and open(g).read()==ky
 def _ghi(ra,k,ky,tam):f=tep(ra,k);open(f[:-3]+'ky','w').write('');os.replace(tam,f);open(f[:-3]+'ky','w').write(ky)
 def dung(p,A,ra,ds=None):
-    C,S=mo(p,A);K=ke_hoach(p,A,ra,C,S);ds=chia(K,A)if ds is None else ds;ky=K['ky'];lam=[k for k in ds if A.lai or not xong(ra,k,ky[k],A.tin)];in_(f'{len(ds)} khung của máy này, đã có {len(ds)-len(lam)}, còn {len(lam)}')
+    C,S=mo(p,A);K=ke_hoach(p,A,ra,C,S);ds=(list(range(A.tu,min(A.den,K['n'])))if A.den else chia(K,A))if ds is None else ds;ky=K['ky'];lam=[k for k in ds if A.lai or not xong(ra,k,ky[k],A.tin)];in_(f'{len(ds)} khung của máy này, đã có {len(ds)-len(lam)}, còn {len(lam)}')
     if not lam:return
     import bpy;N=Nhoe(C,S,A.nhoe);TN=_tn();da={}
     for k in range(K['n']):
@@ -268,7 +291,7 @@ def dung(p,A,ra,ds=None):
 def ff(*a,**k):return subprocess.run(['ffmpeg','-v','error','-y',*map(str,a)],check=True,**k)
 def goi(p,A,ra):
     """các khung liền nhau của máy này thành mkv gần như không mất nét, để đẩy qua git hay chép tay"""
-    K=json.load(open(os.path.join(ra,'ke-hoach.json')));ds=chia(K,A);thieu=[k for k in ds if not xong(ra,k,K['ky'][k])]
+    K=json.load(open(os.path.join(ra,'ke-hoach.json')));ds=list(range(A.tu,min(A.den,K['n'])))if A.den else chia(K,A);thieu=[k for k in ds if not xong(ra,k,K['ky'][k])]
     if thieu:sys.exit(f'còn thiếu {len(thieu)} khung: {thieu[:12]}...')
     f=os.path.join(ra,f'doan-{ds[0]:05d}-{ds[-1]:05d}.mkv');ff('-framerate',K['fps'],'-start_number',ds[0],'-i',os.path.join(ra,'k%05d.png'),'-frames:v',len(ds),'-c:v','libx264','-crf',6,'-preset','slow','-pix_fmt','yuv444p',f);in_(f,f'{os.path.getsize(f)/1e6:.1f} MB')
 def nguon_khung(ra,n):
@@ -321,9 +344,32 @@ def tieng(C,p,ra_wav):
     T=[(0,T,0)]if isinstance(T,str)else T;vao=[];loc=[]
     for i,(t,f,*db)in enumerate(T):vao+=['-i',os.path.join(g,f)];loc.append(f'[{i}]aresample=48000,aformat=channel_layouts=stereo,volume={(db or[0])[0]}dB,adelay={round(t*1000)}:all=1[a{i}]')
     ff(*vao,'-filter_complex',';'.join(loc)+';'+''.join(f'[a{i}]'for i in range(len(T)))+f'amix={len(T)}:normalize=0,apad,atrim=0:{C.DAI},loudnorm=I=-15:TP=-1.5:LRA=9,aresample=48000[o]','-map','[o]',ra_wav);return ra_wav
+def tap(A):
+    """cả tập: máy i nhận một dải khung liền nhau, chỉ mở những cảnh dính tới dải đó, mỗi cảnh một tiến trình sạch"""
+    X=ca_tap(A.canh);n=sum(b-a for(a,b),_ in X);i,m=(int(x)for x in A.may.split('/'));lo,hi=round(n*(i-1)/m),round(n*i/m);c=0;hong=[];bo=[x for x in sys.argv[4:]]
+    in_(f'cả tập {n} khung, {len(X)} cảnh; máy {i}/{m} lo {hi-lo} khung')
+    for(a,b),p in X:
+        u,v=max(lo-c,0),min(hi-c,b-a);c+=b-a
+        if u<v:
+            ten=os.path.basename(p)[:-3];in_(f'--- {ten}: khung {u} tới {v-1}')
+            if subprocess.run([sys.executable,os.path.abspath(__file__),A.viec,p,os.path.join(A.ra,ten),*bo,'--tu',str(u),'--den',str(v)]).returncode:hong.append(ten)
+    if hong:sys.exit('cảnh hỏng, gõ lại lệnh để làm tiếp: '+', '.join(hong))
 def ghep(p,A,phim,ra):
     from PIL import Image;from concurrent.futures import ThreadPoolExecutor
-    C=nap(p);n=C.N;r=nguon_khung(ra,n);W,H=A.rong,A.rong*16//9;toa=getattr(C,'TOA_SANG',.6);chu=[(a,b,*lop_chu(x,W,H))for a,b,x in getattr(C,'PHU_DE',[])];w=tieng(C,p,phim+'.wav')
+    
+    if os.path.isdir(p):
+        import types
+        X=ca_tap(p);C=types.SimpleNamespace(FPS=30);r={};n=0
+        for(a,b),q in X:
+            for k,f in nguon_khung([os.path.join(d,os.path.basename(q)[:-3])for d in ra],b-a).items():
+                if k<b-a:r[n+k]=f
+            n+=b-a
+        C.N=n;C.DAI=n/30;t0=X[0][0][0]/30
+        if A.chu:C.PHU_DE=[(a-t0,b-t0,x)for a,b,x in json.load(open(A.chu))]
+        p=os.path.join(os.getcwd(),'x')
+    else:C=nap(p);n=C.N;r=nguon_khung(ra,n)
+    if A.tieng:C.TIENG=os.path.abspath(A.tieng)
+    W,H=A.rong,A.rong*16//9;toa=getattr(C,'TOA_SANG',.6);chu=[(a,b,*lop_chu(x,W,H))for a,b,x in getattr(C,'PHU_DE',[])];w=tieng(C,p,phim+'.wav')
     toi=94e6*8/C.DAI-200e3;br=min(toi,A.mbps*1e6)       # dưới 95 MB kể cả tiếng
     c=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb48le','-s',f'{W}x{H}','-r',str(C.FPS),'-i','-']+(['-i',w,'-c:a','aac','-b:a','192k']if w else[])+['-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','slow','-crf',str(A.crf),'-maxrate',str(int(br)),'-bufsize',str(int(br*2)),'-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart','-t',str(C.DAI),phim]
     def mot(k):
@@ -346,8 +392,10 @@ def main():
     P.add_argument('--may',default='1/1',help='phần thứ mấy/tổng số máy');P.add_argument('--kieu',choices=['tu_dong','thang','o','lop'],default='tu_dong');P.add_argument('--mau',type=int,default=12);P.add_argument('--mau-nen',type=int,default=48);P.add_argument('--nguong',type=float,default=0.,help='dừng sớm ở chỗ đã sạch hạt, 0 = tắt')
     P.add_argument('--ti',type=float,default=1.,help='1 = 1080x1920, 0.6667 = 720x1280');P.add_argument('--luong',type=int,default=0,help='số luồng CPU, 0 = hết');P.add_argument('--lai',action='store_true',help='dựng lại cả khung đã có');P.add_argument('--tin',action='store_true',help='giữ mọi khung đã có, khỏi so chữ ký')
     for x,y,z in(('nhoe',True,'nhòe chuyển động'),('gi',True,'ánh sáng dội giản lược, nhanh hơn'),('giu',True,'giữ sân trong bộ nhớ giữa các khung')):P.add_argument('--'+x,action=argparse.BooleanOptionalAction,default=y,help=z)
+    P.add_argument('--tu',type=int,default=0);P.add_argument('--den',type=int,default=0,help='chỉ các khung từ --tu tới trước --den');P.add_argument('--tieng',help='ghep: tệp tiếng đã trộn');P.add_argument('--chu',help='ghep cả tập: json [[từ, đến, "chữ"], ...] theo giây phim')
     P.add_argument('--rong',type=int,default=1080);P.add_argument('--net',type=float,default=.55);P.add_argument('--hat',type=float,default=.006);P.add_argument('--crf',type=int,default=17);P.add_argument('--mbps',type=float,default=16)
     A=P.parse_args()
+    if A.viec in('dung','goi')and os.path.isdir(A.canh):return tap(A)
     if A.viec=='ghep':return ghep(A.canh,A,A.ra,A.them)
     if A.viec=='goi':return goi(A.canh,A,A.ra)
     if A.viec=='thu':return dung(A.canh,A,A.ra,[int(x)for x in','.join(A.them).split(',')])
