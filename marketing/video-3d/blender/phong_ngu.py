@@ -32,10 +32,10 @@ def chan_bong():
     m,b,nt=vl('chan',nham=.95,nhung=.12,nhungn=.5,bong=.08);b.inputs['Sheen Tint'].default_value=(1,.75,.3,1);v=toa(nt);s=nut(nt,'ShaderNodeSeparateXYZ',{0:v});q=.93
     def duong(x,le):f=toan(nt,'FRACT',toan(nt,'ADD',toan(nt,'DIVIDE',x,q),le));return toan(nt,'ABSOLUTE',toan(nt,'SUBTRACT',f,.5))   # .5 ngay đường chỉ
     dx,dy=duong(s.outputs[0],100.5),duong(s.outputs[1],100.);chi=toan(nt,'MAXIMUM',dx,dy);ranh=nut(nt,'ShaderNodeMapRange',{0:chi,1:.40,2:.5},interpolation_type='SMOOTHSTEP').outputs[0]
-    nhan=nhieu(nt,v,3.4,3);to=toan(nt,'MULTIPLY',nhan,nut(nt,'ShaderNodeMapRange',{0:chi,1:.22,2:.46}).outputs[0]);boucle=nut(nt,'ShaderNodeTexVoronoi',{'Vector':v,'Scale':19.}).outputs[0]
-    c=dai_mau(nt,nhieu(nt,v,2.1,4),[(.3,'#c98a12'),(.7,'#e2a621')]);c=nut(nt,'ShaderNodeMixRGB',{0:toan(nt,'MULTIPLY',ranh,.45),1:c,2:(*lin('#7d4d08'),1)}).outputs[0];c=nut(nt,'ShaderNodeMixRGB',{0:toan(nt,'MULTIPLY',boucle,.55),1:c,2:(*lin('#a06a0c'),1)}).outputs[0]
+    nhan=nhieu(nt,v,3.4,3);to=toan(nt,'MULTIPLY',nhan,nut(nt,'ShaderNodeMapRange',{0:chi,1:.22,2:.46}).outputs[0]);soi_=det(nt,v,95)
+    c=dai_mau(nt,nhieu(nt,v,2.1,4),[(.3,'#c48f1c'),(.7,'#e0ae34')]);c=nut(nt,'ShaderNodeMixRGB',{0:toan(nt,'MULTIPLY',ranh,.45),1:c,2:(*lin('#7d4d08'),1)}).outputs[0];
     mep=nut(nt,'ShaderNodeMapRange',{0:s.outputs[1],1:3.82,2:3.86}).outputs[0];c=nut(nt,'ShaderNodeMixRGB',{0:mep,1:c,2:(*lin('#ead9bd'),1)}).outputs[0];nt.links.new(c,b.inputs[0])
-    go_ghe(nt,b,toan(nt,'MULTIPLY',ranh,-1),.8,.12);go_ghe(nt,b,to,.5,.13);go_ghe(nt,b,toan(nt,'MULTIPLY',boucle,-1),.45,.03);return m
+    go_ghe(nt,b,toan(nt,'MULTIPLY',ranh,-1),.8,.12);go_ghe(nt,b,to,.5,.13);go_ghe(nt,b,soi_,.3,.012);return m
 @nho
 def vai(mau,cu,tl,ghe=.25,soc=None):
     m,b,nt=vl('vai',nham=.9,nhung=.3,nhungn=.5,bong=.25);v=toa(nt);d=det(nt,v,tl);n=nhieu(nt,v,2.2,4);c=dai_mau(nt,n,[(.3,cu),(.7,mau)])
@@ -72,8 +72,8 @@ def mat_den():
 def sung():
     m,b,nt=vl('sung',nham=.38,phu=.3,phun=.2,sss=.15,sssr=(1.,.5,.2),ssss=.1);v=toa(nt);n=nhieu(nt,nut(nt,'ShaderNodeMapping',{0:v,'Scale':(6,1,6)}).outputs[0],2.5,5);c=dai_mau(nt,n,[(.3,'#a8701e'),(.55,'#dca23c'),(.8,'#f0c56a')]);nt.links.new(c,b.inputs[0]);go_ghe(nt,b,n,.5,.03);return m
 @nho
-def mieng(u):
-    m,b,nt=vl('mieng',nham=.5);t=nut(nt,'ShaderNodeTexImage');t.image=TUIMG[u];nt.links.new(t.outputs[0],b.inputs[0]);nt.links.new(t.outputs[1],b.inputs['Alpha']);return m
+def mieng(u,sang=0.):
+    m,b,nt=vl('mieng',nham=.5,phatm=sang);t=nut(nt,'ShaderNodeTexImage');t.image=TUIMG[u];nt.links.new(t.outputs[0],b.inputs[0]);nt.links.new(t.outputs[0],b.inputs['Emission Color']);nt.links.new(t.outputs[1],b.inputs['Alpha']);return m
 @nho
 def phat(mau,manh):
     m,b,nt=vl('phat',mau='#000000',phat=mau,phatm=manh);return m
@@ -109,7 +109,7 @@ def chat_lieu(t,l,d):
     if so==62:return kim('#8d6a3c',.35)
     if so==92:return vai('#d9c9b8','#b9a48f',45,.6)
     if nh=='de':
-        if l['long']:return da('vc')
+        if l['long']:return da('vc' if l.get('mau') else '#'+l['long']['mau'])
         if mau in('#ffcf33',):return sung() if l['dem']==1281 else kim('#d9a02c',.2,.05)
         if mau=='#1a0f1c':return mat_den()
         if v['loai']=='MeshBasicMaterial':return phat('#ffffff',.9)
@@ -130,6 +130,7 @@ def chat_lieu(t,l,d):
             return phat('#ffffff',.9) if mau=='#ffffff' else tron('#f0a48c',.7)
         if mau=='#4a2a22':return men('#4a2a22',.4,.3)
     if mau=='#5a2f2a':return tron(mau,.6)
+    if v['anh'] and v.get('trong'):return mieng(v['anh'],.8)
     if v['loai']=='MeshBasicMaterial':return phat(mau,1.5)
     return tron(mau,max(nham,.35),v['anh'])
 @nho
@@ -142,7 +143,7 @@ def boi_canh(gio=0.):
     mat_phang('tuong_sau',[[(-B,Y,0),(x0,Y,0),(x0,Y,H),(-B,Y,H)],[(x1,Y,0),(B,Y,0),(B,Y,H),(x1,Y,H)],[(x0,Y,0),(x1,Y,0),(x1,Y,z0),(x0,Y,z0)],[(x0,Y,z1),(x1,Y,z1),(x1,Y,H),(x0,Y,H)]],tuong_())
     # trời bình minh: xanh tờ mờ trên cao, cam ở chân trời; chỉ là phông ngoài cửa sổ
     w=bpy.data.worlds.new('t');s.world=w;w.use_nodes=True;nt=w.node_tree;bg=nt.nodes['Background'];g=nut(nt,'ShaderNodeSeparateXYZ',{0:nut(nt,'ShaderNodeTexCoord').outputs['Generated']});n=nhieu(nt,nut(nt,'ShaderNodeMapping',{0:nut(nt,'ShaderNodeTexCoord').outputs['Generated'],'Scale':(3,3,14)}).outputs[0],2.2,4)
-    z=toan(nt,'ADD',g.outputs[2],toan(nt,'MULTIPLY',toan(nt,'SUBTRACT',n,.5),.10));c=dai_mau(nt,nut(nt,'ShaderNodeMapRange',{0:z,1:-.22,2:.42}).outputs[0],[(.0,'#4a3a6a'),(.30,'#5a4474'),(.42,'#ffb964'),(.56,'#f0907c'),(.74,'#8b83c8'),(1.,'#3f66bd')]);nt.links.new(c,bg.inputs[0]);bg.inputs[1].default_value=1.5
+    z=toan(nt,'ADD',g.outputs[2],toan(nt,'MULTIPLY',toan(nt,'SUBTRACT',n,.5),.10));c=dai_mau(nt,nut(nt,'ShaderNodeMapRange',{0:z,1:-.16,2:.34}).outputs[0],[(.0,'#4a3a6a'),(.26,'#6a4a78'),(.36,'#ffb45c'),(.48,'#ee8f86'),(.62,'#8f86cf'),(.8,'#4f74c6'),(1.,'#2f57ad')]);c=nut(nt,'ShaderNodeMixRGB',{0:nut(nt,'ShaderNodeLightPath').outputs['Is Camera Ray'],1:(.60,.50,.50,1),2:c}).outputs[0];nt.links.new(c,bg.inputs[0]);bg.inputs[1].default_value=1.25;w.light_settings.distance=3.
     def den(ten,loai,vi,nhin,w,mau,**k):
         l=bpy.data.lights.new(ten,loai);l.energy=w;l.color=lin(mau)
         for a,q in k.items():setattr(l,a,q)
@@ -150,4 +151,15 @@ def boi_canh(gio=0.):
     d=Vector((3.3,-3.6,-4.3));q=Vector((-2.95,Y,8.));den('nang','SUN',q-d*5,q,60.,'#ffa454',angle=math.radians(1.6))
     den('cua','AREA',(-2.95,5.3,8.2),(-1,-2,3),900,'#9db4ff',shape='RECTANGLE',size=3.4,size_y=4.2)
     den('dem','AREA',(7,-14,9),(0,0,3.5),1900,'#bcb4f2',shape='RECTANGLE',size=7,size_y=6)
-    den('am','AREA',(-7.5,-4.5,8.5),(-.3,2,4.3),1500,'#ffc890',shape='RECTANGLE',size=2.6,size_y=3.4)
+    den('am','AREA',(-7.5,-4.5,8.5),(-.3,2,4.3),1900,'#ffc890',shape='RECTANGLE',size=2.6,size_y=3.4)
+
+def tham_soi(kc=1.):
+    """Thảm: sợi thật, gieo một lần, cả phim dùng chung"""
+    r=np.random.default_rng(5);n=int(420000*kc);g=np.c_[r.uniform(-8,8,n),r.uniform(-9,4.5,n),np.zeros(n)];h=np.linspace(0,1,4);ng=r.normal(size=(n,3))*.55;ng[:,2]=1;ng=chuan(ng);L=.11+.09*r.random(n)
+    X=g[:,None,:]+ng[:,None,:]*(L[:,None]*h)[...,None]+(r.normal(size=(n,1,3))*.05)*(h**2)[None,:,None];cu=bpy.data.hair_curves.new('tham_soi');cu.add_curves([4]*n);cu.position_data.foreach_set('vector',X.astype('f4').ravel())
+    a=cu.attributes.get('radius') or cu.attributes.new('radius','FLOAT','POINT');a.data.foreach_set('value',np.tile(np.array([1,1,.8,.3])*.0095,n).astype('f4'))
+    t=(np.sin(g[:,0]*1.3)*np.sin(g[:,1]*1.1+1)*.12+r.random(n)*.5+.25)[:,None];C=np.array(lin('#6b4a96'))*(1-t)+np.array(lin('#b08fd2'))*t;a=cu.attributes.new('mau','FLOAT_COLOR','CURVE');a.data.foreach_set('color',np.c_[C,np.ones(n)].astype('f4').ravel());cu.materials.append(soi());o=bpy.data.objects.new('tham_soi',cu);bpy.context.scene.collection.objects.link(o)
+
+def to_chan(G,C):
+    """Màu nhung chăn: tối lại dọc đường chỉ may, mép trên màu kem"""
+    q=np.maximum(np.abs((G[:,0]/.93+100.5)%1-.5),np.abs((G[:,1]/.93+100)%1-.5));k=np.clip((q-.405)/.075,0,1);k=(k*k*(3-2*k))[:,None]*.72;C=C*(1-k)+np.array(lin('#6b420a'))*k;m=np.clip((G[:,1]-3.8)/.05,0,1)[:,None];return C*(1-m)+np.array(lin('#f3e6d0'))*m

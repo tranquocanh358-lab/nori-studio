@@ -43,7 +43,7 @@ class Vat:
 DIEM=6
 class Long:
     """Lông: gieo gốc theo diện tích lúc nghỉ, chụm thành lọn, cong theo chiều chải; mỗi khung chỉ dời gốc theo da"""
-    def __init__(s,vat,dai,day,ngan,goc,mau=None,chai=(0,-.55,.15),bk=.0062,xoan=.35,hat=1,lon=260,chum=.42):
+    def __init__(s,vat,dai,day,ngan,goc,mau=None,chai=(0,-.55,.15),bk=.0062,xoan=.35,hat=1,lon=260,chum=.42,to=None):
         from scipy.spatial import cKDTree
         s.vat=vat;r=np.random.default_rng(abs(hash(0))+hat);F=vat.F;goc=goc[vat.rep].astype(float);ngan=ngan[vat.rep];e1,e2=goc[F[:,1]]-goc[F[:,0]],goc[F[:,2]]-goc[F[:,0]];A=np.linalg.norm(np.cross(e1,e2),axis=1)/2
         A=A*(ngan[F].mean(1)>.004);tong=A.sum();n=s.n=int(tong*day);t=s.t=r.choice(len(F),n,p=A/tong);u,v=r.random(n),r.random(n);k=u+v>1;u[k],v[k]=1-u[k],1-v[k];s.b=np.c_[1-u-v,u,v]
@@ -58,7 +58,7 @@ class Long:
         k=(h**1.6*chum)[None,:,None];s_l=np.minimum(1,ng/np.maximum(ng[g],1e-3))[:,None,None];ngon=(G[g]-G)[:,None,:]+D[g]*(L/np.maximum(L[g],1e-6))[:,None,None];D=D*(1-k*s_l)+ngon*k*s_l
         s.D,s.G,s.L,s.nm0=D,G,L,nm;s.R0=s.khung(goc);s.D0=np.einsum('nij,nkj->nki',s.R0,D);s.h=h
         cu=s.cu=bpy.data.hair_curves.new(vat.ten+'_long');cu.add_curves([DIEM]*n);rad=np.tile(bk*np.array([1,.98,.9,.75,.5,.12][:DIEM]),n)*np.repeat(.7+.6*r.random(n),DIEM);a=cu.attributes.get('radius') or cu.attributes.new('radius','FLOAT','POINT');a.data.foreach_set('value',rad.astype('f4'))
-        C=(vat.C[vat.rep][F[t]]*s.b[...,None]).sum(1) if mau is None else np.tile(np.array(lin(mau)),(n,1));C=np.minimum(1,C*(.93+.16*r.random((n,1))));a=cu.attributes.new('mau','FLOAT_COLOR','CURVE');a.data.foreach_set('color',np.c_[C,np.ones(n)].astype('f4').ravel())
+        C=(vat.C[vat.rep][F[t]]*s.b[...,None]).sum(1) if mau is None else np.tile(np.array(lin(mau)),(n,1));C=C if to is None else to(G,C);C=np.minimum(1,C*(.93+.16*r.random((n,1))));a=cu.attributes.new('mau','FLOAT_COLOR','CURVE');a.data.foreach_set('color',np.c_[C,np.ones(n)].astype('f4').ravel())
         s.o=bpy.data.objects.new(vat.ten+'_long',cu);bpy.context.scene.collection.objects.link(s.o)
     def khung(s,P):
         F=s.vat.F;t=s.t;N=chuan((phap(P,F)[F[t]]*s.b[...,None]).sum(1));e=P[F[t,1]]-P[F[t,0]];e=chuan(e-(e*N).sum(1)[:,None]*N);return np.stack([e,np.cross(N,e),N],1)
