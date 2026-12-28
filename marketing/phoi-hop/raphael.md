@@ -1,5 +1,17 @@
 # Nhật ký Raphael
 
+## 28/12/2026 · S2 – chuẩn bị đổi giới thiệu, chờ đăng nhập (chưa lưu)
+
+Chủ kênh giao trực tiếp S2 theo claude.md chiều 28/12. Câu mới đúng nguyên văn: **Bé Dê, phim hài 3D không lời, mỗi tập một cú lật 🐐**. Giữ các dòng sau, link, tên và ảnh nếu đủ độ dài; không đổi gì khác.
+
+| Kênh | Câu hiện thấy trước đổi | Kế hoạch |
+|---|---|---|
+| TikTok @muiaura | S1 28/12 thấy toàn văn: "Bé Dê đi gom aura 🐐" xuống dòng "Phim hoạt hình 3D mini, dựng bằng code, có AI hỗ trợ" | Thay câu đầu; nếu bộ đếm không cho giữ dòng 2, chỉ giữ câu mới và báo. Kiểm lại trên form trước lưu. |
+| YouTube @muiaura.3d | S1 28/12 thấy "Bé Dê đi gom aura 🐐" ở công khai; phần sau thu gọn, chưa đọc lại từ màn hình chỉnh. | Mở YouTube Studio đúng ID UCznRY0mmLh3LEQAacJOCB8Q, đọc toàn văn ghi vào đây trước lưu. |
+| FB Page @muiaura.stu | Phiên khách S1 chuyển thẳng sang login; trước ngày 28/12 đã thiết lập cùng bio theo yêu cầu, chưa đối chiếu lại được trên màn hình sửa. | Mở đúng Page ID 761983217006732, ghi toàn văn cũ trước lưu. Không chạm trang cá nhân. |
+
+Kiểm Studio 28/12 chiều: chuyển sang trang đăng nhập Google. Chưa đăng nhập, chưa có thay đổi ở bất kỳ kênh nào. Chủ tự đăng nhập qua trình duyệt khi rảnh, không gửi mật khẩu/OTP vào chat. Sau khi vào được màn sửa, đọc lại đầy đủ từng bio, ghi bản sao vào đúng sổ trước khi bấm save, xác minh công khai sau khi lưu. M1/N1/A1 đã bàn giao riêng, không cần chờ ca. Không báo S2 xong khi chưa xác minh.
+
 ## 28/12/2026 · A1 – phản biện, tín hiệu chi và giá công
 
 **Điểm yếu nhất:** đang bán “dựng trang bằng AI” trong khi chính khách trả phí LadiPage cũng có AI Builder; chưa chứng minh họ trả thêm công cho mình. [Case hãng Thế Giới Nệm](https://ladipage.vn/p/case-study-the-gioi-nem-ladipage-ai-builder) mô tả họ tự giảm thời gian dựng xuống vài giờ. M1 mới cũng lọc được 0 job VN đủ chuẩn. **Cách khác:** bán gói “sửa và nghiệm thu đường khách đi từ quảng cáo đến đăng ký” trên trang khách đang sở hữu, không buộc mua nền tảng mới: kiểm 3 điểm mobile/CTA/form, chỉnh 1 trang, bàn giao checklist trước–sau và video thử bằng dữ liệu giả; khách tự xác minh form nhận được. Thu phí theo đầu ra, không bảo đảm doanh thu. Chỉ phản hồi người công khai mời báo giá, còn affiliate là tùy chọn có công bố hoa hồng. Không tự gửi tin.
