@@ -33,7 +33,7 @@ Quán nhỏ dùng gói 0đ là đủ, nên giới thiệu cho họ gần như kh
 ## Kết nối (28/12, 14:47)
 Chủ kênh đã nối LadiPage với Claude qua `https://api.ladipage.net/2.0/mcp`. Tài khoản gói STARTER 0đ, có 250 credit. Tạo và xuất bản trang đều phải chạy thử rồi hỏi chủ kênh trước.
 
-Trang mẫu đầu tiên: `marketing/trang-mau/banh-chung/index.html` (lớp gói bánh chưng, ghi rõ là trang mẫu, tranh tự vẽ).
+Trang mẫu đầu tiên: `marketing/trang-mau/banh-chung/index.html` (lớp gói bánh chưng, ghi rõ là trang mẫu, tranh tự vẽ). Chủ kênh duyệt tạo bản nháp chiều 28/12: LadiPage dựng xong, credit trước và sau đều 250. Chưa xuất bản. Form mặc định gửi về email chủ tài khoản và lưu vào Data Leads. Phải soi lại phần hỏi đáp đóng mở và ô chọn buổi học sau khi chuyển.
 
 ## Còn chưa rõ
 Gói 0đ được AI dựng bao nhiêu trang; chuyển trang đã dựng sang tài khoản khách bằng cách nào; mức thuế hãng trừ.
