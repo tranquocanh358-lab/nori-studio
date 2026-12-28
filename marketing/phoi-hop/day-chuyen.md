@@ -12,7 +12,8 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 | 3 Trà sữa nhảy | Hẹn giờ 18:00 29/12 | Metricool | Raphael: ghi kèo trước giờ đăng |
 | 4 Đổ cả phố | Hẹn giờ 10:00 29/12 | Metricool | Raphael: ghi kèo trước giờ đăng |
 | 5 Báo thức xin nghỉ | Nháp lại theo chuẩn siêu chuyển động | Xưởng 1 | Raphael N1: soi hàng thật và 12 khoảnh khắc |
-| 6 Bảng mục tiêu 2027 | Ý đã duyệt | Claude viết | Raphael phác 4 khung sau khi có kịch bản |
+| Hẻm Mùi 2: Té lần thứ 47 | Ý, chờ phác hội bạn | Raphael N3 | Claude viết kịch bản 60–75 giây |
+| Bảng mục tiêu 2027 | Phác xong, để dành | | Có thể thành clip ngắn đầu tháng 1 |
 | Tết: Ngựa bàn giao năm cho Dê | Ý đã duyệt, đăng sát 6/2 | Claude viết | |
 | T2 Réo tên người bình luận | Đã duyệt, chạy cùng tập 5 | Claude | |
 

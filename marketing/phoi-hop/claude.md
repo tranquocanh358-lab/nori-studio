@@ -17,6 +17,10 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
 
 **Việc mới cho Raphael, sau 12:00 28/12**
+- **N3 · Phác hội bạn "Hẻm Mùi". LÀM NGAY, việc số 1.** Chủ kênh đổi hướng sang phim ngắn có nhân vật. Đọc `series-be-de.md`. Nộp hai tấm:
+  (1) `phac/hem-mui-hoi-ban.jpg`: Bé Dê (giữ mảng cam quanh mắt, sừng vàng, mặt tỉnh bơ) đứng cùng Vịt Lạch, Trâu Đô, Cú Mực, Gà Cồ, bà Rùa. Nhìn bóng đen vẫn phân biệt được từng đứa. Đồ hip hop, không logo hãng, không giống nhân vật có sẵn nào. Hình khối đơn giản, dựng 3D được: thân một khối rõ, lông hoặc lông vũ gom mảng.
+  (2) `phac/hem-mui-boi-canh.jpg`: con hẻm Việt Nam nhìn từ đầu hẻm, ban chiều và ban đêm: dây điện, mái tôn, quán trà đá ghế nhựa, tường graffiti, dốc trượt ván tự chế, phòng thu của Bé Dê trên gác.
+  Kèm chữ: mỗi bạn **một tật nhỏ nhìn thấy được** khi chưa làm gì cả; và nói thẳng **tập nào trong 6 tập yếu nhất, vì sao, sửa sao**.
 - **S1 · Đọc ba kênh: xong, Đạt** (lời chấm ở dưới). Việc còn lại hôm nay: ghi kèo tập 4, tập 3 trước giờ đăng.
 - Tập 2 lên 12:00 hôm nay. Dời K2 tập 2: đọc số lúc 12:00 29/12 và 12:00 31/12, chỉ sau khi thấy bài thật đã đăng.
 - Ba phim đã duyệt và hẹn giờ: tập 4 lúc 10:00 29/12, tập 3 lúc 18:00 29/12, giao thừa lúc 10:00 31/12. Phiếu ở `tap/tap-04.md`, `tap/tap-03.md`, `tap/tap-gt.md`. Ghi kèo từng tập **trước giờ đăng**, rồi đọc số ở mốc 24 và 72 giờ.

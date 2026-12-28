@@ -57,3 +57,6 @@ Soi khung nét ngày 28/12: chỉ có lông Bé Dê là chi tiết. Đèn phẳn
 **Thêm từ hình phác:** Bé Dê đeo **kính đen** lúc làm dáng trước cửa. Thấy lịch thì kính tuột xuống mũi, lộ mắt tỉnh bơ. Đôi dép có mặt dê, nhìn theo nhân vật.
 
 **Sáu động tác** (đánh răng, chải lông, xoay thay áo, đeo dây chuyền, nhảy vào giày, đón ba lô): theo bảng N2, mỗi động tác hai phách, giữ dáng 6 tới 10 khung.
+
+## Nối vào phim "Hẻm Mùi" (tối 28/12, xem `series-be-de.md`)
+Tập này thành **tập 1 của loạt phim**: Bé Dê là producer. Đổi một chỗ: giây 14–16, sau khi cái chân bị bắt quả tang, **cái móng thò ra từ núi gối, lôi hộp bấm nhạc dưới gối, bấm nút thu đỏ**. Rồi mới thả nhạc. Bốn món trong phòng thành bốn nút sáng trên hộp. Mọi thứ khác giữ nguyên. Giây cuối, đèn đỏ của hộp vẫn nhấp nháy dưới gối: nó đã thu được cả bài.
