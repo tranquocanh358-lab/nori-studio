@@ -39,6 +39,8 @@ Trang mẫu đầu tiên: `marketing/trang-mau/banh-chung/index.html` (lớp gó
 
 **Đạt trên iPhone thật (28/12, 15:15):** chủ kênh duyệt xuất bản lên link xem thử `preview.ldpdemo.com`, mở bằng iPhone, gửi 3 ảnh chụp. Phông chữ, hình, form, hỏi đáp đều đúng thiết kế. Tạo, sửa, xuất bản đều không trừ credit (250 trước và sau).
 
+**Link hoa hồng đã chạy trên Đồ Nghề Quán từ 28/12** (chủ kênh duyệt): nút "Xem LadiPage", có nhãn "link có hoa hồng".
+
 **Rút ra cho trang sau:**
 - Link xem thử chỉ sống **10 phút**. Báo chủ kênh sẵn sàng rồi mới xuất bản. Giao khách phải có tên miền riêng.
 - Dấu chấm đầu dòng của `<ul>` bị teo thành chấm li ti. Vẽ dấu riêng, hoặc dùng vạch màu như phần "từng lớp".
