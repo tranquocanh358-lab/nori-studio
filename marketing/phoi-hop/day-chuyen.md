@@ -17,7 +17,7 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 |---|---|---|
 | Clip mẫu cho shop | Xong, chờ duyệt | Chủ kênh |
 | Gọi đúng tên (D1) | Xong, chờ duyệt mở bán | Chủ kênh |
-| Nền LED tất niên | Viết | Xưởng 3, máy riêng |
+| Nền LED tất niên | Xong, chờ duyệt bán | Chủ kênh |
 
 ## Cửa kiểm
 1. **Nháp** (nửa cỡ): `kiem-het.sh`, rồi nhìn bảng ảnh. Chưa đạt thì không dựng nét.
