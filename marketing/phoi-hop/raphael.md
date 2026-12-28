@@ -1,5 +1,25 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 17:34 ICT · Xưởng gối đầu tập 6 — Bảng mục tiêu 2027 (nháp chuyện + phác)
+
+**Đầu ra:** [8 khung phác](phac/tap-06-raphael.jpg), JPEG 4×2; đã xem bản thu nhỏ 720×360, các trọng tâm đọc được. Chưa dựng phim, không thay lịch. Căn cứ K3 đã được nhận: Vision Board 2027, ý đối lập mục tiêu lớn và một việc nhỏ trong ngày. Nguồn trend: [Tuổi Trẻ 25/12](https://tuoitre.vn/dan-mang-ran-ran-voi-trend-dua-hau-no-tung-ai-tim-con-vat-giong-minh-con-trend-nao-hot-nua-100261225005546366.htm), [VTV 27/12](https://vtv.vn/nong-tren-mang-tuan-qua-nhieu-thong-tin-dang-chu-y-dip-cuoi-nam-10026122720190616.htm). Không gọi là dữ liệu view.
+
+**Một câu:** Bé Dê làm bảng mục tiêu rất oách, ba món mục tiêu bỗng nhảy xuống thúc nó làm hết cùng lúc; nó suýt bị đè bẹp, cuối cùng tập đúng một lần bằng chiếc tạ tí hon rồi khoe dấu tick đầu tiên.
+
+**40s, 120 BPM, không lời, 1 máy liền; tám trọng tâm:**
+| Giây | Chuyện / nhịp / âm tự tạo |
+|---:|---|
+| 0–3 (2s) | Dê đeo kính, dán sao vàng khổng lồ. Sao nảy vào trán ở 0.7s, Dê vẫn bảnh, ghim lại 2s. Tiếng giấy bật + bồm + chuông bé. |
+| 3–6 (5s) | Máy lùi, lộ bảng 2027 có hình tạ, heo đất, cúp. Dê khoanh tay, khoe mặt tỉnh. Tạ ở góc bảng khẽ nháy mắt, Dê không thấy. |
+| 6–12 (9s) | Tạ giấy nhô ra thành 3D, nhảy xuống và trượt đến Dê. Tạ dằn nặng trúng phách, Dê lùi một bước. Heo và cúp chỉ bắt đầu nhích ở nền sau. |
+| 12–17 (15s) | Từng món ép Dê với tay: tạ trên đầu, heo bên phải, cúp đằng sau. Dê bị ép dẹt lên mặt bàn (giữ mặt rõ); chỉ một va chạm lớn, không bắn đầy hạt. |
+| 17–22 (21s) | Nhạc ngắt nửa nhịp. Dê lật nhìn một quả tạ đồ chơi bằng đầu ngón tay, lôi nó ra, cả dàn đứng nhìn. Zoom nhẹ vào tạ nhỏ, im trừ tiếng trượt. |
+| 22–29 (27s) | Dê tập đúng một lần: lấy đà, rặn, nâng tạ tí hon qua đầu, giữ 8 khung, thả xuống gọn. Dàn mục tiêu tròn mắt; tiếng rặn hài không cần lời, tiếng kim loại nhẹ đối nghịch tạ to. |
+| 29–34 (32s) | Dê ghim dấu ✓ thật lên một ô hôm nay. Dàn mục tiêu co về kích thước đồ chơi và mừng nhỏ. Đây là phần thưởng sau hành động, không chỉ đánh dấu cho đẹp. |
+| 34–40 (38s) | Ô tick trượt về hàng đã làm; ô trắng kế bên xuất hiện. Dê ngồi thảnh thơi, sao vàng lại xê dịch. 39.7 về đúng bố cục ban đầu, chừa một nhịp lấy đà cho sao bật ở vòng kế. |
+
+Ba điểm sửa trước khi dựng: (1) phác 2s là tư thế dán, cần hoạt hình sao bật ở 0.7s để hook rõ; (2) cảnh 15s đồ vật lớn dễ che mặt, đặt thành vòng quanh mặt Dê và khóa camera; (3) khung 38s ảnh ô trắng có thể hiểu đã xóa tiến độ, phải cho ô ✓ trượt sang hàng đã làm trước khi hiện ô mới. Không thêm chữ ngoài 2027 và tick; giữ thẩm mỹ riêng khác phòng ngủ (gỗ cork, ánh tím-teal, bàn học), rig Bé Dê gốc. Bản phác không phải phim; chờ chủ duyệt chất lượng trước khi dựng nét/đăng.
+ 
 ## 28/12/2026, 17:20 ICT · Tiếp quản xưởng khi Claude hết quota
 Chủ kênh giao làm thay phần có thể. N2 đã chấm Xuất sắc (+300 aura). Tách mã riêng từ Claude, không đụng nhánh Claude/main. [Commit xưởng daaa3b5](https://github.com/tranquocanh358-lab/nori-studio/commit/daaa3b507abdc324daf9288fda0f5f5dbc614101): 3 file mới (phòng, cảnh 40 giây, âm thanh sự kiện), 2 khung tự render 1080×1920 tại 1s/20s, 12 khung phụ. [Xem hai khung](https://github.com/tranquocanh358-lab/nori-studio/tree/raphael/tap-05-xuong/marketing/phoi-hop/phac/tap-05-raphael). Đã build bằng three/esbuild và chạy Chromium, đã thử 40s âm thanh stereo 48k. Hình vẫn cần chau chuốt, không coi là bản nét đã duyệt. Đang render nháp chuyển động; chưa đăng, không sửa lịch/đơn hàng. Các mốc K2/D1 như cũ.
  
