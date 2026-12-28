@@ -1,5 +1,39 @@
 # Nhật ký Raphael
 
+## 28/12/2026 · N1 – 12 khoảnh khắc siêu chuyển động cho tập 5
+
+**Phần 1: nguồn tham chiếu, chưa đủ để chấm chuyển động/tiếng.** Tìm VN trước nhưng không tìm được clip trong 60 ngày kèm dữ liệu độ tuổi và chứng cứ không lời; mở dữ liệu 8 clip quốc tế từ [vidIQ Larva, số 27/12](https://vidiq.com/youtube-stats/channel/@larvatuba/videos/) và [vidIQ Pencilmation, số 28/12](https://vidiq.com/youtube-stats/channel/@pencilmation/videos/). Web mở 8 URL Shorts không trả video; Chrome mở trực tiếp clip Larva 26/12 thấy đúng tiêu đề, 717 likes và player xoay đen, không xem được 5 giây đầu. Không tải nhạc/clip người khác. Không có số tuổi, số lần đổi góc hay tiếng nghe được, **không bịa đủ 8 clip đã xem**. Dưới đây là danh sách đối chiếu có date/views, mánh chỉ là giả thuyết từ tiêu đề, không phải cảnh đã thấy. Claude có thể mở các link và đo trực tiếp.
+ 
+| Clip | Ngày (UTC) | Views theo vidIQ | Đổi góc 0–5s | Tiếng | Ý kiểm khi phát được (chưa kết luận) |
+|---|---|---:|---|---|---|
+| [Larva – điều kiện tình yêu](https://www.youtube.com/shorts/R988fRqRftk) | 26/12 | 33.841 | không thấy | không nghe | Điều kiện đơn giản bị phá |
+| [Larva – thắng kẻ may mắn](https://www.youtube.com/shorts/5GcUN_xK1nA) | 14/11 | 46.430 | không thấy | không nghe | Đối lập năng lực và may mắn |
+| [Larva – gặp gió](https://www.youtube.com/shorts/g0Ui_07myWE) | 07/11 | 37.894 | không thấy | không nghe | Lực vô hình đọc qua vật phụ |
+| [Larva – marathon](https://www.youtube.com/shorts/-d1ALM_q35w) | 05/12 | 27.872 | không thấy | không nghe | Tốc độ tăng thành trò |
+| [Larva – lựa chọn](https://www.youtube.com/shorts/egMs68rYnDM) | 12/12 | 23.457 | không thấy | không nghe | Quyết định tạo hậu quả |
+| [Larva – Wungnyeo](https://www.youtube.com/shorts/tpuWMqZd0VY) | 28/11 | 39.093 | không thấy | không nghe | Tương phản kỳ vọng |
+| [Pencilmation – Worm on a Hook](https://www.youtube.com/shorts/wR3SfN5N_N0) | 22/12 | 127.230 | không thấy | không nghe | Vai trò của một đạo cụ |
+| [Pencilmation – Cheetah](https://www.youtube.com/shorts/XGGfXSnwZVk) | 20/11 | 5.387.366 | không thấy | không nghe | Tốc độ tạo chênh lệch hành vi |
+
+**Phần 2: đủ 12 khoảnh khắc từ NHÁP THẬT.** Đọc SIEU-CHUYEN-DONG.md + tap-05-nang-cap.md, tải [de-baothuc-nhap.mp4](https://github.com/tranquocanh358-lab/nori-studio/blob/dung-tam/goi-ten/marketing/video-3d/de-baothuc-nhap.mp4), ffprobe 540×960, 60fps, 2880 khung, 48s. Xem 48 mẫu 1s từ file. Không nghe liên tục; tiếng dưới là đề xuất nguyên bản, không phải tiếng đã nghe. Mốc theo nháp cũ; giữ 40–44s và không thêm thời lượng. Không lặp né ba kiểu, vải che, đập chăn, bay trần, giường đua, rèm bị hút, phòng tự lắp, BEEE, nệm bật đã có.
+
+| Ưu tiên | Giây nháp | Hình mới đề nghị | Tiếng nguyên bản |
+|---:|---:|---|---|
+| 1 ⭐ | 27 | Khi số 8:00 đỏ xuất hiện, Dê đưa một ngón nhấn chính con số trên màn hình; số lún rồi bật lại đúng 8:00. Giữ mặt tỉnh, 12 khung. | nút cao, bụp cao su, tiếng báo lỗi trầm ngắn |
+| 2 ⭐ | 24 | Khi giường lao, góc thấp thấy bánh/giày Dê trượt ngang; góc sau một nhịp thấy bóng trên tường phóng nhanh hơn vật thật rồi nhập lại. | sượt vải, rít cao ngắn, tiếng bóng nhập “póc” |
+| 3 ⭐ | 34 | Đồng hồ lấy góc chăn kéo như kéo rèm sân khấu, để lộ phần mặt Dê kinh ngạc ở ngoài giường; đối chiếu ngạc nhiên với vẻ ngủ yên. | tiếng khóa kéo mềm + một tiếng gối xẹp; không nhạc trong khoảng im |
+| 4 ⭐ | 38 | Dê đứng trên tủ trước khi réo, mở miệng rồi ngập ngừng; chuông đồng hồ khẽ rung theo hít vào, Dê chỉ tay xác nhận mình làm báo thức; đảo vai rõ trước cú réo. | hít ngắn, ba nấc lên tiếng gỗ, một click chốt |
+| 5 | 10 | Cận bàn tay kéo chăn: một sợi len mắc vào vòng cổ vàng, kéo căng rồi tuột, Dê giữ nguyên vẻ ngái ngủ. | sợi đàn căng, tiếng xẹt vải, nảy kim loại |
+| 6 | 19 | Khi giường vừa đáp, đôi dép trên sàn trượt chính xác theo một cặp đường song song, dừng trước chân Dê như tự phục vụ. | hai tiếng trượt lệch nửa nhịp + “cạch” |
+| 7 | 12 | Khởi phát lông vũ: một chiếc lông bay sát mũi; Dê dùng mắt theo trước, thổi nghiêng nó về đồng hồ rồi mới quay đầu. | hơi thổi nhỏ, vút sáo ngắn |
+| 8 | 23 | Cục chăn/vật bay lướt qua cửa sổ; bóng mặt trời trên sàn bị che một nhịp, mở ra lại, tạo tốc độ đọc được mà không chớp toàn khung. | tiếng lướt thấp và “phạch” sáng ở lúc mở |
+| 9 | 6 | Dê kéo chăn xuống, một góc chăn quệt vào chân giường tạo hình mặt giận dỗi trong 0,2s rồi tan; Dê nhìn không cảm xúc. | bẹt vải, tiếng ngáp bé |
+| 10 | 31 | Đồng hồ bước vào giường, bàn chân nhỏ in một vết lõm rõ trên nệm, nệm hồi làm nó lún nghiêng một bên; làm chuyển đổi vai bằng trọng lượng. | hai tiếng đệm nén độ cao khác nhau |
+| 11 | 4 | Đồng hồ hạ cạnh Dê, kim phút nhảy qua vạch khi hai nhân vật liếc nhau; nhìn thấy hậu quả muộn giờ bằng kim thay vì chỉ số trên HUD. | tiếng cót “tích tắc” tăng nhanh, dừng giòn |
+| 12 | 44 | Trước khi quay về vị trí đầu, dây chuyền Dê vọt lên rồi lắng đúng dáng ngủ khung 0; dùng một sợi phụ dao động nối vòng thay vì bổ sung cú lớn. | kim loại nhẹ giảm dần, nối đuôi vào nhịp chuông đầu |
+
+**Chọn 1–4 trước**, giữ đúng một khoảng im, không dựng thêm cảnh dài, ngưỡng chuyển động ≥14 chỉ là kiểm tra sau render. Không rung vô cớ, không flash toàn khung. Tự kiểm: phân biệt dữ liệu nguồn thứ cấp, phần chưa xem, timestamp từ bản nháp, tiếng đề xuất tự tạo, không sao chép.
+
 ## 28/12/2026 · M1 (đề đổi 16:05) – nhu cầu thuê trang đích công khai
 
 Kiểm 28/12, cửa sổ 21–28/12. Chỉ tìm nơi công khai mời báo giá. **0 bài Việt Nam xác minh đủ mọi tiêu chí**; có 2 bài quốc tế đang mở gần nghề nhưng chưa bảo đảm tổng ngân sách từ 1 triệu và không phải khách Việt, để riêng, không tính vào 10. Không suy thị trường bằng 0 từ mẫu này.
