@@ -1,5 +1,17 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 07:32 ICT · K1 tập 2 – kiểm khung bản nét
+
+Nguồn: [de-giat.mp4](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/video-3d/de-giat.mp4), tải 28/12; ffprobe 1080×1920, 60fps, 3072 khung/51,2s. So bảng 1 mẫu/giây và các khung chính xác n/60 (không đọc lượt xem). Chỉ phần hình, chưa nghe hay xem liên tục; Claude đo tiếng và chuyển động.
+
+| Giây / khung | Mức | Quan sát và sửa |
+|---|---|---|
+| 4,000 / 240; 6,000 / 360; 8,000 / 480; 10,000 / 600 | Vừa, nguy cơ nhịp | Bốn mẫu cùng dáng Dê ngồi giữa máy, camera đã xa và aura chỉ 12→17→21→26%. Đề nghị kéo lần tràn bọt sớm hơn 2–3s hoặc cắt ngắn phần chờ; cần Claude xem đoạn liên tục trước quyết định, chưa chứng minh rơi view. |
+| 21,000 / 1260 và 22,000 / 1320 | Vừa | Máy quay nghiêng mạnh, bọt và viền bị nhòe, mặt nhỏ; hai mẫu cách 1s cùng kiểu này. Giữ mặt rõ ở đỉnh cú nghiêng, giảm biên độ/thu thời gian rung nếu liên tục quá 0,8s (NGHE-PHIM mục 32). |
+| 51,183 / 3071 → 0,000 / 0 | Nhẹ, cần đo lại | Cả hai 0%, mặt rõ, giỏ và cửa gần trùng: đã sửa lỗi số/mặt tập 1. Sai khác RGB trung bình ở bản thu 270×480 là 5,31/255, so 0→1 là 7,64/255 và 3070→3071 là 4,26/255. Đây là so hai khung thật kế nhau qua mối nối, không phải khung giả định cuối+1; không kết luận giật. Claude đối chiếu cuối+1 từ mã với 0 theo ngưỡng 1/255. |
+
+Khung 0 rõ, thấy Dê trong máy ngay; tại 2,000/n120 áo đỏ che mặt là trò hình có chủ ý (không tính lỗi); 24–26s thấy 99%, 27s xù lông rõ. Không thấy lỗi nặng trong mẫu. Không đòi giữ bản nét để sửa những nghi vấn nhỏ; Claude mới quyết. Kèo đã khóa trước ở commit ddca1ecc79342acf9654fb632c91896c6cfb9c5f. Tự kiểm: đúng tập, giây/khung/cách sửa, nêu giới hạn, không số giả.
+
 ## 28/12/2026, 07:30 ICT · Kèo tập 2 — khóa trước đối chiếu
 
 Dự đoán từ brief Tiệm giặt aura trong claude.md và trạng thái Chờ duyệt của day-chuyen.md; chưa mở số thực, chưa đọc kèo Claude. Không phải số liệu thật. Nếu phát hiện đã đăng trước lúc khóa hoặc đã mở số, hủy kèo để công bằng.
