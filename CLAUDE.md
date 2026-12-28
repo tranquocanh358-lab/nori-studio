@@ -3,7 +3,7 @@
 Kho này **công khai**. Không ghi email, số điện thoại, mật khẩu, doanh thu, thông tin khách vào bất kỳ file nào.
 
 ## Mục tiêu
-Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z). Từ 28/12 làm **phim ngắn có nhân vật, lồng tiếng Việt**, loạt "Hẻm Mùi", nhắm mỗi ngày một tập. Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, Raphael (ChatGPT) là trợ lý.
+Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z). Từ 28/12 làm **phim ngắn có nhân vật, không lồng tiếng** (chủ kênh bỏ 29/12: hình phải đẹp, kể bằng hình và nhạc), loạt "Hẻm Mùi", nhắm mỗi ngày một tập. Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, Raphael (ChatGPT) là trợ lý.
 
 ## Cách nói chuyện với chủ kênh
 Tiếng Việt thân mật, ngắn, đọc trên điện thoại, không hứa thu nhập. Tự quyết hết trừ việc cần duyệt. Cần hỏi thì gom thành một câu trả lời được bằng "duyệt" hoặc "không".
@@ -30,7 +30,7 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 | Trả lời khách trong hộp thư Trang, giao hàng | `marketing/le-tan/README.md` |
 
 ## Phim
-- Tập sau phải hơn tập trước. Chất lượng trước số lượng.
+- Tập sau phải hơn tập trước. Chất lượng trước số lượng. Chủ kênh chỉ xem hình nét: duyệt một ảnh đích 1080 trước khi diễn hoạt, không gửi nháp cỡ nhỏ.
 - Đăng tối đa 2 tập mỗi ngày qua Metricool, vào giờ đông nhất 10:00, 12:00 hoặc 18:00 giờ Việt Nam. Phim duyệt xong lên ngay giờ đông gần nhất. Có nhãn AI, "không dành cho trẻ em".
 - File phim dưới 95 MB (GitHub giới hạn 100 MB mà Metricool lấy phim từ đây).
 
