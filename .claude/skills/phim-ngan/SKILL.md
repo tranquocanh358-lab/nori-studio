@@ -90,3 +90,4 @@ Một tập đi qua ba ngày, ba tập chạy so le, nên mỗi ngày ra một t
 
 ## Nguồn
 Nghề chung của phim và hoạt hình, cộng tóm tắt tìm được ngày 28/12/2026: [BINUS về phim một phút](https://binus.ac.id/bandung/dkv/2025/11/04/story-arcs-in-short-animation-how-to-hook-the-audience-in-one-minute/), [SIGGRAPH về dàn cảnh](https://education.siggraph.hosting.acm.org/static/HyperGraph/animation/character_animation/principles/staging.htm), [CG Channel về bố cục máy](https://www.cgchannel.com/2018/10/10-essential-tips-to-improve-your-cg-layout-work/). Mấy trang này chỉ đọc được phần tóm tắt, chưa đọc bài gốc. Các con số không ghi nguồn là mức khởi điểm của mình, sửa theo số đo thật.
+- Câu thoại nào máy nghe ra chữ khác hẳn thì đổi câu, đừng thử lại hoài: dấu ngã và âm "d", "gi", "ch" đứng sát nhau hay bị đọc líu.

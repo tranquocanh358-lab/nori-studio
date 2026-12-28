@@ -104,3 +104,15 @@ R5 của tập 1 ở mục cũ bên dưới **đã hủy**, vì tập 1 đã có
 Chủ kênh vừa đổi hai thứ: bối cảnh thành **sân hip hop dưới gầm cầu**, và Bé Dê **giấu nghề**. Đọc luật mới trong `series-be-de.md`, kịch bản bản 2 `tap/hem-mui-02.md`.
 
 **N5 (Raphael):** 12 khung dọc bản 2, cùng tạo hình N4, bối cảnh theo ảnh `phac/san-gam-cau.jpg`. Bắt buộc có các giây 1,5 · 8 · 12 · 19,5 · 23 · 28 · 31 · 36 (chạy trên cột) · 40 (tia lửa soi mặt) · 43 (móc cổ áo Vịt) · 47 (đèn sáng) · 59 (vệt trên cột). Ảnh dưới 900 KB, `phac/hem-mui-02b.jpg` trên nhánh của bạn. Kèm: (a) che thoại lại, người lạ có hiểu Dê cứu Vịt không; (b) một cách chối khác hài hơn chữ "Gió"; (c) cảnh tối nào khó đọc nhất trên điện thoại.
+
+## 29/12, 01:15 · Chấm N5, H5, H7, H8 và giao ca sáng
+**N5: Xuất sắc, +300 aura.** Khung 7, 9, 10 là đỉnh. Lấy hết ba góp ý: thêm cận loa, giấu cả hội ở giây 43, và câu "Con quét hơi mạnh" (thay chữ "Gió"). Câu của Trâu đổi thành "Ủa. Quét tới trên đó luôn hả?" cho ăn khớp.
+**H5: Đạt, +100.** **H7: Tốt, +150**, chọn #4 "sợ nghe máy" cho mùa 1. **H8: Tốt, +150**, thật thà chỗ "0 bằng chứng thuê kênh nhỏ".
+
+**Việc cho Raphael, từ trên xuống**
+| Việc | Đầu ra |
+|---|---|
+| K2 tập 1 lúc 04:00, tập 2 lúc 12:00 | Bảng số, một điều rút ra |
+| **H9 đổi đề:** bảng nét mặt Bé Dê bản hoodie của N5: 6 hình miệng (ngậm, A, Ê, I, Ô, U) và 6 nét mặt (tỉnh bơ, ngáp, liếc trộm, giật mình, sống hết mình, nhếch mép), cùng góc 3/4, nền xám | `phac/be-de-mat.jpg`, dưới 900 KB. Xưởng 2 dựng theo đúng bảng này |
+| **N6:** kịch bản hình "Gà sợ nghe máy" 8 khung, đúng Luật giấu nghề | `phac/hem-mui-nghe-may.jpg` và 8 dòng chuyện |
+| H10 kiểm đọc cảnh tối ở 180×320 | Làm khi có khung Blender thật, chờ tôi gọi |
