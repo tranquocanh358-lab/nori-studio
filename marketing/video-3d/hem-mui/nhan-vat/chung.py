@@ -306,8 +306,17 @@ class NhanVat:
     def ngon(s,M,e,sg,nam):
         for ten,cha,p,truc,g in getattr(s,'NGON',{}).get(e,[]):M[ten]=M[cha]@ma(quay(truc,g*nam),p)
     def day(s,k):return {**s.mac,**k}
+    def nam(s,p):
+        """namT, namP=(x,y,z): đưa LÒNG BÀN TAY tới đúng điểm đó (cán chổi, mép mâm, mặt đất), tự dò cổ tay"""
+        for e in 'TP':
+            w=p.get('nam'+e)
+            if w is None:continue
+            w=np.asarray(w,float);t=w.copy()
+            for _ in range(6):p['tay'+e]=t;s.M=s.tinh_xuong(p);dd=ap(np.linalg.inv(s.M['goc']),s.diem('tay'+e)[None])[0];t=t+(w-dd)*.9
+            p['tay'+e]=t
+        return p
     def dat(s,khung=None,**k):
-        p=s.p=s.day(k);M=s.M=s.tinh_xuong(p);s.lx=s.vang.get(khung,{})
+        p=s.p=s.nam(s.day(k));M=s.M=s.tinh_xuong(p);s.lx=s.vang.get(khung,{})
         for l,W,L in s.mon:
             V=l.V0
             if hasattr(l,'bien'):V=l.bien(p)
@@ -322,7 +331,7 @@ class NhanVat:
         """tính trước đồ kéo lê: ham(khung)->dict thông số. Chạy đà `mem` khung trước cho lò xo yên"""
         K=[tu]*mem+list(range(tu,den+1));Q={t:[] for t in s.keo}
         for k in K:
-            M=s.tinh_xuong(s.day(ham(k)))
+            M=s.tinh_xuong(s.nam(s.day(ham(k))))
             for t,(b,goc,ngon,lx) in s.keo.items():Q[t].append((M[b],ap(M[b],np.stack([goc,ngon]))))
         for t,(b,goc,ngon,lx) in s.keo.items():
             G=np.array([q[1][1] for q in Q[t]]);X=lx.chay(G,fps)

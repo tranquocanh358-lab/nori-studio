@@ -140,7 +140,7 @@ class BeDe(NhanVat):
         if muc:s.them_long(L,dai=dai2,day=lambda P:70000+260000*(P[:,1]<-.02),chai=chai,mau=mau,muc=muc,hat=1,lon=5200,chum=.42,nga=.93,nang=.35,cong=.20,xu=.20,bk=.00068)
         # mái: lọn dài mọc giữa hai sừng, đổ xuống trán
         if muc:
-            def mai(P):x,y,z=P.T;return (.27+.15*nhieu(P,14,5)+.05*ss(-.05,-.16,y))*ss(1.815,1.85,z)*ss(.215,.12,np.abs(x))*ss(.16,.05,y)
+            def mai(P):x,y,z=P.T;return (.30+.15*nhieu(P,14,5)+.05*ss(-.05,-.16,y))*(1-.38*ss(.06,.19,np.abs(x)))*ss(1.815,1.85,z)*ss(.215,.12,np.abs(x))*ss(.16,.05,y)
             s.them_long(L,dai=mai,day=300000,chai=lambda P,N:np.stack([P[:,0]*1.2-.55+.55*nhieu(P,8,6),-1+0*P[:,0],.25+.20*nhieu(P,9,8)],1),mau=lambda P:np.tile(KEM*1.02,(len(P),1)),muc=muc,hat=3,lon=150,chum=.80,nga=.80,nang=2.1,cong=.16,xu=.16,bk=.00085,n=10,tranh=dau_sdf)
         for x in next((q[2] for q in s.mon if q[0] is L),[]):
             G=(L.V0[x.F[x.t]]*x.b[...,None]).sum(1);yy=np.interp(G[:,2],[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.17,-.13,-.02,.055,.045,-.06,-.21,-.25]);che=ss(-.05,.02,G[:,1]-yy)*.8;x.ep=lambda p,che=che:None if p['non']<.12 else 1-che*min(1,p['non'])
@@ -160,10 +160,12 @@ class BeDe(NhanVat):
                 return np.concatenate(V)
             Vm=mi_mat({**s.MAC});F1=ong_cong(np.linspace(A(0,0,0),A(1,0,0),M.na),.01,8)[1];K2=len(Vm)//2;Z=Luoi('vien'+e,Vm,np.r_[F1,F1+K2],m['mi_den']);Z.bien=mi_mat;s.gan(Z,'dau')
             # lông mày: mảnh cong bám trán, lông nâu dày
-            u=np.linspace(-1,1,17);nen=np.array([tren_dau(q*(.185+.098*k),1.722-.018*k*k-.012*k*1.) for k in u]);V,F=ong_cong(nen+A(0,-.004,0),.018*(1-np.abs(u)**3*.75),14,det=(1.,.6));tam=nen[8]
+            u=np.linspace(-1,1,17);nen=np.array([tren_dau(q*(.185+.098*k),1.712-.018*k*k-.012*k*1.) for k in u]);V,F=ong_cong(nen+A(0,-.004,0),.018*(1-np.abs(u)**3*.75),14,det=(1.,.6));tam=nen[8]
             Y=Luoi('may'+e,V,F,m['da'],mau=np.tile(NAU,(len(V),1)))
             def bien(p,V=V,tam=tam,e=e,q=q):
-                k=p['may'+e];W=tam+(V-tam)@quay(A(0,-1,0),-q*(p['nghieng']*.42+.0)).T;W=W+A(0,0,.052)*k;sau=np.array([0.]);y=W[:,2]-1.72;return W+np.stack([0*y,np.maximum(0,y)*.42-np.maximum(0,-y)*.10,0*y],1)
+                k=p['may'+e];W=tam+(V-tam)@quay(A(0,-1,0),-q*(p['nghieng']*.42+.0)).T;W=W+A(0,0,.052)*k;C=tam+(np.repeat(nen,14,0)-tam)@quay(A(0,-1,0),-q*p['nghieng']*.42).T+A(0,0,.052)*k;C=np.r_[C,C[:1],C[-14:-13]]
+                for _ in range(3):W=(lambda d:W-d)(np.stack([0*C[:,0],dd_:=.004-dau_sdf(C),0*C[:,0]],1));C=C-np.stack([0*dd_,dd_,0*dd_],1)
+                return W
             Y.bien=bien;s.gan(Y,'dau')
             if muc:s.them_long(Y,dai=.030,day=300000,chai=lambda P,N,q=q:np.stack([0*P[:,0]+q*1.,0*P[:,0],.25+0*P[:,0]],1),mau=lambda P:np.tile(NAU,(len(P),1)),muc=muc,hat=9+q,lon=3000,chum=.5,nga=.92,bk=.0010,n=5)
         # mũi
@@ -234,6 +236,7 @@ class BeDe(NhanVat):
                 L,w=chi_may(f'may_quan{k}',Q,D,m['quan'] if lien else m['chi'],W,r=r,lien=lien);s.gan(L,w);k+=1
         for e,q in(('T',1),('P',-1)):
             L=dai_bo('lai'+e,(q*.217,-.014,.140),(q*-.10,0,1),.192,.192,.092,.030,'chan2'+e,m['lai'],0,phinh=.008);L.V0=L.V0+huong_ngang(L.V0,A(q*.217,-.014,0))*(.007*np.sin(np.arctan2(L.V0[:,1],L.V0[:,0]-q*.217)*5+L.V0[:,2]*40))[:,None]
+            g=np.arange(48)/48*2*PI;Vc=np.concatenate([np.c_[q*.215+r*np.cos(g),-.014+r*np.sin(g),np.full(48,z)] for r,z in((.001,.205),(.10,.200),(.196,.165))]);s.gan(Luoi('lot_ong'+e,Vc,luoi_o(3,48),m['quan'],nep=np.full(len(Vc),.05)),'chan2'+e)  # bịt ống quần
         # dây chuyền
         n=46;g=np.arange(n)/n*2*PI;v=np.c_[.158*np.sin(g)*(1+.05*np.cos(g)),-.150*np.cos(g)-.06*ss(.2,1,np.cos(g))-.012,1.155-.105*np.maximum(0,np.cos(g))**1.6-.02*np.cos(g)];kd=cKDTree(np.r_[Va]);
         for i in range(n):
@@ -299,3 +302,51 @@ def gu(V,F,N):
     return h/max(np.abs(h).std(),1e-9)*.012
 def huong_ngang(V,c):q=V-c;q=q*A(1,1,0);return chuan(q)
 def dung(long=1,do=True):return BeDe(long,do)
+
+# ---------- nét mặt: d.dat(k,**{**NET['so'],...}). Trộn hai nét bằng tron_net(a,b,t)
+NET=dict(
+ tinh_bo=dict(),
+ nghi_ngo=dict(miT=.30,miP=.64,miduoi=.35,nhin=(.75,.05),mayT=.75,mayP=-.55,nghieng=-.15,mieng=(0,-.25,.10),lech=1.,cuoi=-.15,dau=(-.02,.16,-.12)),
+ bat_ngo=dict(miT=0,miP=0,tron=.85,mayT=1.1,mayP=1.1,nghieng=.15,mieng=(.42,-.35,.45),cuoi=0,tai=.55,dau=(-.14,0,0)),
+ so_giau=dict(miT=.04,miP=.04,tron=.45,nhin=(-.85,.0),mayT=.55,mayP=.55,nghieng=.85,mieng=(.10,.55,0),cuoi=-.55,tai=-.30,dau=(.03,-.05,.16)),
+ que=dict(miT=.42,miP=.42,miduoi=.45,nhin=(.8,-.55),mayT=.35,mayP=.35,nghieng=.75,mieng=(0,-.35,.0),cuoi=.35,lech=-.8,ma=.5,tai=-.35,dau=(.14,-.12,.18)),
+ khoai=dict(miT=1.,miP=1.,miduoi=.8,mayT=.7,mayP=.7,nghieng=.10,mieng=(.62,.75,0),cuoi=.95,ma=.7,tai=.35,dau=(-.16,.10,0)),
+ buon=dict(miT=.46,miP=.46,nhin=(.0,-.55),mayT=.30,mayP=.30,nghieng=1.05,mieng=(0,-.10,.05),cuoi=-1.,tai=-.45,dau=(.16,.10,0)),
+ quyet_tam=dict(miT=.24,miP=.24,miduoi=.45,nhin=(0,.10),mayT=-.75,mayP=-.75,nghieng=-.75,mieng=(0,.15,0),cuoi=.12,tai=.15,dau=(.10,0,0)),
+ dang_song=dict(miT=.16,miP=.20,miduoi=.45,tron=.0,nhin=(0,.05),mayT=-.25,mayP=.40,nghieng=-.45,mieng=(.13,.60,0),cuoi=.75,ma=.35,tai=.45,dau=(-.06,.06,0)),
+ ngap=dict(miT=1.,miP=1.,mayT=.75,mayP=.75,nghieng=.45,mieng=(.92,-.25,.22),cuoi=-.1,tai=-.30,dau=(-.26,.08,0)))
+def tron_net(a,b,t):
+    r={}
+    for k in {**a,**b}:
+        x,y=a.get(k,_NGHI.get(k)),b.get(k,_NGHI.get(k));r[k]=tuple(mix(np.asarray(x,float),np.asarray(y,float),t)) if isinstance(x,tuple) else mix(x,y,t)
+    return r
+_NGHI={**NhanVat.MAC,'miT':.5,'miP':.52,'mayT':0.,'mayP':.12,'cuoi':-.12,'dau':(-.05,.055,0)}
+# ---------- tư thế thân (ghép với NET). Đồ cầm nằm đúng chỗ ghi trong CHOI, MAM
+CHOI_QUET=((-.42,-.62,.02),(.09,-.40,1.10))
+CHOI=((-.30,-.46,.02),(-.13,-.44,1.13))   # chân chổi, đầu cán lúc chống
+TU_THE=dict(
+ nghi=dict(),
+ chong_choi=dict(non=1.,cam_day=0,namT=(-.142,-.442,1.075),namP=(-.165,-.443,.93),bantayT=.8,bantayP=.8,nguc=(.20,.05,0),bung=(.05,0,0),hong=(0,.05,0),dich_hong=(-.02,.03,-.02),chanP=(-.20,.02,.10,0,-.15),chanT=(.26,.05,.10,0,.45)),
+ quet=dict(non=1.,cam_day=0,namT=(.05,-.42,.98),namP=(-.12,-.44,.70),bantayT=.8,bantayP=.8,nguc=(.26,0,-.15),hong=(.06,0,-.1),chanT=(.24,-.14,.10,0,.3),chanP=(-.22,.12,.10,0,-.3)),
+ dung_mam=dict(cam_day=0,dich_hong=(0,.03,-.10),hong=(.10,0,.55),nguc=(.12,-.10,-.35),tayT=(.62,-.12,1.02),tayP=(-.58,.10,.86),khuyuT=(.2,.6,-.7),khuyuP=(-.2,.6,-.7),bantayT=.05,bantayP=.05,chanT=(.185,-.10,.125,0,.9),chanP=(-.165,.09,.125,0,.2)),
+ chong_tay=dict(cam_day=0,goc=(0,0,.10,0),lan=(-.15,-1.40,.0),namP=(-.47,-.06,.035),khuyuP=(-.5,.6,.2),co=(0,.30,0),dau=(-.05,.40,0),tayT=('nguc',(.62,-.18,1.12)),khuyuT=(.6,.4,-.6),bantayT=.0,bantayP=.0,chanT=('hong',(.52,-.20,.30),.2,.5),chanP=('hong',(-.02,-.42,.16),-.4,-.1),goiT=(.6,-1,.2),goiP=(-.3,-1,.3),bung=(.15,0,.15)))
+
+# ---------- chuyển động mẫu: hàm(t giây)->thông số. d.dien(lambda k:di_bo(k/24),0,99)
+def di_bo(t,T=1.15,dai=.17,cao=.085):
+    """đi tại chỗ, nhún kiểu lười: muốn đi tới thì dời goc y = -4*dai/T*t"""
+    a=2*PI*t/T;r=dict(NET['tinh_bo']);S,C=math.sin(a),math.cos(a)
+    def chan(f,sg):
+        f=f%1
+        if f<.5:y=mix(-dai,dai,f*2);z=0;g=-.30*float(ss(.10,.0,f))+.35*float(ss(.40,.5,f))
+        else:u=(f-.5)*2;y=mix(dai,-dai,float(ss(0,1,u)));z=cao*math.sin(PI*u)**1.1;g=mix(.55,-.30,float(ss(.1,.95,u)))
+        return (sg*.175,y,.10+z+.05*max(0,g),g,sg*.16)
+    f=t/T;b=math.cos(2*a+.5)
+    r.update(chanT=chan(f,1),chanP=chan(f+.5,-1),dich_hong=(.022*math.sin(a+.4),0,-.022-.018*b),hong=(.05,.05*S,.10*C),bung=(.02,-.03*S,-.05*C),nguc=(.10+.025*math.cos(2*a),-.04*S,-.13*C),co=(.05*math.cos(2*a-.9),0,.04*C),dau=(-.06-.05*math.cos(2*a-1.3),.05+.05*S,.05*C),tayT=('nguc',(.40,-.02-.20*C,.62+.05*C*C)),tayP=('nguc',(-.40,-.02+.20*C,.62+.05*C*C)),bantayT=.55,bantayP=.55,khuyuT=(.7,.7,-.3),khuyuP=(-.7,.7,-.3),nen=.012*b,cam_day=0);return r
+def dung_khong(t,T=4.):
+    """đứng thở, cuộn dây tai nghe, liếc một cái, chớp mắt. Lặp khít sau T giây"""
+    a=2*PI*t/T;h=math.sin(2*a);c=4*a;r=dict(NET['tinh_bo']);u=(t/T)%1;chop=float(np.exp(-((u-.22)/.012)**2)+np.exp(-((u-.70)/.012)**2));li=float(ss(.36,.40,u)*ss(.62,.58,u))
+    r.update(nguc=(.09+.018*h,.015*math.sin(a),0),dau=(-.05-.02*h+.03*li,.055+.03*math.sin(a),.10*li),dich_hong=(.018*math.sin(a),0,-.006-.004*h),hong=(0,.03*math.sin(a),0),nen=.006*h,tayT=(.165+.022*math.cos(c),-.375,.700+.030*math.sin(c)),tayP=(-.175,-.375,.680+.006*h),bantayT=.5+.15*math.sin(c),miT=.5+.5*min(1,chop),miP=.52+.48*min(1,chop),nhin=(.75*li,-.10*li),mayP=.12+.35*li);return r
+def quet_san(t,T=1.3):
+    """quét qua quét lại, trùm nón, người đung đưa. Trả thêm chổi: r['choi']=(chân chổi, đầu cán), nhớ lấy ra trước khi dat"""
+    a=2*PI*t/T;S,C=math.sin(a),math.cos(a);r={**TU_THE['quet'],**NET['tinh_bo']};k=(-.42+.20*S,-.62-.05*C,.02+.05*max(0,-C)**2);d=(.09-.05*S,-.40,1.10);p=lambda u:tuple(mix(np.array(k),np.array(d),u))
+    r.update(namT=p(.90),namP=p(.60),nguc=(.24,.03*S,-.15-.16*S),hong=(.06,.02*S,-.10-.08*S),dau=(-.02,.05,.10*S),dich_hong=(.02*S,0,-.02-.012*math.cos(2*a)),choi=(k,d));return r
