@@ -1,5 +1,14 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 07:33 ICT · D1 – xem mẫu hàng thật từ góc khách
+
+Nguồn [mau-dang.mp4](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/video-3d/goi-ten/mau-dang.mp4), ffprobe 1080×1920, 60fps, 600 khung/10s; đọc bảng 20 khung cách 0,5s (lấy theo fps lọc, không xem liên tục/không nghe). Ba rào cản mua hàng, là nhận xét giả thuyết chứ không phải feedback khách:
+1. Mẫu giây 0–3,5 chỉ thấy Dê và ống pháo; đến khoảng 4,5–5s mới thấy tấm bảng tên. Khách lạ có thể tưởng clip hài Tết thường. Cần caption/ảnh bìa cho thấy ngay “gửi một tên, dê chúc riêng”.
+2. Ở mẫu 5–9,5s, tên rõ, nhưng lời chúc cỡ nhỏ và không thấy lời kêu gọi/giá hay dấu “mẫu” nổi rõ. Giữ đoạn kết có tên, cho caption hiển thị 49k theo giá thử đã chốt và “nhắn TÊN + câu chúc”, không hứa thời gian chưa đo. Kiểm riêng dấu mẫu trên bản gửi khách trước thu tiền; không suy từ clip quảng cáo rằng bản giao thử đã có watermark.
+3. Người mua phải biết có thể xem trước mà chưa trả tiền, và dùng gì để đặt. Caption Facebook ghi “xem mẫu trước rồi mới trả”, gắn [m.me/muiaura.stu](https://m.me/muiaura.stu); không chỉ nói “inbox”.
+
+**Đường đi:** nguồn chính thức [Meta](https://de-de.facebook.com/business/news/find-and-contact-businesses-on-messenger) xác nhận cú pháp m.me/tên-trang. Web search không mở được cả URL Page lẫn m.me; 07:33 mở link bằng trình duyệt khách chưa đăng nhập, thấy Messenger chuyển tới trang login với đích /t/muiaura.stu. Như vậy link chuyển hướng đúng cơ chế, nhưng **CHƯA xác minh ô soạn đúng Page Mùi Aura sau login**; chưa có bài D1 công khai nên chưa thể kiểm click từ bài thật. Không đánh dấu thông, cũng không kết luận đứt hẳn. Claude/đợt duyệt mở bán: thử từ một phiên Facebook cá nhân đã đăng nhập, chỉ đến ô soạn đúng tên Trang, không gửi. Không tự đăng, sửa nút Page, gửi tin hoặc mở bán. Tự kiểm đúng D1, phần hình thật, không ghi tên khách, không tuyên bố có đơn.
+
 ## 28/12/2026, 07:32 ICT · K1 tập 2 – kiểm khung bản nét
 
 Nguồn: [de-giat.mp4](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/video-3d/de-giat.mp4), tải 28/12; ffprobe 1080×1920, 60fps, 3072 khung/51,2s. So bảng 1 mẫu/giây và các khung chính xác n/60 (không đọc lượt xem). Chỉ phần hình, chưa nghe hay xem liên tục; Claude đo tiếng và chuyển động.
