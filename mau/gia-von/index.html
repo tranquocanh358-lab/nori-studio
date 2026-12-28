@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="ladipage-rules" content="v2">
+<meta name="robots" content="noindex">
+<title>Cộng Đủ, khóa tự tính giá vốn cho quán nhỏ (trang mẫu)</title>
+<meta name="description" content="Trang mẫu: khóa học online 6 buổi, chủ quán nhỏ tự tính giá vốn và đặt giá từng món.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@900&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--muc:#1D2B8C;--hong:#F6BCC8;--phan:#FBDFE4;--xanh:#E9ECFA;--do:#BF1622;--chu:#1B2250}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hanken Grotesk',Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--chu);background:#fff}
+h1,h2,h3,.so{font-family:'Darker Grotesque','Hanken Grotesk',sans-serif;font-weight:900;color:var(--muc)}
+h1{font-size:74px;line-height:.86;white-space:nowrap;position:relative;z-index:2;letter-spacing:-.015em}
+h2{font-size:60px;line-height:.9;letter-spacing:-.01em}
+h3{font-size:32px;line-height:1}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+.khung{width:100%;max-width:1176px;margin:0 auto;padding:0 28px}
+.nut{display:inline-block;background:var(--muc);color:#fff;font:700 20px/1.2 'Hanken Grotesk',Arial,sans-serif;text-align:center;text-decoration:none;padding:20px 32px;border:0;border-radius:14px;cursor:pointer;transition:background-color .2s}
+.nut:hover{background:#2F41B8}
+.nut:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--do);outline-offset:3px}
+
+/* màn đầu: ly tách lớp, mỗi lớp nằm trên một dòng của tờ tính tiền */
+.dau{background:var(--hong)}
+.dau .khung{display:grid;grid-template-columns:minmax(0,1fr) 560px}
+.gioi{padding:34px 0 48px}
+.hieu{font:900 34px/1 'Darker Grotesque',sans-serif;color:var(--muc);margin-bottom:118px}
+.hieu span{display:inline-block;width:38px;height:38px;border-radius:50%;background:var(--muc);color:#fff;text-align:center;line-height:30px;font-size:40px;margin-right:10px;vertical-align:2px}
+.gioi .loi{font-size:21px;margin:30px 0 34px;max-width:27em}
+.gioi .phu{font-size:17px;margin-top:16px}
+.ly{position:relative;width:560px;height:784px;align-self:end}
+.lop{position:absolute;right:0;top:var(--y);width:var(--r);height:38px;border-bottom:2px solid var(--muc);display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline;align-content:flex-end;gap:0 16px;padding-bottom:5px;color:var(--muc)}
+.lop span{width:118px;font-size:18px;line-height:1.2;font-weight:600}
+.lop b{width:78px;text-align:right;font-size:20px;line-height:1.2;font-weight:700;white-space:nowrap}
+.lop.cong{height:50px;border-bottom:6px double var(--muc)}
+.lop.cong b{font:900 42px/.8 'Darker Grotesque',sans-serif;width:auto}
+.lop.cong span{width:auto}
+
+/* tờ tính tiền */
+.tinh{padding:104px 0 96px}
+.tinh .khung{display:grid;grid-template-columns:1fr 380px;gap:40px 72px;align-items:start}
+.tinh .mo{grid-column:1/-1}
+.dan{font-size:19px;margin-top:20px;max-width:35em}
+.to{border-top:3px solid var(--muc)}
+.d{display:grid;grid-template-columns:150px 1fr 100px;gap:20px;align-items:baseline;padding:13px 0;border-bottom:1px solid #C5CBEA}
+.d b{font-size:19px;color:var(--muc)}
+.d p{font-size:17px}
+.d strong{font-size:20px;text-align:right;color:var(--muc);white-space:nowrap}
+.quen b,.quen strong{color:var(--do)}
+.d.tong{grid-template-columns:1fr auto;border-bottom:6px double var(--muc);padding:20px 0 16px;border-top:2px solid var(--muc)}
+.d.tong b{font-size:22px}
+.d.tong .so{font-size:60px;line-height:.7;text-align:right;white-space:nowrap}
+.d.chia{grid-template-columns:1fr auto;border:0}
+.d.chia strong{font-size:24px}
+.lech{background:var(--phan);border-radius:14px;padding:36px 32px 34px}
+.lech p{margin-top:12px}
+.cot{margin-top:22px}
+.cot b{display:block;font-size:17px;font-weight:600;margin-bottom:6px}
+.vach{height:44px;background:var(--muc);color:#fff;font-size:19px;font-weight:700;line-height:44px;padding-left:14px;border-radius:6px}
+.vach.nham{width:78.3%;background:#fff;color:var(--muc)}
+.lech .so{font-size:58px;line-height:.8;margin:30px 0 18px;color:var(--do)}
+
+/* ba giá bán */
+.gia3{background:var(--phan)}
+.gia3 .khung{display:grid;grid-template-columns:440px 1fr;gap:64px;align-items:center}
+.gia3 .chuphai{padding:88px 0}
+.muc{margin-top:28px}
+.muc p{display:flex;justify-content:space-between;align-items:baseline;font-size:18px;margin-bottom:8px}
+.muc p b{font:900 38px/.8 'Darker Grotesque',sans-serif;color:var(--muc)}
+.than{display:flex;height:52px;font-weight:700;font-size:18px;line-height:52px;border-radius:8px;overflow:hidden}
+.than div{background:var(--muc);color:#fff;padding-left:14px;white-space:nowrap}
+.than span{flex:1;background:#fff;color:var(--muc);padding-left:14px;white-space:nowrap}
+
+/* bảng tính */
+.bang{background:var(--muc);color:#E9ECFA;padding:104px 0}
+.bang .khung{display:grid;grid-template-columns:1fr 600px;gap:72px;align-items:center}
+.bang h2,.bang h3{color:#fff}
+.bang h3{margin:30px 0 4px;color:var(--hong)}
+.bang .nut{background:var(--hong);color:var(--muc);margin-top:36px}
+.bang .nut:hover{background:#FFD3DB}
+.bang img{border-radius:10px}
+.bang .nut:focus-visible{outline-color:#fff}
+
+/* 6 buổi */
+.hoc{padding:104px 0 96px}
+.cacbuoi{margin-top:40px}
+.hoc .buoi{display:grid;grid-template-columns:64px 1fr 300px;gap:28px;padding:28px 0;border-top:2px solid var(--muc)}
+.hoc .stt{font:900 64px/.7 'Darker Grotesque',sans-serif;color:var(--muc)}
+.hoc .buoi p{margin-top:8px;max-width:36em}
+.hoc .co{font-weight:600;color:var(--muc)}
+.gio{display:flex;height:16px;margin:6px 0 10px}
+.gio div{background:var(--muc);border-radius:8px 0 0 8px}
+.gio span{background:var(--hong);border-radius:0 8px 8px 0}
+.hoc .buoi .luong{margin:0;font-size:17px}
+.giu{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px;padding-top:44px;border-top:2px solid var(--muc)}
+.giu p{margin:12px 0 0}
+.hoc .nut{margin-top:48px}
+
+/* chuẩn bị */
+.can{background:var(--xanh);padding:72px 0 96px}
+.hai{display:grid;grid-template-columns:600px 1fr;gap:56px;align-items:center}
+.can h2{font-size:52px;margin-bottom:22px}
+.can p{padding:15px 0;border-top:1px solid #B4BCE6}
+.dung{margin-top:56px}
+.dung div{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+
+/* đăng ký */
+.mua{background:var(--hong);padding:104px 0}
+.mua .khung{display:grid;grid-template-columns:1fr 460px;gap:80px;align-items:start}
+.mua .so{font-size:120px;line-height:.75;margin:30px 0 22px;letter-spacing:-.02em}
+.mua h3{margin:34px 0 8px}
+.mua .gom{padding:11px 0;border-top:1px solid #C97F92}
+.mua .hoan{margin-top:10px}
+form{background:#fff;border-radius:14px;padding:34px 32px 32px}
+label{display:block;font-weight:600;margin-bottom:7px;color:var(--muc)}
+input,select{display:block;width:100%;height:58px;background:#fff;color:var(--chu);border:2px solid var(--muc);border-radius:10px;padding:0 14px;font:400 18px 'Hanken Grotesk',Arial,sans-serif;margin-bottom:20px}
+input::placeholder{color:#6A7096}
+form .nut{width:100%;margin-top:6px}
+.sau{font-size:17px;margin-top:20px}
+.luuy{font-size:16px;margin-top:12px;font-weight:600}
+
+.hoi{padding:104px 0}
+.hoi .khung{max-width:920px}
+.hoi h2{margin-bottom:34px}
+details{background:var(--xanh);border-radius:10px;padding:14px 24px;margin-bottom:12px}
+summary{font-weight:700;font-size:20px;cursor:pointer;padding:8px 0;color:var(--muc)}
+details p{padding:4px 0 10px;max-width:40em}
+.chan{background:var(--muc);color:#E9ECFA;padding:36px 0;font-size:16px}
+
+@media(max-width:1100px){
+ .dau .khung,.tinh .khung,.hai,.gia3 .khung,.bang .khung,.mua .khung{grid-template-columns:minmax(0,1fr);gap:40px}
+ .hieu{margin-bottom:44px}.gioi{padding:28px 0 0}.ly{margin:0 auto}
+ .gia3 .khung{gap:0}.gia3 .hinh{width:400px;margin:0 auto}.gia3 .chuphai{padding:0 0 72px}
+ .bang .khung>div{max-width:640px}
+}
+@media(max-width:800px){
+ .khung{padding:0 22px}
+ h1{font-size:43px;line-height:.88}h2{font-size:43px}
+ .dau .khung{gap:0}.hieu span{width:32px;height:32px;line-height:25px;font-size:34px;margin-right:8px}
+ .gioi{padding:18px 0 0}.hieu{font-size:28px;margin-bottom:22px}
+ .gioi .loi{font-size:18px;line-height:1.45;margin:16px 0 18px}.gioi .phu{font-size:16px;margin-top:10px}
+ .nut{display:block;width:100%;padding:18px 14px}
+ .ly{width:calc(100% + 44px);max-width:560px;height:auto;margin:6px 0 0 -22px}
+ .lop{right:22px;height:30px;gap:6px;padding-bottom:3px}
+ .lop span{width:86px;font-size:16px}.lop b{width:64px;font-size:17px}
+ .lop.cong{height:38px}.lop.cong span{white-space:nowrap}.lop.cong b{font-size:31px}
+ .tinh,.bang,.hoc,.mua,.hoi{padding:56px 0}
+ .dan{font-size:18px;margin-top:16px}
+ .d{grid-template-columns:1fr 90px;gap:2px 12px;padding:12px 0}
+ .d p{grid-column:1;grid-row:2;font-size:16px}
+ .d strong{grid-column:2;grid-row:1}
+ .d.tong b{font-size:20px}.d.tong .so{font-size:50px}
+ .lech{padding:30px 22px 28px}.lech .so{font-size:52px}
+ .gia3 .hinh{width:300px;padding:28px 0 8px}.gia3 .chuphai{padding:0 0 60px}
+ .than,.muc p{font-size:17px}.than div,.than span{padding-left:10px}
+ .bang .khung{gap:32px}.bang h3{margin-top:22px}
+ .hoc .buoi{grid-template-columns:40px 1fr;gap:4px 10px;padding:20px 0}.hoc .buoi p{margin-top:5px;line-height:1.45}
+ .hoc .stt{font-size:54px}.hoc .thoi{grid-column:2;margin-top:10px}
+ .giu,.hai,.dung div{grid-template-columns:1fr;gap:34px}.dung div{gap:0}.dung{margin-top:44px}.hai{gap:12px}.giu{margin-top:14px;padding-top:32px}.hoc .nut{margin-top:36px}
+ .can{padding:20px 0 60px}.can h2{font-size:43px;margin-bottom:16px}
+ .mua .khung{gap:36px}.mua .so{font-size:78px;margin:24px 0 18px}
+ form{padding:26px 20px 24px}
+ details{padding:12px 18px}summary{font-size:18px}
+}
+@media(max-width:385px){h1{font-size:39px}h2{font-size:39px}.mua .so{font-size:72px}.lop{gap:4px}.lop.cong b{font-size:26px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="dau"><div class="khung">
+ <div class="gioi">
+  <p class="hieu"><span>+</span>Cộng Đủ</p>
+  <h1>Ly này bán 25.000đ,<br>vốn hết 10.750đ.<br>Còn món của bạn?</h1>
+  <p class="loi">Khóa online 6 buổi cho chủ quán ăn, quán cà phê nhỏ: tự tính giá vốn, tự đặt giá từng món. Học xong bạn có bảng tính của chính quán mình.</p>
+  <a class="nut" href="#dang-ky">Đăng ký khóa 690.000đ</a>
+  <p class="phu">Trả một lần, xem lại trong 12 tháng.</p>
+ </div>
+ <div class="ly">
+  <img src="ly-tach-lop.jpg" alt="Ly cà phê sữa đá tách thành từng lớp: ống hút, nắp, đá viên, cà phê, sữa đặc, quai xách và ly nhựa" width="1400" height="1960">
+  <div class="lop" style="--y:8%;--r:60%"><span>Ống hút</span><b>100đ</b></div>
+  <div class="lop" style="--y:19.5%;--r:51%"><span>Nắp</span><b>400đ</b></div>
+  <div class="lop" style="--y:30%;--r:52%"><span>Đá viên</span><b>300đ</b></div>
+  <div class="lop" style="--y:43%;--r:53%"><span>Cà phê pha</span><b>6.150đ</b></div>
+  <div class="lop" style="--y:54.5%;--r:55%"><span>Sữa đặc</span><b>2.800đ</b></div>
+  <div class="lop" style="--y:65.5%;--r:53%"><span>Quai xách</span><b>200đ</b></div>
+  <div class="lop" style="--y:76.5%;--r:55%"><span>Ly nhựa</span><b>800đ</b></div>
+  <div class="lop cong" style="--y:87%;--r:50%"><span>Vốn một ly</span><b>10.750đ</b></div>
+ </div>
+</div></section>
+
+<section class="tinh"><div class="khung">
+ <div class="mo">
+  <h2>Cộng từng dòng mới ra con số thật</h2>
+  <p class="dan">Mỗi dòng lấy lượng phải mua, đã tính phần hao, nhân với đơn giá. Dòng màu đỏ là những khoản quán hay bỏ sót. Đơn giá ở đây là giá minh họa, quán bạn mua giá khác.</p>
+ </div>
+ <div>
+  <div class="to">
+   <div class="d"><b>Cà phê</b><p>Dùng 24 g, hao 4% lúc xay và pha. Phải mua 25 g, mỗi gam 240đ.</p><strong>6.000đ</strong></div>
+   <div class="d"><b>Sữa đặc</b><p>Dùng 38 g, hao 5% dính lon và muỗng. Phải mua 40 g, mỗi gam 70đ.</p><strong>2.800đ</strong></div>
+   <div class="d quen"><b>Đá viên</b><p>Dùng 160 g, tan mất 20%. Phải mua 200 g, mỗi gam 1,5đ.</p><strong>300đ</strong></div>
+   <div class="d quen"><b>Nước pha</b><p>150 ml nước bình, mỗi mililit 1đ. Thêm cà phê ở trên là 6.150đ.</p><strong>150đ</strong></div>
+   <div class="d quen"><b>Ly nhựa</b><p>Gói 50 cái giá 40.000đ.</p><strong>800đ</strong></div>
+   <div class="d quen"><b>Nắp</b><p>Gói 50 cái giá 20.000đ.</p><strong>400đ</strong></div>
+   <div class="d quen"><b>Ống hút</b><p>Gói 100 cái giá 10.000đ.</p><strong>100đ</strong></div>
+   <div class="d quen"><b>Quai xách</b><p>Gói 100 cái giá 20.000đ.</p><strong>200đ</strong></div>
+   <div class="d tong"><b>Giá vốn một ly</b><div class="so">10.750đ</div></div>
+   <div class="d chia"><b>So với giá bán 25.000đ</b><strong>43%</strong></div>
+  </div>
+ </div>
+ <div class="lech">
+  <h3>Còn nếu chỉ nhẩm cà phê với sữa</h3>
+  <div class="cot"><b>Tính nhẩm, quên phần hao</b><div class="vach nham">8.420đ</div></div>
+  <div class="cot"><b>Cộng đủ</b><div class="vach">10.750đ</div></div>
+  <p class="so">Hụt 2.330đ</p>
+  <p>Mỗi ly hụt chừng đó. Quán bán 80 ly một ngày thì sau 30 ngày, <b>5.592.000đ</b> đã chi ra mà không ai ghi vào sổ.</p>
+  <p>Bán đông mà cuối tháng không thấy tiền, chỗ đầu tiên nên soi là đây.</p>
+ </div>
+</div></section>
+
+<section class="gia3"><div class="khung">
+ <div class="hinh"><img src="ly-pha-xong.jpg" alt="Ly cà phê sữa đá pha xong, đậy nắp, cắm ống hút và gắn quai xách" width="1200" height="1500"></div>
+ <div class="chuphai">
+  <h2>Biết giá vốn rồi, đặt giá bớt phải đoán</h2>
+  <p class="dan">Cùng một ly đó, phần xanh là tiền vốn, phần trắng là tiền còn lại.</p>
+  <div class="muc"><p><b>Bán 25.000đ</b>vốn chiếm 43%</p><div class="than" style="width:80.6%"><div style="width:43%">10.750đ</div><span>còn 14.250đ</span></div></div>
+  <div class="muc"><p><b>Bán 28.000đ</b>vốn chiếm 38,4%</p><div class="than" style="width:90.3%"><div style="width:38.4%">10.750đ</div><span>còn 17.250đ</span></div></div>
+  <div class="muc"><p><b>Bán 31.000đ</b>vốn chiếm 34,7%</p><div class="than" style="width:100%"><div style="width:34.7%">10.750đ</div><span>còn 20.250đ</span></div></div>
+  <p class="dan">Phần còn lại phải trả tiền thuê, lương, điện nước trước đã, chưa phải tiền lãi. Mỗi quán chịu một mức khác nhau, nên khóa này dạy bạn tìm mức của quán mình thay vì đưa một tỉ lệ chung.</p>
+ </div>
+</div></section>
+
+<section class="bang"><div class="khung">
+ <div>
+  <h2>Học xong, quán có bảng tính riêng</h2>
+  <p class="dan">Công thức đã làm sẵn. Bạn nhập giá trên hóa đơn và số cân được, bảng tự ra giá vốn.</p>
+  <h3>Trang giá nhập</h3>
+  <p>Giá sữa lên thì sửa một ô, mọi món có sữa đổi theo.</p>
+  <h3>Mỗi món một trang</h3>
+  <p>Xong khóa là có đủ 5 món bán chạy nhất, do chính bạn cân và nhập.</p>
+  <h3>Trang so giá bán</h3>
+  <p>Gõ thử giá mới, xem còn lại bao nhiêu, rồi mới in menu.</p>
+  <a class="nut" href="#dang-ky">Đăng ký khóa 690.000đ</a>
+ </div>
+ <img src="bang-tinh.png" alt="Bảng tính giá vốn ly cà phê sữa đá: 8 dòng nguyên liệu, cộng 10.750đ, bằng 43% giá bán" width="1400" height="1590">
+</div></section>
+
+<section class="hoc"><div class="khung">
+ <h2>6 buổi, mỗi buổi xong một việc</h2>
+ <p class="dan">Video quay sẵn, xem giờ nào cũng được. Học 2 buổi một tuần thì 3 tuần là xong, tổng cộng 2 giờ 30 phút xem và 4 giờ 10 phút làm tại quán.</p>
+ <div class="cacbuoi">
+  <div class="buoi"><div class="stt">1</div><div><h3>Gom hóa đơn nhập</h3><p>Chọn 5 món bán chạy nhất. Lấy hóa đơn 2 tuần gần đây, ghi lại giá mua từng thứ.</p><p class="co">Xong buổi có trang giá nhập.</p></div><div class="thoi"><div class="gio"><div style="width:22%"></div><span style="width:33%"></span></div><p class="luong">Xem 20 phút, làm 30 phút</p></div></div>
+  <div class="buoi"><div class="stt">2</div><div><h3>Đổi hết về gam, mililit</h3><p>Lon, bao, ký, chục đều đưa về đơn vị nhỏ để nhân được với lượng dùng.</p><p class="co">Xong buổi có đơn giá nhỏ của từng thứ.</p></div><div class="thoi"><div class="gio"><div style="width:28%"></div><span style="width:44%"></span></div><p class="luong">Xem 25 phút, làm 40 phút</p></div></div>
+  <div class="buoi"><div class="stt">3</div><div><h3>Cân và đo hao hụt</h3><p>Ví dụ 1 kg thịt giá 130.000đ, lọc xong còn 850 g. Giá thật của thịt là 152.941đ một ký.</p><p class="co">Xong buổi có định lượng chuẩn của 5 món.</p></div><div class="thoi"><div class="gio"><div style="width:33%"></div><span style="width:67%"></span></div><p class="luong">Xem 30 phút, làm 60 phút</p></div></div>
+  <div class="buoi"><div class="stt">4</div><div><h3>Ra giá vốn từng món</h3><p>Cộng cả gia vị, nước chấm, đá và bao bì. Nộp bảng 3 món đầu để được sửa.</p><p class="co">Xong buổi có giá vốn của 5 món.</p></div><div class="thoi"><div class="gio"><div style="width:28%"></div><span style="width:50%"></span></div><p class="luong">Xem 25 phút, làm 45 phút</p></div></div>
+  <div class="buoi"><div class="stt">5</div><div><h3>Đặt lại giá bán</h3><p>So vài mức giá, rồi tính mỗi ngày phải bán bao nhiêu phần mới đủ trả tiền thuê và lương.</p><p class="co">Xong buổi có giá bán bạn tự chọn cho 5 món.</p></div><div class="thoi"><div class="gio"><div style="width:33%"></div><span style="width:50%"></span></div><p class="luong">Xem 30 phút, làm 45 phút</p></div></div>
+  <div class="buoi"><div class="stt">6</div><div><h3>Giữ bảng luôn đúng</h3><p>Tập sửa giá nhập trong 15 phút mỗi tuần, và nhận ra món nào cần xem lại.</p><p class="co">Xong buổi có lịch cập nhật của quán.</p></div><div class="thoi"><div class="gio"><div style="width:22%"></div><span style="width:33%"></span></div><p class="luong">Xem 20 phút, làm 30 phút</p></div></div>
+ </div>
+ <div class="giu">
+  <div><h3>Sợ mua rồi bỏ dở?</h3><p>Mỗi buổi chỉ một việc, xong là có thứ dùng được ngay. Quá 7 ngày bạn chưa mở buổi tiếp theo thì có một tin Zalo nhắc. Không muốn nhận nữa thì nhắn lại chữ “thôi”.</p></div>
+  <div><h3>Có người xem bài của bạn</h3><p>Người dạy là Ninh Thục Hạ. Bạn nộp bảng 3 món sau buổi 4, chị xem từng dòng, ghi chú ngay chỗ sai và gửi lại trong 2 ngày làm việc.</p></div>
+ </div>
+ <a class="nut" href="#dang-ky">Đăng ký khóa 690.000đ</a>
+</div></section>
+
+<section class="can"><div class="khung">
+ <div class="hai">
+  <img src="can-bep.jpg" alt="Cân bếp đang cân chén bột cà phê, màn hình báo 24 g" width="1400" height="1050">
+  <div>
+   <h2>Bạn cần chuẩn bị</h2>
+   <p>Một cái cân bếp đọc được tới 1 g.</p>
+   <p>Hóa đơn nhập hàng 2 tuần gần nhất. Mất rồi thì ghi lại giá ở chỗ mua quen.</p>
+   <p>Điện thoại hoặc máy tính mở được Google Trang tính.</p>
+   <p>Khoảng 2 giờ 15 phút mỗi tuần, trong 3 tuần.</p>
+  </div>
+ </div>
+ <div class="dung">
+  <h2>Đừng mua nếu</h2>
+  <div>
+   <p>Quán chưa mở, chưa có món và giá nhập thật để cân.</p>
+   <p>Quán đang dùng đều phần mềm trừ kho theo định lượng.</p>
+   <p>Bạn cần khai thuế hay làm sổ kế toán. Khóa này không dạy.</p>
+   <p>Bạn muốn có người tính hộ. Ở đây bạn tự cân, tự nhập.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="mua" id="dang-ky"><div class="khung">
+ <div>
+  <h2>Một giá cho cả khóa</h2>
+  <p class="so">690.000đ</p>
+  <p class="gom">6 buổi video, xem lại trong 12 tháng.</p>
+  <p class="gom">File bảng tính có sẵn công thức, bạn giữ luôn.</p>
+  <p class="gom">Một lần xem và sửa bảng 3 món của bạn.</p>
+  <p class="gom">Không gồm cân bếp, phần mềm bán hàng và tư vấn thuế.</p>
+  <h3>Hoàn đủ 690.000đ khi</h3>
+  <p class="hoan">Trong 7 ngày từ lúc nhận link, bạn chưa mở buổi 2.</p>
+  <p class="hoan">Hoặc trong 30 ngày, bạn đã xem 4 buổi đầu, nộp bảng 3 món, được sửa rồi mà vẫn chưa ra giá vốn của đủ 3 món đó.</p>
+  <p class="hoan">Tiền về tài khoản trong 3 ngày làm việc.</p>
+ </div>
+ <div>
+  <form>
+   <label for="ten">Họ và tên</label>
+   <input id="ten" name="name" type="text" placeholder="Nguyễn Văn A" required>
+   <label for="sdt">Số điện thoại có Zalo</label>
+   <input id="sdt" name="phone" type="tel" placeholder="09xx xxx xxx" required>
+   <label for="quan">Quán bạn bán gì nhiều nhất</label>
+   <select id="quan" name="quan" required>
+    <option value="" disabled selected>Chọn một loại</option>
+    <option>Cà phê, trà, nước</option>
+    <option>Bún, phở, món nước</option>
+    <option>Cơm, món khô</option>
+    <option>Bánh, đồ ăn vặt</option>
+   </select>
+   <button class="nut" type="submit">Đăng ký khóa 690.000đ</button>
+  </form>
+  <p class="sau">Gửi xong chưa phải trả tiền ngay. Trong 4 giờ (từ 8:00 đến 20:00) bạn nhận tin Zalo có số tài khoản. Chuyển khoản xong, bạn nhận link học và file bảng tính trong 2 giờ.</p>
+  <p class="luuy">Đây là trang mẫu, khóa học này không có thật. Vui lòng không để lại thông tin thật.</p>
+ </div>
+</div></section>
+
+<section class="hoi"><div class="khung">
+ <h2>Chủ quán hay hỏi</h2>
+ <details><summary>Dở toán có học được không?</summary><p>Được. Bạn chỉ cần biết cân và gõ số vào ô. Nhân, chia, cộng thì bảng tính làm hết.</p></details>
+ <details><summary>Nêm theo tay thì cân sao?</summary><p>Cân hũ gia vị trước và sau khi nấu 10 phần, lấy chỗ chênh lệch chia cho 10. Buổi 3 làm mẫu đúng việc này.</p></details>
+ <details><summary>Quán có mấy chục món?</summary><p>Làm trước 5 món bán chạy nhất. Món thứ 6 trở đi bạn chép một trang cũ rồi sửa nguyên liệu.</p></details>
+ <details><summary>Học xong có chắc lời hơn?</summary><p>Không ai hứa được điều đó, vì còn tùy tiền thuê, lượng khách và tay nghề. Khóa này giúp bạn biết mỗi món còn lại bao nhiêu để tự quyết.</p></details>
+ <details><summary>Không rành máy tính thì sao?</summary><p>Làm trên điện thoại được từ đầu tới cuối. Video quay cả màn hình điện thoại lẫn máy tính.</p></details>
+</div></section>
+
+<footer class="chan"><div class="khung"><p>Trang mẫu của Nori Studio. Khóa học, người dạy, học phí và đơn giá nguyên liệu đều không có thật, chỉ để minh họa.</p></div></footer>
+</body>
+</html>
