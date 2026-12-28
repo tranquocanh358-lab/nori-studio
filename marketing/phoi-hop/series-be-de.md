@@ -45,7 +45,7 @@ Mỗi tập một bạn, một nỗi sợ tuổi mới lớn, một môn. Ý ngh
 | 2 | **Té lần thứ 47** | Vịt bỏ ván. Bé Dê đếm mỗi cú té là một điểm. Tới lượt mình ván gãy đôi, nó nhảy bằng cái mâm trà đá | Trượt ván |
 | 3 | **Trâu đứng im** | Cả hẻm nhìn, Trâu đơ. Cúp điện. Bé Dê beatbox trong bóng tối, đèn pin rọi lên tường thành cái bóng khổng lồ biết nhảy | Breakdance |
 | 4 | **Bức tường trắng** | Cú không dám vẽ nét đầu. Mưa xóa sạch tranh Bé Dê vừa xong, nó vẽ tiếp theo vệt mưa | Graffiti |
-| 5 | **Mic hỏng** | Gà mất tiếng trước giờ diễn. Bé Dê phải lên, và nó cũng run | Rap |
+| 5 | **Mic hỏng** | Gà đổ thừa mic, thật ra chỉ thuộc lòng, gặp chữ mới là tịt. Sổ vần của Bé Dê dính trà nhòe hết, nó phải rap bằng thứ đang có trong hẻm. Nỗi sợ: không có kịch bản hoàn hảo (Raphael sửa) | Rap |
 | 6 | **Đêm hẻm Mùi** | Tiệc Tết, năm Ngựa giao chìa khóa cho năm Dê. Cả hội gộp mọi môn, bài nhạc của hẻm hoàn thành | DJ |
 
 Tập 6 đăng sát Tết 6/2. Tường graffiti là tường được phép vẽ. Trượt ván có mũ.

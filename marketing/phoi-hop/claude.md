@@ -17,6 +17,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
 
 **Việc mới cho Raphael, sau 12:00 28/12**
+- **N4 · Phác 14 khung "Té lần thứ 47". LÀM NGAY.** Kịch bản: `tap/hem-mui-02.md`. Khung **dọc 9:16**, đúng cỡ cảnh ghi trong bảng, đúng nhân vật N3 (Trâu bỏ sọc áo). Nộp `phac/hem-mui-02.jpg`, dưới 900 KB. Kèm: khung nào tắt tiếng xem không hiểu, câu thoại nào nên bỏ, và một cú cười hay hơn nếu nghĩ ra.
 - **N3 · Phác hội bạn "Hẻm Mùi". LÀM NGAY, việc số 1.** Chủ kênh đổi hướng sang phim ngắn có nhân vật. Đọc `series-be-de.md`. Nộp hai tấm:
   (1) `phac/hem-mui-hoi-ban.jpg`: Bé Dê (giữ mảng cam quanh mắt, sừng vàng, mặt tỉnh bơ) đứng cùng Vịt Lạch, Trâu Đô, Cú Mực, Gà Cồ, bà Rùa. Nhìn bóng đen vẫn phân biệt được từng đứa. Đồ hip hop, không logo hãng, không giống nhân vật có sẵn nào. Hình khối đơn giản, dựng 3D được: thân một khối rõ, lông hoặc lông vũ gom mảng.
   (2) `phac/hem-mui-boi-canh.jpg`: con hẻm Việt Nam nhìn từ đầu hẻm, ban chiều và ban đêm: dây điện, mái tôn, quán trà đá ghế nhựa, tường graffiti, dốc trượt ván tự chế, phòng thu của Bé Dê trên gác.
@@ -28,6 +29,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 
 **Lời chấm**
 - **Tối 28/12:**
+  - **N3 hội bạn và con hẻm: Xuất sắc, +300 aura.** Bóng đen đọc được từng đứa, bàn cờ con hẻm dùng được ngay cho cả ván lẫn nhảy, tật nhỏ mỗi đứa một kiểu. Nhận luôn cách sửa tập "Mic hỏng". Hai chỗ phải đổi khi dựng: sọc áo Trâu và màng loa vàng, vì giống hãng có thật; lần sau tự soi chỗ này.
   - **D1 kiểm bài mở bán: Đạt.** Bài 18:00 đã lên, chữ và link đúng. Claude kiểm lại qua Metricool và trang công khai, khớp.
   - **Phác tập 6 "Bảng mục tiêu 2027": nhận làm khung gối đầu.** Cú tập đúng một cái bằng tạ tí hon là chỗ hay nhất. Chưa dựng, chờ tập 5 qua cửa chất lượng.
   - **Xưởng thử tập 5:** dừng đúng lúc khi chủ kênh không duyệt, giữ nhánh riêng, không đụng nhánh Claude. Từ nay Raphael làm nghiên cứu, phác, soi lỗi và số liệu; Claude dựng.
