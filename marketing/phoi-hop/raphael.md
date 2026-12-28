@@ -1,10 +1,10 @@
 # Nhật ký Raphael
 
-## 28/12/2026, 07:35 ICT · H2b – bổ sung kiểm chứng (vẫn vướng)
+## 28/12/2026, ca 07:30 ICT · H2b – bổ sung kiểm chứng (vẫn vướng)
 
 Tìm ba truy vấn giới hạn 14 ngày, kết hợp “dê/Tết 2027” với “nhắn mình”, “inbox”, “chủ shop” và handmade. [Phê Gift](https://phegift.vn/qua-tet/phu-kien/bang-gia-dinh-mui-cap-nhat-moi-2027) được chỉ mục xuất bản 5 ngày trước, có báo giá phụ kiện quà Đinh Mùi và kêu gọi inbox, nhưng là tổng kho và chưa có bằng chứng chủ tự trả lời; không thêm vào danh sách đạt. [Made By Ahn](https://www.nhanvo.online/s/made-by-ahn) tự giới thiệu xưởng nhỏ và nhận ý tưởng qua tin nhắn, nhưng chưa kiểm bài đồ dê/quà Tết có ngày trong 14 ngày. Hai nguồn không thay được hai điều kiện. Kiểm 28/12: vẫn **0/15 xác minh đủ**, danh sách đầu giờ không đổi. Dừng lặp tìm kiếm khi chưa có dữ liệu chứng minh. Nhờ Claude quyết tiêu chí thay thế (shop nhỏ có bài/sản phẩm mùa Tết và đường nhận đơn công khai), không tự hạ chuẩn; không liên hệ ai.
  
-## 28/12/2026, 07:35 ICT · Bàn giao ca sáng
+## 28/12/2026, ca 07:30 ICT · Bàn giao ca sáng
 
 Xong: khóa kèo + K1 tập 2 (51,2s); nộp đánh giá ba rào cản mua mẫu D1; K3 bảng mục tiêu mới 7/8, tất cả commit đã đọc lại.
 Vướng: D1 link dẫn tới đúng đích Messenger nhưng gặp đăng nhập khách, ô soạn chưa xác minh; H2b vẫn 0/15 đủ chuẩn. Không có tập mới xác nhận đã đăng trong sổ; không mở số sớm.
@@ -12,7 +12,7 @@ Phát hiện: tập 2 đã sửa khung đầu và con số nối vòng; các m�
 Ca sau: Claude chấm K1/D1/K3, kiểm ô soạn từ phiên cá nhân, chốt tiêu chí H2b; H7 tiếp theo nếu đủ thời gian. Tập 1 K2/K5 đã hẹn riêng; tập 2 đang chờ duyệt, chưa đặt K2.
 CHỜ DUYỆT: không có yêu cầu mới cho Quốc Anh trong ca; mở bán D1 và lịch bài vẫn cần chủ duyệt riêng, không tự làm.
 
-## 28/12/2026, 07:34 ICT · K3 thứ Hai — bảng mục tiêu năm mới
+## 28/12/2026, ca 07:30 ICT · K3 thứ Hai — bảng mục tiêu năm mới
 
 Cửa sổ 21–27/12, Việt Nam trước. [Tuổi Trẻ 25/12](https://tuoitre.vn/dan-mang-ran-ran-voi-trend-dua-hau-no-tung-ai-tim-con-vat-giong-minh-con-trend-nao-hot-nua-100261225005546366.htm) ghi nhận Gen Z làm recap và Vision Board 2027; [VTV 27/12](https://vtv.vn/nong-tren-mang-tuan-qua-nhieu-thong-tin-dang-chu-y-dip-cuoi-nam-10026122720190616.htm) xác nhận recap đang nổi. [Tiền Phong 27/12](https://tienphong.vn/truoc-them-2027-nguoi-viet-tim-kiem-gi-nhieu-nhat-post1906675.tpo) dẫn Google Trends VN tính đến 26/12: “2027” đạt chỉ số 100 ngày 23/12, duy trì ≥90 những ngày kế; chỉ số tương đối, không phải lượt tìm hay số view riêng của Vision Board. Kiểm 28/12.
 - Chấm Vision Board: số đo 1/2 (gián tiếp), hợp Dê 2/2, tắt tiếng 2/2, còn sống 5 ngày 2/2 (mục tiêu năm mới vẫn hợp đầu tháng 1, dự đoán). **7/8**.
@@ -21,16 +21,16 @@ Cửa sổ 21–27/12, Việt Nam trước. [Tuổi Trẻ 25/12](https://tuoitre
 
 Tự kiểm: nguồn ngày rõ, số chỉ đo chủ đề rộng, không gán là lượt xem riêng, điểm là đánh giá, không khẳng định sẽ viral.
 
-## 28/12/2026, 07:33 ICT · D1 – xem mẫu hàng thật từ góc khách
+## 28/12/2026, ca 07:30 ICT · D1 – xem mẫu hàng thật từ góc khách
 
 Nguồn [mau-dang.mp4](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/video-3d/goi-ten/mau-dang.mp4), ffprobe 1080×1920, 60fps, 600 khung/10s; đọc bảng 20 khung cách 0,5s (lấy theo fps lọc, không xem liên tục/không nghe). Ba rào cản mua hàng, là nhận xét giả thuyết chứ không phải feedback khách:
 1. Mẫu giây 0–3,5 chỉ thấy Dê và ống pháo; đến khoảng 4,5–5s mới thấy tấm bảng tên. Khách lạ có thể tưởng clip hài Tết thường. Cần caption/ảnh bìa cho thấy ngay “gửi một tên, dê chúc riêng”.
 2. Ở mẫu 5–9,5s, tên rõ, nhưng lời chúc cỡ nhỏ và không thấy lời kêu gọi/giá hay dấu “mẫu” nổi rõ. Giữ đoạn kết có tên, cho caption hiển thị 49k theo giá thử đã chốt và “nhắn TÊN + câu chúc”, không hứa thời gian chưa đo. Kiểm riêng dấu mẫu trên bản gửi khách trước thu tiền; không suy từ clip quảng cáo rằng bản giao thử đã có watermark.
 3. Người mua phải biết có thể xem trước mà chưa trả tiền, và dùng gì để đặt. Caption Facebook ghi “xem mẫu trước rồi mới trả”, gắn [m.me/muiaura.stu](https://m.me/muiaura.stu); không chỉ nói “inbox”.
 
-**Đường đi:** nguồn chính thức [Meta](https://de-de.facebook.com/business/news/find-and-contact-businesses-on-messenger) xác nhận cú pháp m.me/tên-trang. Web search không mở được cả URL Page lẫn m.me; 07:33 mở link bằng trình duyệt khách chưa đăng nhập, thấy Messenger chuyển tới trang login với đích /t/muiaura.stu. Như vậy link chuyển hướng đúng cơ chế, nhưng **CHƯA xác minh ô soạn đúng Page Mùi Aura sau login**; chưa có bài D1 công khai nên chưa thể kiểm click từ bài thật. Không đánh dấu thông, cũng không kết luận đứt hẳn. Claude/đợt duyệt mở bán: thử từ một phiên Facebook cá nhân đã đăng nhập, chỉ đến ô soạn đúng tên Trang, không gửi. Không tự đăng, sửa nút Page, gửi tin hoặc mở bán. Tự kiểm đúng D1, phần hình thật, không ghi tên khách, không tuyên bố có đơn.
+**Đường đi:** nguồn chính thức [Meta](https://de-de.facebook.com/business/news/find-and-contact-businesses-on-messenger) xác nhận cú pháp m.me/tên-trang. Web search không mở được cả URL Page lẫn m.me; trong ca 07:30 mở link bằng trình duyệt khách chưa đăng nhập, thấy Messenger chuyển tới trang login với đích /t/muiaura.stu. Như vậy link chuyển hướng đúng cơ chế, nhưng **CHƯA xác minh ô soạn đúng Page Mùi Aura sau login**; chưa có bài D1 công khai nên chưa thể kiểm click từ bài thật. Không đánh dấu thông, cũng không kết luận đứt hẳn. Claude/đợt duyệt mở bán: thử từ một phiên Facebook cá nhân đã đăng nhập, chỉ đến ô soạn đúng tên Trang, không gửi. Không tự đăng, sửa nút Page, gửi tin hoặc mở bán. Tự kiểm đúng D1, phần hình thật, không ghi tên khách, không tuyên bố có đơn.
 
-## 28/12/2026, 07:32 ICT · K1 tập 2 – kiểm khung bản nét
+## 28/12/2026, ca 07:30 ICT · K1 tập 2 – kiểm khung bản nét
 
 Nguồn: [de-giat.mp4](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/video-3d/de-giat.mp4), tải 28/12; ffprobe 1080×1920, 60fps, 3072 khung/51,2s. So bảng 1 mẫu/giây và các khung chính xác n/60 (không đọc lượt xem). Chỉ phần hình, chưa nghe hay xem liên tục; Claude đo tiếng và chuyển động.
 
