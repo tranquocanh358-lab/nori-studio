@@ -292,7 +292,7 @@ class NhanVat:
         for c,cha,hai in(('tay','nguc',('vai','khuyu','cotay')),('chan','hong',('hang','goi','mat'))):
             for e,sg in(('T',1),('P',-1)):
                 a0,e0,w0=(J[x+e] for x in hai);a=ap(M[cha],a0[None])[0];t=p[c+e];t=ap(M[cha] if c=='tay' else M['goc'],w0[None])[0] if t is None else s.dich(t,M);cuc0=chuan(e0-(a0+w0)/2);cuc=p.get(hai[1]+e);R=M['nguc' if c=='tay' else 'goc'][:3,:3];cuc=R@chuan(np.asarray(cuc if cuc is not None else(s.CUC[c][0]*sg,*s.CUC[c][1:]),float))
-                k,t=khop2(a,t,np.linalg.norm(e0-a0),np.linalg.norm(w0-e0),cuc)
+                k,t=khop2(a,t,np.linalg.norm(e0-a0),np.linalg.norm(w0-e0),cuc,getattr(s,'GIAN',1.12))
                 for ten,(u0,v0),(u,v) in((c+'1'+e,(a0,e0),(a,k)),(c+'2'+e,(e0,w0),(k,t))):
                     F0,F1=khung_dot(u0,v0,cuc0),khung_dot(u,v,cuc);l=np.linalg.norm(v-u)/np.linalg.norm(v0-u0);M[ten]=ma(F1@np.diag([l,1/math.sqrt(l),1/math.sqrt(l)])@F0.T,u0,u)
                 if c=='tay':

@@ -1,20 +1,22 @@
 # Bé Dê: đầu to má phính, mảng cam quanh mắt trái của nó, sừng vàng đất có khía, áo đen GOAT, quần bò rộng, tai nghe quàng cổ, dây chuyền.
 # import be_de; d=be_de.dung(long=1); d.dat(1,mieng=SAU_HINH['A'],miT=.4,miP=.4)
 import os;from chung import *
-KEM,CAM,HONG,NAU,MONG=lin('#fff2df'),lin('#c4783f'),lin('#e58a86'),lin('#4a2c1c'),lin('#4b3224')
+KEM,CAM,HONG,NAU,MONG=lin('#ffeacf'),lin('#cd7c34'),lin('#e58a86'),lin('#4a2c1c'),lin('#4b3224')
 CHU=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','src','phong','dela.ttf')
 MAT_=[]
 T_=A(0,-.03,1.47)   # tâm đầu
+RM=.150   # bán kính nhãn cầu
 def dau_sdf(P):
-    f=gop(cau(P,(0,.03,1.575),(.425,.40,.365)),cau(P,(.215,-.115,1.395),(.240,.250,.205)),cau(P,(-.215,-.115,1.395),(.240,.250,.205)),k=.11)
-    f=gop(f,cau(P,(0,-.345,1.360),(.190,.225,.135)),cau(P,(0,-.285,1.265),(.140,.175,.090)),k=.065);f=gop(f,ong(P,(0,-.25,1.60),(0,-.43,1.44),.11,.095),k=.10)
-    for s in(1,-1):f=gop(f,cau(P,(s*.185,-.315,1.70),(.115,.07,.045)),k=.07)
+    # sọ tròn, má phính, mõm nhỏ nhô ra, cằm gọn
+    f=gop(cau(P,(0,.03,1.595),(.430,.400,.360)),cau(P,(.185,-.130,1.405),(.215,.235,.175)),cau(P,(-.185,-.130,1.405),(.215,.235,.175)),k=.15)
+    f=gop(f,cau(P,(0,-.440,1.352),(.150,.175,.108)),cau(P,(0,-.350,1.282),(.115,.175,.072)),k=.065);f=gop(f,ong(P,(0,-.26,1.56),(0,-.53,1.405),.080,.052),k=.08)
     if MAT_:
-        for E in MAT_:f=gop(f,cau(P,E,.124*1.075),k=.075)
+        for E in MAT_:f=gop(f,cau(P,E,RM*1.075),k=.060)
     return f
 def mui_sdf(P):
-    f=gop(cau(P,(0,-.520,1.445),(.074,.044,.040)),cau(P,(0,-.528,1.410),(.032,.036,.038)),k=.03)
-    for q in(1,-1):f=khoet(f,cau(P,(q*.036,-.562,1.430),(.014,.022,.008)),k=.010)
+    # mũi tim nhỏ, nằm thấp sát miệng
+    f=gop(cau(P,(.026,-.594,1.410),(.038,.030,.024)),cau(P,(-.026,-.594,1.410),(.038,.030,.024)),cau(P,(0,-.602,1.388),(.021,.028,.024)),k=.022)
+    for q in(1,-1):f=khoet(f,cau(P,(q*.030,-.626,1.398),(.011,.018,.006)),k=.008)
     return f
 def tren_dau(x,z,lui=0.):
     """điểm trên mặt trước của đầu tại (x,z)"""
@@ -32,7 +34,8 @@ def nep_ao(V):
     for s in(1,-1):   # nếp căng từ nách xuống ngực
         for x,z,g,l in((.225,.93,.9,.10),(.215,.875,.55,.085)):
             u=(V[:,0]*s-x)*math.cos(g)+(V[:,2]-z)*math.sin(g);v=-(V[:,0]*s-x)*math.sin(g)+(V[:,2]-z)*math.cos(g);w+=.012*np.exp(-(u/l)**4-(v/.020)**2)*(V[:,1]<0)
-    return w
+    # túi bụng
+    t=cl((V[:,2]-.640)/.135);ria=.205-.085*ss(.25,1.,t);m=ss(.0,.010,ria-np.abs(V[:,0]))*ss(.640,.650,V[:,2])*ss(.782,.774,V[:,2])*(V[:,1]<0);w=w*(1-.75*m)+m*(.016+.016*ss(.0,.5,t)*ss(1.,.6,t));return w
 def quan_sdf(P):
     f=hop(P,(0,.005,.60),(.255,.200,.11),.10);f=gop(f,cau(P,(0,.01,.54),(.315,.250,.15)),k=.05)
     for s in(1,-1):f=gop(f,ong(P,A(s*.155,.0,.50),A(s*.215,-.015,.190),.178,.205),k=.045)
@@ -66,15 +69,16 @@ def mong_sdf(s):
         return -gop(-r,P[:,2]-.004,k=.012) if False else np.maximum(r,.004-P[:,2])
     return f
 def tai_luoi(s,nu=44,nv=28):
-    """tai lá rủ: gốc hẹp, giữa phình, hơi cuộn; trả lưới kín, mặt trong"""
-    D=duong([(s*.345,-.02,1.685),(s*.46,-.045,1.690),(s*.60,-.085,1.605),(s*.705,-.125,1.455),(s*.755,-.150,1.285)],nu);T=chuan(np.gradient(D,axis=0));u=np.linspace(0,1,nu);w=.132*np.sin(PI*np.minimum(1,u*.80+.17))**.75*(1-ss(.86,1.,u)*.72);t=.020*(1-.35*u);V=[];tr=[];g=np.arange(nv)/nv*2*PI
+    """tai cụp: mọc ngang rồi rủ sát má, đuôi tai tròn to; trả lưới kín, mặt trong"""
+    D=duong([(s*.355,.03,1.735),(s*.455,.005,1.735),(s*.545,-.035,1.640),(s*.580,-.075,1.500),(s*.572,-.110,1.360)],nu);T=chuan(np.gradient(D,axis=0));u=np.linspace(0,1,nu);w=.140*(.40+.60*ss(0,.60,u))*np.sqrt(np.maximum(.02,1-ss(.62,1.03,u)**2.2));t=.022*(1-.35*u);V=[];tr=[];g=np.arange(nv)/nv*2*PI
     for i in range(nu):
-        ra=chuan(A(s*.30,-1.,.20)-(A(s*.30,-1.,.20)@T[i])*T[i]);ng=np.cross(T[i],ra);x=np.cos(g);y=np.sin(g);cu=.42*(1-.4*u[i]);V.append(D[i]+ng*(w[i]*x)[:,None]+ra*(t[i]*y+cu*w[i]*x*x-.25*w[i])[:,None]);tr.append(ss(.0,.5,y)*ss(.97,.70,np.abs(x))*ss(.02,.12,u[i])*ss(1.,.9,u[i]))
+        ra=chuan(A(s*-.05,-1.,.12)-(A(s*-.05,-1.,.12)@T[i])*T[i]);ng=np.cross(T[i],ra);x=np.cos(g);y=np.sin(g);cu=.62*(1-.35*u[i]);V.append(D[i]+ng*(w[i]*x)[:,None]+ra*(t[i]*y+cu*w[i]*x*x-.25*w[i])[:,None]);tr.append(ss(.0,.5,y)*ss(.95,.70,np.abs(x))*ss(.02,.12,u[i])*ss(1.,.93,u[i]))
     V=np.concatenate(V);V=np.r_[V,D[:1],D[-1:]];Q=luoi_o(nu,nv);j=np.arange(nv);k=nu*nv;e=(nu-1)*nv;F=np.r_[Q[:,[0,1,2]],Q[:,[0,2,3]],np.c_[(j+1)%nv,j,np.full(nv,k)],np.c_[e+j,e+(j+1)%nv,np.full(nv,k+1)]];tr=np.r_[np.concatenate(tr),0,0]
     if (phap(V,F)*(V-np.r_[np.repeat(D,nv,0),D[:1],D[-1:]])).sum()<0:F=F[:,::-1]
     return V,F,tr,D
 def sung(s):
-    D=duong([(s*.135,-.02,1.85),(s*.160,-.045,2.00),(s*.240,-.03,2.125),(s*.365,.03,2.175),(s*.475,.11,2.110)],150);u=np.linspace(0,1,150);k=12*u**.88+.18*np.sin(u*23);f=k-np.floor(k);khia=(1-np.exp(-((f-.5)/.5)**8*3)*0-np.exp(-(np.minimum(f,1-f)/.10)**2))*ss(1.,.80,u)+.22*np.sin(k*2*PI*3)*(1-u);r=.084*(1-u)**.62*(1-.05*u)+.005+.0052*khia*(1-.4*u);r=np.where(u<.02,r*.95,r);V,F=ong_cong(D,r,28,det=(1.,.92));return V,F,np.r_[np.repeat(u,28),0,1],np.r_[np.repeat(khia,28),0,0]
+    # sừng mập, uốn ra ngoài rồi vòng về sau, đầu tù, rãnh thưa
+    D=duong([(s*.180,-.02,1.85),(s*.205,-.050,2.01),(s*.275,-.030,2.150),(s*.385,.060,2.205),(s*.475,.180,2.150),(s*.500,.260,2.060)],150);u=np.linspace(0,1,150);k=8.6*u**.92+.12*np.sin(u*17);f=k-np.floor(k);khia=-np.exp(-(np.minimum(f,1-f)/.055)**2)*ss(1.,.90,u);r=.118*(1-.66*u)*np.sqrt(np.maximum(1e-4,1-ss(.86,1.0,u)**2))+.0050*khia*(1-.4*u)+.0016*np.sin(PI*f);r=np.maximum(r,.002);V,F=ong_cong(D,r,28,det=(1.,.92));return V,F,np.r_[np.repeat(u,28),0,1],np.r_[np.repeat(khia,28),0,0]
 # ---------- chất liệu
 def chat_lieu():
     m={}
@@ -82,39 +86,40 @@ def chat_lieu():
     m['tui'],b,nt=vl('trong_mieng',mau='#6a1820',nham=.4,sss=.2,ssss=.02);m['luoi'],b,nt=vl('luoi',mau='#d4606a',nham=.32,sss=.35,ssss=.03,phu=.4,phun=.2);go_ghe(nt,b,nh_(nt,toa(nt),90,2),.25,.002);m['rang'],b,nt=vl('rang',mau='#fff3dc',nham=.18,sss=.25,ssss=.01,phu=.6)
     m['mui'],b,nt=vl('mui',mau='#dc7c78',nham=.34,sss=.3,ssss=.02,phu=.35,phun=.25);go_ghe(nt,b,nh_(nt,toa(nt),120,3),.25,.0015)
     m['mi_den'],b,nt=vl('mi_den',mau='#120a09',nham=.45)
-    m['mat']=vl_mat(trong='#2c1409',sang='#8a4c1c',vien='#0c0504',ban=.60,con=.35)
-    m['sung'],b,nt=vl('sung',nham=.60,sss=.08,ssss=.02,sssr=(1,.6,.3));k=nut(nt,'ShaderNodeAttribute',attribute_name='khia').outputs['Fac'];u=nut(nt,'ShaderNodeAttribute',attribute_name='doc').outputs['Fac'];n=nh_(nt,toa(nt,(1,1,.35)),46,5);c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',k,.62),toan(nt,'MULTIPLY',n,.45)),[(.10,'#4a3018'),(.45,'#8f5f1a'),(.95,'#c98f2e')]);c=nhan_mau(nt,c,dai_mau(nt,u,[(0.,'#d9c3a0'),(.5,'#fff4e0'),(1.,'#c99b62')]),.7);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',n,nh_(nt,toa(nt,(1.,1.,.22)),130,3)),.7,.004)
+    m['mat']=vl_mat(trong='#6a3408',sang='#d8901f',vien='#1c0b04',ban=.56,con=.33);m['dom'],b,nt=vl('dom_sang',mau='#ffffff',phat='#ffffff',phatm=1.6)
+    m['sung'],b,nt=vl('sung',nham=.72,sss=.08,ssss=.02,sssr=(1,.6,.3));k=nut(nt,'ShaderNodeAttribute',attribute_name='khia').outputs['Fac'];u=nut(nt,'ShaderNodeAttribute',attribute_name='doc').outputs['Fac'];n=nh_(nt,toa(nt,(1,1,.6)),13,8);c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',toan(nt,'ADD',k,1.),.62),toan(nt,'MULTIPLY',n,.62)),[(.25,'#5a3510'),(.72,'#a5691a'),(1.0,'#d0962f')]);c=nhan_mau(nt,c,dai_mau(nt,u,[(0.,'#d9c3a0'),(.5,'#fff4e0'),(1.,'#c99b62')]),.7);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',n,nh_(nt,toa(nt,(1.,1.,.22)),130,3)),.7,.004)
     m['mong'],b,nt=vl('mong',nham=.48);n=nh_(nt,toa(nt,(1,1,3)),30,5);nt.links.new(dai_mau(nt,n,[(.3,'#38231a'),(.7,'#6b4a36')]),b.inputs['Base Color']);go_ghe(nt,b,n,.35,.004)
     # áo nỉ đen: mũi đan nhỏ + xù
     m['ao'],b,nt=vl('ao_ni',nham=1.,nhung=.10,nhungn=.6);v=toa(nt);n=nh_(nt,v,9,4);w=nut(nt,'ShaderNodeTexWave',{'Vector':nut(nt,'ShaderNodeMapping',{0:v,'Scale':(1,1,.25)}).outputs[0],'Scale':46.,'Distortion':1.2,'Detail':1.,'Detail Scale':3.},bands_direction='X').outputs[1];w2=nh_(nt,v,340,1);nt.links.new(nhan_mau(nt,'#1c1b1f',dai_mau(nt,n,[(.3,'#a8a4a4'),(.7,'#ffffff')]),.8),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',w,.0),w2),.8,.0022);b.inputs['Specular IOR Level'].default_value=.08
     m['bo'],b,nt=vl('bo_ao',mau='#19181c',nham=.92,nhung=.3);u=nut(nt,'ShaderNodeAttribute',attribute_name='vong').outputs['Fac'];go_ghe(nt,b,toan(nt,'SINE',u),.9,.006)
-    m['chu'],b,nt=vl('chu_theu',mau='#d98f0c',nham=.7,nhung=.0);v=nut(nt,'ShaderNodeTexVoronoi',{'Vector':toa(nt),'Scale':46.},feature='DISTANCE_TO_EDGE').outputs[0];n=nh_(nt,toa(nt),11,6);k=nut(nt,'ShaderNodeMapRange',{0:toan(nt,'SUBTRACT',v,toan(nt,'MULTIPLY',toan(nt,'SUBTRACT',n,.52),.22)),1:.0,2:.022}).outputs[0];nt.links.new(nhan_mau(nt,'#2a2422',dai_mau(nt,n,[(.3,'#c98412'),(.7,'#e6a51f')]),k,'MIX'),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',k,2.),nh_(nt,toa(nt),200,2)),.5,.002)  # in lụa, hơi nứt
-    m['quan'],b,nt=vl('quan_bo',nham=.88,nhung=.25);v=toa(nt);x=nh_(nt,toa(nt,(1,1,.12)),190,2);n=nh_(nt,v,5,5);n2=nh_(nt,v,170,2);cao=nut(nt,'ShaderNodeAttribute',attribute_name='nep').outputs['Fac'];c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',n,.55),toan(nt,'MULTIPLY',cao,.5)),[(.2,'#2b3a50'),(.5,'#47596f'),(.85,'#7d8fa2')]);c=nhan_mau(nt,c,dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',x,.6),toan(nt,'MULTIPLY',n2,.6)),[(.25,'#8f97a4'),(.8,'#ffffff')]),.75);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',x,n2),.5,.003)
-    m['lai'],b,nt=vl('lai_quan',nham=.9);v=toa(nt);n2=nh_(nt,v,150,2);nt.links.new(dai_mau(nt,n2,[(.3,'#7c8c9d'),(.7,'#aeb9c3')]),b.inputs['Base Color']);go_ghe(nt,b,n2,.6,.003)
-    m['chi'],b,nt=vl('chi',mau='#c08a4e',nham=.8)
+    m['chu'],b,nt=vl('chu_theu',mau='#d98f0c',nham=.7,nhung=.0);v=nut(nt,'ShaderNodeTexVoronoi',{'Vector':toa(nt),'Scale':46.},feature='DISTANCE_TO_EDGE').outputs[0];n=nh_(nt,toa(nt),11,6);k=nut(nt,'ShaderNodeMapRange',{0:toan(nt,'SUBTRACT',v,toan(nt,'MULTIPLY',toan(nt,'SUBTRACT',n,.52),.22)),1:-.012,2:.012}).outputs[0];nt.links.new(nhan_mau(nt,'#5a3f1c',dai_mau(nt,n,[(.3,'#c98412'),(.7,'#e6a51f')]),k,'MIX'),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',k,2.),nh_(nt,toa(nt),200,2)),.5,.002)  # in lụa, hơi nứt
+    m['quan'],b,nt=vl('quan_bo',nham=.88,nhung=.25);v=toa(nt);x=nh_(nt,toa(nt,(1,1,.12)),190,2);n=nh_(nt,v,5,5);n2=nh_(nt,v,170,2);cao=nut(nt,'ShaderNodeAttribute',attribute_name='nep').outputs['Fac'];c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',n,.55),toan(nt,'MULTIPLY',cao,.5)),[(.2,'#232e40'),(.5,'#3c4b61'),(.85,'#6d7d90')]);c=nhan_mau(nt,c,dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',x,.6),toan(nt,'MULTIPLY',n2,.6)),[(.25,'#8f97a4'),(.8,'#ffffff')]),.75);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',x,n2),.5,.003)
+    m['lai'],b,nt=vl('lai_quan',nham=.9);v=toa(nt);n2=nh_(nt,v,150,2);nt.links.new(dai_mau(nt,n2,[(.3,'#767f8a'),(.7,'#a3a9b0')]),b.inputs['Base Color']);go_ghe(nt,b,n2,.6,.003)
+    m['chi_den'],b,nt=vl('chi_den',mau='#4a464c',nham=.7);m['chi'],b,nt=vl('chi',mau='#c08a4e',nham=.8)
     m['vang'],b,nt=vl('vang',mau='#e0a32e',kim=1.,nham=.24);go_ghe(nt,b,nh_(nt,toa(nt),60,3),.12,.002)
     m['nhua'],b,nt=vl('vo_tai_nghe',kim=.75,phu=.15,phun=.3);n=nh_(nt,toa(nt),9,7);x=nh_(nt,toa(nt,(1.,1.,14.)),16,4);nt.links.new(dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',n,.7),toan(nt,'MULTIPLY',x,.3)),[(.36,'#35343a'),(.55,'#4b4a50'),(.68,'#8d857a')]),b.inputs['Base Color']);nt.links.new(dai_mau(nt,n,[(.35,'#6a6a6a'),(.7,'#b4b4b4')]),b.inputs['Roughness']);go_ghe(nt,b,x,.15,.002)
     m['mut'],b,nt=vl('dem_da',nham=.42,bong=.4);n=nh_(nt,toa(nt),16,6);v=nut(nt,'ShaderNodeTexVoronoi',{'Vector':toa(nt),'Scale':120.},feature='DISTANCE_TO_EDGE').outputs[0];nt.links.new(dai_mau(nt,n,[(.4,'#141216'),(.62,'#211d20'),(.74,'#5b4636')]),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',v,3.),n),.55,.004);m['day'],b,nt=vl('day_den',mau='#151418',nham=.42)
     return m
 class BeDe(NhanVat):
-    CO_DAU,NHAC_DAU=.93,(0,0,.035)
+    GIAN=1.32   # tay ngắn đầu to: cho tay dãn tới 1,32 lần để với tới mặt
+    CO_DAU,NHAC_DAU=1.02,(0,-.01,-.045)
     def __init__(s,long=1,do=True):
         super().__init__();m=s.vl=chat_lieu();J=s.J;J.update(hong=A(0,.0,.60),bung=A(0,.0,.72),nguc=A(0,.0,.88),co=A(0,.0,1.07),dau=A(0,.02,1.18))
         for e,q in(('T',1),('P',-1)):J.update({'vai'+e:A(q*.215,.0,.995),'khuyu'+e:A(q*.395,.030,.825),'cotay'+e:A(q*.505,-.045,.655),'hang'+e:A(q*.150,.0,.53),'goi'+e:A(q*.186,-.030,.32),'mat'+e:A(q*.215,.0,.10)})
-        s.mac.update(miT=.50,miP=.52,mayT=.0,mayP=.12,tayT=(.175,-.375,.690),tayP=(-.175,-.375,.675),nguc=(.09,0,0),co=(-.02,0,0),dau=(-.05,.055,0),cuoi=-.12,khuyuT=(.9,.35,-.6),khuyuP=(-.9,.35,-.6),chanT=(.215,0,.10,0,.30),chanP=(-.215,0,.10,0,-.24),cotayT=(0,0,0),cotayP=(0,0,0),bantayT=.5,bantayP=.5,cam_day=1.,non=0.);s.NGON={}
+        s.mac.update(miT=.50,miP=.52,mayT=.0,mayP=.12,tayT=(.410,-.150,.640),tayP=(-.410,-.150,.640),nguc=(.09,0,0),co=(-.02,0,0),dau=(-.05,.055,0),cuoi=-.12,khuyuT=(.9,.35,-.6),khuyuP=(-.9,.35,-.6),chanT=(.215,0,.10,0,.30),chanP=(-.215,0,.10,0,-.24),cotayT=(0,0,0),cotayP=(0,0,0),bantayT=.5,bantayP=.5,cam_day=0.,non=0.);s.NGON={}
         s.dau_(long);s.than_(long,do)
         if do:s.do_(long)
     def dau_(s,muc):
         m=s.vl;MAT_.clear();mat_=s.m_=[]
-        for q in(1,-1):p=tren_dau(q*.186,1.555);mat_.append(Mat(p+A(-q*.014,.092,0),.124,A(q*.30,-1,.02),ben=q,mo_tren=50,mo_duoi=-40,nham=-24))
-        MAT_[:]=[M.E for M in mat_];d=s.dm=DauMieng(dau_sdf,T_,A(0,-.56,-.150),c=.190,ban_le=A(0,.02,1.42),cong=-.030,day_moi=.003);V=d.V0;n=d.nmat
+        for q in(1,-1):p=tren_dau(q*.200,1.545);mat_.append(Mat(p+A(-q*.012,.112,0),RM,A(q*.32,-1,.02),ben=q,mo_tren=50,mo_duoi=-40,nham=-24))
+        MAT_[:]=[M.E for M in mat_];d=s.dm=DauMieng(dau_sdf,T_,A(0,-.58,-.138),c=.185,ban_le=A(0,.02,1.42),cong=-.030,day_moi=.003);V=d.V0;n=d.nmat
         # rãnh mũi xuống miệng
-        self_r=lambda P:np.exp(-(P[:,0]/.0085)**2)*ss(1.318,1.332,P[:,2])*ss(1.435,1.41,P[:,2])*(P[:,1]<-.4)
+        self_r=lambda P:np.exp(-(P[:,0]/.0085)**2)*ss(1.322,1.334,P[:,2])*ss(1.41,1.39,P[:,2])*(P[:,1]<-.4)
         # hốc mắt: lùi da vào quanh cầu
         C=np.tile(KEM,(len(V),1))
         def mau(P):
-            C=np.tile(KEM,(len(P),1));k=np.linalg.norm((P-A(.205,-.36,1.560))*A(1,.55,.92),axis=1)+.020*nhieu(P,9,4)+.012*nhieu(P,24,6);C=mix(C,CAM,ss(.198,.172,k)[:,None])
-            g=np.minimum(*[np.linalg.norm((P-A(q*.300,-.33,1.385))*A(1,.7,1.15),axis=1) for q in(1,-1)]);C=mix(C,HONG*.55+KEM*.45,(.30*ss(.135,.03,g))[:,None]);return C
+            C=np.tile(KEM,(len(P),1));k=np.linalg.norm((P-A(.232,-.36,1.545))*A(1.02,.50,.90),axis=1)+.020*nhieu(P,9,4)+.012*nhieu(P,24,6);C=mix(C,CAM,ss(.244,.220,k)[:,None])
+            g=np.minimum(*[np.linalg.norm((P-A(q*.290,-.33,1.360))*A(1,.7,1.15),axis=1) for q in(1,-1)]);C=mix(C,HONG*.55+KEM*.45,(.30*ss(.135,.03,g))[:,None]);return C
         s.mau_mat=mau;C=mau(V);r=d.r*.5;C=mix(C,lin('#a8584e'),.9*self_r(V)[:,None]);C[:n]=mix(C[:n],lin('#8c4a44'),(np.exp(-(r/.0062)**2))[:,None]*.95);C[:n]=mix(C[:n],lin('#e0ab94'),(.20*np.exp(-((r-.02)/.018)**2))[:,None])
         # đẩy da khỏi nhãn cầu + mí
         def tranh(W):
@@ -123,8 +128,8 @@ class BeDe(NhanVat):
             return W
         L=s.dau=Luoi('dau',V,d.F,[m['da'],m['tui']],mau=C,mi=d.mi);L.V0=np.r_[tranh(V[:n]),V[n:]];L.me.attributes['goc'].data.foreach_set('vector',L.V0.astype('f4').ravel());L.bien=lambda p:(lambda W:np.r_[tranh(W[:n]),W[n:]])(d.bien(p['mieng'],p['cuoi'],p['ma'],p['lech']));s.gan(L,'dau')
         def dai(P):
-            x,y,z=P.T;f=.019+.050*ss(-.16,.08,y)+.012*ss(1.36,1.22,z)+.030*ss(1.70,1.84,z);f=f+.022*ss(.30,.42,np.abs(x))*ss(1.62,1.40,z)
-            mg=np.linalg.norm((P-A(0,-.50,1.35))*A(1,.8,1.15),axis=1);f=f*(1-.95*self_r(P));f=mix(f,.013,ss(.22,.10,mg)*(y<-.2));f=f*ss(-.004,.005,mui_sdf(P))
+            x,y,z=P.T;f=.016+.016*ss(-.10,.12,y)+.030*ss(1.72,1.86,z)
+            mg=np.linalg.norm((P-A(0,-.52,1.35))*A(1,.8,1.15),axis=1);f=f*(1-.95*self_r(P));f=mix(f,.011,ss(.22,.10,mg)*(y<-.2));f=f*ss(-.004,.005,mui_sdf(P))
             for M in mat_:q=(P-M.E)@M.R;h=np.hypot(q[:,0],q[:,1])/M.r;b=mix(.74,.83,ss(-.3,.3,q[:,1]/M.r));f=f*np.where(q[:,2]>-.05,ss(b+.12,b+.48,h)*.60+.40*ss(b+.07,b+.13,h),1)
             return f
         # không mọc lông trên môi
@@ -134,16 +139,16 @@ class BeDe(NhanVat):
             if not hasattr(s,'_kd'):s._kd=cKDTree(L.V0)
             _,i=s._kd.query(P);return dai(P)*(.35*ss(.005,.008,rm[i])+.65*ss(.010,.050,rm[i]))
         def chai(P,N):
-            x,y,z=P.T;D=chuan(P-A(0,-.56,1.45))+A(0,.45,-.18);D[:,2]-=.7*ss(.25,.40,np.abs(x));b=(ss(1.33,1.25,z)*(y<-.1))[:,None];D=D*(1-b)+b*np.stack([x*.8,.25+0*x,-1+0*x],1)
+            x,y,z=P.T;D=chuan(P-A(0,-.56,1.41))+A(0,.45,-.18);D[:,2]-=.7*ss(.25,.40,np.abs(x));b=(ss(1.33,1.25,z)*(y<-.1))[:,None];D=D*(1-b)+b*np.stack([x*.8,.25+0*x,-1+0*x],1)
             for M in mat_:k=ss(1.75,1.0,np.linalg.norm(P-M.E,axis=1)/M.r)[:,None];D=mix(D,chuan(P-M.E)*A(1,.6,1),k)
             return D
         if muc:s.them_long(L,dai=dai2,day=lambda P:70000+260000*(P[:,1]<-.02),chai=chai,mau=mau,muc=muc,hat=1,lon=5200,chum=.42,nga=.93,nang=.35,cong=.20,xu=.20,bk=.00068)
         # mái: lọn dài mọc giữa hai sừng, đổ xuống trán
         if muc:
-            def mai(P):x,y,z=P.T;return (.30+.15*nhieu(P,14,5)+.05*ss(-.05,-.16,y))*(1-.38*ss(.06,.19,np.abs(x)))*ss(1.815,1.85,z)*ss(.215,.12,np.abs(x))*ss(.16,.05,y)
-            s.them_long(L,dai=mai,day=300000,chai=lambda P,N:np.stack([P[:,0]*1.2-.55+.55*nhieu(P,8,6),-1+0*P[:,0],.25+.20*nhieu(P,9,8)],1),mau=lambda P:np.tile(KEM*1.02,(len(P),1)),muc=muc,hat=3,lon=150,chum=.80,nga=.80,nang=2.1,cong=.16,xu=.16,bk=.00085,n=10,tranh=dau_sdf)
+            def mai(P):x,y,z=P.T;return (.32+.14*nhieu(P,14,5)+.05*ss(-.05,-.16,y))*(1-.30*ss(.06,.22,np.abs(x)))*ss(1.835,1.87,z)*ss(.26,.18,np.abs(x))*ss(.16,.05,y)
+            s.them_long(L,dai=mai,day=300000,chai=lambda P,N:np.stack([P[:,0]*1.2-.55+.55*nhieu(P,8,6),-1+0*P[:,0],.25+.20*nhieu(P,9,8)],1),mau=lambda P:np.tile(KEM*1.02,(len(P),1)),muc=muc,hat=3,lon=110,chum=.74,nga=.86,nang=2.3,cong=.13,xu=.15,bk=.00085,n=10,tranh=dau_sdf)
         for x in next((q[2] for q in s.mon if q[0] is L),[]):
-            G=(L.V0[x.F[x.t]]*x.b[...,None]).sum(1);yy=np.interp(G[:,2],[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.17,-.13,-.02,.055,.045,-.06,-.21,-.25]);che=ss(-.05,.02,G[:,1]-yy)*.8;x.ep=lambda p,che=che:None if p['non']<.12 else 1-che*min(1,p['non'])
+            G=(L.V0[x.F[x.t]]*x.b[...,None]).sum(1);yy=np.interp(G[:,2],[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.17,-.14,-.05,.00,-.01,-.075,-.135,-.15]);che=ss(-.05,.02,G[:,1]-yy)*.8;x.ep=lambda p,che=che:None if p['non']<.12 else 1-che*min(1,p['non'])
         # nhãn cầu, mí
         for q,M,e in zip((1,-1),mat_,'TP'):
             V,F,g,t=M.cau_mat();B=Luoi('mat'+e,V,F,m['mat'],gocmat=g,vong=t);M0=M;s.gan(B,'dau');B.bien=(lambda M0,V:lambda p:ap(M0.nhin(*p['nhin']),V))(M0,V)
@@ -153,6 +158,12 @@ class BeDe(NhanVat):
             if muc:
                 vi=vien;from scipy.spatial import cKDTree;kd=cKDTree(W);h=np.tile(np.r_[np.zeros(M.na*3),np.repeat(np.linspace(0,1,M.nb-3),M.na)],2)
                 s.them_long(U,dai=(lambda kd,h:lambda P:.016*ss(.01,.10,h[kd.query(P)[1]]))(kd,h),day=330000,chai=lambda P,N,q=q,M=M:chuan(P-M.E-M.R[:,2]*M.r*.9)+A(q*.25,0,0),mau=lambda P:mau(P)*.96,muc=muc,hat=5+q,lon=4000,chum=.3,nga=.93,xu=.2,cong=.2,bk=.0006,n=5)
+            Vd,Fd=[],[];gd=np.arange(24)/24*2*PI
+            for i,(gx,gy,rr) in enumerate(((-.20,.24,.105),(.17,-.20,.050))):Vd+=[[gx,gy]]+[[gx+rr*math.cos(t),gy+rr*math.sin(t)] for t in gd];Fd+=[[25*i,25*i+1+j,25*i+1+(j+1)%24] for j in range(24)]
+            Vd=np.array(Vd)
+            def dom(p,M=M,Vd=Vd):
+                x=Vd[:,0]+p['nhin'][0]*.50;y=Vd[:,1]+p['nhin'][1]*.38;d=np.stack([np.sin(x)*np.cos(y),np.sin(y),np.cos(x)*np.cos(y)],1);return M.E+(d*M.r*1.013)@M.R.T
+            Do=Luoi('dom'+e,dom({**s.MAC}),np.array(Fd),m['dom']);Do.bien=dom;s.gan(Do,'dau')
             def mi_mat(p,M=M,e=e,q=q):
                 a,b=M.mi(p['mi'+e],p['nghieng'],p['miduoi'],p['tron']);V=[]
                 for W,r,x0 in((a,.0062,.030),(b,.0028,.0)):
@@ -160,7 +171,7 @@ class BeDe(NhanVat):
                 return np.concatenate(V)
             Vm=mi_mat({**s.MAC});F1=ong_cong(np.linspace(A(0,0,0),A(1,0,0),M.na),.01,8)[1];K2=len(Vm)//2;Z=Luoi('vien'+e,Vm,np.r_[F1,F1+K2],m['mi_den']);Z.bien=mi_mat;s.gan(Z,'dau')
             # lông mày: mảnh cong bám trán, lông nâu dày
-            u=np.linspace(-1,1,17);nen=np.array([tren_dau(q*(.185+.098*k),1.712-.018*k*k-.012*k*1.) for k in u]);V,F=ong_cong(nen+A(0,-.004,0),.018*(1-np.abs(u)**3*.75),14,det=(1.,.6));tam=nen[8]
+            u=np.linspace(-1,1,17);nen=np.array([tren_dau(q*(.195+.082*k),1.752-.010*k*k-.006*k*1.) for k in u]);V,F=ong_cong(nen+A(0,-.004,0),.0155*(1-np.abs(u)**2.4*.80),14,det=(1.,.6));tam=nen[8]
             Y=Luoi('may'+e,V,F,m['da'],mau=np.tile(NAU,(len(V),1)))
             def bien(p,V=V,tam=tam,e=e,q=q):
                 k=p['may'+e];W=tam+(V-tam)@quay(A(0,-1,0),-q*(p['nghieng']*.42+.0)).T;W=W+A(0,0,.052)*k;C=tam+(np.repeat(nen,14,0)-tam)@quay(A(0,-1,0),-q*p['nghieng']*.42).T+A(0,0,.052)*k;C=np.r_[C,C[:1],C[-14:-13]]
@@ -169,23 +180,23 @@ class BeDe(NhanVat):
             Y.bien=bien;s.gan(Y,'dau')
             if muc:s.them_long(Y,dai=.024,day=420000,chai=lambda P,N,q=q:np.stack([0*P[:,0]+q*1.,0*P[:,0],.25+0*P[:,0]],1),mau=lambda P:np.tile(NAU,(len(P),1)),muc=muc,hat=9+q,lon=3000,chum=.5,nga=.95,bk=.0007,n=5)
         # mũi
-        V,F=luoi_sdf(mui_sdf,(-.1,-.6,1.35),(.1,-.44,1.51),.005);N=Luoi('mui',V,F,m['mui']);N.bien=lambda p,V=V:V+A(0,-.018*p['mieng'][2],.016*p['mieng'][0]+.006*p['cuoi']);s.gan(N,'dau')
+        V,F=luoi_sdf(mui_sdf,(-.1,-.67,1.34),(.1,-.52,1.46),.005);N=Luoi('mui',V,F,m['mui']);N.bien=lambda p,V=V:V+A(0,-.018*p['mieng'][2],.016*p['mieng'][0]+.006*p['cuoi']);s.gan(N,'dau')
         # răng trên, lưỡi
         g=np.linspace(-1,1,60);R=[]
         kh=np.abs(np.sin(g*PI*3));for_=[(-.0,1.),(.012,1.),(.014,.5),(.012,.0),(-.004,.0),(-.004,1.)]
-        for dy,z in for_:R.append(np.stack([.088*np.sin(g*1.15),-.455-.060*np.cos(g*1.15)-dy*1.0+0*g,1.352-.030*(1-z)*(.80+.2*kh)],1))
+        for dy,z in for_:R.append(np.stack([.088*np.sin(g*1.15),-.495-.060*np.cos(g*1.15)-dy*1.0+0*g,1.352-.030*(1-z)*(.80+.2*kh)],1))
         V=np.concatenate(R);F=luoi_o(6,60,False);s.rang=Luoi('rang',V,F,m['rang']);s.rang.bien=lambda p,V=V:V+A(0,-.02*p['mieng'][2]+.03*p['mieng'][2],.020*p['mieng'][0]+.030*p['mieng'][2]);s.gan(s.rang,'dau')
         def luoi_(P):return gop(cau(P,(0,-.40,1.262),(.075,.125,.026)),cau(P,(0,-.30,1.25),(.07,.09,.04)),k=.03)+.010*np.exp(-(P[:,0]/.012)**2)*(P[:,2]>1.262)
-        V,F=luoi_sdf(luoi_,(-.1,-.56,1.19),(.1,-.18,1.32),.007);U=s.luoi=Luoi('luoi',V,F,m['luoi']);U.bien=lambda p,V=V:ap(d.ham(p['mieng'][0]),V+A(0,.045-.03*p['mieng'][2],.045*(1-p['mieng'][0])+.028+.040*p['mieng'][0])+A(0,0,.024*max(0,p['mieng'][1]))*cl((-V[:,1:2]-.25)*4))*A(1-.3*p['mieng'][2],1,1);s.gan(U,'dau')
+        V,F=luoi_sdf(luoi_,(-.1,-.56,1.19),(.1,-.18,1.32),.007);U=s.luoi=Luoi('luoi',V,F,m['luoi']);U.bien=lambda p,V=V:ap(d.ham(p['mieng'][0]),V+A(0,.010-.03*p['mieng'][2],.045*(1-p['mieng'][0])+.028+.040*p['mieng'][0])+A(0,0,.024*max(0,p['mieng'][1]))*cl((-V[:,1:2]-.25)*4))*A(1-.3*p['mieng'][2],1,1);s.gan(U,'dau')
         # tai
         for q,e in((1,'T'),(-1,'P')):
             V,F,tr,D=tai_luoi(q);C=mix(np.tile(KEM,(len(V),1)),mix(lin('#d98682'),lin('#efb9ac'),u_(V,D)[:,None]),tr[:,None]);E=Luoi('tai'+e,V,F,m['da'],mau=C);goc,ngon=D[0],D[-1];s.keo['tai'+e]=('dau',goc,ngon,LoXo(2.3,.30));u=cl(((V-goc)@(ngon-goc))/((ngon-goc)@(ngon-goc)))
             def bien(p,V=V,goc=goc,ngon=ngon,e=e,q=q,u=u):
-                W=uon(V,goc,ngon,s.lx.get('tai'+e,np.zeros(3)),u=u);k=p['tai'];return goc+np.einsum('nij,nj->ni',quay(A(0,-1,0),-q*k*.8*(.45+.55*u)),W-goc) if k else W
+                W=uon(V,goc,ngon,s.lx.get('tai'+e,np.zeros(3)),u=u)+A(-.055*q,-.105,-.015)*(min(1,p['non'])*(1-.35*u))[:,None];k=p['tai'];return goc+np.einsum('nij,nj->ni',quay(A(0,-1,0),-q*k*.8*(.45+.55*u)),W-goc) if k else W
             E.bien=bien;s.gan(E,'dau')
             if muc:
                 from scipy.spatial import cKDTree;kd=cKDTree(V)
-                s.them_long(E,dai=(lambda kd,tr,u:lambda P:(lambda i:mix(.050+.03*u[i],.008,tr[i]))(kd.query(P)[1]))(kd,tr,u),day=140000,chai=lambda P,N,d=chuan(ngon-goc):np.tile(d,(len(P),1)),mau=(lambda kd,tr:lambda P:mix(np.tile(KEM,(len(P),1)),mix(lin('#e29a94'),lin('#f3c6b8'),u_(P,D)[:,None]),tr[kd.query(P)[1]][:,None]))(kd,tr),muc=muc,hat=20+q,lon=2600,chum=.4,nga=.95,nang=.25,cong=.18,bk=.0008)
+                s.them_long(E,dai=(lambda kd,tr,u:lambda P:(lambda i:mix(.030+.026*u[i],.007,tr[i]))(kd.query(P)[1]))(kd,tr,u),day=140000,chai=lambda P,N,d=chuan(ngon-goc):np.tile(d,(len(P),1)),mau=(lambda kd,tr:lambda P:mix(np.tile(KEM,(len(P),1)),mix(lin('#e29a94'),lin('#f3c6b8'),u_(P,D)[:,None]),tr[kd.query(P)[1]][:,None]))(kd,tr),muc=muc,hat=20+q,lon=2600,chum=.4,nga=.95,nang=.25,cong=.18,bk=.0008)
             V,F,u,k=sung(q);s.gan(Luoi('sung'+e,V,F,m['sung'],doc=u,khia=k),'dau')
     def than_(s,muc,do):
         m=s.vl;J=s.J;KE=lambda P:np.tile(KEM,(len(P),1))
@@ -201,7 +212,7 @@ class BeDe(NhanVat):
             if muc:
                 Z=np.array([z for z,_ in dau]);s.them_long(L,dai=lambda P,Z=Z:.030*ss(.034,.046,np.min(np.linalg.norm(P[:,None]-Z[None],axis=2),1)),day=200000,chai=lambda P,N,d=d:np.tile(d,(len(P),1)),mau=KE,muc=muc,hat=40+q,lon=3000,chum=.5,nga=.9,bk=.0008,n=5)
             V,F=luoi_sdf(chan_sdf(q),(q*.215-.16,-.24,-.02),(q*.215+.16,.16,.32),.012);L=Luoi('co_chan'+e,V,F,m['da'],mau=KE(V));s.gan(L,'ban_chan'+e);V2,F2=luoi_sdf(mong_sdf(q),(q*.215-.15,-.32,-.02),(q*.215+.15,.08,.16),.008);s.gan(Luoi('mong_chan'+e,V2,F2,m['mong']),'ban_chan'+e)
-            if muc:s.them_long(L,dai=lambda P:.045*ss(.03,.08,P[:,2])*(P[:,2]<.22),day=120000,chai=lambda P,N:np.stack([0*P[:,0],-.5+0*P[:,0],-1+0*P[:,0]],1),mau=KE,muc=muc,hat=50+q,lon=2000,chum=.6,nang=.3,bk=.001)
+            if muc:s.them_long(L,dai=lambda P:.060*ss(.02,.07,P[:,2])*(P[:,2]<.22),day=120000,chai=lambda P,N:np.stack([0*P[:,0],-.5+0*P[:,0],-1+0*P[:,0]],1),mau=KE,muc=muc,hat=50+q,lon=2000,chum=.6,nang=.3,bk=.001)
         f=lambda P:gop(cau(P,(0,.255,.66),(.052,.062,.060)),cau(P,(0,.30,.70),(.045,.045,.06)),k=.03);V,F=luoi_sdf(f,(-.12,.15,.55),(.12,.4,.82),.012);L=Luoi('duoi',V,F,m['da'],mau=KE(V));goc,ngon=A(0,.2,.64),A(0,.34,.78);s.keo['duoi']=('hong',goc,ngon,LoXo(3.2,.25));L.bien=lambda p,V=V:uon(V,goc,ngon,s.lx.get('duoi',np.zeros(3)));s.gan(L,'hong')
         if muc:s.them_long(L,dai=.075,day=70000,chai=lambda P,N:np.tile(A(0,.5,1),(len(P),1)),mau=KE,muc=muc,hat=60,lon=1200,chum=.6,bk=.0014)
     def do_(s,muc):
@@ -220,12 +231,16 @@ class BeDe(NhanVat):
         dai_bo('bo_gau',(0,-.008,.590),(0,0,1),.300,.248,.075,.020,'hong',m['bo'],64);dai_bo('bo_co',(0,-.012,1.118),(0,-.18,1),.150,.142,.050,.018,'nguc',m['bo'],50)
         for e,q in(('T',1),('P',-1)):
             u=chuan(J['cotay'+e]-J['khuyu'+e]);dai_bo('bo_tay'+e,J['cotay'+e]-u*.020,u,.068,.068,.062,.016,'tay2'+e,m['bo'],30)
-        s.non_(muc)
+        s.non_(muc);R=[(-.120,.774),(-.128,.755),(-.150,.722),(-.188,.690),(-.203,.668),(-.204,.645),(-.10,.643),(0,.643)];R=R+[(-x,z) for x,z in R[-2::-1]]
+        def len_vai(x,z):k=np.where((np.abs(Va[:,0]-x)<.025)&(np.abs(Va[:,2]-z)<.025)&(Va[:,1]<0))[0];return A(x,Va[k,1].min(),z)
+        for i,co in enumerate((.955,.915)):
+            L,w=chi_may(f'chi_tui{i}',s.ao,[len_vai(x*co,.709+(z-.709)*(co-.01)) for x,z in R],m['chi_den'],W,r=.0019);s.gan(L,w)
+        L,w=chi_may('chi_tui_tren',s.ao,[len_vai(x,.766) for x in(-.11,-.05,0,.05,.11)],m['chi_den'],W,r=.0019);s.gan(L,w)
         # chữ GOAT thêu nổi, ôm theo ngực
         ft=bpy.data.fonts.load(CHU);cu=bpy.data.curves.new('goat','FONT');cu.body='GOAT';cu.font=ft;cu.size=.150;cu.align_x='CENTER';cu.extrude=.0022;cu.bevel_depth=.0014;cu.bevel_resolution=2;o=bpy.data.objects.new('goat',cu);bpy.context.scene.collection.objects.link(o)
         md=o.modifiers.new('r','REMESH');md.mode='VOXEL';md.voxel_size=.0032;bpy.context.view_layer.update();me=o.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh();me.calc_loop_triangles();P=np.zeros(len(me.vertices)*3);me.vertices.foreach_get('co',P);P=P.reshape(-1,3);T=np.zeros(len(me.loop_triangles)*3,'i4');me.loop_triangles.foreach_get('vertices',T);T=T.reshape(-1,3);bpy.data.objects.remove(o)
         from scipy.spatial import cKDTree
-        P=P*A(.86,1.22,1);x=P[:,0];z=P[:,1]+.782;Vt=Va[(Va[:,1]<-.05)&(np.abs(Va[:,0])<.30)];k,i=cKDTree(Vt[:,[0,2]]).query(np.c_[x,z],k=6);w=1/(k+.004);w/=w.sum(1,keepdims=True);y=(Vt[:,1][i]*w).sum(1);V=np.stack([x,y-P[:,2]-.0035,z],1);_,i=cKDTree(Va).query(V,k=5);s.gan(Luoi('chu',V,T,m['chu']),{b:w_[i].mean(1) for b,w_ in s.Wao.items()})
+        P=P*A(.84,1.12,1);x=P[:,0];z=P[:,1]+.803;Vt=Va[(Va[:,1]<-.05)&(np.abs(Va[:,0])<.30)];k,i=cKDTree(Vt[:,[0,2]]).query(np.c_[x,z],k=6);w=1/(k+.004);w/=w.sum(1,keepdims=True);y=(Vt[:,1][i]*w).sum(1);V=np.stack([x,y-P[:,2]-.0035,z],1);_,i=cKDTree(Va).query(V,k=5);s.gan(Luoi('chu',V,T,m['chu']),{b:w_[i].mean(1) for b,w_ in s.Wao.items()})
         if muc==2:s.them_long(s.ao,dai=.0050,day=190000,chai=lambda P,N:np.tile(A(0,0,-1),(len(P),1)),mau=lambda P:np.tile(lin('#2a272c'),(len(P),1)),muc=1,hat=70,lon=200,chum=.0,nga=.8,xu=.5,bk=.00042,n=4)
         # quần
         f=quan_sdf;V,F=luoi_sdf(f,(-.54,-.36,.04),(.54,.36,.74),.0115);N=huong_sdf(f,V);V=V+N*nep_quan(V)[:,None];N=phap(V,F);n_=-gu(V,F,N);W=trong_so(V,[('hong',(0,0,.60),(0,0,.68),.27),*[x for e,q in(('T',1),('P',-1)) for x in(('chan1'+e,J['hang'+e]+A(0,0,-.03),J['goi'+e],.17),('chan2'+e,J['goi'+e],J['mat'+e],.18))]],6);Q=s.gan(Luoi('quan',V,F,m['quan'],nep=.5+cl(n_*14,-.5,.5)),W);k=0
@@ -238,7 +253,7 @@ class BeDe(NhanVat):
             L=dai_bo('lai'+e,(q*.217,-.014,.140),(q*-.10,0,1),.192,.192,.092,.030,'chan2'+e,m['lai'],0,phinh=.008);L.V0=L.V0+huong_ngang(L.V0,A(q*.217,-.014,0))*(.007*np.sin(np.arctan2(L.V0[:,1],L.V0[:,0]-q*.217)*5+L.V0[:,2]*40))[:,None]
             g=np.arange(48)/48*2*PI;Vc=np.concatenate([np.c_[q*.215+r*np.cos(g),-.014+r*np.sin(g),np.full(48,z)] for r,z in((.001,.205),(.10,.200),(.196,.165))]);s.gan(Luoi('lot_ong'+e,Vc,luoi_o(3,48),m['quan'],nep=np.full(len(Vc),.05)),'chan2'+e)  # bịt ống quần
         # dây chuyền
-        n=46;g=np.arange(n)/n*2*PI;v=np.c_[.158*np.sin(g)*(1+.05*np.cos(g)),-.150*np.cos(g)-.06*ss(.2,1,np.cos(g))-.012,1.155-.105*np.maximum(0,np.cos(g))**1.6-.02*np.cos(g)];kd=cKDTree(np.r_[Va]);
+        n=46;g=np.arange(n)/n*2*PI;v=np.c_[.158*np.sin(g)*(1+.05*np.cos(g)),-.150*np.cos(g)-.06*ss(.2,1,np.cos(g))-.012,1.158-.072*np.maximum(0,np.cos(g))**1.6-.02*np.cos(g)];kd=cKDTree(np.r_[Va]);
         for i in range(n):
             if v[i,2]<1.12:
                 p=Va[(np.abs(Va[:,0]-v[i,0])<.02)&(np.abs(Va[:,2]-v[i,2])<.02)&(Va[:,1]<0)]
@@ -261,6 +276,7 @@ class BeDe(NhanVat):
         def day_(s_,p,M):
             a=ap(M['nguc'],A(-.235,-.10,1.03)[None])[0];tp=s.diem('taT' if False else 'tayP');tt=s.diem('tayT');g=(tp+tt)/2;k=p['cam_day'];tu=ap(M['hong'],A(-.20,-.27,.60)[None])[0];D=duong([a,ap(M['nguc'],A(-.225,-.27,.93)[None])[0],mix(ap(M['nguc'],A(-.20,-.36,.80)[None])[0],tp,.35)+A(-.02,-.03,.0),tp+A(-.02,-.012,.03),tp+A(.02,-.02,-.02),g+A(-.05,-.045,-.155),g+A(.045,-.05,-.165),tt+A(-.012,-.025,-.03),tt+A(.02,-.01,.03),tt+A(.0,-.05,.055)],160)
             if k<1:Z=duong([a,a+A(-.03,-.09,-.08),mix(a,tu,.55)+A(-.03,-.10,-.02),tu+A(-.01,-.05,-.03),tu+A(.02,-.055,-.10),tu+A(.05,-.03,-.03),tu+A(.05,.03,.0)],160);D=mix(Z,D,k)
+            L.o.hide_render=k<.5
             V,_=ong_cong(D,.0085,10);L.dat(V)
         s.rieng(day_)
     def non_(s,muc):
@@ -271,10 +287,10 @@ class BeDe(NhanVat):
             for i in range(39):u=abs(i/19-1);r=np.minimum(r,ong(P,D[i],D[i+1],.040+.050*(1-u**2),.040+.050*(1-(abs((i+1)/19-1))**2)))
             f=gop(r,cau(P,(0,.265,1.02),(.185,.085,.155)),k=.09);return khoet(f,cau(P,(0,.17,1.24),(.17,.12,.10)),k=.05)
         V,F=luoi_sdf(xep,(-.36,-.27,.80),(.36,.42,1.32),.0115);N=huong_sdf(xep,V);g=np.arctan2(V[:,0],V[:,1]+.02);w=.012*np.sin(V[:,2]*62+3*np.cos(g*1.5)+3*nhieu(V,5,9))*(.5+.5*nhieu(V,4,3))-.022*np.exp(-((V[:,2]-1.165-.02*np.cos(g*2))/.012)**2)*(V[:,1]>-.1);V=V+N*w[:,None];s.non0=s.gan(Luoi('non_xep',V,F,m['ao']),'nguc')
-        mep=lambda x,z:np.interp(z,[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.17,-.13,-.02,.055,.045,-.06,-.21,-.25])
+        mep=lambda x,z:np.interp(z,[1.05,1.20,1.36,1.52,1.68,1.80,1.90,2.0],[-.17,-.14,-.05,.00,-.01,-.075,-.135,-.15])
         def trum(P):
-            f=gop(cau(P,(0,.045,1.60),(.425,.41,.375)),cau(P,(0,.06,1.40),(.40,.36,.25)),cau(P,(0,.27,1.80),(.20,.20,.18)),k=.12);f=gop(f,ong(P,(0,.0,1.12),(0,.0,1.25),.24,.30),k=.10);return f
-        def vo(P):v=np.abs(trum(P)-.062)-.013;e=mep(P[:,0],P[:,2])-P[:,1];v=gop(v,np.hypot(trum(P)-.062,e)-.022,k=.015);return np.maximum(np.maximum(v,e-.02),1.09-P[:,2])
+            f=gop(cau(P,(0,.045,1.575),(.435,.42,.385)),cau(P,(0,.06,1.38),(.40,.36,.25)),cau(P,(0,.28,1.80),(.20,.20,.18)),k=.12);f=gop(f,ong(P,(0,.0,1.12),(0,.0,1.25),.24,.30),k=.10);return f
+        def vo(P):v=np.abs(trum(P)-.066)-.019;e=mep(P[:,0],P[:,2])-P[:,1];v=gop(v,np.hypot(trum(P)-.066,e)-.034,k=.018);return np.maximum(np.maximum(v,e-.02),1.09-P[:,2])
         V,F=luoi_sdf(vo,(-.56,-.42,1.05),(.56,.58,2.10),.014,1);N=huong_sdf(trum,V);w=.016*np.sin(V[:,2]*30+4*nhieu(V,3.5,5)+2*V[:,1])*ss(1.62,1.25,V[:,2])*ss(-.1,.1,V[:,1]-mep(V[:,0],V[:,2]))+.012*nhieu(V,5,7);V=V+N*w[:,None];w=ss(1.12,1.34,V[:,2]);L=s.non1=Luoi('non_trum',V,F,m['ao'],vong=V[:,2]*0)
         def bien(p,V=V):
             k=p['non'];g=(1-min(1,k))*1.75;W=V+A(0,-.10,-.06)*(max(0,k-1)/.3*ss(1.5,1.9,V[:,2]))[:,None]
@@ -313,6 +329,8 @@ NET=dict(
  khoai=dict(miT=1.,miP=1.,miduoi=.8,mayT=.7,mayP=.7,nghieng=.10,mieng=(.62,.75,0),cuoi=.95,ma=.7,tai=.35,dau=(-.16,.10,0)),
  buon=dict(miT=.46,miP=.46,nhin=(.0,-.55),mayT=.30,mayP=.30,nghieng=1.05,mieng=(0,-.10,.05),cuoi=-1.,tai=-.45,dau=(.16,.10,0)),
  quyet_tam=dict(miT=.24,miP=.24,miduoi=.45,nhin=(0,.10),mayT=-.75,mayP=-.75,nghieng=-.75,mieng=(0,.15,0),cuoi=.12,tai=.15,dau=(.10,0,0)),
+ quyet=dict(miT=.20,miP=.20,miduoi=.10,nhin=(.55,-.05),mayT=-1.0,mayP=-1.0,nghieng=-1.15,mieng=(0,-.1,0),cuoi=-.45,tai=-.05,dau=(.10,0,.10)),
+ cuoi_het=dict(miT=.34,miP=.40,miduoi=.85,nhin=(.45,-.25),mayT=.55,mayP=.75,nghieng=.10,mieng=(.86,.55,0),cuoi=1.,ma=.8,tai=.55,dau=(-.20,.10,0)),
  dang_song=dict(miT=.16,miP=.20,miduoi=.45,tron=.0,nhin=(0,.05),mayT=-.25,mayP=.40,nghieng=-.45,mieng=(.13,.60,0),cuoi=.75,ma=.35,tai=.45,dau=(-.06,.06,0)),
  ngap=dict(miT=1.,miP=1.,mayT=.75,mayP=.75,nghieng=.45,mieng=(.92,-.25,.22),cuoi=-.1,tai=-.30,dau=(-.26,.08,0)))
 def tron_net(a,b,t):
@@ -322,6 +340,8 @@ def tron_net(a,b,t):
     return r
 _NGHI={**NhanVat.MAC,'miT':.5,'miP':.52,'mayT':0.,'mayP':.12,'cuoi':-.12,'dau':(-.05,.055,0)}
 # ---------- tư thế thân (ghép với NET). Đồ cầm nằm đúng chỗ ghi trong CHOI, MAM
+CHOI_NGAP=((-.60,-.20,.02),(-.385,-.13,1.02))
+CHOI_DUNG=((.62,-.16,.02),(.475,-.115,1.02))
 CHOI_QUET=((-.42,-.62,.02),(.09,-.40,1.10))
 CHOI=((-.30,-.46,.02),(-.13,-.44,1.13))   # chân chổi, đầu cán lúc chống
 TU_THE=dict(
@@ -329,6 +349,10 @@ TU_THE=dict(
  chong_choi=dict(non=1.,cam_day=0,namT=(-.142,-.442,1.075),namP=(-.165,-.443,.93),bantayT=.8,bantayP=.8,nguc=(.20,.05,0),bung=(.05,0,0),hong=(0,.05,0),dich_hong=(-.02,.03,-.02),chanP=(-.20,.02,.10,0,-.15),chanT=(.26,.05,.10,0,.45)),
  quet=dict(non=1.,cam_day=0,namT=(.05,-.42,.98),namP=(-.12,-.44,.70),bantayT=.8,bantayP=.8,nguc=(.26,0,-.15),hong=(.06,0,-.1),chanT=(.24,-.14,.10,0,.3),chanP=(-.22,.12,.10,0,-.3)),
  dung_mam=dict(cam_day=0,dich_hong=(0,.03,-.10),hong=(.10,0,.55),nguc=(.12,-.10,-.35),tayT=(.62,-.12,1.02),tayP=(-.58,.10,.86),khuyuT=(.2,.6,-.7),khuyuP=(-.2,.6,-.7),bantayT=.05,bantayP=.05,chanT=(.185,-.10,.125,0,.9),chanP=(-.165,.09,.125,0,.2)),
+ ngap_choi=dict(non=1.,tayP=(-.46,-.40,.78),khuyuP=(-1.,.15,.55),cotayP=(.5,0,0),bantayP=.35,tayT=('dau',(.15,-.62,1.255)),khuyuT=(.9,-.2,-.7),bantayT=.85,hong=(0,-.05,.05),bung=(0,-.05,0),nguc=(-.02,-.06,.06),dich_hong=(.03,0,-.01),chanT=(.24,-.06,.10,0,.45),chanP=(-.19,.03,.10,0,-.2)),
+ do_mam=dict(non=1.,tayP=(-.56,-.20,1.33),khuyuP=(-.8,.5,-.6),cotayP=(-.9,0,0),bantayP=.15,namT=(.505,-.125,.80),khuyuT=(.9,.6,.0),bantayT=.85,hong=(0,.07,.0),nguc=(.02,-.08,-.12),dich_hong=(.05,0,-.01),chanT=(.25,.03,.10,0,.55),chanP=(-.20,-.08,.10,0,-.10)),
+ keo_non=dict(non=.72,tayP=('dau',(-.50,-.13,1.60)),khuyuP=(-.9,-.3,-.6),bantayP=.9,nguc=(.14,0,.10)),
+ ngoi_mam=dict(dich_hong=(-.02,.13,-.27),hong=(.55,.05,.20),bung=(.12,0,0),nguc=(.22,.08,-.15),co=(-.25,0,0),namT=(.17,-.40,.085),khuyuT=(.9,-.1,.2),bantayT=.5,tayP=('nguc',(-.74,.18,1.10)),khuyuP=(-.3,.6,-.7),bantayP=.2,chanT=(.21,.03,.125,0,.7),chanP=(-.19,-.13,.125,0,-.25)),
  chong_tay=dict(cam_day=0,goc=(0,0,.10,0),lan=(-.15,-1.40,.0),namP=(-.47,-.06,.035),khuyuP=(-.5,.6,.2),co=(0,.30,0),dau=(-.05,.40,0),tayT=('nguc',(.62,-.18,1.12)),khuyuT=(.6,.4,-.6),bantayT=.0,bantayP=.0,chanT=('hong',(.52,-.20,.30),.2,.5),chanP=('hong',(-.02,-.42,.16),-.4,-.1),goiT=(.6,-1,.2),goiP=(-.3,-1,.3),bung=(.15,0,.15)))
 
 # ---------- chuyển động mẫu: hàm(t giây)->thông số. d.dien(lambda k:di_bo(k/24),0,99)
