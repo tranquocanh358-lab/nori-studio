@@ -27,7 +27,7 @@ for bar in range(5):
         if bar in(2,4) or (bar in(1,3) and r>=2): am_.append((b0+r,m+12,.24))
         if bar in(2,4): sao_.append((b0+r,m+12,.2))
 for i,(r,m) in enumerate(((52,70),(52.5,70),(52.75,72),(53.25,74),(53.5,77),(54.5,72),(54.75,74),(55.25,76),(55.5,79),(56,79),(56.5,79),(56.75,81),(57.25,82),(57.5,84))): ga_.append((r,m)); am_.append((r,m+12 if m<80 else m,.22))
-NHIP=dict(den=den,dep=dep_,ngan=[b for b,_ in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.5,30],goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
+NHIP=dict(den=den,dep=dep_,ngan=[[b,m] for b,m in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.5,30],goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
 if sys.argv[1]=='nhip': json.dump(NHIP,open(sys.argv[2],'w')); print('đã viết nhịp'); sys.exit()
 BUS={k:np.zeros((2,NN)) for k in('nhac','tram','trong','do_','le')}; SO={}
 def add(s,b,g=1,pan=0,bus='le',lac=0):
