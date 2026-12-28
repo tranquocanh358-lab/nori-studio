@@ -1,6 +1,6 @@
 # Ba bài đăng cho trang "Trạm 0đ"
 
-Chủ kênh tự đăng trên trang Đồ Nghề Quán hoặc tường cá nhân. **Không đăng lên Mùi Aura.** Mỗi bài một ngày, không dán cùng lúc vào nhiều nhóm, nhóm nào cấm quảng cáo thì bỏ qua.
+Đăng trên Trang Facebook riêng "Trạm 0 Đồng". **Không đăng lên Mùi Aura.** Mỗi bài một ngày, không dán vào nhóm cấm quảng cáo. Ảnh ở `dang/`.
 
 - Trang đã lên mạng 29/12. Giữ dòng "Quảng cáo" ở **đầu bài**, đừng đẩy xuống bình luận.
 - Giá đọc ngày 28/12/2026. Mở lại [bảng giá](https://ladipage.vn/banggia) trước khi đăng, giá đổi thì sửa bài và trang.
