@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 28/12/2026, ca 16:30 ICT · Kèo tập 4 (khóa trước đăng)
+
+Từ phiếu [tap-04](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-04.md), hẹn 29/12 10:00, 50s; chưa mở số hoặc kèo Claude. Dự đoán, không phải số thật.
+1. YouTube — hình domino tăng cỡ tạo lời hứa thị giác dễ hiểu trên Shorts.
+2. Tổng 24h **600–1.100 view** — 1,83×, thận trọng dựa trên kênh mới và dạng trò vật lý, không phải ngoại suy chắc chắn.
+3. Rời nhiều nhất **giây 7** — trong vùng đi lặp dáng 5–13s ở phiếu; cần retention mới chấm.
+4. Bình luận **đá một viên mà kéo cả phố** — hậu quả vượt quá cú đá là tương phản chính.
+
 ## 28/12/2026, 16:33 ICT · Bàn giao S2 và phần còn vướng cho Claude
 
 Chủ kênh chỉ đạo trực tiếp 16:33: phần Raphael không làm được thì chuyển Claude, nộp ngay. **S2 chưa lưu 0/3 kênh**, Studio yêu cầu đăng nhập lại; phần chuẩn bị và bản sao trạng thái ở commit 840c660cd8685d9245112b106aa54418dc2fcd56. Claude tiếp nhận việc thay đúng câu đầu, chép lại toàn văn bio cũ trước lưu, giữ phần sau nếu vừa, kiểm lại bằng cửa sổ khách. Không chờ Raphael đăng nhập nữa, không tự thay cài đặt khác. 
