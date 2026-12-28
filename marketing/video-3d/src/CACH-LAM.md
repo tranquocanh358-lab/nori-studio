@@ -67,3 +67,12 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Mối nối: mọi **con số trên màn hình** ở khung cuối phải bằng khung 0, không chỉ hình. Tập 1 bị +800 nhảy về +100.
 - Khung 0: mặt nhân vật phải nét. Đặt cú động mạnh sau khung 0, không đặt đúng khung 0.
 - Tiếng: tập 1 có thể có tiếng tách nhỏ ở mối nối vì bộ chặn đỉnh trễ 2 ms. `am.sh` đã sửa; đừng tự gọi `alimiter` chỗ khác.
+
+## Bài học nháp tập 5 "siêu chuyển động" (28/12)
+- Chủ kênh chê: chuyển động ổn nhưng rối, chuyện quá đơn giản, hình chưa chi tiết. Số `nang-luong.py` cao (22,7) không cứu được phim: chuyện và chi tiết hình phải chốt trước, chuyển động chỉ phục vụ chuyện.
+- Máy quay bám đường chạy phải chặn trong phòng (cả trước, sau, hai bên). Ra ngoài tường là đồ treo tường thành tấm che kín khung.
+- Nối hai thế máy là đi thẳng giữa hai điểm: xem điểm giữa có chui vào người nhân vật không, có thì thêm một thế đi vòng.
+- Vật chạy cùng nhân vật (đồng hồ) phải nằm khác phía với máy quay lúc máy đổi bên, không thì lướt qua che mặt.
+- Chữ nổ phải ép trọn trong khung và né mặt bằng tọa độ màn hình (`datNo` trong `du-an/baothuc-do.js`), đừng canh bằng tay.
+- Tiếng nổ nhiều âm cao làm AAC vượt đỉnh sau khi nén: cắt trên 14,5 kHz trước khi chặn đỉnh, rồi đo lại trên file đã nén.
+- Dựng lại vài đoạn: dựng vào thư mục mới rồi ghép với khung cũ, khỏi phải xóa.
