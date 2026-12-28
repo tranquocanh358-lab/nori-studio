@@ -12,8 +12,30 @@ HOANG = dict(SUONG, nen=1.16, dau=(4, -8, 8), miT=0, miP=0, ma=0, mayT=1, mayP=1
 LOI = [(25.42, .16), (25.62, .14), (25.80, .20), (26.10, .18), (26.32, .22)]   # nhịp các tiếng trong câu thoại
 
 
+def _bao():
+    """Độ to của câu thoại theo từng khung hình (0..1), đọc từ đúng lượt thu đã chọn."""
+    import json, numpy as np, soundfile as sf
+    T_ = os.path.join(H, 'tieng/te-47')
+    chon = json.load(open(os.path.join(T_, 'chon.json')))
+    k = chon['8'] if isinstance(chon, dict) else chon[8]
+    ten = k if isinstance(k, str) else '08-vit-%d.flac' % k
+    x, r = sf.read(os.path.join(T_, os.path.basename(ten)))
+    x = x.mean(1) if x.ndim > 1 else x
+    co = np.abs(x) > .02 * np.abs(x).max()
+    x = x[np.argmax(co):len(x) - np.argmax(co[::-1])]             # cắt lặng hai đầu như am47
+    n = max(1, int(r / FPS))
+    e = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x), n)])
+    return np.clip(e / np.percentile(e, 92), 0, 1) ** .8
+
+
+BAO = []
+
+
 def ha(t):
-    return max([0] + [math.sin(math.pi * (t - a) / b) for a, b in LOI if a <= t < a + b])
+    if not len(BAO):
+        BAO.extend(_bao())
+    i = int(round((t - 25.4) * FPS))
+    return float(BAO[i]) if 0 <= i < len(BAO) else 0.
 
 
 def dung():

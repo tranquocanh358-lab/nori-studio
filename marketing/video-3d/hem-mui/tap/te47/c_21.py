@@ -15,7 +15,7 @@ def duong_di(t):
     tb = duong.VIT.moc('bay')[0]
     th = duong.VIT.moc('lao_toi_loa')[0]
     if t <= NHAY:
-        return tb - (NHAY - t) * .85
+        return tb - (NHAY - t) * .36
     return tb + (th - tb) * (t - NHAY) / (DAP - NHAY)
 
 
@@ -35,6 +35,9 @@ def dat_tren_van(v, cho, d, khung, cao_them=0.):
 def dung():
     global C
     C = Canh(['vit'])
+    C.S.view_settings.exposure = .85
+    for o in C.den:
+        o.data.energy *= 1.5
     return C
 
 
@@ -51,5 +54,7 @@ def dat(t):
     # máy thấp bên trái, theo Vịt; ba ghế trôi qua dưới bụng
     vi = mix((-1.55, -6.4, .42), (-1.10, -5.55, .32), muot(21, NHAY, t))
     vi = vi.lerp(V((-1.25, -4.3, .38)), muot(23.0, DAP, t))
+    gan = 1 - muot(NHAY - .1, NHAY + .5, t)          # lấy đà: máy bên hông, sát, sau lưng Vịt là cột vẽ và đèn
+    vi = vi.lerp(p + V((-1.85, -.75, .16)), gan)
     C.quay(vi, p + V((0, 0, .42)), mm=31 + 5 * muot(NHAY, 23.4, t), lac=-3 * muot(NHAY, 23.2, t) * (1 - muot(24.0, DAP, t)))
     C.roi(p + V((0, 0, 0)))
