@@ -498,7 +498,7 @@ class Vit(goc.Vit):
         K = D @ T(*k) @ Q((48 * min(1, mo), 0, 0))
         s.moduoi.matrix_world = K @ T(*(-k))
         s.luoi.matrix_world = K @ T(0, -.006, .004) @ M.Diagonal((.74, .82, 1, 1))
-        s.luoi.hide_render = mo < .22
+        s.luoi.hide_render = mo < .4         # ngậm hay hé thì giấu lưỡi
         # họng: bầu tối che phần mặt giữa hai hàm, cao theo độ há
         h = .004 + .052 * min(1, mo)
         zc = k.z - h * .9
@@ -739,6 +739,30 @@ class Vit(goc.Vit):
             f.moi()
             f.o.matrix_world = f.da.matrix_world
 
+    def _dat_van_duoi_chan(s):
+        """Đặt ván theo hai bàn chân đã tạo dáng, mặt ván đỡ đúng lòng bàn chân."""
+        bpy.context.view_layer.update()
+        n = sum((f['ban'].matrix_world.to_3x3().normalized() @ V((0, 0, 1)) for f in s.chan), V()).normalized()
+
+        def long_ban(g):
+            # tâm lòng bàn chân: giữa phần màng, hạ xuống điểm thấp nhất dọc theo pháp tuyến
+            ds = [o.matrix_world @ v.co for o in [g, *g.children_recursive] if o.type == 'MESH' for v in o.data.vertices]
+            tam = V([(min(p[i] for p in ds) + max(p[i] for p in ds)) / 2 for i in range(3)])
+            return tam + n * (min(p.dot(n) for p in ds) - tam.dot(n))
+        a, b = (long_ban(f['ban']) for f in s.chan)
+        if a.x > b.x:
+            a, b = b, a
+        x = (b - a).normalized()
+        n = (n - x * n.dot(x)).normalized()
+        if s.van is None:
+            s.van = VAN.dung()
+        bpy.context.view_layer.update()
+        nguoc = s.van.matrix_world.inverted()
+        cao = max((nguoc @ o.matrix_world @ v.co).z for o in s.van.children_recursive if o.type == 'MESH'
+                  for v in o.data.vertices if abs((nguoc @ o.matrix_world @ v.co).x) < 2.5)
+        R = M((x, n.cross(x), n)).transposed().to_4x4()
+        s.van.matrix_world = T(*((a + b) / 2 - n * (cao * .072 + .004))) @ R @ M.Scale(.072, 4)
+
     def _keo_ao(s, keo):
         """Ai đó túm gáy: vải quanh gáy bị kéo nhọn lên."""
         if keo == getattr(s, '_keo', 0):
@@ -760,7 +784,7 @@ class Vit(goc.Vit):
     def dat(s, khung, goc=(0, 0, 0, 0), hong=(0, 0, 0), bung=(0, 0, 0), nguc=(0, 0, 0), co=(0, 0, 0), dau=(0, 0, 0), nen=1.,
             tayT=(.215, -.03, .27), tayP=(-.245, -.075, .50), chanT=(.095, -.01, 0), chanP=(-.095, -.01, 0),
             bantayT=.45, bantayP=.75, nhin=(0, 0), miT=.3, miP=.3, mayT=0., mayP=0., nghieng=0., mieng=(0, 0, 0), ma=0.,
-            goT=0., goP=0., xoay_chanT=16., xoay_chanP=-16., duoi=(0, 0), van=None, nga=(0, 0), vuon=1., vuon_chan=1., xoe=.3, keo=0.):
+            goT=0., goP=0., xoay_chanT=16., xoay_chanP=-16., duoi=(0, 0), van=None, nga=(0, 0), vuon=1., vuon_chan=1., xoe=.3, keo=0., tren_van=False, khoanh=0.):
         """Như mốc 1. duoi = (nhấc, quật ngang) độ, tính sẵn bằng lò xo. van: Matrix đặt ván (đơn vị ván), None = dựng bên tay phải."""
         thao(s)
         G = T(*goc[:3]) @ Q((0, 0, goc[3])) @ T(0, 0, .35) @ Q((nga[0], nga[1], 0)) @ T(0, 0, -.35)
@@ -811,7 +835,7 @@ class Vit(goc.Vit):
         for d, dich, nam in zip(s.tay, (tayP, tayT), (bantayP, bantayT)):
             b = d['b']
             vai = N @ V((b * .122, .008, .428))
-            khuyu, co_tay = ik(vai, G @ V(dich), s.CANH * vuon, s.CANG * vuon, goc_R @ V((b, .5, -.15)))
+            khuyu, co_tay = ik(vai, G @ V(dich), s.CANH * vuon, s.CANG * vuon, goc_R @ V((b, .5 - 1.3 * khoanh, -.15 - .6 * khoanh)))
             t = (khuyu - vai).normalized()
             mep = vai.lerp(khuyu, .6)
             u = t.orthogonal().normalized()
@@ -881,6 +905,8 @@ class Vit(goc.Vit):
                 f.o.matrix_world = f.da.matrix_world
             s._to_tay_dat()
         neo(s, goc, nen)
+        if tren_van:
+            s._dat_van_duoi_chan()
 
 
 # ---------- bộ có sẵn cho người diễn ----------
@@ -903,9 +929,9 @@ DANG = {
     'te': dict(goc=(0, 0, .17, 24), nga=(-52, -12), hong=(-14, 10, 0), nguc=(10, -8, 12), dau=(26, -16, -10), nen=1.14, vuon=1.35, vuon_chan=1.9, xoe=.75,
                tayT=(.38, -.04, .60), tayP=(-.34, -.12, .66), bantayT=0, bantayP=0, chanT=(.19, -.27, .20), chanP=(-.07, -.29, .11),
                goT=45, goP=25, nhin=(-.1, -.3), miT=0, miP=0, mayT=1, mayP=1, mieng=(1., .15, .1), van=_van_chan(-.34, -.10, .20, 50, 30)),
-    'bay': dict(goc=(0, 0, .30, -34), nga=(14, 8), nen=.83, hong=(-16, 6, 0), bung=(18, 0, 0), nguc=(16, -10, -10), dau=(-30, 12, 22), xoe=.7, vuon=1.4,
+    'bay': dict(goc=(0, 0, .30, -34), nga=(14, 8), nen=.83, hong=(-16, 6, 0), bung=(6, 0, 0), nguc=(12, -10, -10), dau=(-30, 12, 22), xoe=.7, vuon=1.4,
                 tayT=(.30, .20, .40), tayP=(-.29, .24, .30), bantayT=0, bantayP=0, chanT=(.14, -.06, .01), chanP=(-.13, .03, .01), vuon_chan=1.25,
-                miT=.1, miP=.1, mayT=-.7, mayP=-.7, mieng=(.8, 1., 0), ma=.45, duoi=(22, 0), van=_van_chan(0, -.03, .325, 10, -24)),
+                miT=.1, miP=.1, mayT=-.7, mayP=-.7, mieng=(.8, 1., 0), ma=.45, duoi=(22, 0), tren_van=True),
     'hoang': dict(goc=(0, 0, .02, -12), nga=(-16, 6), nen=1.22, hong=(8, -12, 0), bung=(-8, 6, 0), nguc=(-10, 14, 10), dau=(6, -18, -8), xoe=.85, vuon=1.6,
                   tayT=(.26, -.14, .72), tayP=(-.40, -.04, .50), bantayT=0, bantayP=0, chanT=(.17, -.09, 0), chanP=(-.14, .04, .035), goP=-26, vuon_chan=1.3,
                   miT=0, miP=0, mayT=1, mayP=1, nhin=(0, .1), mieng=(1., -.15, .2), duoi=(26, 14), van=_van_chan(.36, .12, .05, 0, -40)),
@@ -913,7 +939,7 @@ DANG = {
                    tayT=(.31, -.10, .27), tayP=(-.27, -.16, .20), bantayT=.1, bantayP=.1, chanT=(.16, -.12, .08), chanP=(-.04, -.07, -.01), vuon_chan=1.5,
                    goT=-35, goP=-45, miT=1, miP=1, mayT=-1, mayP=-1, mieng=(.55, 1., 0), ma=1., duoi=(-18, 16), van=T(0, 0, -5)),
     'ngau-ngo': dict(goc=(0, 0, .0, -18), nga=(-7, 0), hong=(0, -9, 0), nguc=(-12, 8, 0), dau=(-22, 12, 16), nen=1.06, vuon=1.5,
-                     tayT=(-.125, -.175, .41), tayP=(.125, -.20, .355), bantayT=.3, bantayP=.3, xoe=.55,
+                     tayT=(-.135, -.175, .405), tayP=(.13, -.215, .372), bantayT=.7, bantayP=.7, khoanh=1., xoe=.55,
                      miT=.02, miP=.2, mayT=.9, mayP=-.2, nhin=(.6, .4), mieng=(.3, -.25, .5),
                      chanT=(.14, -.05, 0), chanP=(-.11, .0, 0), goT=14, van=_van_chan(.34, .10, .05, 0, 70)),
 }

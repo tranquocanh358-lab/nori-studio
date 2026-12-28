@@ -1,6 +1,8 @@
 # Gà Cồ. Cùng bộ điều khiển với vit.py (dat, long). Thử: python ga.py anh.png [--long 1] [--mau 40]
 # Đầu dựng cùng hệ tọa độ với Vịt (tâm (0,0,.825)) rồi thu nhỏ đặt lên cổ, nên mắt, mí, mày, miệng dùng chung mã.
 import bpy, math, random, sys, time
+import numpy as np
+import chung
 from mathutils import Vector as V, Matrix as M
 from mathutils.bvhtree import BVHTree
 import goc as vit
@@ -85,6 +87,39 @@ def long_vu(pts, rong, mau, mau_song, hat):
     o.data.from_pydata(Vs, [], Fs)
     song = ong('song', [p - Y * .009 for p in pts], [.0062 * (1 - .8 * i / n) for i in range(n + 1)], vl(mau_song, .45), 8)
     return o, song
+
+
+def ong_quan(o, duong, rs, ben, goi, that, truoc, hat):
+    """Ống quần mịn: gối uốn tròn, nếp dồn ở gối và gấu (cuon của chung.py)."""
+    moc = [duong[0]] * 1 + list(duong) + [duong[-1]]
+    min_ = []
+    for i in range(41):                                   # nội suy Catmull-Rom qua 11 mốc
+        x = i / 40 * 10
+        j = min(9, int(x))
+        t = x - j
+        p0, p1, p2, p3 = moc[j], moc[j + 1], moc[j + 2], moc[j + 3]
+        min_.append(.5 * (2 * p1 + (p2 - p0) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t + (3 * p1 - p0 - 3 * p2 + p3) * t ** 3))
+    for _ in range(6):                                    # làm tròn chỗ gập
+        min_[1:-1] = [(a + b * 2 + c_) / 4 for a, b, c_ in zip(min_, min_[1:-1], min_[2:])]
+    r = [float(np.interp(i / 4, range(11), rs)) for i in range(41)]
+    doi_ong(o, min_, r)
+    n = len(o.data.vertices)
+    co = np.empty(n * 3, 'f4')
+    o.data.vertices.foreach_get('co', co)
+    P = co.reshape(-1, 3).astype(float)
+    canh = len(o.data.vertices) // 45
+    tam = np.array(min_)
+    gan = tam[np.argmin(((P[:, None] - tam[None]) ** 2).sum(-1), 1)]
+    ra = chung.chuan(P - gan)
+    w = np.zeros(n)
+    for a, b, ds in ((ben, goi, [(.80, 0, 2.4, .05, .030, .006), (.93, PI, 2.8, .07, .032, .008), (.99, 0, 2.2, -.04, .028, .007)]),
+                     (goi, that, [(.10, PI, 2.6, -.06, .032, .008), (.74, 0, 4, .05, .034, .007), (.86, 1.6, 4, -.06, .030, .008)])):
+        x = np.array(b - a)
+        u = (P - np.array(a)) @ x / (x @ x)
+        w += chung.cuon(P, np.array(a), np.array(b), np.array(truoc), ds, hat) * chung.ss(-.05, .1, u) * chung.ss(1.08, .95, u)
+    P += ra * w[:, None]
+    o.data.vertices.foreach_set('co', P.astype('f4').ravel())
+    o.data.update()
 
 
 class Ga(vit.Vit):
@@ -256,7 +291,7 @@ class Ga(vit.Vit):
             bpy.context.scene.collection.objects.link(d['diem'])
             s.tay.append(d)
             f = {'b': b}
-            f['ong'] = ong('ongquan', [(0, 0, i * .05) for i in range(11)], [.06] * 11, s.jean, 24)
+            f['ong'] = ong('ongquan', [(0, 0, i * .012) for i in range(41)], [.06] * 41, s.jean, 48)
             f['lai'] = [ong('laiquan', [(i * .01, 0, 0) for i in range(34)], [.02] * 34, s.lai, 10)]
             f['ban'] = s._giay()
             s.chan.append(f)
@@ -293,7 +328,6 @@ class Ga(vit.Vit):
         for f in s.chan:
             f['chi'] = _luoi_moi('chiquan', s.chi)
             f['tua'] = _luoi_moi('tuagau', s.lai)
-            f['nep'] = [ong('nepquan', [(i * .01, 0, 0) for i in range(9)], [.008] * 9, s.jean, 8) for _ in range(5)]
         for d in s.tay:
             d['nep'] = [ong('nepao', [(i * .01, 0, 0) for i in range(9)], [.008] * 9, s.ao, 8) for _ in range(3)]
 
@@ -378,7 +412,7 @@ class Ga(vit.Vit):
         y = min(mat.y if mat else k.y, k.y) - .002
         s.hong_mieng.matrix_world = DD @ T(0, y + .012, zc) @ M.Diagonal((.046 * (1 + .2 * mieng[1] - .4 * mieng[2]), .022, h, 1))
         s.hong_mieng.hide_render = mo < .1
-        s.luoi.hide_render = mo < .22
+        s.luoi.hide_render = mo < .4
 
         goc_R = G.to_3x3().normalized()
         cam = {}
@@ -432,18 +466,13 @@ class Ga(vit.Vit):
             co_chan = F @ V((0, .0, .10))
             goi, that = ik(ben, co_chan, s.DUI, s.ONG, G.to_3x3() @ V((b * .1, -1, 0)))
             duong = [ben.lerp(goi, i / 4) for i in range(4)] + cong(ben.lerp(goi, .84), goi, goi.lerp(that, .16), 2) + [goi.lerp(that, t) for t in (.36, .57, .78, 1)]
-            doi_ong(f['ong'], duong, [.084, .088, .084, .082, .087, .087, .096, .100, .114, .110, .115])
+            ong_quan(f['ong'], duong, [.084, .088, .084, .082, .087, .087, .096, .100, .114, .110, .115], ben, goi, that, G.to_3x3() @ V((b * .1, -1, 0)), 3 + b)
             h = (that - goi).normalized()
             u = h.orthogonal().normalized()
             w = h.cross(u)
             bk = [.084, .088, .084, .082, .087, .087, .096, .100, .114, .110, .115]
             truoc = G.to_3x3() @ V((b * .1, -1, 0))
             d1, d2 = (goi - ben).normalized(), (that - goi).normalized()
-            for j, (o, l) in enumerate(zip(f['nep'][:3], (-.035, .012, .06))):
-                hh = d1 if l < 0 else d2
-                s._nep(o, goi + hh * l, hh, truoc, (.084, .086, .089)[j], 3.6 - .4 * j, .010, (.05, -.045, .03)[j])
-            for j, (o, l) in enumerate(zip(f['nep'][3:], (.10, .048))):
-                s._nep(o, that - d2 * l, d2, truoc, (.108, .111)[j], 4.4, .0105, (-.04, .035)[j])
             chi = []
             for goc_chi in (-1.45 * b, -.12, .12, PI):              # sườn ngoài, hai ly trước, đường sau
                 pts = []
@@ -519,7 +548,7 @@ DANG = {
     'coi-anh-ne': dict(goc=(0, 0, 0, -10), nga=(-8, 4), nen=1.08, hong=(0, 12, 0), nguc=(-10, -12, 8), co=(8, 0, 0), dau=(-14, 14, -20), xoe=.6, vuon=1.2,
                        tayP=(-.40, -.12, 1.62), tayT=(.10, -.30, 1.02), bantayP=.85, bantayT=.75, chanT=(.22, -.12, 0), chanP=(-.20, .05, 0),
                        mic=False, miT=.35, miP=.1, mayT=-.6, mayP=.7, mieng=(.9, 1., 0), ma=.3, van=_van(-.46, -.14, 1.72, (12, -22, 0))),
-    'te-soai': dict(goc=(-.10, .0, -.62, 58), nga=(-80, 6), hong=(0, 10, 0), dau=(30, -14, 10), xoe=.8, vuon=1.15,
+    'te-soai': dict(goc=(-.05, .0, -.62, 58), nga=(-80, 6), hong=(0, 10, 0), dau=(30, -14, 10), xoe=.8, vuon=1.15,
                     tayT=(.55, -.05, 1.32), tayP=(-.50, -.20, .90), bantayT=0, bantayP=0, chanT=(.30, -.42, .42), chanP=(-.12, -.20, .12),
                     goT=30, goP=10, mic=False, miT=1, miP=.85, mayT=.8, mayP=.8, mieng=(.85, -.1, 0), duoi=(30, 0), van=_van(.75, -.35, .06, (0, 0, 40))),
     'vuong-day': dict(goc=(0, 0, .02, -30), nga=(20, -10), nen=1.12, hong=(-10, 14, 10), nguc=(12, -14, -12), co=(10, 0, 0), dau=(-24, 16, 8), xoe=.85, vuon=1.3,
