@@ -28,13 +28,15 @@ for i,(r,m) in enumerate(((52,70),(52.5,70),(52.75,72),(53.25,74),(53.5,77),(54.
 NGUNG=(23,23.7); TRA=[11,11.5]; GO=[10,10.5]; CU=23.75                              # nhạc trưởng gõ, dép đáp; sau món thứ ba ngưng nửa nhịp, ngăn tủ gõ đúng một cú
 im=lambda b:23<=b<24
 den=[b for b in den if not im(b)]; dep_=[b for b in dep_ if not im(b)]; ngan=[(b,m) for b,m in ngan if not im(b) or b==CU]; sao_=[x for x in sao_ if not im(x[0])]
-NHIP=dict(TRA=TRA,GO=GO,CU=CU,den=den,dep=dep_,ngan=[[b,m] for b,m in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.25],BAT=29.45,HOP=30,NUTH=[30.5,30.75,31,31.25],THU=31.5,goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
+NHIP=dict(UON=[[0,30,32,64,70,80,99],[0,30,34,66,70,80,99]],TRA=TRA,GO=GO,CU=CU,den=den,dep=dep_,ngan=[[b,m] for b,m in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.25],BAT=29.45,HOP=30,NUTH=[30.5,30.75,31,31.25],THU=31.5,goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
 if sys.argv[1]=='nhip': json.dump(NHIP,open(sys.argv[2],'w')); print('đã viết nhịp'); sys.exit()
 BUS={k:np.zeros((2,NN)) for k in('nhac','tram','trong','do_','le')}; SO={}
+# uốn giờ: b là nhịp trong kịch bản, T(b) là nhịp thật trên phim. Đoạn hộp bấm nhạc (30-32) giãn gấp đôi, đoạn rón rén (64-70) rút còn bốn nhịp, tổng vẫn 80
+UON=([0,30,32,64,70,80,99],[0,30,34,66,70,80,99]); T=lambda b:float(np.interp(b,*UON)) if b>=0 else b; Wn=lambda r:np.interp(r,UON[1],UON[0])
 def add(s,b,g=1,pan=0,bus='le',lac=0):
     if lac and round(b*4)%2: b=b+.05                                                          # lắc nhẹ phách móc kép
-    i=int(round(b*B*R)); i+=N if i<0 else 0; s=s[:max(0,NN-i)]*g; q=BUS[bus]; q[0,i:i+len(s)]+=s*min(1,1-pan); q[1,i:i+len(s)]+=s*min(1,1+pan)
-def k(ten,s,b,g=1,pan=0,bus='le',lac=0): SO.setdefault(ten,[]).append(round(b*B,2)); add(s,b,g,pan,bus,lac)
+    i=int(round(T(b)*B*R)); i+=N if i<0 else 0; s=s[:max(0,NN-i)]*g; q=BUS[bus]; q[0,i:i+len(s)]+=s*min(1,1-pan); q[1,i:i+len(s)]+=s*min(1,1+pan)
+def k(ten,s,b,g=1,pan=0,bus='le',lac=0): SO.setdefault(ten,[]).append(round(T(b)*B,2)); add(s,b,g,pan,bus,lac)
 nl=lambda *x:tron(*[np.concatenate([np.zeros(int(R*t)),s]) for t,s in x])                     # nối nhiều tiếng theo giây
 E8=lambda x,m=1:x/np.abs(x).max()*m
 tha=lambda b:32<=b<52
@@ -48,7 +50,7 @@ for b,m,d in am_: k('Ấm nước rít: hát đáp',am(m,d),b,.24 if b<28 else .
 for b,m,d in sao_: k('Đồng hồ huýt sáo gọi hội',miu(m,d),b,.24 if b<32 else .12,.15,'do_',1)
 # ---------- tíc tắc và lớp nhạc nền
 for q in range(160):
-    b=q/2
+    b=float(Wn(q/2))
     if nh(b,2,12) or nh(b,28,32) or nh(b,64,79.6): add(tic(q%2),b,(.10 if b<28 or b>=64 else .16),(-.3,.3)[q%2],'nhac')
 for a,z in CHAY:
     for q in range((z-a)*4):
@@ -112,8 +114,8 @@ k('Đĩa nhạc rê đứt',nl((0,dia(.34,1.5)*1.2),(.30,cao(rit(1700,300,.22),-
 x=loc(rng.standard_normal(int(6*B*R)),90,700); x*=np.minimum(1,np.arange(len(x))/R/.2)*np.minimum(1,(len(x)-np.arange(len(x)))/R/.3); k('Phòng im phăng phắc',E8(x),LICH+1.2,.02); k('Chim ngoài cửa sổ',nl((0,slide(3100,3900,.08,12)),(.13,slide(3500,4300,.07,12))),61.1,.05,-.6)
 k('Ba lô rơi cái bịch',nl((0,phich(1.6)),(0,moc(95)),(.03,.4*day_(.3))),BICH,.95); add(kick(42,6),BICH,.8,0,'trong'); k('Gà lỡ miệng',ga(65,.09,.8),63.1,.22,-.4)
 # ---------- rón rén về chỗ: câu nhạc cũ, gảy rất khẽ, chậm gấp đôi
-for r,m in((64.5,72),(65.5,72),(66,74),(67,72),(67.5,69),(68.5,65),(69,67),(69.75,69)): add(pizz(hz(m-12)),r,.36,.1,'nhac')
-for i,(b,n,s,p) in enumerate(((64.5,'Dép nhón chân',phich(.35),-.3),(65,'Dép nhón chân',phich(.35),-.2),(65.5,'Ngăn tủ khép khẽ',ngan_vo(-4)*.6,.3),(66,'Đèn cúi đầu',cat(rit(900,500,.14),400,4000)*.6,.4),(66.5,'Gà nuốt tiếng',ga(57,.06,.9)*.5,-.4),(65.75,'Dép nhón chân',phich(.35),0))): k(n,s,b,.36,p)
+for r,m in CAU[0]: add(pizz(hz(m-12)),float(Wn(66+r)),.36,.1,'nhac')
+for i,(b,n,s,p) in enumerate(((64.75,'Dép nhón chân',phich(.35),-.3),(65.5,'Dép nhón chân',phich(.35),-.2),(66.25,'Ngăn tủ khép khẽ',ngan_vo(-4)*.6,.3),(67,'Đèn cúi đầu',cat(rit(900,500,.14),400,4000)*.6,.4),(67.75,'Gà nuốt tiếng',ga(57,.06,.9)*.5,-.4))): k(n,s,b,.36,p)
 for i in range(9): k('Đồng hồ tự vặn kim',go_(1500-60*i),VAN+i*.16,.17,.35)
 k('Mồ hôi nhỏ giọt',nl((0,sao(1500,800,.07)),(.09,nut(1500)*.5)),66.8,.22,.35); k('Đồng hồ huýt sáo giả vờ',nl((0,miu(79,.16)),(.22,miu(77,.16)),(.44,miu(76,.3))),68.6,.10,.3)
 # ---------- đổ vào giường, hộp nhạc ru
@@ -126,9 +128,9 @@ for i,b in enumerate((76.2,76.7,77.2,77.7,78.2)): k('Nhảy về chỗ trong mơ
 k('Kim nhích tới 6:00',nl((0,go_(1300)),(.02,tone(2100,.05,70,(1,.5)))),79.2,.34,.2); k('Búa chuông lấy đà',hut(.18),79.6,.28,.2)
 # ---------- trộn
 d=np.ones(NN)
-for b0 in den: i=int(b0*B*R); m=int(.24*R); d[i:i+m]=np.minimum(d[i:i+m],1-(.50 if tha(b0) else .25)*np.exp(-np.arange(m)/R*13))
+for b0 in den: i=int(T(b0)*B*R); m=int(.24*R); d[i:i+m]=np.minimum(d[i:i+m],1-(.50 if tha(b0) else .25)*np.exp(-np.arange(m)/R*13))
 BUS['nhac']*=d; BUS['tram']*=.25+.75*d
-bt=np.arange(NN)/R/B
+bt=Wn(np.arange(NN)/R/B)
 # ban nhạc bị cắt thật: tắt hẳn đuôi vang ở nhịp 28 và 58
 cat_=lambda b0,b1:np.interp(bt,[b0-.02,b0+.02,b1-.02,b1],[1,0,0,1]); 
 for q in('nhac','tram','do_'): BUS[q]*=cat_(28,28.4)*cat_(58,58.6)
