@@ -257,8 +257,8 @@ class Trau:
             long_da=vl('long_da','8a797d',.45,bien=.2),toi=vl('toi','1a1314',.35,bien=.1),uot=vl('uot','8b7276',.05,bien=0),
             sung=vl('sung','62564b',.5,hat=18,cao=.7,bien=.26,loang=7,soi=('2b211c',(3,26,26)),mon=[((1.24,-.3,3.62),.24,'d9ccb4'),((-1.24,-.3,3.62),.24,'d9ccb4')]),
             toc=vl('toc','4d3f41',.45,bien=.3,loang=9),hong=vl('hong','b97d7b',.55,hat=40,cao=.4),
-            ao=vl('ao','36452c',.86,hat=75,cao=.45,bien=.14,loang=3.5,bui=(1.30,1.75,'5d5c40'),mon=[((1.2,.0,1.86),.24,'67704f'),((-1.2,.0,1.86),.24,'67704f')]),
-            bo=vl('bo','2a3522',.95,hat=110,cao=.6,bien=.14),kem=vl('kem','d2c29e',.85,hat=75,cao=.45,bien=.1,mon=[((.95,-.35,2.45),.28,'8f7a54')]),
+            ao=vl('ao','4b5f3a',.86,hat=75,cao=.45,bien=.14,loang=3.5,bui=(1.30,1.75,'5d5c40'),mon=[((1.2,.0,1.86),.24,'67704f'),((-1.2,.0,1.86),.24,'67704f')]),
+            bo=vl('bo','3a4a2e',.95,hat=110,cao=.6,bien=.14),kem=vl('kem','d2c29e',.85,hat=75,cao=.45,bien=.1,mon=[((.95,-.35,2.45),.28,'8f7a54')]),
             thun=vl('thun','ded6c4',.9,hat=120,cao=.5,bien=.12),
             quan=vl('quan','45464f',.9,hat=120,cao=.8,bien=.26,loang=6,soi=('6c707f',(60,60,22)),bui=(.56,.90,'75695a')),
             lai=vl('lai','77726a',.92,hat=100,cao=.9,bien=.22,loang=9,bui=(.38,.62,'93826a')),
@@ -266,7 +266,7 @@ class Trau:
             de=vl('de','cfc3a6',.55,hat=30,cao=.4,bien=.18,loang=12,bui=(.0,.12,'6d5b49')),
             muigiay=vl('muigiay','dbd1ba',.5,hat=30,cao=.4,bien=.16,mon=[((.46,-.66,.16),.16,'7c6a56'),((-.46,-.66,.16),.16,'7c6a56')]),
             day=vl('day_giay','e8e0cc',.8,hat=120,cao=.5),chi=vl('chi','8d906a',.7),chi_kem=vl('chi_kem','8b7a58',.8),chi_quan=vl('chi_quan','a88450',.7),
-            vang=vl('vang','b7934c',.34,kim=1.,bien=.2,loang=30),mat=vl('mat','efe6cf',.08,bien=.04),nau=vl('nau','47250f',.05,bien=.3,loang=40),mong=vl('mong','2b2224',.3,bien=.2,loang=20))
+            vang=vl('vang','b7934c',.34,kim=1.,bien=.2,loang=30),mat=vl('mat','fbf7ec',.04,bien=.02),trong_mieng=vl('trong_mieng','3a1014',.6),rang=vl('rang','f1e9d2',.25,bien=.06),luoi=vl('luoi','c0575f',.35,hat=60,cao=.3),ma=vl('ma','8c6a70',.5,hat=40,cao=.4,bien=.2),nau=vl('nau','47250f',.05,bien=.3,loang=40),mong=vl('mong','2b2224',.3,bien=.2,loang=20))
         s.da=[]     # lưới gắn trọng số: (vật, tọa độ nghỉ, tên xương, trọng số)
         s.cung=[]   # vật cứng đi theo một xương: (vật, tên xương)
         s.goc=chot('goc',None,(0,0,0))
@@ -290,8 +290,8 @@ class Trau:
 
     # ---- áo khoác ----
     def _than_ao(s,bm,hep=0.):
-        khoi(bm,[(1.36,.66-hep,.50-hep,-.02),(1.55,.77-hep,.64-hep,-.09),(1.85,.82-hep,.68-hep,-.10),(2.15,.86-hep,.64-hep,-.02),(2.42,.92-hep,.63-hep,.04),(2.66,.84-hep,.60-hep,.12),(2.86,.58-hep,.48-hep,.14),(2.98,.30-hep,.30-hep,.04)],mu=.9)
-        cau(bm,(0,.30,2.62),(.70-hep,.52-hep,.46-hep))   # gù vai
+        khoi(bm,[(1.36,.66-hep,.50-hep,-.02),(1.55,.77-hep,.64-hep,-.09),(1.85,.82-hep,.68-hep,-.10),(2.15,.86-hep,.64-hep,-.02),(2.42,.91-hep,.62-hep,.02),(2.66,.83-hep,.57-hep,.07),(2.86,.60-hep,.44-hep,.09),(2.98,.30-hep,.30-hep,.04)],mu=.9)
+        cau(bm,(0,.20,2.55),(.66-hep,.50-hep,.52-hep))   # gù vai
         for k in(-1,1):
             cau(bm,(k*.76,.08,2.54),(.40-hep,.42-hep,.37-hep),(0,k*28,0))
             ong(bm,[(k*.76,.08,2.56,.33-hep),(k*1.10,.08,2.22,.30-hep),(k*1.20,.05,1.90,.28-hep),(k*1.08,-.24,1.70,.23-hep),(k*.90,-.50,1.66,.17-hep)])
@@ -308,7 +308,7 @@ class Trau:
             if not np.isfinite(P).all() or np.abs(P-toa_do(o.data)).max()>.6:raise RuntimeError('mô phỏng vải hỏng')
             np.savez_compressed(luu,P=P.astype(np.float32))
         o.data.vertices.foreach_set('co',P.astype(np.float32).ravel());o.data.update()
-        sm=o.modifiers.new('m','SMOOTH');sm.iterations=2;sm.factor=.4;nuong(o)
+        sm=o.modifiers.new('m','SMOOTH');sm.iterations=5;sm.factor=.55;nuong(o)
         T=cay(o)
         def ao_(x,lop=.004):return dan(T,x,lop)
         # miếng kem ở vai trái: một mảng riêng ôm theo áo
@@ -340,7 +340,7 @@ class Trau:
         s._gan(moi_vat('rang_keo',bm,M['vang']),w_ao)
         p,n=keo[2];bm=bmesh.new();cau(bm,p+n*.035,(.048,.028,.040));ong(bm,[(*(p+n*.050),.012),(*(p+n*.062+V((0,0,-.06))),.012)],n=8);cau(bm,p+n*.064+V((0,0,-.12)),(.042,.013,.068));s._gan(moi_vat('quai_keo',bm,M['vang']),w_ao)
         # cổ áo: cổ lọ bẻ hai ve, gân; áo thun bên trong
-        s._gan(s._moi('thun',lambda bm:cau(bm,(0,-.50,2.66),(.30,.17,.30),(24,0,0)),M['thun']),w_ao)
+        s._gan(s._moi('thun',lambda bm:cau(bm,(0,-.42,2.58),(.30,.15,.24),(30,0,0)),M['thun']),w_ao)
         for k in(-1,1):
             ve=gan_song('ve',[(k*.10,.30,3.02,.05),(k*.36,.02,2.99,.075),(k*.42,-.38,2.87,.095),(k*.27,-.66,2.66,.085),(k*.07,-.76,2.44,.03)],M['bo'],None,n=72,gan=18,sau=.04);s._gan(ve,w_ao)
             la=s._moi('la_co',lambda bm:ong(bm,[(k*.40,-.12,2.95,.03),(k*.49,-.42,2.80,.12),(k*.34,-.68,2.56,.10),(k*.09,-.79,2.40,.012)],det=.22),M['ao']);s._gan(la,w_ao)
@@ -432,9 +432,9 @@ class Trau:
 
     # ---- bàn tay ba ngón móng ----
     def _tay(s):
-        M=s.M;s.ngon={}
+        M=s.M;s.ngon={};s.ban={}
         for k,h in((1,'T'),(-1,'P')):
-            xg='tay'+h+'_duoi'
+            xg='tay'+h+'_duoi';n0=len(s.cung)
             def p(x,y,z):return (k*x,y,z)
             long_=s._moi('long_ban',lambda bm:(cau(bm,p(.72,-.64,1.63),(.17,.15,.17)),ong(bm,[(*p(.86,-.55,1.65),.13),(*p(.73,-.63,1.63),.14)])),M['da'],.016,3)
             s._cung(long_,xg);s._cung(long_ngan(long_,260,.02,11,M['long_da']),xg)
@@ -445,6 +445,7 @@ class Trau:
                 s._cung(s._moi('mong',lambda bm:cau(bm,p(.425,-.735,z-.056),(.052,.050,.055)),M['mong']),'ngon'+ten)
                 s.ngon[ten]=(xg,V(p(.69,-.69,z)),k)
             s._cung(s._moi('cai',lambda bm:ong(bm,[(*p(.76,-.66,1.78),.07),(*p(.66,-.74,1.86),.058),(*p(.56,-.75,1.86),.044)],n=16),M['da'],.012,2),xg)
+            s.ban[h]=[o for o,_ in s.cung[n0:]]
 
     # ---- đầu ----
     def _dau(s):
@@ -458,49 +459,57 @@ class Trau:
             od(bm,[(0,.34,-.52,.40),(0,.14,-.22,.37),(0,-.02,-.02,.30)])          # cổ dày liền lưng
         so=s._moi('so',so_,M['da'],.02,6)
         for k in(-1,1): # hốc mắt
-            c_=s._moi('hoc',lambda bm:cd(bm,(k*.19,-.36,.05),(.13,.11,.12)),M['da']);c_.hide_render=c_.hide_viewport=True
+            c_=s._moi('hoc',lambda bm:cd(bm,(k*.19,-.36,.05),(.148,.125,.138)),M['da']);c_.hide_render=c_.hide_viewport=True
             m=so.modifiers.new('h','BOOLEAN');m.object=c_;m.operation='DIFFERENCE';m.solver='EXACT';nuong(so);bpy.data.objects.remove(c_)
-        def mom_(bm): # mõm trâu: dài, rộng, bè ở chóp
-            od(bm,[(0,-.20,-.04,.22),(0,-.44,-.14,.24),(0,-.62,-.22,.23)],det=.82)
-            cd(bm,(0,-.66,-.24),(.36,.21,.21))
-            for k in(-1,1):cd(bm,(k*.23,-.68,-.22),(.18,.18,.17))
+        def mom_(bm): # mõm trâu: dài, chóp bè và vuông
+            od(bm,[(0,-.20,-.04,.22),(0,-.46,-.13,.24),(0,-.70,-.21,.23)],det=.85)
+            def vuong(tam,r,mu):
+                g=bmesh.ops.create_uvsphere(bm,u_segments=40,v_segments=26,radius=1)
+                for v in g['verts']:v.co=C+V(tam)+V([math.copysign(abs(c)**mu,c)*a for c,a in zip(v.co,r)])
+            vuong((0,-.78,-.23),(.34,.20,.20),.62)
+            for k in(-1,1):cd(bm,(k*.21,-.82,-.21),(.15,.15,.15))
         mo=s._moi('mom',mom_,M['mom'],.014,5)
         for k in(-1,1):
-            c_=s._moi('khoet',lambda bm:cd(bm,(k*.245,-.86,-.18),(.070,.15,.046),(0,k*32,k*30)),M['toi']);c_.hide_render=c_.hide_viewport=True
+            c_=s._moi('khoet',lambda bm:cd(bm,(k*.235,-1.00,-.17),(.070,.16,.046),(0,k*32,k*30)),M['toi']);c_.hide_render=c_.hide_viewport=True
             m=mo.modifiers.new('k','BOOLEAN');m.object=c_;m.operation='DIFFERENCE';m.solver='EXACT';m.material_mode='TRANSFER';nuong(mo);bpy.data.objects.remove(c_)
         T=cay(mo)
         for k in(-1,1):
-            u=V((math.cos(k*.55),0,-math.sin(k*.55)));w=V((math.sin(k*.55),0,math.cos(k*.55)));c_=t(k*.245,-.88,-.18)
+            u=V((math.cos(k*.55),0,-math.sin(k*.55)));w=V((math.sin(k*.55),0,math.cos(k*.55)));c_=t(k*.235,-1.02,-.17)
             d=dan(T,[(*(c_+u*math.cos(a)*.088+w*math.sin(a)*.064),0) for a in(i/12*math.tau for i in range(13))],.001,4)
             bm=bmesh.new();ong(bm,[(*p,.016) for p,_ in d],n=10,k=1);s._cung(moi_vat('vanh_mui',bm,M['mom']),'dau')
-        def duong(x,lop,k_=8):return dan(T,[(*t(a,-1.0,z),0) for a,z in x],lop,k_)
-        for x,r in(([(-.22,-.305),(-.13,-.355),(0,-.362),(.13,-.355),(.23,-.300)],.011),([(.215,-.335),(.245,-.295),(.262,-.268)],.008),([(-.205,-.34),(-.235,-.30),(-.25,-.275)],.008)):
-            d=duong(x,.0);bm=bmesh.new();ong(bm,[(*p,.002+r*math.sin(math.pi*(i+1)/(len(d)+1))) for i,(p,_) in enumerate(d)],n=8,k=1);s._cung(moi_vat('mieng',bm,M['toi']),'dau')
-        for z,r in((-.085,.010),(-.045,.009),(-.455,.010)):
+        def duong(x,lop,k_=8):return dan(T,[(*t(a,-1.2,z),0) for a,z in x],lop,k_)
+        for z,r in((-.085,.010),(-.045,.009),(-.470,.010)):
             d=duong([(x,z+.02*math.cos(x*9)) for x in(i/6*.34-.17 for i in range(7))],-.004,5)
             bm=bmesh.new();ong(bm,[(*p,.001+r*math.sin(math.pi*i/(len(d)-1))) for i,(p,_) in enumerate(d)],n=8,k=1,det=.6);s._cung(moi_vat('nep_mom',bm,M['mom']),'dau')
         bm=bmesh.new()
         for i in range(60):
-            a=i*2.39996;rr=math.sqrt(i/60);h,n,_,_=T.find_nearest(t(math.cos(a)*rr*.28,-.95,-.19+math.sin(a)*rr*.07));cau(bm,h,(.004+.003*(i%3==0),)*3,n=8)
+            a=i*2.39996;rr=math.sqrt(i/60);h,n,_,_=T.find_nearest(t(math.cos(a)*rr*.28,-1.1,-.17+math.sin(a)*rr*.08));cau(bm,h,(.004+.003*(i%3==0),)*3,n=8)
         s._cung(moi_vat('am',bm,M['uot']),'dau')
-        cam=s._moi('cam',lambda bm:cd(bm,(0,-.50,-.42),(.24,.24,.11)),M['mom'],.018,4)
-        lo=lambda p:any((p-t(k*.19,-.34,.05)).length<.15 for k in(-1,1))
-        s._cung(long_ngan(so,5200,.030,1,M['long_da'],lo),'dau');s._cung(long_ngan(mo,700,.014,2,M['long_da'],lambda p:p.y<C.y-.80),'dau');s._cung(long_ngan(cam,500,.045,5,M['toc']),'dau')
+        cam=s._moi('cam',lambda bm:cd(bm,(0,-.58,-.41),(.24,.26,.11)),M['mom'],.018,4)
+        lo=lambda p:any((p-t(k*.19,-.34,.05)).length<.17 for k in(-1,1))
+        s._cung(long_ngan(so,5200,.030,1,M['long_da'],lo),'dau');s._cung(long_ngan(mo,700,.014,2,M['long_da'],lambda p:p.y<C.y-.90),'dau');s._cung(long_ngan(cam,500,.045,5,M['toc']),'dau')
         for o in(so,mo,cam):s._cung(o,'dau')
+        bm=bmesh.new()
+        for o in(mo,cam):bm.from_mesh(o.data)
+        s.cay_mom=BVHTree.FromBMesh(bm);bm.free();s.mieng_vat=[];s.mieng_cu=None
+        s.ma={}
+        for k,h in((1,'T'),(-1,'P')):
+            o=s._moi('ma',lambda bm:cd(bm,(k*.27,-.40,-.15),(.16,.17,.13)),M['da'],.016,3);s._cung(o,'ma'+h)
+            s._cung(long_ngan(o,260,.026,30+k,M['long_da']),'ma'+h)
         s.mat={}
         for k,h in((1,'T'),(-1,'P')):
-            tam=t(k*.19,-.30,.05);R=.112
+            tam=t(k*.19,-.30,.05);R=.129
             s._cung(s._moi('nhan',lambda bm:cau(bm,tam,(R,R*.92,R)),M['mat']),'dau')
-            for ten,dy,r,m in(('trong',-.093,(.072,.017,.072),'nau'),('dong',-.106,(.044,.008,.044),'toi')):
+            for ten,dy,r,m in(('trong',-.107,(.083,.019,.083),'nau'),('dong',-.122,(.049,.009,.049),'toi')):
                 s._cung(s._moi(ten,lambda bm:cau(bm,tam+V((0,dy,0)),r),M[m]),'nhin'+h)
-            s._cung(s._moi('dom',lambda bm:(cau(bm,tam+V((.028,-.114,.030)),(.021,.005,.021),n=12),cau(bm,tam+V((-.025,-.113,-.026)),(.010,.004,.010),n=10)),M['day']),'nhin'+h)
+            s._cung(s._moi('dom',lambda bm:(cau(bm,tam+V((.033,-.132,.034)),(.027,.006,.027),n=12),cau(bm,tam+V((-.030,-.130,-.030)),(.013,.005,.013),n=10)),M['day']),'nhin'+h)
             def chom(bm,r,muc,tren):
                 a0=math.asin(muc);a1=math.pi/2 if tren else -math.pi/2;Rg=[vong(bm,tam+V((0,0,r[2]*math.sin(a))),V((1,0,0)),V((0,1,0)),r[0]*math.cos(a),r[1]*math.cos(a),32) for a in(a0+(a1-a0)*j/10 for j in range(10))];noi(bm,Rg,(False,True))
-            s._cung(s._moi('mitren',lambda bm:chom(bm,(.123,.114,.123),0,True),M['da']),'mi'+h)
-            s._cung(s._moi('miduoi',lambda bm:chom(bm,(.120,.110,.120),-.55,False),M['da']),'dau')
+            s._cung(s._moi('mitren',lambda bm:chom(bm,(.141,.131,.141),.08,True),M['da']),'mi'+h)
+            s._cung(s._moi('miduoi',lambda bm:chom(bm,(.138,.127,.138),-.60,False),M['da']),'dau')
             mi=Toc()
             for i in range(26):
-                a=-math.pi/2+(i-12.5)*.078;p=tam+V((math.cos(a)*.123,math.sin(a)*.114,0));d=V((math.cos(a)*.3+k*.12,math.sin(a),0))
+                a=-math.pi/2+(i-12.5)*.078;p=tam+V((math.cos(a)*.141,math.sin(a)*.131,0));d=V((math.cos(a)*.3+k*.12,math.sin(a),0))
                 mi.soi([p,p+d*.028+V((0,0,-.006)),p+d*.047+V((0,0,.014))],.0042)
             s._cung(mi.vat('long_mi',M['toi']),'mi'+h)
             # mày: đầu trong nhướng cao, đuôi cụp
@@ -535,10 +544,46 @@ class Trau:
                 d[3]=d[2].lerp(d[3],cat);toc.soi(d,.0048,.0004)
         s._cung(toc.vat('toc',M['toc']),'dau')
 
+    # ---- miệng: khoang tối, môi, răng, lưỡi; dựng lại mỗi khi đổi hình ----
+    def _mieng(s,mo,ngang,chu,cuoi):
+        khoa=(round(mo,3),round(ngang,3),round(chu,3),round(cuoi,3))
+        if khoa==s.mieng_cu:return
+        s.mieng_cu=khoa
+        for o in s.mieng_vat:
+            d=o.data;bpy.data.objects.remove(o);bpy.data.meshes.remove(d)
+        s.cung=[c for c in s.cung if c[0] not in s.mieng_vat];s.mieng_vat=[]
+        C=TAM_DAU;w=.22*ngang*(1-.55*chu);cao=.20*mo;z0=-.292
+        def dinh(x,z,lop):
+            h=s.cay_mom.ray_cast(C+V((x,-2,z)),V((0,1,0)))
+            if h[0] is None:h=s.cay_mom.find_nearest(C+V((x,-.95,z)))
+            return h[0]+V((0,-lop,0))
+        def mep(u,tren): # u từ -1 tới 1 dọc miệng
+            x=u*w;cong=cuoi*.055*(u*u-.35)
+            tron_=math.sqrt(max(0,1-u*u))**(1.0 if chu>.5 else .8)
+            return x,z0+cong+(cao*.22*tron_+chu*.02*tron_ if tren else -cao*.88*tron_-chu*.02*tron_)
+        N=28;U=[-1+2*i/N for i in range(N+1)]
+        def mang(ten,m,a,b,lop,J=8):
+            bm=bmesh.new()
+            R=[[bm.verts.new(dinh(*(lambda p,q:(p[0],p[1]+(q[1]-p[1])*j/J))(a(u),b(u)),lop)) for u in U] for j in range(J+1)]
+            for A,B in zip(R,R[1:]):
+                for i in range(N):bm.faces.new((A[i],A[i+1],B[i+1],B[i]))
+            o=moi_vat(ten,bm,m);ghi_nghi(o);o.parent=s.goc;s.cung.append((o,'dau'));s.mieng_vat.append(o)
+        tren=lambda u:mep(u,True);duoi=lambda u:mep(u,False)
+        if mo>.04:
+            mang('khoang',s.M['trong_mieng'],tren,duoi,.012)
+            def noi_(f,g,t):return lambda u:(f(u)[0],f(u)[1]+(g(u)[1]-f(u)[1])*t)
+            mang('rang',s.M['rang'],tren,noi_(tren,duoi,.20),.022,2)
+            mang('luoi',s.M['luoi'],noi_(tren,duoi,.62),noi_(tren,duoi,.93),.022,3)
+        for f,r_ in((tren,.012),(duoi,.012 if mo<=.04 else .022)):
+            d=[dinh(*f(u),.016) for u in U]
+            bm=bmesh.new();ong(bm,[(*p,.003+r_*math.sin(math.pi*(i+.6)/(len(d)+.2))) for i,p in enumerate(d)],n=8,k=1)
+            o=moi_vat('moi',bm,s.M['toi'] if mo<=.04 else s.M['mom']);ghi_nghi(o);o.parent=s.goc;s.cung.append((o,'dau'));s.mieng_vat.append(o)
+
     # ---- dáng ----
     def dat(s,khung,**p):
         """goc=(x,y,z,xoay độ); hong,bung,nguc,co,dau=(gập,nghiêng,vặn) độ; nen; tayT,tayP=điểm cổ tay; chanT,chanP=điểm đế giày (trong goc)
-        bantayT/P 0..1; nhin=(x,y); miT,miP 0..1; mayT,mayP -1..1; nghieng. mieng, ma: CHƯA làm."""
+        bantayT/P 0..1; tuiT,tuiP đút hẳn tay vào túi; nhin=(x,y); miT,miP 0..1; mayT,mayP -1..1; nghieng
+        mieng=(mở, ngang, chu); cuoi -1..1; ma 0..1; muc=0|1|2 mức lông"""
         x,y,z,q=p.get('goc',(0,0,0,0));s.goc.location=(x,y,z);s.goc.rotation_euler=(0,0,math.radians(q))
         nen=p.get('nen',0);s.goc.scale=(1/math.sqrt(1-nen),1/math.sqrt(1-nen),1-nen)
         def quay(tam,a):return Matrix.Translation(tam)@Euler([math.radians(v) for v in a]).to_matrix().to_4x4()@Matrix.Translation(-V(tam))
@@ -577,6 +622,15 @@ class Trau:
             mo=p.get('mi'+h,.22);K['mi'+h]=dau@quay(tam,(-50+mo*80,0,0))
             may=p.get('may'+h,0)
             K['may'+h]=dau@Matrix.Translation((0,0,may*.05-max(0,mo-.3)*.02))
+        ma=p.get('ma',0)
+        for k,h in((1,'T'),(-1,'P')):K['ma'+h]=dau@Matrix.Translation((k*.035*ma,-.025*ma,.05*ma))
+        mieng=p.get('mieng',(0,1,0));s._mieng(*mieng,p.get('cuoi',.6))
+        for h in('T','P'):
+            an=bool(p.get('tui'+h,False))
+            for o in s.ban[h]:o.hide_render=an;o.hide_viewport=an
+        muc=p.get('muc',2)
+        for o,_ in s.cung:
+            if o.name.startswith('long') and o.type=='CURVES' and not o.name.startswith(('long_mi','long_may')):o.hide_render=muc==0
         for o,P,ten,W in s.da:
             co=np.zeros_like(P);H=np.c_[P,np.ones(len(P))]
             for j,n in enumerate(ten):
@@ -611,12 +665,45 @@ def chup(f,mau=48,ti=1.):
     s.view_settings.view_transform='Khronos PBR Neutral';s.render.resolution_x=720;s.render.resolution_y=1280;s.render.resolution_percentage=int(ti*100)
     s.render.image_settings.file_format='JPEG' if f.endswith('jpg') else 'PNG';s.render.image_settings.quality=92;s.render.filepath=os.path.abspath(f);bpy.ops.render.render(write_still=True)
 
-TUI=dict(tayT=(.66,-.50,1.66),tayP=(-.66,-.50,1.66),bantayT=1,bantayP=1) # tay đút túi
-DANG={ # chính diện, nghiêng, và khung 5 của phác: ôm cột nhìn lén
+TUI=dict(tayT=(.64,-.46,1.66),tayP=(-.64,-.46,1.66),tuiT=True,tuiP=True)
+# sáu hình miệng (mở, ngang, chu)
+MIENG={'nghi':(0,1,0),'A':(1,1,0),'EI':(.38,1.32,0),'O':(.72,.80,.6),'U':(.36,.62,1),'MBP':(0,.68,.35)}
+# tám nét mặt
+NET={'hien':dict(cuoi=.6),
+     'vui':dict(mieng=(.55,1.3,0),cuoi=1,ma=1,miT=.34,miP=.34,mayT=.3,mayP=.3),
+     'buon':dict(cuoi=-1,miT=.42,miP=.42,nhin=(0,-.8),mayT=.5,mayP=.5,dau=(14,0,0)),
+     'ngac':dict(mieng=MIENG['O'],miT=0,miP=0,mayT=1.6,mayP=1.6,cuoi=0),
+     'so':dict(mieng=(.3,1.2,0),cuoi=-.8,miT=0,miP=0,mayT=1.4,mayP=1.4,nhin=(-.7,0)),
+     'nguong':dict(cuoi=.8,ma=1,miT=.45,miP=.45,nhin=(.7,-.7),dau=(12,6,10)),
+     'quyet':dict(mieng=(0,.9,0),cuoi=-.2,miT=.36,miP=.36,mayT=-.9,mayP=-.9),
+     'nghi_ngo':dict(mieng=(0,.75,0),cuoi=.2,miT=.45,miP=.15,mayT=-.5,mayP=1.2,nhin=(.8,.2))}
+DANG={ # chính diện, nghiêng, khung 5 (ôm cột) và ba dáng tập 2
  'chinh':dict(TUI,goc=(0,0,0,8),hong=(0,2,0),dau=(4,-6,-5),chanT=(.50,-.06,0)),
  'nghieng':dict(TUI,goc=(0,0,0,84),dau=(4,0,0)),
  'om-cot':dict(goc=(.22,0,0,-8),hong=(0,3,0),nguc=(7,4,-22),dau=(8,13,12),tayP=(-.66,-.98,1.78),tayT=(-.40,-1.02,2.20),bantayT=1,bantayP=1,
-               chanP=(-.52,.08,0),chanT=(.46,-.16,0),nhin=(.85,-.45),miT=.30,miP=.30)}
+               chanP=(-.52,.08,0),chanT=(.46,-.16,0),nhin=(.85,-.45),miT=.30,miP=.30),
+ 'o':dict(goc=(0,0,0,-14),nguc=(4,0,0),dau=(-6,7,0),tayT=(1.22,-.14,1.22),tayP=(-1.22,-.14,1.22),bantayT=.1,bantayP=.1,mieng=(.5,.8,.6),cuoi=-.3,miT=0,miP=0,mayT=1.2,mayP=1.2,nhin=(0,.1)),
+ 'nhac':dict(goc=(0,0,0,12),hong=(-3,0,0),nguc=(-6,0,0),dau=(-20,0,0),tayT=(.72,-.72,3.60),tayP=(-.72,-.72,3.60),bantayT=.35,bantayP=.35,
+             chanT=(.62,-.05,0),chanP=(-.62,.05,0),mieng=(.55,1.3,0),cuoi=1,ma=1,nhin=(0,.9),mayT=.8,mayP=.8,miT=.05,miP=.05),
+ 'ngua':dict(goc=(0,0,0,24),nguc=(-7,0,0),co=(-14,0,0),dau=(-24,4,0),tayT=(1.16,-.22,1.26),tayP=(-1.16,-.22,1.26),bantayT=.2,bantayP=.2,
+             mieng=(.95,.9,.25),cuoi=0,miT=0,miP=0,mayT=1.4,mayP=1.4,nhin=(0,.9))}
+
+def di_bo(khung,fps=60,nhip=1.1,buoc=.34):
+    """Một vòng đi bộ tại chỗ: hai bước mỗi nhip giây, tay trong túi, người lắc nặng"""
+    f=(khung/fps/nhip)%1;a=f*math.tau
+    def chan(k,pha):
+        q=(f+pha)%1
+        if q<.62:return(k*.47,-buoc+2*buoc*q/.62,0)          # chân trụ lùi đều, không trượt
+        t=(q-.62)/.38;return(k*.47,buoc-2*buoc*(t*t*(3-2*t)),.16*math.sin(math.pi*t))
+    nhun=-.045*abs(math.cos(a))
+    return dict(TUI,goc=(.045*math.sin(a),0,nhun,0),hong=(0,3.5*math.sin(a),5*math.cos(a)),nguc=(5,-2.5*math.sin(a),-6*math.cos(a)),
+                dau=(3+2*math.cos(2*a),-2*math.sin(a),2*math.cos(a)),chanT=chan(1,0),chanP=chan(-1,.5))
+def dung_khong(khung,fps=60):
+    """Đứng không, vòng 5,2 giây: rụt vai (trong dat), dồn chân, liếc, chớp"""
+    a=khung/fps/5.2*math.tau;t=khung/fps%5.2
+    chop=max(0,1-abs(t-2.6)/.09)
+    return dict(TUI,goc=(.03*math.sin(a),0,0,0),hong=(0,2.2*math.sin(a),0),dau=(4+2*math.sin(2*a),-4*math.sin(a),5*math.sin(a+1)),
+                nhin=(.55*math.tanh(4*math.sin(a+2)),-.1),miT=.22+.78*chop,miP=.22+.78*chop,cuoi=.6)
 
 def cot():
     """Cột điện cũ cho dáng ôm cột (chỉ để chụp thử)"""
