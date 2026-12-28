@@ -37,6 +37,43 @@ def chop(t, moc, dai=.09):
     return max([0.] + [1 - abs(t - m) / dai for m in moc if abs(t - m) < dai])
 
 
+def _tren_san():
+    """Hình phấn trên sàn vẽ lại: ba ghế đẩu nhìn chếch (mặt ngồi dày, bốn chân, thanh ngang), mũi tên to từ mắt vịt."""
+    goc_ = phan.GOC
+    f = lambda x, y: ((goc_[0] + x * phan.RONG, goc_[1] + y * phan.DAY, .0045), (0, 0, 1))
+    th, sm = phan._th, phan._sm
+    vit_ = [sm([(.335, .30), (.355, .355), (.325, .405), (.265, .415), (.220, .380), (.215, .325), (.205, .280), (.150, .262), (.085, .275), (.030, .310), (.040, .215), (.085, .135), (.165, .100), (.250, .105), (.315, .150), (.335, .215), (.318, .262)], True),
+            sm([(.352, .372), (.400, .372), (.440, .352), (.400, .334), (.350, .330)]), th((.352, .352), (.415, .352)), sm([(.110, .215), (.165, .170), (.235, .185), (.245, .225), (.180, .232)]),
+            sm([(.282, .368), (.296, .380), (.306, .366), (.292, .356), (.282, .368)]), th((.165, .100), (.160, .035), (.205, .030)), th((.240, .104), (.238, .035), (.285, .030))]
+    for i in range(3):
+        x, r, d = .61 + i * .245, .072, .045              # tâm, nửa rộng mặt trước, độ lệch mặt sau
+        vit_ += [th((x - r, .150), (x + r, .150), (x + r, .182), (x - r, .182), (x - r, .150)),                       # thành mặt ngồi
+                 th((x - r, .182), (x - r + d, .232), (x + r + d, .232), (x + r, .182)), th((x + r, .150), (x + r + d, .200), (x + r + d, .232)),
+                 th((x - r + .008, .150), (x - r - .012, .025)), th((x + r - .008, .150), (x + r + .012, .025)),      # hai chân trước xòe
+                 th((x + r + d - .008, .200), (x + r + d + .006, .080)), th((x - r + d + .010, .150), (x - r + d + .004, .085)),
+                 th((x - r - .004, .075), (x + r + .004, .075)), th((x + r + .004, .075), (x + r + d + .003, .120))]
+    phan.net('phan-vit', vit_, f, .019, phan.vl('phan-vit'))
+    phan.net('phan-ten-ghe', [sm([(.315, .420), (.370, .500), (.470, .515), (.555, .450), (.600, .300)]), th((.530, .355), (.601, .282), (.640, .372))], f, .042, phan.vl('phan-ten-ghe'))
+    phan.net('phan-ten-qua', [sm([(.320, .450), (.450, .560), (.750, .600), (1.000, .580), (1.200, .500), (1.320, .350), (1.360, .140)], n=12), th((1.280, .215), (1.365, .100), (1.425, .235))], f, .042, phan.vl('phan-ten-qua'))
+    for k in ('phan-vit', 'phan-ten-ghe', 'phan-ten-qua'):
+        phan.ve(k, 0)
+
+
+phan.tren_san = _tren_san
+
+
+def den_mat_them(C, vi, nhin, co=.5, w=18, mau=(1, .9, .8)):
+    """đèn mặt phụ cho cận cảnh, chỉ rọi diễn viên"""
+    l = bpy.data.lights.new('den_them', 'AREA')
+    l.size, l.energy, l.color = co, w, mau
+    o = bpy.data.objects.new('den_them', l)
+    C.S.collection.objects.link(o)
+    o.location = vi
+    o.rotation_euler = (V(nhin) - V(vi)).to_track_quat('-Z', 'Y').to_euler()
+    o.light_linking.receiver_collection = C.nhom
+    return o
+
+
 class Nen:
     """Trâu hoặc bà Rùa đứng ở hậu cảnh, vẫn thở, dồn chân, liếc, chớp."""
 

@@ -8,7 +8,7 @@ C = None
 # (đầu, cuối, hình, u đầu, u cuối)
 NET_VE = [(9.15, 10.35, 'phan-vit'), (10.45, 11.1, 'phan-ten-ghe')]
 HUONG = V((-1, -.75, 0)).normalized()
-XA = .50          # chân Dê cách đầu chổi (mét)
+XA = .46          # chân Dê cách đầu chổi (mét)
 
 
 def dau_ve(t):

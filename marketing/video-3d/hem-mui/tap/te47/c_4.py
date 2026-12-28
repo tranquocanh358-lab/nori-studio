@@ -60,6 +60,7 @@ def dung():
         o.name = 'choi-dai'
     C.them += list(C.choi.o.children_recursive)
     C._noi()
+    den_mat_them(C, VIT_O + V((-.7, -.8, 1.3)), VIT_O + V((0, 0, .2)), .6, 22)
     return C
 
 
@@ -76,23 +77,27 @@ def dat(t):
     len_ = muot(4.2, 4.5, t) - muot(5.55, 5.8, t)
     d['tayT'] = (.44 - .12 * len_, .02 - .30 * len_, .50 + .04 * math.sin(t * 13) * len_)
     d['chanT'] = (.19, -.20, .06 + .05 * max(0, math.sin(t * 5.1)))
-    d['nhin'] = (-.8 * muot(5.9, 6.4, t), -.4 * muot(5.9, 6.4, t))         # liếc theo cây chổi
+    vao = muot(4.3, 5.0, t)
+    goc_ = math.radians(-150 + 190 * muot(4.9, 7.0, t))
+    da = math.exp(-((math.degrees(goc_) + 92) / 24) ** 2)                  # chổi tới chân: hất chân đi một cái
+    d['chanT'] = (d['chanT'][0] + .14 * da, d['chanT'][1] + .05 * da, d['chanT'][2] + .06 * da)
+    d['chanP'] = (d['chanP'][0] + .10 * da, d['chanP'][1] + .04 * da, d['chanP'][2] + .04 * da)
+    nhin_ = muot(5.3, 5.9, t)                                              # liếc theo đầu chổi
+    d['nhin'] = (-.9 * math.cos(goc_) * nhin_, .7 * math.sin(goc_) * nhin_)
     dat_vit_nam(C, t, d)
-    # chổi: thò vô từ mép dưới rồi vòng quanh Vịt như quét đống rác, mỗi nhịp một cú đẩy
-    vao = muot(4.3, 5.2, t)
-    goc_ = math.radians(-150 + 190 * muot(5.0, 7.0, t))
+    # chổi: thò vô từ mép dưới rồi vòng sát quanh người Vịt như quét đống rác, mỗi nhịp một cú đẩy; cán chạy ra ngoài khung
     nhip = math.sin((t - 4.3) * 7.5)
-    r = .62 + .10 * nhip + .9 * (1 - vao)
-    tam = VIT_O + V((0, .15, 0))
+    r = .43 + .055 * nhip + .8 * (1 - vao)
+    tam = VIT_O + V((0, .08, 0))
     chan = tam + V((math.cos(goc_) * r, math.sin(goc_) * r, .012 + .03 * max(0, nhip)))
-    can = V((tam.x + .5 + .5 * math.cos(goc_), tam.y - 2.2, 1.9))
+    can = V((tam.x + .55 + .5 * math.cos(goc_), tam.y - 2.0, 1.7))
     G = np.eye(4)
     C.dat_choi(G, np.array(chan) / CO, np.array(chan) / CO + (np.array(can - chan) / np.linalg.norm(can - chan)) * 2.0)
     C.choi.o.matrix_world = C.choi.o.matrix_world @ M.Scale(1.0, 4)
     mw = C.choi.o.matrix_world.copy()
     C.choi.o.matrix_world = mw @ M.Diagonal((1.9, 1.9, 1, 1))          # nhìn từ trên: chổi phải to mới ra cây chổi
     bpy.context.view_layer.update()
-    tam_may = V((1.15, -3.88, 0))
+    tam_may = V((1.43, -3.92, 0))
     k = muot(4.0, 7.0, t)
-    C.quay(tam_may + V((-.05, -1.05, 3.55 - .75 * k)), tam_may + V((.12 * k, 0, .1)), mm=38, lac=-7 + 10 * k)
+    C.quay(tam_may + V((-.04, -.70 + .06 * k, 2.25 - .25 * k)), tam_may + V((.01, .02, .14)), mm=40, lac=-6 + 9 * k)
     C.roi(VIT_O, may=VIT_O + V((0, -2, 2)))
