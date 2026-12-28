@@ -56,15 +56,19 @@ Tiền giờ máy nằm ở đâu: khởi động mỗi khung khoảng 8 giây, 
 
 **Chưa đạt mục tiêu 5 giờ ở mức đẹp.** Chậm nhất là số mẫu trên sàn và tường: khoảng 85 tới 90% thời gian. Lông, vật ngoài khung và nạp lại cảnh cộng lại không đáng kể nên bớt chúng không cứu được. Dựng trong ô chỉ lợi nhiều khi nhân vật nhỏ trong khung: trời và trần bỏ đi được thì vốn đã rẻ, cái đắt là sàn dưới chân. Đường rẻ nhất để xuống dưới 5 giờ: 24 khung/giây với 8 mẫu (ước 5 giờ), hoặc 8 máy.
 
+Bốn cảnh Vịt, Gà của te47 (315 khung) đã chạy thử trọn đường ống ở cỡ tí hon: chia 2 máy, gói, ghép từ mkv, có tiếng, đều thông. Chưa dựng nét cảnh nào của tập. Cả bốn cảnh máy quay đều chạy nên đều phải dựng cả khung.
+
 ## Còn dở
 1. Bốn dòng "ước" ở bảng trên suy từ tỉ lệ đo trên cảnh khác, chưa đo thẳng trên cảnh ba nhân vật.
 2. Chưa thử bớt đèn sân theo cảnh và nướng sẵn vân sàn, tường: bề mặt xám trơn nhanh hơn 35%, đó là trần của khoản này.
-3. Hai lỗi của người khác cần sửa: gieo lông trong `trau.py`, chữ ngược ở hàng rào (xem dưới).
+3. Tập còn thiếu cảnh ở giữa thì `ghep` nối sát các cảnh lại và báo "chú ý", lúc đó tiếng theo giây phim sẽ lệch. Đủ cảnh thì khớp.
+4. Hai lỗi của người khác cần sửa: gieo lông trong `trau.py`, chữ ngược ở hàng rào (xem dưới).
 
 ## Bẫy đã dính
 - Khoét khối (boolean) của Blender chạy đa luồng, mỗi lần xếp đỉnh một thứ tự. Gieo lông theo thứ tự tam giác là mỗi máy ra một kiểu lông: phải sắp tam giác theo vị trí trước khi gieo. `trau.py` hàm `long_ngan` đang dính, cần sửa hai dòng:
   `tg=sorted(me.loop_triangles,key=lambda t:tuple(round(x,3)for x in t.center))` và
   `a,b,c=sorted((me.vertices[i].co for i in t.vertices),key=lambda q:tuple(q))`
 - Ngưỡng dừng sớm của Cycles không chạy dưới 64 mẫu nếu để số mẫu tối thiểu tự động.
+- Để Blender tự gọi lại hàm diễn khi tính nhòe là tốn thêm khoảng 8 giây một khung ở cảnh te47. Giờ máy ghi chỗ đứng lúc mở và đóng cửa sập rồi nội suy.
 - `children_recursive` duyệt cả sân mỗi lần gọi, đừng gọi trong vòng lặp khung.
-- Hàng rào chữ TRƯỢT (nha.py) và đầu bệ mài chữ "trà đá" (san.py) nhìn từ sân bị **ngược chữ**, chưa ai sửa.
+- Hàng rào chữ TRƯỢT (nha.py) và đầu bệ mài chữ "trà đá" (san.py) nhìn từ sân bị **ngược chữ** (thấy ở bản sân d0a5b61, chưa soi lại bản mới).

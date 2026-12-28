@@ -153,25 +153,33 @@ def chia(K,A):
 
 # ---------- nhòe chuyển động ----------
 class Nhoe:
-    """lưới và lông: ghi vận tốc từng đỉnh. Vật cứng và máy quay: Blender tự gọi lại canh(t) ở giữa khung. Cửa mở từ t tới t+nửa khung nên không dính cảnh trước"""
+    """lưới và lông: ghi vận tốc từng đỉnh. Vật cứng, máy quay, đèn: ghi chỗ đứng lúc mở và lúc đóng cửa rồi nội suy (gọi lại canh(t) ở mỗi bước thì tốn thêm 10 giây một khung). Cửa mở từ t tới t+nửa khung nên không dính cảnh trước"""
     def __init__(s,C,S,bat):
         import bpy
         s.C,s.S,s.bat=C,S,bat;s.kh=None
         if bat:bpy.app.handlers.frame_change_pre.clear();bpy.app.handlers.frame_change_pre.append(s.goi)
     def goi(s,S,*_):
-        if s.kh is not None:s.C.canh(min(max(S.frame_current_final,s.kh),s.kh+S.render.motion_blur_shutter)/s.C.FPS)
+        if s.kh is None:return
+        from mathutils import Matrix
+        u=min(1,max(0,(S.frame_current_final-s.kh)/S.render.motion_blur_shutter))
+        for o,(a,b,c),(d,e,f)in s.di:o.matrix_basis=Matrix.LocRotScale(a.lerp(d,u),b.slerp(e,u),c.lerp(f,u))
+    def cho(s):return{o:o.matrix_basis.copy()for o in s.S.objects}
     def dat(s,k):
         C,S=s.C,s.S;f=C.FPS;S.render.use_motion_blur=s.bat
-        if s.bat:
-            C.canh((k+.5)/f);S.view_layers[0].update();B={o.name:(_co(o),o)for o in S.objects if o.type in('MESH','CURVES')and o in s.dong}
-        C.canh(k/f);S.view_layers[0].update();s.kh=k
-        if s.bat:
-            for b,o in B.values():
-                a=_co(o);d=o.data
+        def doc(t):C.canh(t/f);S.view_layers[0].update();return s.cho(),{o.name:_co(o)for o in S.objects if o.type in('MESH','CURVES')and o in s.dong}
+        s.kh=None
+        if not s.bat:C.canh(k/f)
+        else:
+            P0,A=doc(k);cua=S.render.motion_blur_shutter;P1,B=doc(k+cua);C.canh((k+cua/2)/f)       # Cycles coi lưới là dáng ở giữa cửa sập
+            s.di=[(o,m.decompose(),P1[o].decompose())for o,m in P0.items()if o in P1 and m!=P1[o]]
+            for n,a in A.items():
+                b=B.get(n);d=S.objects[n].data
                 if a is None or b is None or len(a)!=len(b):continue
-                v=(b-a)*2*f;co='velocity'in d.attributes
+                v=(b-a)/cua*f;co='velocity'in d.attributes
                 if not co and np.abs(v).max()<1e-4:continue
                 q=d.attributes['velocity']if co else d.attributes.new('velocity','FLOAT_VECTOR','POINT');q.data.foreach_set('vector',v);d.update_tag()
+        S.view_layers[0].update()
+        if s.bat:s.kh=k
         S.frame_set(k);S.cycles.seed=k
     @property
     def dong(s):
