@@ -2,7 +2,7 @@
 // Đồng hồ rủ cả phòng thành ban nhạc để gọi Bé Dê dậy. Nhạc có trước (nhac-de-5phut.py), mọi động tác ở đây đọc nhịp từ nhip-5phut.json nên hình và tiếng không lệch được.
 import {T,cl,mix,em,ra,rnd,lx,kenh,san,nhua,bong,taiPhong} from '../may.js';import {deBong,lechLong} from '../de-bong.js';import NH from './nhip-5phut.json';
 import {PI,V2,V,GX,GZ,MAT,NW,TUONG,may,the,GI,CH,CHG,NE,NEG,TROI,LVM,LV,datMay,ve,them,taoDH,taoGoi,taoLV,phong,taoGiuong,datRem,taoNo,datNo} from './baothuc-do.js';
-import {TDX,TDZ,TDY,TKX,TKZ,TKY,CUAX,LIX,LIY,DB,DEP,TK,TD,AM,GA,GO,BL,BC,LC,CUA,LI,CC,BOT,BG,taoDoDien} from './5phut-do.js';
+import {TDX,TDZ,TDY,TKX,TKZ,TKY,CUAX,LIX,LIY,DB,DEP,TK,TD,AM,GA,GO,BL,BC,LC,CUA,LI,CC,BOT,BG,HOP,taoDoDien} from './5phut-do.js';
 const B=.5,N=80,DAI=N*B,vong=t=>((t%DAI)+DAI)%DAI,nh=(b,x,y)=>b>=x&&b<y,cg=(b,a,c,v=.3,r=.3)=>em((b-a)/v)*(1-em((b-c+r)/r)),e0=(b,c)=>(b-c)*B,dl=(b,c,f=6,k=22)=>b<c?0:Math.exp(-e0(b,c)*f)*Math.sin(e0(b,c)*k);
 const bac=(P,b)=>{let v=P[0][1];for(const[a,x]of P)if(b>=a)v=x;return v},kf=(P,b)=>{if(b<=P[0][0])return P[0][1];for(let i=1;i<P.length;i++)if(b<P[i][0])return mix(P[i-1][1],P[i][1],em((b-P[i-1][0])/(P[i][0]-P[i-1][0])));return P[P.length-1][1]};
 function KV(ds){const P={};for(const k in ds){const s=ds[k];P[k]={f:s.f||3,z:s.z??.5,p:t=>bac(s.p,vong(t-8)/B),da:(s.da||[]).flatMap(([a,v])=>[[a*B+8-DAI,v],[a*B+8,v]]).filter(a=>a[0]>=0).sort((x,y)=>x[0]-y[0])}}const o=kenh(DAI+8.1,P),r={};for(const k in o)r[k]=b=>o[k](vong(b*B)+8);return r}
@@ -136,7 +136,16 @@ function datBan(b){const L=lac(b),chay=(nh(b,12,28)&&!nh(b,23,23.7))||nh(b,32,58
    const nam=(b<23.2?1:b<23.7?1-em((b-23.2)/.5):b>76?em((b-76)/.7):0);GA.rotation.set(nam*1.35,(nh(b,28.4,32)?-.5:nh(b,24,28)?.35:0),-.2*L+.1*k*(g.i%2?1:-1));if(nam)GA.position.y+=.35*nam;giat(GA,1,(keu?.3*cao*k-.22*Math.exp(-g.e*22):0)+dap(o)+(g.n<.07&&chay?-.12:0));GA.mo.rotation.x=.75*k+(nh(b,63,63.3)?.8:0);GA.canh.forEach((c,i)=>c.rotation.z=(i?1:-1)*(.15+1.1*k+(o.bay?.9:0)))}
   TD.rotation.z=.02*Math.sin(b*PI)*(chay?1:0);
   // cái chân
-  CC.visible=nh(b,27.6,31.4);if(CC.visible){const g=gChan(b),vao=em((b-27.6)/.5),rut=em((b-30.85)/.3),go=g.n<.17?1-g.n/.17:0;const cung=nh(b,30.5,31.4)?1:0,nang=g.n<.2?Math.sin(PI*.5*(1-g.n/.2)):b<28.3?0:0,rx=cung?-.30:-.62*nang;CC.position.set(.85-1.5*(1-vao)-1.9*rut,2.72,1.2-1.4*(1-vao)-1.8*rut);CC.rotation.set(rx+.05*cung*Math.sin(b*50)*Math.exp(-(b-30.5)*5),.78,0,'YXZ');const q=g.e<.3&&!cung?Math.exp(-g.e*14):0;CC.scale.set(1.25*(1+.14*q),1.25*(1-.2*q+.08*cung),1.25)}
+  // cái chân nhịp một mình, bị bắt quả tang, rụt vào; rồi cái móng thò ra lôi hộp, bấm nút thu đỏ
+  const ra_=em((b-NH.HOP-.05)/.42),bam=cg(b,NH.THU-.3,THA+.05,.18,.3),an=nh(b,NH.THU-.12,THA)?em((b-NH.THU+.12)/.12)*(1-em((b-NH.THU-.12)/.15)):0;
+  CC.visible=nh(b,27.6,30.05)||nh(b,30.05,THA+.1);if(b<30.05){const g=gChan(b),vao=em((b-27.6)/.5),rut=em((b-29.78)/.24),sung=nh(b,NH.BAT,30.1)?1:0,nang=g.n<.12?Math.sin(PI*.5*(1-g.n/.12)):0;CC.position.set(.85-1.5*(1-vao)-1.9*rut,2.72,1.2-1.4*(1-vao)-1.8*rut);CC.rotation.set(-.62*nang-.32*sung*em((b-NH.BAT)/.08)+.05*sung*Math.sin(b*50)*Math.exp(-(b-NH.BAT)*6),.78,0,'YXZ');const q=g.e<.3?Math.exp(-g.e*14):0;CC.scale.set(1.25*(1+.14*q),1.25*(1-.2*q+.08*sung),1.25)}
+  else{CC.position.set(.55-.35*bam+.1,3.25+.62*em((b-30.5)/.3)-.5*an-.45*bam*0,mix(-1.4,1.05,ra_)+.12*bam);CC.rotation.set(.35+.35*bam,-.12,0,'YXZ');CC.scale.setScalar(.95)}
+  // hộp: nằm dưới gối, thò mép có đèn đỏ; nhịp 30 bị lôi ra; thả nhạc thì nảy về đầu giường, bốn nút sáng theo bốn món
+  {const h0=[.82,MAT+.02,-1.78],h1=[-.1,2.72,1.75],u=cl((b-THA)/1.5),k=b<NH.HOP?0:b<THA?1:1-em(u);HOP.visible=b<22.2||b>=NH.HOP;const nay=nh(b,30.4,31.2)?.22*dl(b,30.4,9,26):0;
+   if(b>=NH.HOP&&b<THA)HOP.position.set(mix(-.2,h1[0],ra_),h1[1]+nay-.12*an,mix(-1.3,h1[2],ra_));else HOP.position.set(mix(h0[0],h1[0],k),mix(h0[1],h1[1],k)+4*2.4*u*(1-u)*(b>=THA&&b<34?1:0),mix(h0[2],h1[2],k));
+   HOP.rotation.set(.62*k,-.12*(1-k),b>=THA&&b<34?V2*em(u):0);
+   const gs=[gDen,gDep,gNgan[0],gGa],song=b>=THA&&b<LICH;HOP.nut.forEach((n,i)=>{const c=NH.NUTH[i],e=song?Math.exp(-gs[i](b).e*7):nh(b,c,THA)?.55+.45*Math.exp(-e0(b,c)*8):0;n.material.emissiveIntensity=1.15*e;n.position.y=.5-.05*(nh(b,c,THA)?Math.exp(-e0(b,c)*10):song?e:0)});
+   const thu=b>=NH.THU&&b<THA?1:b<30||b>=THA?em(.5+1.6*Math.cos(b*PI)):0;HOP.thu.material.emissiveIntensity=1.8*thu;HOP.thu.position.y=.58-.11*an;HOP.led.material.emissiveIntensity=3*thu;HOP.quang.material.opacity=thu;HOP.quang.scale.setScalar(.35+.6*thu)}
   // cửa sáng lên, lịch đung đưa
   const s=nh(b,NAM-.1,LICH)?em((b-NAM+.1)/1.2):0;CUA.tay.cau.material.emissiveIntensity=2.6*s;CUA.tay.scale.setScalar(1+.18*s*(1+.2*Math.sin(b*PI*2)));CUA.la.rotation.y=0;LI.rotation.z=.16*dl(b,LICH,2.2,11)}
 // ---------- Bốn cái gối: chồng lên đầu, sập thành núi, nổ, rồi về giường
@@ -153,7 +162,7 @@ function datLV(b){LV.forEach((f,i)=>{const u=e0(b,THA);if(u<=0||b>62||i%2){M4.ma
 const cam=(v,n,f=30,l=0,d)=>b=>({v:d?v.map((x,i)=>x+d[i]*b):v,n,l,f}),S0=b=>({v:[.95,6.1,16.2],n:[1.0,4.25,-2.3],l:0,f:31.5});
 const VONG=b=>{const a=mix(-.5,.2,em((b-53.4)/4.4)*.55+.45*cl((b-53.4)/4.4));return{v:[CUAD[0]+12.4*Math.sin(a),mix(2.3,4.2,cl((b-54)/4)),CUAD[2]+12.4*Math.cos(a)],n:[CUAD[0],3.7,CUAD[2]],l:0,f:35}};
 const TH=[[0,1,S0],[5.7,.8,cam([2.7,5.4,14.8],[1.75,3.35,-2.2],34)],[11.55,.6,cam([10.8,5.6,7.4],[2.5,4.35,-2.6],48)],[15.5,.6,cam([1.4,4.6,15.6],[-.35,2.75,1.0],41)],[19.5,.6,cam([-10.4,5.0,8.6],[-2.95,3.7,-2.6],44)],[23.5,.6,cam([-10.6,6.4,8.4],[-3.5,5.1,-2.6],46)],
- [27.45,.65,b=>({v:[-.6,5.3,18.6],n:[-.5,3.5,-.4],l:0,f:34})],[29.1,2.2,cam([.2,4.9,16],[.1,3.4,.6],34)],[31.75,.4,cam([GX,4.6,20.5],[GX,4.9,0],42)],
+ [27.45,.65,b=>({v:[-.6,5.3,18.6],n:[-.5,3.5,-.4],l:0,f:34})],[28.6,2.0,cam([.2,4.9,16],[.1,3.4,.6],34)],[29.85,.6,cam([-.2,6.5,12.4],[-.2,3.45,1.2],33)],[31.75,.4,cam([GX,4.6,20.5],[GX,4.9,0],42)],
  [33.6,.55,cam([GX+.2,5.1,16.9],[GX,4.05,6.6],38)],[37.65,.5,cam([1.9,4.0,20.2],[GX,3.35,6],34)],[41.65,.5,cam([-3.4,1.5,17.6],[GX,3.35,6],41)],[45.65,.6,cam([GX,8.4,23.6],[GX,4.35,3],37)],
  [51.75,1.7,VONG],[LICH-.08,.3,cam([7.0,5.0,12.6],[6.6,4.85,-3],37)],[NHINMAY-.1,.9,b=>({v:[8.1,4.7,11.6-.35*(b-60)],n:[8.55,3.7,-1.4],l:0,f:38})],[LEN-.6,.9,cam([10.9,5.3,10.4],[5.0,3.3,-1.8],42)],[68.9,1.3,cam([3.4,5.2,16.8],[1.4,3.4,-1],37)],[72.6,1.6,cam([.0,7.0,17.4],[-.15,3.7,-1.4],34)],[76.4,2.9,S0]];
 const RUNG=[[DAP,.16],[THA,.5],[DAPS,.2],[GIAYD,.22],[BLD,.16],[48,.09],[49,.09],[50,.09],[51,.09],[LICH,.12],[BICH,.22],[NGA,.3]];

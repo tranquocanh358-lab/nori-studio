@@ -4,10 +4,10 @@
 //   DEP  [trái,phải] giữa đế dép.   TK tủ kéo, giữa đáy.  .ngan[0..2] từ dưới lên, trượt theo z.   TD tủ đầu giường, giữa đáy
 //   AM   ấm nước    giữa đáy. .nap (nắp) .hoi (vòi hơi, gốc ở miệng vòi)      GA gà cao su, giữa hai chân. .mo (mỏ dưới) .canh[2]
 //   GO   [4] gối, giữa gối.  BL ba lô, giữa mặt áp lưng.  BC bàn chải, LC lược: chỗ nắm.  CUA cửa: .la (cánh, tâm ở bản lề) .tay (tay nắm)
-//   LI   tờ lịch, chỗ móc đinh.  CC cái chân thò ra, tâm ở gót.  BOT râu bọt, gắn vào đầu.  BG băng cá nhân, gắn vào đồng hồ
+//   LI   tờ lịch, chỗ móc đinh.  CC cái chân thò ra, tâm ở gót.  BOT râu bọt, gắn vào đầu.  BG băng cá nhân, gắn vào đồng hồ.  HOP hộp bấm nhạc, giữa đáy
 import {T,cl,rnd,nhua,bong,hop} from '../may.js';import {the,them,ve,taoGoi,PI,V2,TUONG,GX,GZ} from './baothuc-do.js';
 export const TDX=3.85,TDZ=-2.8,TDY=2.35,TKX=-5.3,TKZ=-2.6,TKY=3.4,CUAX=8.2,LIX=4.72,LIY=8.3;
-export let DB,DEP,TK,TD,AM,GA,GO,BL,BC,LC,CUA,LI,CC,BOT,BG;
+export let DB,DEP,TK,TD,AM,GA,GO,BL,BC,LC,CUA,LI,CC,BOT,BG,HOP;
 const G=(p=the)=>{const g=new T.Group;p.add(g);return g},tru=(r1,r2,h,m,p,x=0,y=0,z=0,n=20)=>them(new T.CylinderGeometry(r1,r2,h,n),m,x,y,z,p),cau=(r,m,p,x=0,y=0,z=0,sx=1,sy=1,sz=1)=>{const o=them(new T.SphereGeometry(r,28,20),m,x,y,z,p);o.scale.set(sx,sy,sz);return o},hopm=(w,h,d,r,m,p,x=0,y=0,z=0)=>them(hop(w,h,d,r,Math.min(r,.08),8,8,6),m,x,y,z,p);
 export function taoDoDien(){const go=nhua('#d9a06c',{roughness:.6}),go2=nhua('#efc08c',{roughness:.55}),vang=nhua('#ffcf3a',{metalness:.35,roughness:.28}),den=nhua('#2a2233',{roughness:.45}),kem=nhua('#fff3e2',{roughness:.55});
   // đèn bàn: chụp quay mặt về -x
@@ -37,6 +37,11 @@ export function taoDoDien(){const go=nhua('#d9a06c',{roughness:.6}),go2=nhua('#e
   {LI=G();LI.position.set(LIX,LIY,TUONG+.12);hopm(2.0,2.5,.1,.08,nhua('#ff5d5d',{roughness:.6}),LI,0,-1.25,0);cau(.09,den,LI,0,-.02,.1);const p=new T.Mesh(new T.PlaneGeometry(1.8,2.0),new T.MeshStandardMaterial({roughness:.8,map:ve(720,800,(x,w,h)=>{x.fillStyle='#fffaf0';x.fillRect(0,0,w,h);x.textAlign='center';x.fillStyle='#e2203a';x.font='400 98px Dela';x.fillText('CHỦ NHẬT',w/2,140);x.font='400 460px Dela';x.fillText('3',w/2,575);for(let i=0;i<7;i++){x.fillStyle=i==6?'#e2203a':'#e9dfd0';x.beginPath();x.roundRect(48+i*91,660,78,90,14);x.fill()}x.fillStyle='#fffaf0';x.beginPath();x.arc(48+6*91+39,705,17,0,7);x.fill()})}));p.position.set(0,-1.42,.062);p.receiveShadow=true;LI.add(p)}
   // cái chân thò ra: ống quần, cổ lông, móng đôi. Tâm ở gót, mũi móng về +z
   {const l=nhua('#fff1dc',{roughness:1}),m=nhua('#4a2a2a',{roughness:.35});CC=G();const q=them(new T.CylinderGeometry(.44,.56,2.4,26),nhua('#a9cdf7',{roughness:.9}),0,.36,-1.45,CC);q.rotation.x=PI/2;them(new T.TorusGeometry(.45,.07,10,28),nhua('#6f9fe6',{roughness:.9}),0,.36,-.26,CC);cau(.44,l,CC,0,.38,0,1,.92,1.1);for(let i=0;i<9;i++){const a=i/9*V2;cau(.15,l,CC,.33*Math.cos(a),.38+.3*Math.sin(a),.3)}for(const e of[-1,1])cau(.33,m,CC,e*.2,.27,.55,.74,.9,1.45)}
+  // HOP hộp bấm nhạc, tâm giữa đáy, mặt nút ngửa lên. .nut[0..3] đèn, dép, ngăn, gà; .thu nút thu đỏ; .led đèn nhỏ ở mép trước; .quang quầng đỏ
+  {HOP=G();hopm(2.0,1.35,.42,.16,nhua('#3a3350',{roughness:.5}),HOP,0,.21).rotation.x=-PI/2;hopm(1.86,1.21,.06,.12,nhua('#57507a',{roughness:.55}),HOP,0,.43).rotation.x=-PI/2;
+   HOP.nut=['#2fe0cc','#ffd9b0','#ff9a4a','#ffe14a'].map((c,i)=>{const o=hopm(.46,.46,.16,.1,new T.MeshStandardMaterial({color:new T.Color(c).multiplyScalar(.16),emissive:c,emissiveIntensity:0,roughness:.45}),HOP,-.62+.54*(i%2),.5,-.27+.54*(i>>1));o.rotation.x=-PI/2;return o});
+   const d=()=>new T.MeshStandardMaterial({color:'#e2203a',emissive:'#ff1c30',emissiveIntensity:0,roughness:.3});tru(.36,.38,.1,nhua('#fff3e2',{roughness:.5}),HOP,.6,.48,0,32);HOP.thu=tru(.28,.28,.2,d(),HOP,.6,.58,0,32);HOP.led=cau(.12,d(),HOP,.78,.24,.69);
+   HOP.quang=new T.Sprite(new T.SpriteMaterial({map:ve(128,128,(x,w)=>{const g=x.createRadialGradient(64,64,4,64,64,62);g.addColorStop(0,'rgba(255,60,70,.9)');g.addColorStop(1,'rgba(255,40,60,0)');x.fillStyle=g;x.fillRect(0,0,w,w)}),transparent:true,depthWrite:false}));HOP.quang.position.set(.78,.24,.84);HOP.add(HOP.quang)}
   // băng cá nhân
   BG=G();hopm(.9,.3,.05,.14,nhua('#ffcf9e',{roughness:.8}),BG);hopm(.3,.26,.06,.05,kem,BG,0,0,.015);
   BOT=G();for(let i=0;i<22;i++){const a=(i/21-.5)*3.2,r=.2+.16*rnd(i*3);cau(r,nhua('#ffffff',{roughness:1,emissive:'#ffffff',emissiveIntensity:.18}),BOT,Math.sin(a)*.72*(1-.25*(i%2)),-.28-.4*Math.cos(a)*(1-.45*(i%3)/2),-.05+.3*Math.cos(a)*rnd(i))}

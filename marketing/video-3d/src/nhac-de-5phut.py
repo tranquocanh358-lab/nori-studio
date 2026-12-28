@@ -28,7 +28,7 @@ for i,(r,m) in enumerate(((52,70),(52.5,70),(52.75,72),(53.25,74),(53.5,77),(54.
 NGUNG=(23,23.7); TRA=[11,11.5]; GO=[10,10.5]; CU=23.75                              # nhạc trưởng gõ, dép đáp; sau món thứ ba ngưng nửa nhịp, ngăn tủ gõ đúng một cú
 im=lambda b:23<=b<24
 den=[b for b in den if not im(b)]; dep_=[b for b in dep_ if not im(b)]; ngan=[(b,m) for b,m in ngan if not im(b) or b==CU]; sao_=[x for x in sao_ if not im(x[0])]
-NHIP=dict(TRA=TRA,GO=GO,CU=CU,den=den,dep=dep_,ngan=[[b,m] for b,m in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.5,30],goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
+NHIP=dict(TRA=TRA,GO=GO,CU=CU,den=den,dep=dep_,ngan=[[b,m] for b,m in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.25],BAT=29.45,HOP=30,NUTH=[30.5,30.75,31,31.25],THU=31.5,goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
 if sys.argv[1]=='nhip': json.dump(NHIP,open(sys.argv[2],'w')); print('đã viết nhịp'); sys.exit()
 BUS={k:np.zeros((2,NN)) for k in('nhac','tram','trong','do_','le')}; SO={}
 def add(s,b,g=1,pan=0,bus='le',lac=0):
@@ -86,8 +86,13 @@ for i,b in enumerate(GOI4): k('Chồng gối lên đầu',nl((0,phich(1.1)),(.0,
 for t,(n,s) in dict(den=('Đèn duỗi cổ kẽo kẹt',rit(500,1100,.16)),dep=('Dép nhảy vào chỗ',nl((0,phich(.6)),(.09,phich(.6)))),ngan=('Ngăn tủ khục khặc',rung_(.2,110)),ga=('Gà bị bóp thử',ga(60,.12,.5)),am=('Ấm nước sôi lục bục',nl(*[(.03*i,bong_(260+40*(i%3))*.5) for i in range(6)]))).items(): k(n,s,VAO[t]-.55,.34,.2)
 # ---------- tắt cái rụp, cái chân
 k('Nhạc tắt cái rụp',nl((0,cong_tac(0)*1.4),(0,moc(130)*.8)),TAT,.8); add(kick(46,7),TAT,.7,0,'trong')
-for i,b in enumerate((28.5,29,29.5,30)): k('Cái chân gõ nhịp một mình',nl((0,go_(520)),(0,.6*phich(.6))),b,.55,.05)
-k('Cả bọn quay lại nhìn',rit(700,1000,.10),29.25,.16,.3); k('Cái chân sững lại',tone(1046,.18,22,(1,.3)),30.5,.14); k('Rụt móng',giay_(.10),30.85,.22); k('Hít trước khi thả',nl((0,hut(.42)),(0,.35*sao(200,1300,.42))),31.1,.6)
+for i,b in enumerate((28.5,29,29.25)): k('Cái chân gõ nhịp một mình',nl((0,go_(520)),(0,.6*phich(.6))),b,.55,.05)
+k('Cả bọn quay lại nhìn',rit(700,1000,.10),29.35,.16,.3); k('Cái chân sững lại',tone(1046,.18,22,(1,.3)),29.45,.14); k('Rụt móng',giay_(.10),29.8,.22)
+# hộp bấm nhạc: lôi ra, bốn nút sáng bằng tiếng của bốn món, bấm nút thu đỏ, im nửa nhịp
+k('Móng lôi hộp dưới gối ra',nl((0,giay_(.2)),(.17,phich(.9)),(.17,moc(190)*.5)),30.05,.5)
+for i,(n,x) in enumerate((('đèn',cong_tac(1)),('dép',dep(1)),('ngăn tủ',ngan_vo(5)),('gà',ga(77,.10)))): k('Nút '+n+' sáng lên',nl((0,x),(0,.35*tone(hz(77+[0,4,7,12][i]),.16,18,(1,.3)))),30.5+.25*i,.52,(-.2,.2,-.2,.2)[i])
+k('Bấm nút thu đỏ',nl((0,go_(420)*1.2),(0,moc(150)*.6),(.03,tone(1760,.10,14,(1,.25)))),31.5,.75); k('Hít trước khi thả',hut(.17),31.65,.4)
+k('Đèn thu còn nháy dưới gối',tone(1760,.07,20,(1,.25)),78,.07,.2)
 # ---------- thả nhạc: mỗi việc hai nhịp
 k('Núi gối nổ tung',nl((0,phich(1.6)),(0,moc(80)),(0,on(.6,6,500,7000)*.7)),THA,1.0); k('Bé Dê bay ra',sao(320,1500,.5),THA+.1,.18); k('Đáp xuống sàn',nl((0,phich(1.3)),(0,moc(110))),34,.7)
 for i in range(6): k('Đánh răng sột soạt đúng phách',ban_chai(i%2),34.25+i*.25,.40*(1 if i%2 else .75),.15,'le',1)
