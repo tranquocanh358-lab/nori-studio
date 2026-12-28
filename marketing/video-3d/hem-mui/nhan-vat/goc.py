@@ -613,7 +613,7 @@ class Vit:
 
 
 # ---------- chụp thử ----------
-def phong_chup(f, w=720, h=1280, mau=48, ti=1., may=(-.42, -3.3, 1.02), nhin=(-.045, 0, .575), goc_may=24.5):
+def phong_chup(f, w=720, h=1280, mau=48, ti=1., may=(-.42, -3.3, 1.02), nhin=(-.045, 0, .575), goc_may=24.5, nguong=.02):
     """Dựng phòng chụp (một lần mỗi cảnh) rồi chụp."""
     sc = bpy.context.scene
 
@@ -633,7 +633,7 @@ def phong_chup(f, w=720, h=1280, mau=48, ti=1., may=(-.42, -3.3, 1.02), nhin=(-.
     cam.sensor_fit = 'VERTICAL'
     cam.angle = math.radians(goc_may)
     c = sc.cycles
-    c.device, c.samples, c.use_adaptive_sampling, c.adaptive_threshold = 'CPU', mau, True, .02
+    c.device, c.samples, c.use_adaptive_sampling, c.adaptive_threshold = 'CPU', mau, True, nguong
     c.use_denoising, c.denoiser = True, 'OPENIMAGEDENOISE'
     c.max_bounces, c.diffuse_bounces, c.glossy_bounces = 6, 3, 3
     sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = w, h, int(ti * 100)
