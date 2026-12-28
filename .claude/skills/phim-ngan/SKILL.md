@@ -55,6 +55,7 @@ Luật:
 - Giọng máy **VieNeu v3 Turbo** (Apache 2.0, chạy trong máy). Không nhái giọng người thật, không dùng giọng tên Adam vì nguồn gốc không rõ. Nhãn AI khi đăng luôn bật.
 - Mỗi nhân vật giữ một giọng cố định, ghi trong `marketing/phoi-hop/giong.md`. Đổi giọng là đổi diễn viên.
 - **Tiếng có trước, hình bám theo.** Thu cả tập, nghe riêng không hình vẫn thấy vui thì mới diễn.
+- **Tự nhiên và gần gũi** (chủ kênh dặn 28/12): nghe như bạn cùng hẻm nói chuyện, không như đọc truyện. Chỉnh cao độ tối đa 2 nửa cung, ưu tiên giọng loại "tự nhiên", thoại có từ đệm đời thường (nha, à, ghê, chớ), nói gối lên nhau chút, có hơi thở và tiếng hẻm nền rất nhỏ. Cá tính nằm ở lời và nhịp nói, không nằm ở việc bóp méo giọng.
 - Viết cho giọng máy: câu ngắn, dấu câu là chỗ thở, số viết bằng chữ, từ tiếng Anh viết theo cách đọc. Mỗi câu làm 3–4 bản, chọn bản có hồn. Cắt khoảng lặng thừa.
 - Hoảng, cười, khóc, rap: giọng máy yếu nhất ở đây. Dùng tiếng "be be", tiếng thở, im lặng, hoặc nhịp để thay, đừng ép.
 - Kiểm lời: chép ngược tiếng ra chữ rồi so với kịch bản. Sai dấu thanh là làm lại.

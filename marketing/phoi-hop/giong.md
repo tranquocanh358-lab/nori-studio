@@ -1,6 +1,6 @@
 # Giọng của hội "Hẻm Mùi"
 
-Bản thử 28/12, chờ chủ kênh chốt. Máy đọc: VieNeu v3 Turbo, giấy phép Apache 2.0 cho cả mô hình và file giọng đi kèm (đã đọc LICENSE và NOTICE trên kho gốc). Giữ dòng ghi công trong NOTICE khi chia sẻ lại mã. Không nhái giọng người thật. Không dùng "Adam" và "Adam bựa": tên trùng giọng của hãng khác, chưa rõ nguồn gốc.
+Bản thử 28/12. **Chủ kênh nghe rồi, dặn: tự nhiên và gần gũi hơn.** Đang cho chọn lại giọng, bảng dưới là bản cũ, chỉ để tham khảo. Máy đọc: VieNeu v3 Turbo, giấy phép Apache 2.0 cho cả mô hình và file giọng đi kèm (đã đọc LICENSE và NOTICE trên kho gốc). Giữ dòng ghi công trong NOTICE khi chia sẻ lại mã. Không nhái giọng người thật. Không dùng "Adam" và "Adam bựa": tên trùng giọng của hãng khác, chưa rõ nguồn gốc.
 
 | Nhân vật | Giọng gốc | Miền | Nâng/hạ (nửa cung) | Tốc độ |
 |---|---|---|---|---|
