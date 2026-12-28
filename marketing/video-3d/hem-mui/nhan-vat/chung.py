@@ -93,6 +93,12 @@ class Luoi:
     def dat(s,V):s.V=V;s.me.vertices.foreach_set('co',V.astype('f4').ravel());s.me.update()
     @property
     def F3(s):return s.F if s.F.shape[1]==3 else np.r_[s.F[:,[0,1,2]],s.F[:,[0,2,3]]]
+def cuon(V,a,b,truoc,ds,hat=0):
+    """nếp vải nặn tay quanh một ống từ a tới b. Mỗi nếp (vị trí 0..1, hướng rad so với `truoc`, bề ôm rad, độ xiên, bề dày, cao): gờ tròn phía trên, khe gắt phía dưới, hai đầu thon"""
+    ab=b-a;L=np.linalg.norm(ab);x=ab/L;e=chuan(truoc-(truoc@x)*x);g=np.cross(x,e);q=V-a;u=(q@x)/L;ph=np.arctan2(q@g,q@e);w=np.zeros(len(V));n1=nhieu(V,5.5,hat);n2=nhieu(V,13,hat+1)
+    for i,(u0,p0,om,xien,day,cao) in enumerate(ds):
+        d=(ph-p0+PI)%(2*PI)-PI;t=(u-u0-xien*np.sin(d)-.018*n1-.006*n2+.02*np.sin(d*2+i))*L/day;k=ss(om,om*.35,np.abs(d)) if om<3 else .75+.25*np.cos(d);h=np.exp(-np.abs(t/.62)**2.2)-.62*np.exp(-((t-.98)/.30)**2)-.18*np.exp(-((t+1.1)/.45)**2);w+=cao*k*h*(1+.25*n1)
+    return w
 def chi_may(ten,ao,D,vl,W=None,dai=.013,ho=.007,r=.0019,nho=.0015,lien=False):
     """đường chỉ (hoặc gờ nối khi lien=True) nằm trên mặt vải: D là đường điểm gần mặt, tự dán xuống. Trả (lưới, trọng số)"""
     from scipy.spatial import cKDTree
@@ -264,7 +270,7 @@ def vl_mat(trong='#5a2f14',vien='#1a0c08',sang='#b8742c',cung='#fff4e4',ban=.50,
 class NhanVat:
     """lớp cha. Con khai báo: s.J (khớp lúc nghỉ), s.than_xuong, s.tay, s.chan rồi thêm món bằng gan()/rieng(). dat(khung,**thông số) đặt dáng."""
     CHA={'bung':'hong','nguc':'bung','co':'nguc','dau':'co'}
-    MAC=dict(goc=(0,0,0,0),hong=(0,0,0),bung=(0,0,0),nguc=(0,0,0),co=(0,0,0),dau=(0,0,0),nen=0.,tayT=None,tayP=None,chanT=None,chanP=None,khuyuT=None,khuyuP=None,cotayT=(0,0,0),cotayP=(0,0,0),bantayT=.35,bantayP=.35,nhin=(0,0),miT=0.,miP=0.,miduoi=0.,tron=0.,mayT=0.,mayP=0.,nghieng=0.,mieng=(0,0,0),cuoi=0.,lech=0.,ma=0.,tai=0.,gio=None,dich_hong=(0,0,0))
+    MAC=dict(goc=(0,0,0,0),lan=(0,0,0),hong=(0,0,0),bung=(0,0,0),nguc=(0,0,0),co=(0,0,0),dau=(0,0,0),nen=0.,tayT=None,tayP=None,chanT=None,chanP=None,khuyuT=None,khuyuP=None,cotayT=(0,0,0),cotayP=(0,0,0),bantayT=.35,bantayP=.35,nhin=(0,0),miT=0.,miP=0.,miduoi=0.,tron=0.,mayT=0.,mayP=0.,nghieng=0.,mieng=(0,0,0),cuoi=0.,lech=0.,ma=0.,tai=0.,gio=None,dich_hong=(0,0,0))
     def __init__(s):s.J={};s.mon=[];s.ham_rieng=[];s.keo={};s.vang={};s.mac=dict(s.MAC)
     def gan(s,luoi,W):
         """gắn lưới vào xương: W là tên xương (đi cứng) hoặc dict tên->trọng số"""
@@ -279,9 +285,9 @@ class NhanVat:
         """điểm đích: (x,y,z) theo gốc nhân vật, hoặc ('tên xương',(x,y,z) lúc nghỉ)"""
         return ap(M[x[0]],np.asarray(x[1],float)[None])[0] if isinstance(x[0],str) else ap(M['goc'],np.asarray(x[:3],float)[None])[0]
     def tinh_xuong(s,p):
-        g=p['goc'];n=p['nen'];q=1/math.sqrt(1+n);J=s.J;M={'goc':ma(quay(A(0,0,1),g[3] if len(g)>3 else 0),A(0,0,0),np.asarray(g[:3],float))};S=np.eye(4);S[0,0]=S[1,1]=q;S[2,2]=1+n;M['nen']=M['goc']@S
+        g=p['goc'];n=p['nen'];q=1/math.sqrt(1+n);J=s.J;M={'goc':ma(quay(A(0,0,1),g[3] if len(g)>3 else 0),A(0,0,0),np.asarray(g[:3],float))};S=np.eye(4);S[0,0]=S[1,1]=q;S[2,2]=1+n;M['nen']=M['goc']@ma(xoay(*p['lan']),J['hong'])@S;kd=getattr(s,'CO_DAU',1.)
         h=p['hong'];d=p.get('dich_hong',(0,0,0));M['hong']=M['nen']@ma(xoay(*h),J['hong'],J['hong']+np.asarray(d,float))
-        for b in('bung','nguc','co','dau'):M[b]=M[s.CHA[b]]@ma(xoay(*p[b]),J[b])
+        for b in('bung','nguc','co','dau'):M[b]=M[s.CHA[b]]@ma(xoay(*p[b])*(kd if b=='dau' else 1),J[b],J[b]+(np.asarray(getattr(s,'NHAC_DAU',(0,0,0))) if b=='dau' else 0))
         for c,cha,hai in(('tay','nguc',('vai','khuyu','cotay')),('chan','hong',('hang','goi','mat'))):
             for e,sg in(('T',1),('P',-1)):
                 a0,e0,w0=(J[x+e] for x in hai);a=ap(M[cha],a0[None])[0];t=p[c+e];t=ap(M[cha] if c=='tay' else M['goc'],w0[None])[0] if t is None else s.dich(t,M);cuc0=chuan(e0-(a0+w0)/2);cuc=p.get(hai[1]+e);R=M['nguc' if c=='tay' else 'goc'][:3,:3];cuc=R@chuan(np.asarray(cuc if cuc is not None else(s.CUC[c][0]*sg,*s.CUC[c][1:]),float))
@@ -291,7 +297,9 @@ class NhanVat:
                 if c=='tay':
                     R=M['tay2'+e][:3,:3];U,_,Vt=np.linalg.svd(R);M['ban'+e]=ma(U@Vt@xoay(*p['cotay'+e]),w0,t);s.ngon(M,e,sg,p['bantay'+e])
                 else:
-                    ch=p['chan'+e];gx=ch[3] if ch is not None and not isinstance(ch[0],str) and len(ch)>3 else 0.;gz=ch[4] if ch is not None and not isinstance(ch[0],str) and len(ch)>4 else 0.;M['ban_chan'+e]=ma(M['goc'][:3,:3]@xoay(gx,0,gz),w0,t)
+                    ch=p['chan'+e];gx=ch[3] if ch is not None and not isinstance(ch[0],str) and len(ch)>3 else 0.;gz=ch[4] if ch is not None and not isinstance(ch[0],str) and len(ch)>4 else 0.;
+                    if ch is not None and isinstance(ch[0],str):gx,gz=(tuple(ch[2:])+(0,0))[:2]
+                    M['ban_chan'+e]=ma((M[ch[0]] if ch is not None and isinstance(ch[0],str) else M['goc'])[:3,:3]@xoay(gx,0,gz),w0,t)
         return M
     CUC={'tay':(.55,.75,-.35),'chan':(.12,-1.,.1)}
     def ngon(s,M,e,sg,nam):
