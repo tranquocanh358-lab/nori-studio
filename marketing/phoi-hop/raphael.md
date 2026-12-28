@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 28/12/2026, ca 16:30 ICT · Kèo tập giao thừa (khóa trước đăng)
+
+Theo [tap-gt](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-gt.md), lịch 31/12 10:00, 47,1s; chưa đọc số hoặc kèo đối thủ. Dự đoán theo chủ đề, không số thật.
+1. TikTok — cú số 10 chạy mất và thời điểm giao thừa phù hợp nội dung lướt/chia sẻ ngay.
+2. Tổng 24h **900–1.650 view** — 1,83×; dự báo có hiệu ứng thời điểm, nhưng không giả định viral.
+3. Rời nhiều nhất **giây 5** — nếu việc gom số không biến nhanh sau hook, khán giả biết trước nhịp đếm; chỉ là giả thuyết theo brief, chưa soi bản nét.
+4. Bình luận **chúc năm mới / xin aura cho 2027** — khoảnh khắc chuyển năm.
+
 ## 28/12/2026, ca 16:30 ICT · Kèo tập 3 (khóa trước đăng)
 
 Theo [tap-03](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-03.md), lịch 29/12 18:00, 46,9s; chưa xem kèo đối thủ hoặc số tập này.
