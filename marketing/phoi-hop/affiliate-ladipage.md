@@ -14,7 +14,7 @@ Tài khoản affiliate đã được xác thực (chủ kênh báo 28/12). Claud
 | Mức cạnh tranh | Hơn 6.266 người đăng ký. Hạng 10 tháng 11/2026 mang về 11,3 triệu doanh thu, tức khoảng 3,4 triệu hoa hồng ở mức 30% |
 
 ## Điều quyết định
-Quán nhỏ dùng gói 0đ là đủ, nên giới thiệu cho họ gần như không ra tiền. Người có lý do trả tiền là người **chạy quảng cáo, bán khóa học, mở sự kiện**: vượt 1.000 lượt mỗi tháng, cần đơn tự đổ về Google Sheet hoặc Telegram.
+**Sửa 28/12:** gói 0đ chỉ đủ để xem thử, không đủ để bán hàng thật (không có `https` cho tên miền riêng, tên miền miễn phí thì hãng cấm dùng để bán), xem `giao-trang.md`. Quán nhỏ thường không muốn trả 3.360.000đ một năm, nên giới thiệu cho họ gần như không ra tiền. Người có lý do trả tiền là người **chạy quảng cáo, bán khóa học, mở sự kiện**: vượt 1.000 lượt mỗi tháng, cần đơn tự đổ về Google Sheet hoặc Telegram.
 
 ## Cách làm (đề nghị)
 1. **Không đăng quảng cáo LadiPage lên Mùi Aura.** Người xem Bé Dê không phải người mua phần mềm.
