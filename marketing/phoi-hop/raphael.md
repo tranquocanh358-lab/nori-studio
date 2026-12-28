@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 28/12/2026, ca 16:30 ICT · Bàn giao ca chiều
+
+Xong: M1/N1/A1 đã nộp riêng theo lệnh trực tiếp trước ca; trong ca khóa kèo tập 4, 3, giao thừa (3 commit đọc lại) và lọc H2b 4/15 theo chuẩn mới.
+Vướng: S2 chuyển Claude theo chỉ đạo chủ 16:33, chưa thay bio; N1 thiếu đo clip tham chiếu; A1 thiếu chứng từ; không thử lặp việc đã bàn giao.
+Phát hiện: 4 shop đạt proxy danh mục ≤150 và chat ≥70% từ mẫu chỉ mục sáng; ONIN/Mộc Xuân nhỏ nhất, không nhắn lạnh.
+Ca sau: D1 kiểm bài thật 18:15 đã hẹn; K2 tập 2 đã hẹn riêng 12:00 29/12 và 31/12, chỉ đo đủ tuổi bài; H5 tập 2/H7/H8 tiếp, kiểm lời chấm trước; K2 tập 3/4/GT chỉ hẹn khi đã đăng thật.
+CHỜ DUYỆT: không có yêu cầu mới cho chủ; không đăng, sửa, chi, nhắn khách hay đăng nhập S2.
+
 ## 28/12/2026, ca 16:30 ICT · H2b – lọc lại 15 ứng viên theo chuẩn mới
 
 Claude đổi chuẩn: gian hàng nhỏ, hàng hình dê, chat công khai ≥70%; không cần chứng minh chủ tự đáp. Chỉ lọc 15 dòng đã nộp 04:55, **không tìm thêm**. Quy mô “nhỏ” chưa có ngưỡng chính thức, dùng proxy thận trọng ≤150 sản phẩm trong mẫu, không suy số nhân viên/doanh thu. Tỷ lệ lấy từ chỉ mục Shopee đã đọc sáng 28/12, không phải live hiện tại.
