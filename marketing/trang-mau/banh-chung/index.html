@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="ladipage-rules" content="v2">
+<meta name="robots" content="noindex">
+<title>Lớp gói bánh chưng một buổi chiều (trang mẫu)</title>
+<meta name="description" content="Trang mẫu cho lớp học ngắn ngày: lịch, học phí, đăng ký giữ chỗ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Asap:wght@400;500;700&family=Phudu:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--la:#1F4D2B;--lanon:#7FA650;--nep:#F1F6EA;--dau:#F4C430;--thit:#C9584B;--chu:#17301D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Asap,Arial,sans-serif;font-size:18px;line-height:1.6;color:var(--chu);background:#fff}
+h1,h2{font-family:Phudu,Asap,sans-serif;font-weight:800;line-height:1.08}
+h2{font-size:44px;color:var(--la);margin-bottom:28px}
+a{color:inherit}
+.khung{width:100%;max-width:1040px;margin:0 auto;padding:0 24px}
+.nut{display:inline-block;background:var(--dau);color:var(--chu);font:700 19px/1.2 Asap,Arial,sans-serif;text-decoration:none;padding:18px 30px;border:0;border-radius:6px;cursor:pointer;transition:background-color .2s}
+.nut:hover{background:#FFD75A}
+.nut:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2C6FBB;outline-offset:3px}
+
+.mo{background:var(--la);color:#fff;padding:72px 0 80px}
+.mo .khung{display:grid;grid-template-columns:1fr 440px;gap:56px;align-items:center}
+.mo h1{font-size:66px;margin-bottom:22px}
+.mo p{font-size:20px;max-width:30em;margin-bottom:30px;color:#E4EEDD}
+.mo .phu{font-size:16px;margin:16px 0 0;color:#E4EEDD}
+.mo img{display:block;width:100%;height:auto}
+
+.cat{padding:88px 0}
+.cat .khung{display:grid;grid-template-columns:440px 1fr;gap:64px;align-items:center}
+.cat img{display:block;width:100%;height:auto}
+.cat li{list-style:none;padding:0 0 18px 20px;margin-bottom:18px;border-left:8px solid var(--mau)}
+.cat li:last-child{margin-bottom:0}
+.cat li{padding-bottom:0}
+.cat b{display:block;font-size:21px}
+
+.buoi{background:var(--nep);padding:88px 0}
+.gio{display:grid;grid-template-columns:150px 1fr;gap:32px;padding:20px 0;border-top:2px solid #C9DAB8}
+.gio b{font:800 34px/1.1 Phudu,Asap,sans-serif;color:var(--la)}
+.gio p{max-width:36em}
+
+.dangky{padding:88px 0}
+.dangky .khung{display:grid;grid-template-columns:1fr 440px;gap:64px;align-items:start}
+.gia{font:800 60px/1 Phudu,Asap,sans-serif;color:var(--la);margin-bottom:10px}
+.dangky ul{margin:22px 0 0 20px}
+.dangky li{margin-bottom:8px}
+form{background:var(--la);color:#fff;padding:32px;border-radius:6px}
+label{display:block;font-weight:500;margin-bottom:6px}
+input,select{display:block;width:100%;height:54px;background:#fff;color:var(--chu);border:1px solid #fff;border-radius:6px;padding:0 14px;font:400 17px Asap,Arial,sans-serif;margin-bottom:18px}
+form .nut{width:100%;margin-top:4px}
+.luuy{font-size:15px;margin-top:14px;color:#5A6E5E}
+
+.hoi{background:var(--nep);padding:88px 0}
+details{background:#fff;border-radius:6px;padding:20px 24px;margin-bottom:12px}
+summary{font-weight:700;font-size:19px;cursor:pointer}
+details p{margin-top:12px;max-width:42em}
+.chan{background:var(--la);color:#E4EEDD;padding:32px 0;font-size:16px}
+@media(max-width:800px){
+ h2{font-size:34px;margin-bottom:22px}
+ .mo{padding:40px 0 52px}.mo h1{font-size:44px}.mo p{font-size:18px}
+ .mo .khung,.cat .khung,.dangky .khung{grid-template-columns:1fr;gap:36px}
+ .cat,.buoi,.dangky,.hoi{padding:56px 0}
+ .gio{grid-template-columns:1fr;gap:4px}
+ .gia{font-size:48px}form{padding:24px 20px}.nut{width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<section class="mo"><div class="khung">
+ <div>
+  <h1>Gói hai cái bánh chưng trong một buổi chiều</h1>
+  <p>Lá, nếp, đậu, thịt chuẩn bị sẵn. Bạn học rửa lá, xếp khuôn, buộc lạt, rồi sáng hôm sau quay lại nhận bánh đã luộc chín.</p>
+  <a class="nut" href="#dang-ky">Giữ chỗ 450.000đ</a>
+  <p class="phu">3 buổi trước Tết, mỗi buổi 12 người.</p>
+ </div>
+ <img src="banh-nguyen.png" alt="Bánh chưng vuông gói lá dong, buộc bốn sợi lạt" width="880" height="880">
+</div></section>
+
+<section class="cat"><div class="khung">
+ <img src="banh-cat.png" alt="Miếng bánh chưng cắt đôi, thấy lớp nếp, đậu xanh và thịt" width="880" height="620">
+ <div>
+  <h2>Bạn tự tay xếp từng lớp</h2>
+  <ul>
+   <li style="--mau:#7FA650"><b>Lá dong</b>Rửa, lau khô, gấp góc cho bánh vuông mà không cần khuôn đắt tiền.</li>
+   <li style="--mau:#D5DFC6"><b>Nếp cái</b>Đã ngâm qua đêm. Bạn học đong đủ để bánh không bị nhão góc.</li>
+   <li style="--mau:#F4C430"><b>Đậu xanh</b>Đã hấp chín, tự nắm và trải đều hai mặt thịt.</li>
+   <li style="--mau:#C9584B"><b>Thịt ba chỉ</b>Bạn tự ướp tiêu và hành. Có phần nhân chay nếu báo trước.</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="buoi"><div class="khung">
+ <h2>Buổi chiều đó diễn ra thế này</h2>
+ <div class="gio"><b>14:00</b><p>Nhận tạp dề, rửa lá và ướp thịt.</p></div>
+ <div class="gio"><b>14:45</b><p>Gói cái đầu tiên cùng người hướng dẫn, dùng khuôn.</p></div>
+ <div class="gio"><b>15:45</b><p>Gói cái thứ hai bằng tay không, gắn thẻ tên của bạn lên lạt.</p></div>
+ <div class="gio"><b>16:30</b><p>Xếp bánh vào nồi, nhóm bếp, uống trà rồi về. Lớp canh lửa suốt đêm.</p></div>
+ <div class="gio"><b>Sáng sau</b><p>Từ 8:00 đến 11:00, bạn quay lại nhận hai cái bánh đã ép ráo nước.</p></div>
+</div></section>
+
+<section class="dangky" id="dang-ky"><div class="khung">
+ <div>
+  <h2>Học phí</h2>
+  <p class="gia">450.000đ</p>
+  <p>Cho một người, trả một lần.</p>
+  <ul>
+   <li>Toàn bộ nguyên liệu cho hai cái bánh, mỗi cái khoảng 1kg</li>
+   <li>Công luộc và ép bánh qua đêm</li>
+   <li>Tờ hướng dẫn mang về để gói lại ở nhà</li>
+   <li>Trẻ từ 8 tuổi đi cùng người lớn: thêm 200.000đ, gói một bánh nhỏ</li>
+  </ul>
+ </div>
+ <div>
+  <form>
+   <label for="ten">Họ và tên</label>
+   <input id="ten" name="name" type="text" placeholder="Nguyễn Văn A" required>
+   <label for="sdt">Số điện thoại</label>
+   <input id="sdt" name="phone" type="tel" placeholder="09xx xxx xxx" required>
+   <label for="buoi">Buổi học</label>
+   <select id="buoi" name="buoi" required>
+    <option value="" disabled selected>Chọn một buổi</option>
+    <option>Thứ bảy 23/1/2027</option>
+    <option>Chủ nhật 24/1/2027</option>
+    <option>Thứ bảy 30/1/2027</option>
+   </select>
+   <button class="nut" type="submit">Giữ chỗ</button>
+  </form>
+  <p class="luuy">Đây là trang mẫu, lớp học này không có thật. Vui lòng không để lại thông tin thật.</p>
+ </div>
+</div></section>
+
+<section class="hoi"><div class="khung">
+ <h2>Trước khi đăng ký</h2>
+ <details><summary>Chưa gói bao giờ có theo kịp không?</summary><p>Được. Cái đầu tiên gói bằng khuôn, làm chậm từng bước cùng cả lớp.</p></details>
+ <details><summary>Không quay lại lấy bánh được thì sao?</summary><p>Người nhà lấy hộ theo thẻ tên, hoặc lớp gửi xe công nghệ, bạn trả phí ship.</p></details>
+ <details><summary>Đổi buổi hay hoàn tiền thế nào?</summary><p>Báo trước 3 ngày thì đổi buổi hoặc hoàn đủ. Báo muộn hơn thì chuyển chỗ cho người khác.</p></details>
+</div></section>
+
+<footer class="chan"><div class="khung"><p>Trang mẫu của Nori Studio. Tên lớp, giá và lịch học chỉ để minh họa.</p></div></footer>
+</body>
+</html>

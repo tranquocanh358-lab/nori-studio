@@ -30,5 +30,10 @@ Quán nhỏ dùng gói 0đ là đủ, nên giới thiệu cho họ gần như kh
 ## Không làm
 Đặt chữ "LadiPage" trong tên trang, nhóm, kênh, tên miền; mua từ khóa tên hãng; nhắn hàng loạt; giấu hoa hồng; hứa doanh thu. **Bỏ ý bán mẫu trang trên chợ của hãng:** họ đòi trên 30 trang làm sẵn, 2 năm kinh nghiệm và ưu tiên tài khoản trả phí.
 
+## Kết nối (28/12, 14:47)
+Chủ kênh đã nối LadiPage với Claude qua `https://api.ladipage.net/2.0/mcp`. Tài khoản gói STARTER 0đ, có 250 credit. Tạo và xuất bản trang đều phải chạy thử rồi hỏi chủ kênh trước.
+
+Trang mẫu đầu tiên: `marketing/trang-mau/banh-chung/index.html` (lớp gói bánh chưng, ghi rõ là trang mẫu, tranh tự vẽ).
+
 ## Còn chưa rõ
 Gói 0đ được AI dựng bao nhiêu trang; chuyển trang đã dựng sang tài khoản khách bằng cách nào; mức thuế hãng trừ.
