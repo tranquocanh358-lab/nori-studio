@@ -135,8 +135,9 @@ class Long:
         C=mau(G) if mau else np.tile(A(.8,.7,.6),(N,1));C=cl(C*(.88+.2*r.random((N,1)))*(1+.07*nhieu(G,14,hat+3)[:,None]));cu.attributes.new('mau','FLOAT_COLOR','CURVE').data.foreach_set('color',np.c_[C,np.ones(N)].astype('f4').ravel());cu.materials.append(vl or vl_long());s.o=bpy.data.objects.new(da.ten+'_long',cu);bpy.context.scene.collection.objects.link(s.o)
     def khung(s,V):
         F=s.F;t=s.t;N=chuan((phap(V,F)[F[t]]*s.b[...,None]).sum(1));e=V[F[t,1]]-V[F[t,0]];e=chuan(e-(e*N).sum(1)[:,None]*N);return np.stack([e,np.cross(N,e),N],1)
-    def dat(s,V,gio=None):
-        R=s.khung(V);G=(V[s.F[s.t]]*s.b[...,None]).sum(1);X=G[:,None]+np.einsum('nij,nki->nkj',R,s.D0)
+    def dat(s,V,gio=None,ep=None):
+        # ep: hệ số dài từng sợi (N,), dùng khi lông bị nón, mũ đè
+        R=s.khung(V);G=(V[s.F[s.t]]*s.b[...,None]).sum(1);X=np.einsum('nij,nki->nkj',R,s.D0);X=G[:,None]+(X if ep is None else X*ep[:,None,None])
         if gio is not None:X=X+np.asarray(gio)*(s.h**2)[None,:,None]*s.L[:,None,None]
         s.cu.position_data.foreach_set('vector',X.astype('f4').ravel());s.cu.update_tag()
 # ---------- xương
@@ -313,7 +314,7 @@ class NhanVat:
             if isinstance(W,str):V=ap(M[W],V)
             else:V=sum(w[:,None]*ap(M[b],V) for b,w in W.items())
             l.dat(V)
-            for x in L:x.dat(V,p['gio'])
+            for x in L:x.dat(V,p['gio'],x.ep(p) if hasattr(x,'ep') else None)
         for f in s.ham_rieng:f(s,p,M)
         bpy.context.view_layer.update()
     def rieng(s,f):s.ham_rieng.append(f)
