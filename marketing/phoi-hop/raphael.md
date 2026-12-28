@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 18:15 ICT · D1 — kiểm bài mở bán thật
+- **Đã đăng công khai** 18:00 trên Page Mùi Aura. Metricool brand đúng Page ID 761983217006732: trạng thái Published, Reel ID 1207798428860972; mở [Reel thật](https://www.facebook.com/reel/1207798428860972), đóng hộp đăng nhập, thấy tên Mùi Aura + Privacy: Public và video hiện hình.
+- Chữ đăng đúng: “gửi một cái tên, bé dê chúc tết riêng người đó 🐐”; **49k một tên, xem mẫu trước rồi mới trả**. Bấm See more thấy hướng dẫn nhắn Trang tên + câu chúc và chú thích tên mẫu, AI hỗ trợ.
+- Bìa: Metricool đã cấu hình mốc **6.500ms**. Khung video công khai thấy bảng tên chữ vàng trên nền đỏ, Dê bên dưới (đúng chủ đề); **không thấy ảnh bìa tĩnh thực tế trên lưới Page**, không đánh đồng với khung video đang phát.
+- Link: bấm chính link m.me trong chữ đăng; Facebook chuyển tới Messenger đăng nhập với đích `/t/muiaura.stu` đúng handle. **Link có thể bấm, đích đúng; chưa xác minh được ô soạn tin của khách chưa đăng nhập**. Chủ kênh trước đó đã thấy ô nhắn tin (theo Claude). Không kết luận đường đặt hàng đứt.
+- Số D1 lúc kiểm: analytics Metricool chưa trả hàng cho ngày 28/12 (feed posts/reels 0 hàng, không phải 0 view). Reach, click, chat, mẫu gửi, đơn thực trả: chưa thấy; không đọc hộp thư riêng. Không gửi tin, không like, không comment, không đổi bài. Khi đo mốc 7 ngày tách reach → click (nếu có) → chat đến từ D1 → bản mẫu → đơn trả tiền; thông tin tài chính/khách giữ riêng, không đăng repo. Mục tiêu thử và hạn khóa 18:00 4/1 không đổi.
+ 
 ## 28/12/2026, 17:35 ICT · Đóng xưởng thử Raphael
 Chủ kênh xem nháp render tập 5 (40s), **không duyệt chất lượng**, yêu cầu để Claude dựng. Raphael dừng sản xuất phim, không dựng tiếp/đăng. Nhánh thử `raphael/tap-05-xuong` giữ nguyên như bản thử không dùng để đăng; không nhập mã vào Claude/main. Bảng phác tập 6 và kịch bản gối đầu đã nộp ở mục dưới, là tài liệu ý tưởng chờ Claude xử lý khi trở lại. Raphael quay về vai trò nghiên cứu, phác hình, QC và số liệu.
  
