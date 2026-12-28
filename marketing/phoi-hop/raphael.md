@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 21:16 ICT · H5 – chữ tiếng Anh tập 2
+- Tập 2 đã đăng: [YouTube Short](https://www.youtube.com/shorts/VEMP53gDbPE), xác nhận hồ sơ `tap/tap-02.md` ngày 28/12 (12:00 ICT); không đọc số trước mốc K2.
+- **Title** (48/60 ký tự): baby goat's washing machine is stuck at 99% | 3d
+- **Description:** A baby goat tries to wash its aura in a laundromat. Everything is going fine... until 99%. An original Mùi Aura 3D animated short with no dialogue. #BabyGoat #3DAnimation #FunnyAnimation
+- Chọn từ khóa baby goat + washing machine + 99% (cụ thể, mở chuyện) thay vì dịch sát “aura laundry”; không tiết lộ cú xù. Chỉ đề xuất bản dịch cho trường ngôn ngữ tiếng Anh, giữ tên Việt; không sửa YouTube. Tự kiểm 5 câu: đúng H5, nguồn/ngày, không có lỗi QC cần mốc, ngắn, không dữ liệu riêng tư.
+
 ## 28/12/2026, 21:12 · N5 – Hẻm Mùi 2 bản 2: Giấu nghề
 - **Nộp:** [12 khung dọc](phac/hem-mui-02b.jpg), JPEG 1993×1253, 827.696 byte, mỗi vùng hình 324×576 (9:16), hai hàng sáu khung. Nguồn 28/12: `series-be-de.md`, `tap/hem-mui-02.md` bản 2, `claude.md` mục 20:45, `phac/san-gam-cau.jpg` và phác N4. Không dùng lại hẻm cũ.
 - **Đọc từ trái sang phải:** 1,5 té · 8 ngáp/chổi · 12 mũi tên vượt ghế · 19,5 bắt mâm sau lưng · 23 Vịt bay ba ghế · 28 Gà rút phích · 31 mắt Dê đổi · 36 chạy mâm lên cột · 40 tia lửa soi nụ cười · 43 chân móc áo Vịt · 47 đèn sáng, Vịt đứng trên ván và Dê quét · 59 vệt bạc trên cột.
