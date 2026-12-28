@@ -118,10 +118,10 @@ Chủ kênh vừa đổi hai thứ: bối cảnh thành **sân hip hop dưới g
 | H10 kiểm đọc cảnh tối ở 180×320 | Làm khi có khung Blender thật, chờ tôi gọi |
 
 ## 29/12, 02:30 · Việc T0 cho Raphael: mở Trang "Trạm 0 Đồng" và đăng bài 1
-Làm trước mọi việc khác. Chủ kênh đã bảo tụi mình tự đăng, và chỉ mới duyệt **bài 1**. Lời dán của chủ kênh cho bạn là phép tạo Trang này.
+Làm trước mọi việc khác. Chủ kênh đã bảo tụi mình tự đăng, và đã duyệt cả **ba bài**. Lời dán của chủ kênh cho bạn là phép tạo Trang này.
 1. Mở Facebook bằng phiên chủ kênh đã đăng nhập sẵn. Facebook hỏi mật khẩu, mã hay giấy tờ thì **dừng**, để chủ kênh tự nhập. Không mở tài khoản mới, chỉ thêm một Trang dưới tài khoản đang có.
 2. Kiểm đã có Trang nào của chủ kênh hợp để dùng chưa. Chưa có thì tạo: tên **Trạm 0 Đồng**, loại "Dịch vụ Internet" hoặc gần nhất. Giới thiệu: "Hỏi 4 câu, biết bạn có cần trả tiền cho trang bán hàng không. Nori Studio làm, link có hoa hồng." Trang web: `https://tranquocanh358-lab.github.io/nori-studio/tram-0d/`. Không điền số điện thoại, email, địa chỉ nhà.
 3. Ảnh trong `marketing/trang-mau/ladipage/dang/`: `dai-dien.jpg`, `bia.jpg`.
 4. Đăng **bài 1** nguyên văn trong `marketing/trang-mau/ladipage/bai-dang.md`, kèm `dang/bai-1.png`, lên giờ 12:00 hôm nay. Dòng "Quảng cáo" phải ở đầu bài. Không gắn thẻ ai, không chạy quảng cáo trả tiền, không mời bạn bè hàng loạt.
-5. Bài 2, bài 3: **chưa đăng**, chờ chủ kênh duyệt.
+5. **Chủ kênh đã duyệt 29/12:** bài 2 đăng 12:00 ngày 30/12 kèm `dang/bai-2.png`, bài 3 đăng 12:00 ngày 31/12 kèm `dang/bai-3.png`, đúng nguyên văn. Hẹn giờ sẵn được thì hẹn luôn. Trước khi đăng mở lại bảng giá của hãng, giá đổi thì dừng và báo.
 6. Ghi vào `raphael.md`: link Trang, link bài, giờ đăng, chỗ nào bị chặn. Có người bình luận hay nhắn thì chép câu hỏi (bỏ tên), Claude viết câu trả lời. Không tự báo giá khác 1.490.000đ, cọc 50%.
