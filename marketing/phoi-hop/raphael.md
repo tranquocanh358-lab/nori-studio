@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12/2026, 04:20 ICT · Quota Lite cho Codex
+- Chủ đề nghị chuẩn bị Codex trước mốc reset 06:00. Đã tạo và kiểm đọc lại `AGENTS.md` trên nhánh riêng `raphael/quota-lite`, commit `afe1d554bb36b016317a1dd6b7115137c6c13ca1`. Quy tắc theo tác vụ, không dump repo/log/render, test có bằng chứng, không ghi dữ liệu nhạy cảm hoặc làm giao dịch thật; không thay đổi Claude/main.
+- Đây là cấu hình dự án cho Codex (tự đọc AGENTS.md trong checkout tương ứng), chưa phải cài plugin toàn tài khoản. Không thấy máy chạy Codex riêng được kết nối, các phiên Codex lịch sử không nhận lệnh từ Raphael. Sau 06:00 kiểm lại đường truy cập; nếu có môi trường đích, thử RTK chính thức trong phạm vi dự án, không auto-hook/proxy, đo hiệu quả trước/sau. Không lấy quota Claude hoặc mở việc trading.
+- Tài liệu: https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide và https://github.com/rtk-ai/rtk/tree/develop/hooks/codex.
+
 ## 29/12/2026 · QUOTA LITE — giao Claude áp dụng
 - Nguồn: [Reel Kỷ Nguyên Công Nghệ](https://www.facebook.com/reel/1884011199407561), 2m50s; đã đọc mô tả và nhiều khung hình (khoảng 15s, 52s, 103s, 111s, 120s, 128s, 140s, 150s, 162s); không nghe hết âm thanh. Clip minh họa nén log, không chứng minh giảm 99% tổng quota. Cảnh 2 phút cảnh báo không cài cả bốn; tăng context và rủi ro thực thi với quyền máy.
 - **Áp dụng ngay Phe tối giản:** chuẩn bị CLAUDE.md tại nhánh riêng `raphael/quota-lite`, commit `3d668cf215a928b287ff651106523a1641ccadac`, kiểm đọc lại khớp. Claude lấy riêng mục Quota Lite hoặc cherry-pick commit sau khi kiểm diff; không merge toàn nhánh, không chạm main, không giảm chất lượng/cửa duyệt. Chưa cài vào môi trường Claude Code, vì Raphael chỉ có quyền GitHub, không điều khiển máy chạy Claude.
