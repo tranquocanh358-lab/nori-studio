@@ -1,6 +1,6 @@
 # Tập 1: Cầu thang thạch
 
-- Đăng 28/12/2026, 03:50. [YouTube](https://www.youtube.com/shorts/i5Hg8JZAgAk) · [Facebook](https://facebook.com/reel/1538064614905130) · TikTok mã 7724088916084721671
+- Đăng 28/12/2026, 03:50. [YouTube](https://www.youtube.com/shorts/i5Hg8JZAgAk) · [Facebook](https://facebook.com/reel/1538064614905130) · TikTok mã `7724089208851205377` (mã cũ ghi sai, đã mở thử 28/12)
 - 48 giây, 2.880 khung. Mã: `../../video-3d/src/du-an/de-leo.js`
 - Chữ đăng: "đang +5200 aura thì cầu thang biến mất"
 
@@ -19,5 +19,7 @@
 | Lượt xem TikTok / Facebook / YouTube | | |
 | Xem trung bình | | |
 | Chia sẻ, theo dõi mới | | |
+
+**Đọc sớm 15:23 28/12 (sau 11,5 giờ), số công khai:** YouTube 1.227 xem, 7 thích. TikTok 73 xem, 1 thích. Facebook chưa có số (Metricool chưa đồng bộ, không phải 0).
 
 **Đánh giá của Claude:** · **Đánh giá của Raphael:** · **Đổi ở tập sau:**

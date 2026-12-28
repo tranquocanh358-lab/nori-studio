@@ -21,4 +21,6 @@
 | Xem trung bình | | |
 | Chia sẻ, theo dõi mới | | |
 
+**Đọc sớm 15:23 28/12 (sau 3,4 giờ), số công khai:** TikTok 84 xem, 4 thích. YouTube 5 xem, 2 thích. Facebook chưa có số (Metricool chưa đồng bộ, không phải 0).
+
 **Đánh giá của Claude:** · **Đánh giá của Raphael:** · **Đổi ở tập sau:**
