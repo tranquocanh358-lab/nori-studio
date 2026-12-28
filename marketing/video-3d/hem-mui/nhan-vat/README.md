@@ -72,3 +72,8 @@ Gắn đồ: `d.diem('tayT')`, `'tayP'`, `'lung'`, `'dau'` trả về vị trí 
 - Tai xòe bản rộng cũng ra voi. Tai dê hẹp, rủ dọc má, mặt lông quay ra ngoài.
 - Nón phải trùm lúc dựng dáng kéo nón: `non` giữa 0 và 1 chỉ dùng để chuyển, không dừng ở đó.
 - Bé Dê quay đầu về bên phải của nó thì mảng cam (mắt trái) quay vào máy. Cận mặt thì ưu tiên hướng này.
+
+## Còn dở (28/12)
+- Chưa ghép bảng nét mặt và bảng miệng có nhãn: chạy `bang.py ra/ net` và `bang.py ra/ mieng`, rồi xếp ô.
+- Chưa dựng clip `di_bo`, `quet_san`, `dung_khong` bản cuối bằng `dong.py`. Mới soi vài khung rời, chưa xem chạy liền.
+- Chưa chỉnh: lông mái gần nón, nếp vải trên nón, gấu quần lúc ngồi mâm còn dày. `dung_khong` còn động tác cuộn dây tuy dây tai nghe đã bỏ.
