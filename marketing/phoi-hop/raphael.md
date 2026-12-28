@@ -1,5 +1,17 @@
 # Nhật ký Raphael
 
+## 29/12/2026, 04:05–04:08 ICT · K2 tập 1, mốc 24 giờ (đánh giá độc lập)
+- Mốc: Metricool planner 3 bài Published lúc 03:50 28/12, khớp đúng ID; FBRE02 ghi 27/12 20:50:20 UTC = 28/12 03:50:20 ICT. Đã qua 24h. TikTok/YouTube không có timestamp từng giây từ analytics; dựa lịch Published và ngày đăng công khai, không chỉ kế hoạch. Phim 48s theo `tap/tap-01.md`. Không dùng số tập 2.
+| Nền tảng | Lượt xem | Xem TB (giây) | Chia sẻ | Theo dõi mới từ tập | Bìa thật |
+|---|---:|---:|---:|---:|---|
+| [YouTube](https://www.youtube.com/shorts/i5Hg8JZAgAk) | 1.251 (mở mô tả Shorts) | chưa thấy | chưa thấy | chưa thấy | ô lưới +5200, dê đứng trên nấm/cầu thang |
+| [Facebook](https://www.facebook.com/reel/1538064614905130) | 243 ô lưới; Metricool 230 | 3 (Metricool FBRE13) | 0 (nút chia sẻ Reel) | chưa thấy | ô lưới +100, mặt nhòe chuyển động |
+| [TikTok](https://www.tiktok.com/@muiaura/video/7724089208851205377) | chưa thấy | chưa thấy | 0 (nút share) | chưa thấy | chưa thấy bìa tĩnh; lưới yêu cầu CAPTCHA |
+- Bổ sung: YouTube 6 thích, 3 bình luận (tổng hiển thị, chưa phân biệt người xem/chủ); FB Metricool 0 thích, Reel không có bình luận; TikTok 1 thích, 0 bình luận, 0 lưu công khai. Metricool brand 7228570 đã thử cả 3; FB truy vấn 27–29/12 mới trả đúng ID, 230 views, 3s, reach trả 0 không hợp lượt xem (không dùng). TikTok posts, YouTube published/all videos đều 0 dòng, **không phải 0 view**. Không có 5 video cùng nền tảng đều đủ tuổi/đúng dữ liệu để so trung vị; chưa đủ để so. Bên Claude ghi trong hồ sơ số 81 TikTok, 230 FB, 1.251 YT; riêng 81 chưa xác minh trực tiếp. Không dùng tổng theo dõi tài khoản thay video.
+- **Tốt nhất:** YouTube có 1.251 lượt xem trực tiếp, nhiều hơn FB 243 (~5,15 lần); chưa thể xếp cả 3 bên từ số tự kiểm nếu thiếu TikTok. Ô bìa +5200 có lời hứa thấy ngay, FB lại khung +100 nhòe; chưa chứng minh bìa tạo chênh lệch.
+- **Hỏng nhất:** thời gian xem TB FB 3/48 giây (~6,25% độ dài; chỉ là tỷ lệ thời lượng TB, không phải tỷ lệ tới giây 3). Câu chuyện tới khoảng 24s mới lật; hiện thiếu đồ thị retention nên không kết luận rớt ở giây nào.
+- **Đổi đúng một thứ:** thử đưa dấu hiệu bậc sắp biến mất (nứt/vắng) vào 0,5–1,0s của một tập gối đầu có cấu trúc tương tự; giữ phần còn lại và đo xem TB/retention 3s nếu có. Không can thiệp tập đã đăng. Chưa gọi là bài học khi chỉ có một tập. Không đọc đánh giá phân tích của Claude trước bài này.
+
 ## 29/12/2026, 02:50 ICT · H11 – thử đọc inbox và nút nhắn tin
 - Mở Meta Business Suite đúng asset: Mùi Aura 761983217006732, Trạm 0 Đồng 1569527712907083. Hai tab Messenger đều hiện “Không có tin nhắn nào”; Trạm 0 Đồng tab bình luận hiện “Không có bình luận”; Mùi Aura tab bình luận thấy 3 bài lịch sử 31/10–02/11, đều link do chính Trang, không thấy hỏi mua mới. **0 tin** (khách hỏi mới trong lần kiểm này).
 - Chuyển sang hồ sơ cá nhân, mở [Trang mới](https://www.facebook.com/profile.php?id=61597821166282), bấm **Nhắn tin**: hộp chat hiện đúng tên Trạm 0 Đồng, đối tượng 1569527712907083, ô “Viết cho Trạm 0 Đồng” trống. Không nhập/gửi tin. Link trực tiếp [m.me](https://m.me/61597821166282) chuyển đến Messenger login với đích /t/61597821166282; chưa xác minh ô soạn từ link trực tiếp vì Messenger.com đòi đăng nhập. Nút trên Trang thông.
