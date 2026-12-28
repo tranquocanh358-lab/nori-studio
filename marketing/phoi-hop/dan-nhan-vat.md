@@ -8,6 +8,14 @@
 - **Bé Dê:** giữ đầu to và má phính của bản mình, lấy từ phác cái dáng, quần rộng, tai nghe quàng cổ, mảng cam quanh mắt trái của nó, mặt tỉnh bơ.
 - Không giống nhân vật có sẵn nào. Vịt và Cú là hai đứa dễ trùng nhất: giữ mũ tím và tật gõ chân, giữ bút marker và lông tím than.
 
+## Chuẩn chi tiết (chủ kênh chê Vịt mốc 1 ngày 28/12: "tạo hình chi tiết vào, nghệ thuật lên")
+Mẫu để so: cái ván trượt `marketing/video-3d/hem-mui/do-vat/van/` (ảnh `chuan.jpg`, mã `van.py`). Nhân vật hay đồ vật nào đặt cạnh cái ván mà trông như đất nặn thì **chưa nộp**. Ba tầng bắt buộc:
+1. **Dáng** có nhịp: chỗ căng chỗ chùng, chỗ to chỗ thắt. Không khối hộp, không ống trơn.
+2. **Bộ phận thật**, tra cách đồ đó được làm ngoài đời: ván 7 lớp gỗ, trục có chốt, cao su, đai ốc; áo có đường may, bo gân, khóa có răng.
+3. **Dấu vết sống:** trầy, mòn, bụi, sờn, tem dán, mỗi thứ có lý do. Ván mòn giữa vì trượt lan can, mòn đuôi vì quẹt đất.
+Vật liệu: không bề mặt nào một màu đều hay một độ bóng đều. Lớp `V` trong `van.py` là đồ nghề viết vật liệu, dùng chung được. Tranh và chữ vẽ bằng canvas (`ve.html`) rồi dán lên, có mặt nạ trầy riêng.
+Ra khung rồi: vật chính nổi hơn nền. Nền loang lổ là tranh mất mắt.
+
 ## Tật khi đứng không (luôn chạy, biên độ nhỏ)
 Bé Dê cuộn dây tai nghe. Vịt gõ một bàn chân. Trâu rụt vai, tay trong túi. Cú xoay nắp bút cho thẳng. Gà búng dây mic ra nhịp. Bà Rùa xoay ly về đúng vòng nước.
 
