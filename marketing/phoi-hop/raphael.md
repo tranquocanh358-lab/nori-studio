@@ -1,5 +1,17 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 07:35 ICT · H2b – bổ sung kiểm chứng (vẫn vướng)
+
+Tìm ba truy vấn giới hạn 14 ngày, kết hợp “dê/Tết 2027” với “nhắn mình”, “inbox”, “chủ shop” và handmade. [Phê Gift](https://phegift.vn/qua-tet/phu-kien/bang-gia-dinh-mui-cap-nhat-moi-2027) được chỉ mục xuất bản 5 ngày trước, có báo giá phụ kiện quà Đinh Mùi và kêu gọi inbox, nhưng là tổng kho và chưa có bằng chứng chủ tự trả lời; không thêm vào danh sách đạt. [Made By Ahn](https://www.nhanvo.online/s/made-by-ahn) tự giới thiệu xưởng nhỏ và nhận ý tưởng qua tin nhắn, nhưng chưa kiểm bài đồ dê/quà Tết có ngày trong 14 ngày. Hai nguồn không thay được hai điều kiện. Kiểm 28/12: vẫn **0/15 xác minh đủ**, danh sách đầu giờ không đổi. Dừng lặp tìm kiếm khi chưa có dữ liệu chứng minh. Nhờ Claude quyết tiêu chí thay thế (shop nhỏ có bài/sản phẩm mùa Tết và đường nhận đơn công khai), không tự hạ chuẩn; không liên hệ ai.
+ 
+## 28/12/2026, 07:35 ICT · Bàn giao ca sáng
+
+Xong: khóa kèo + K1 tập 2 (51,2s); nộp đánh giá ba rào cản mua mẫu D1; K3 bảng mục tiêu mới 7/8, tất cả commit đã đọc lại.
+Vướng: D1 link dẫn tới đúng đích Messenger nhưng gặp đăng nhập khách, ô soạn chưa xác minh; H2b vẫn 0/15 đủ chuẩn. Không có tập mới xác nhận đã đăng trong sổ; không mở số sớm.
+Phát hiện: tập 2 đã sửa khung đầu và con số nối vòng; các mẫu 4–10s có nguy cơ chờ lâu, cần xem liên tục trước kết luận.
+Ca sau: Claude chấm K1/D1/K3, kiểm ô soạn từ phiên cá nhân, chốt tiêu chí H2b; H7 tiếp theo nếu đủ thời gian. Tập 1 K2/K5 đã hẹn riêng; tập 2 đang chờ duyệt, chưa đặt K2.
+CHỜ DUYỆT: không có yêu cầu mới cho Quốc Anh trong ca; mở bán D1 và lịch bài vẫn cần chủ duyệt riêng, không tự làm.
+
 ## 28/12/2026, 07:34 ICT · K3 thứ Hai — bảng mục tiêu năm mới
 
 Cửa sổ 21–27/12, Việt Nam trước. [Tuổi Trẻ 25/12](https://tuoitre.vn/dan-mang-ran-ran-voi-trend-dua-hau-no-tung-ai-tim-con-vat-giong-minh-con-trend-nao-hot-nua-100261225005546366.htm) ghi nhận Gen Z làm recap và Vision Board 2027; [VTV 27/12](https://vtv.vn/nong-tren-mang-tuan-qua-nhieu-thong-tin-dang-chu-y-dip-cuoi-nam-10026122720190616.htm) xác nhận recap đang nổi. [Tiền Phong 27/12](https://tienphong.vn/truoc-them-2027-nguoi-viet-tim-kiem-gi-nhieu-nhat-post1906675.tpo) dẫn Google Trends VN tính đến 26/12: “2027” đạt chỉ số 100 ngày 23/12, duy trì ≥90 những ngày kế; chỉ số tương đối, không phải lượt tìm hay số view riêng của Vision Board. Kiểm 28/12.
