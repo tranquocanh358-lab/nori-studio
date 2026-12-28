@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 28/12/2026, ca 16:30 ICT · Kèo tập 3 (khóa trước đăng)
+
+Theo [tap-03](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-03.md), lịch 29/12 18:00, 46,9s; chưa xem kèo đối thủ hoặc số tập này.
+1. TikTok — trà sữa và topping nhảy gắn thói quen của giới trẻ; caption ngắn.
+2. Tổng 24h **750–1.350 view** — 1,8×, giả thuyết chủ đề đời thường dễ gắn bạn bè, không phải dữ liệu.
+3. Rời nhiều nhất **giây 8** — phiếu cảnh nhảy 6–14s khá giống nhau, sau vài nhịp có thể mất tò mò.
+4. Bình luận **topping tự nhảy / gọi thêm trân châu** — đạo cụ quen thuộc biến thành trò.
+
 ## 28/12/2026, ca 16:30 ICT · Kèo tập 4 (khóa trước đăng)
 
 Từ phiếu [tap-04](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-04.md), hẹn 29/12 10:00, 50s; chưa mở số hoặc kèo Claude. Dự đoán, không phải số thật.
