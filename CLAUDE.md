@@ -3,7 +3,7 @@
 Kho này **công khai**. Không ghi email, số điện thoại, mật khẩu, doanh thu, thông tin khách vào bất kỳ file nào.
 
 ## Mục tiêu
-Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z, không lời). Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, Raphael (ChatGPT) là trợ lý.
+Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z). Từ 28/12 làm **phim ngắn có nhân vật, lồng tiếng Việt**, loạt "Hẻm Mùi", nhắm mỗi ngày một tập. Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, Raphael (ChatGPT) là trợ lý.
 
 ## Cách nói chuyện với chủ kênh
 Tiếng Việt thân mật, ngắn, đọc trên điện thoại, không hứa thu nhập. Tự quyết hết trừ việc cần duyệt. Cần hỏi thì gom thành một câu trả lời được bằng "duyệt" hoặc "không".
@@ -24,6 +24,8 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 | Vai trò, quy ước, việc của Raphael | `marketing/phoi-hop/README.md` |
 | Dựng tập phim: lệnh, bẫy, sổ nâng cấp | `marketing/video-3d/src/CACH-LAM.md` |
 | Soi phim trước khi nộp | `marketing/video-3d/src/NGHE-PHIM.md` |
+| Nhân vật, khung tập loạt phim "Hẻm Mùi" | `marketing/phoi-hop/series-be-de.md` |
+| Viết, dàn cảnh, lồng tiếng, dựng phim ngắn | skill `phim-ngan` |
 | Chào hàng, đặt giá | skill `kiem-khach` |
 | Trả lời khách trong hộp thư Trang, giao hàng | `marketing/le-tan/README.md` |
 

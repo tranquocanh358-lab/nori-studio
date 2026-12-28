@@ -23,7 +23,7 @@ Trong một con hẻm Việt Nam có tường đầy tranh, dây điện chằng
 Bà **Rùa** bán trà đá: không nói gì, biết hết, luôn đưa đúng món cần.
 
 ## Cách nói chuyện
-Không thuê giọng, không nhép giọng ai. Mỗi con có **tiếng riêng tự tổng hợp** (Bé Dê "be be" trầm, Vịt lách chách, Trâu ồm), miệng nhép khớp, kèm **phụ đề Việt ngắn** kiểu Gen Z, tối đa 6 chữ một dòng. Rap freestyle là tiếng "be be" lên nhịp thật, phụ đề có vần. Tắt tiếng vẫn hiểu, người nước ngoài vẫn cười.
+**Lồng tiếng Việt** (chủ kênh chốt 28/12). Mỗi con một giọng cố định, đủ ba miền, ghi ở `giong.md`. Giọng máy mã mở, không nhái người thật. Kèm phụ đề ngắn. Tiếng "be be" vẫn giữ làm tật của Bé Dê lúc hoảng hoặc lúc lên nhịp. Tắt tiếng vẫn hiểu phần lớn chuyện.
 
 ## Khung một tập, 60 tới 75 giây
 | Giây | Phần |
@@ -50,10 +50,10 @@ Mỗi tập một bạn, một nỗi sợ tuổi mới lớn, một môn. Ý ngh
 
 Tập 6 đăng sát Tết 6/2. Tường graffiti là tường được phép vẽ. Trượt ván có mũ.
 
-## Số lượng và chất lượng
-- Phim dài gần gấp đôi, nhân vật nhiều hơn, nên **bớt số tập**: nhắm 1 phim mỗi tuần, tập đầu lâu nhất vì phải dựng hẻm và cả hội. Tập sau dùng lại.
-- Xen giữa: clip ngắn 10 giây từ cùng bối cảnh (Bé Dê réo tên người bình luận, một điệu nhảy, một đoạn beat).
-- Tập 4, tập 3 và giao thừa đã duyệt vẫn lên đúng lịch, coi như phần mở đầu và để lấy số.
+## Nhịp: mỗi ngày một tập (chủ kênh chốt 28/12)
+- Làm gối đầu ba ngày, ba tập so le, xem skill `phim-ngan` mục 7. Mở nhịp mỗi ngày khi kho có **3 tập đã duyệt**.
+- 6 tập dưới đây là cụm đầu. Mỗi tuần viết trước cụm sau, cùng hẻm và hội bạn, mỗi tập thêm một món mới lớn.
+- Tập 4, tập 3 và giao thừa đã duyệt vẫn lên đúng lịch.
 
 ## Cửa duyệt mỗi tập
 Phác nhân vật và 8 khung (Raphael), rồi nháp chuyện có nhạc, rồi một khung đẹp, rồi nháp đủ, rồi bản nét. Chủ kênh xem ở ba chỗ: phác, nháp, bản nét.

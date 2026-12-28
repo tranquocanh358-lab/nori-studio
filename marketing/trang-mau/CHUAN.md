@@ -37,3 +37,4 @@ Hình là thứ khách trả tiền. Tự vẽ hoặc dựng 3D. **Ưu tiên Ble
 |---|---|---|---|
 | banh-chung | Xanh lá dong, vàng đậu | Phudu, Asap | Cái bánh buộc lạt, mặt cắt từng lớp |
 | gia-von | Hồng giấy than, xanh mực bút bi, đỏ cho khoản hay quên | Darker Grotesque, Hanken Grotesk | Ly cà phê tách 7 lớp, mỗi lớp một dòng giá cộng xuống thành tổng |
+| don-nha | Vàng nghệ, đỏ, xanh bạc hà | Paytone One, Reddit Sans | Nhà ống cắt đôi, ba xô ba màu khăn, tờ nghiệm thu 25 việc |

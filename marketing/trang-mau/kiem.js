@@ -11,7 +11,7 @@ if(/<ul/i.test(ma)&&!/list-style:\s*none/.test(H))C.push('ul còn dấu chấm m
 if((H.match(/<form/g)||[]).length!==1)C.push('nên có đúng một form');
 if(/—/.test(ma))C.push('còn dấu gạch dài trong chữ');
 (async()=>{const b=await chromium.launch();
-await Promise.all([['pc',1280,800],['bang',820,1180],['dt',390,844]].map(async([n,w,h])=>{
+await Promise.all([['pc',1280,800],['bang',820,1180],['dt',390,844],['nho',360,740]].map(async([n,w,h])=>{
  const p=await b.newPage({viewport:{width:w,height:h},deviceScaleFactor:n=='dt'?2:1});
  p.on('requestfailed',r=>L.push(n+': tải hỏng '+r.url().slice(0,90)));p.on('pageerror',e=>L.push(n+': lỗi JS '+e.message.slice(0,90)));
  await p.goto('file://'+D+'/index.html',{waitUntil:'networkidle',timeout:30000});await p.evaluate(()=>document.fonts.ready);

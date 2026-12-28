@@ -18,7 +18,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 | Gọi đúng tên (clip theo đơn) | Hai nền cùng mẫu khung (thường và dát vàng) để ghép chữ mà không dựng lại, trăng làm móc treo, lông dựng vì nổ rồi rũ xẹp |
 
 ## Tập phải đạt
-- 40–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
+- **Phim "Hẻm Mùi": 45–75 giây, được cắt cảnh, có thoại, theo skill `phim-ngan`; không buộc nối vòng.** Clip lẻ kiểu cũ: 40–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
 - Mọi chuyển động có lấy đà, quá đà và lắng lại bằng lò xo (`kenh`, `lx`). Không có gì đứng chết, trừ khoảng lặng cố ý dưới 1,2 giây.
 - Hành động chính rơi đúng phách. Mỗi va chạm có tiếng riêng, lấy mốc từ `window.suKien`, không gõ tay mốc lần hai trong file nhạc.
 - Không quá 4 giây mà chuyện không leo thang. Tập 2 bị đều từ giây 4 tới 10.
