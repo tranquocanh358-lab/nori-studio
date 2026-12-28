@@ -35,6 +35,12 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Vật nhỏ sáng ở nền xa (sao) bị xóa phông thành chùm chấm: làm đốm mềm to hơn độ nhòe.
 - Giấy vụn bay ngoài khung vẫn đổ bóng thành vệt bẩn: tắt `castShadow`.
 - File `du-an/goi-*.js` bị `.gitignore` bỏ qua: phải `git add -f`.
+- Hai kênh trùng tên trong `kenh`/`KV`: cái sau đè cái trước mà không báo lỗi (tập 5 từng làm Bé Dê quay lưng vì trùng `ry`). Đặt tên kênh khác nhau.
+- `dung.js` bỏ qua khung đã có: sửa cảnh xong phải dựng vào thư mục mới, không thì phim lẫn khung cũ.
+- Phòng kín có trần: chặn độ cao máy quay dưới trần, nếu không lùi máy là chui lên trên, ra mảng đen.
+- Vật nhân vật cưỡi mà xoay vòng: trừ góc xoay khỏi nhân vật để mặt luôn về máy, và cho máy quay đi theo nửa quãng.
+- Vật che kín ống kính: tối đa 0,2 giây rồi phải lộ mặt. Lỗ, hố tối màu nhìn nghiêng thành đĩa dẹt: thêm mép vụn thòng ra.
+- Tay với xa: truyền `voi` lớn hơn 1.2 cho `dat`, tay tự cong và lộ lông.
 - Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
 
 ## Lệnh (đứng trong thư mục này, S=/tmp/claude-0/s/851725501600/scratchpad/v3)
