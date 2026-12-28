@@ -2,7 +2,8 @@
 # Máy ảnh song song nên đi 1 mét dọc đường luôn dời đúng một đoạn trên màn hình: xe và thanh chắn chụp rời, trang tự ghép và cho chạy.
 import sys;from chung import *
 lop,ra,ts,mau=sys.argv[1],sys.argv[2],float(sys.argv[3]),int(sys.argv[4]);goc=float(sys.argv[5]) if len(sys.argv)>5 else 0
-S=moi();random.seed(4);RONG,W,H=17.,1700,1400
+S=moi();random.seed(4);RONG,W,H=17.,1700,1400;DOI=0
+if lop=='noi':lop,RONG,W,DOI='nen',10.5,1050,-13.75 # đoạn đường nối dài về bên trái cho màn máy tính
 def vlm(ten,mau,nham=.4,**k):return vl(ten,mau=mau,nham=nham,**k)[0]
 def hop(ten,w,d,h,vi,m,bz=.05,q=(0,0,0)):
     bm=bmesh.new();bmesh.ops.create_cube(bm,size=1)
@@ -79,12 +80,12 @@ if lop=='nen':
         dat(xoay('coc',bo([(0,.05),(.19,.05,.01),(.045,.72,.02),(0,.72)]),cam,48),(x,y,z));dat(xoay('cv',[(.152,.24),(.156,.24),(.113,.44),(.109,.44)],son,48,True),(x,y,z))
     coc(5.0,4.75,.24);coc(-3.35,4.75,.24);coc(-5.4,-4.9);coc(-4.2,-5.0);coc(-3.0,-4.9)
     # biển tròn quay đầu cạnh làn về
-    tru('cb',.05,2.0,(4.2,-4.9,0),xam);xb=vlm('xb','#F7F7F4',.35,phu=.3)
-    dat(xoay('bien',bo([(0,0),(.62,0,.02),(.62,.05,.02),(0,.05)]),xb,96),(4.2,-4.96,2.35),(90,0,-28))
-    dat(xoay('bienx',bo([(0,0),(.55,0,.01),(.55,.012,.01),(0,.012)]),vlm('bx','#0F4DBE',.35,phu=.3),96),(4.2-.028,-4.96-.05,2.35),(90,0,-28))
+    tru('cb',.05,2.0,(-.6,-4.9,0),xam);xb=vlm('xb','#F7F7F4',.35,phu=.3)
+    dat(xoay('bien',bo([(0,0),(.62,0,.02),(.62,.05,.02),(0,.05)]),xb,96),(-.6,-4.96,2.35),(90,0,-28))
+    dat(xoay('bienx',bo([(0,0),(.55,0,.01),(.55,.012,.01),(0,.012)]),vlm('bx','#0F4DBE',.35,phu=.3),96),(-.6-.028,-4.96-.05,2.35),(90,0,-28))
     P=[Vector((.2,-.3,0)),Vector((.2,.08,0))]+[Vector((.2*math.cos(a),.08+.2*math.sin(a),0)) for a in(i/16*math.pi for i in range(1,17))]+[Vector((-.2,-.12,0))]
-    o=ong('mt',P,.05,xb,10);dat(o,(4.2-.034,-4.96-.066,2.35),(90,0,-28));o.scale=(1,1,.3)
-    bm=bmesh.new();bm.faces.new([bm.verts.new(p) for p in((-.37,-.1,0),(-.2,-.33,0),(-.03,-.1,0))]);dat(vat('mt2',bm,xb),(4.2-.045,-4.96-.085,2.35),(90,0,-28))
+    o=ong('mt',P,.05,xb,10);dat(o,(-.6-.034,-4.96-.066,2.35),(90,0,-28));o.scale=(1,1,.3)
+    bm=bmesh.new();bm.faces.new([bm.verts.new(p) for p in((-.37,-.1,0),(-.2,-.33,0),(-.03,-.1,0))]);dat(vat('mt2',bm,xb),(-.6-.045,-4.96-.085,2.35),(90,0,-28))
 if lop=='tay':
     # thanh chắn quay quanh trục dọc đường, gốc ở hộp máy
     g=bpy.data.objects.new('g',None);S.collection.objects.link(g);g.location=(-2.98,5.0,1.12);L=4.9
@@ -130,9 +131,11 @@ if lop in('xe','ve'):
         (-.18,-.4,1.52,.62,.6,.5,8),(.6,.4,1.58,.7,.66,.52,-6),(.62,-.46,1.38,.6,.56,.46,5),(1.4,-.36,1.58,.56,.62,.42,-9),(-.2,.44,1.4,.56,.6,.42,-4),(1.42,.44,1.44,.52,.5,.36,10),(.35,-.05,2.1,.52,.54,.4,14)):kien(*a)
     for o in T:o.parent=G
     G.location=(0,2.1,0) if lop=='xe' else (0,-2.1,0);G.rotation_euler=(0,0,0 if lop=='xe' else math.pi)
-bm=bmesh.new();bmesh.ops.create_grid(bm,x_segments=1,y_segments=1,size=300);o=vat('dat',bm);o.is_shadow_catcher=True;o.location.z=-.122 if lop=='nen' else -.001
+if lop=='tay': # chỉ chụp vùng thanh chắn quét qua
+    R=S.render;R.use_border=True;R.border_min_x,R.border_max_x=(8.5-6.5)/17,(8.5-.4)/17;R.border_min_y,R.border_max_y=(4.85-1.2)/14,(4.85+7)/14
+bm=bmesh.new();bmesh.ops.create_grid(bm,x_segments=1,y_segments=1,size=300);o=vat('dat',bm);o.is_shadow_catcher=True;o.hide_render=lop=='tay' and goc>45;o.location.z=-.122 if lop=='nen' else -.001
 troi(lin('#DCE8FF'),lin('#9DB8E8'),.62)
 den((-17,-15,20),(0,1,0),6,6,9500,(1,.96,.9));den((14,-20,16),(0,0,1),14,10,1700,(.86,.92,1))
-el,th=math.radians(34),math.radians(52);n=Vector((math.cos(el)*math.cos(th),math.cos(el)*math.sin(th),-math.sin(el)));tam=Vector((0,0,1.35))
-c=bpy.data.cameras.new('m');o=bpy.data.objects.new('m',c);S.collection.objects.link(o);S.camera=o;c.type='ORTHO';c.sensor_fit='HORIZONTAL';c.ortho_scale=RONG;o.location=tam-n*60;o.rotation_euler=n.to_track_quat('-Z','Y').to_euler();c.clip_end=300
+el,th=math.radians(34),math.radians(52);n=Vector((math.cos(el)*math.cos(th),math.cos(el)*math.sin(th),-math.sin(el)));tam=Vector((0,0,2.6))
+c=bpy.data.cameras.new('m');o=bpy.data.objects.new('m',c);S.collection.objects.link(o);S.camera=o;c.type='ORTHO';c.sensor_fit='HORIZONTAL';c.ortho_scale=RONG;o.location=tam-n*60+Vector((math.sin(th),-math.cos(th),0))*DOI;o.rotation_euler=n.to_track_quat('-Z','Y').to_euler();c.clip_end=300
 chup(ra,W,H,mau,ts)

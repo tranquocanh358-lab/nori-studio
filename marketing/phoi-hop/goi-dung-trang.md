@@ -26,7 +26,7 @@ Gửi nguyên khối, khách trả lời theo số. Chữ, ảnh chụp hay tin 
 | Chỉ muốn xem thử | 0đ, và nói rõ chưa dùng để bán được |
 
 ## Phạm vi
-**Giá công: [giá chờ bảng so sánh thị trường tối 28/12]**
+**Giá công đề nghị: 1.490.000đ một trang, cọc 50%. Chờ chủ kênh duyệt.** Lý do: bài tìm thợ công khai trả từ 1 tới 2 triệu, trung vị 1,5 triệu; sàn đã chốt là 1.200.000đ. Xong 3 khách thật thì xét tăng.
 
 **Gồm**
 - 1 trang cho 1 món hoặc 1 dịch vụ, hợp điện thoại và máy tính

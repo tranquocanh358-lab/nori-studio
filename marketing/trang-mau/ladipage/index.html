@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="ladipage-rules" content="v2">
+<meta name="robots" content="noindex">
+<title>Trạm 0đ: có cần trả tiền cho trang bán hàng không?</title>
+<meta name="description" content="Trả lời 4 tới 5 câu để biết gói 0đ đã đủ, nên trả gói nào, hay đừng mua. Có phép tính số đơn hòa tiền.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&display=swap" rel="stylesheet">
+<style>
+:root{--xanh:#1257c9;--nhua:#262e3d;--son:#f5f6f2;--vang:#ffc91a;--muc:#141a26}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.55 Overpass,system-ui,sans-serif;color:var(--muc);background:var(--son)}
+img{display:block;max-width:100%;height:auto}a{color:inherit}button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--vang);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding:0 20px}
+h1,h2,h3{line-height:1.14;letter-spacing:-.015em;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,44px);max-width:19ch}
+.nut{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:9px 26px 5px;border:0;border-radius:4px;background:var(--vang);color:var(--muc);font-weight:800;font-size:19px;text-decoration:none;cursor:pointer}
+.nut:hover{background:#ffd958}
+.hh{display:block;margin-top:8px;font-size:16px}
+
+/* Màn đầu */
+.tram{background:var(--xanh);color:#fff;overflow:hidden;position:relative}
+.chu{padding:22px 20px 0;position:relative;z-index:2}
+.ten{font-weight:800;font-size:19px}.ten b{color:var(--vang);font-weight:800}
+h1{font-size:clamp(35px,9.8vw,40px);font-weight:900;margin:14px 0 12px}
+.chu .dan{max-width:34em}.mo .nut{margin-top:18px}
+.canh{container-type:inline-size;position:relative;aspect-ratio:1700/1400;margin-top:6px}
+.canh>img,.canh>i,.canh>div{position:absolute}
+.canh .nen{inset:0;width:100%}.noi{display:none}
+.xe,.ve{transform:translate(calc(var(--m)*4.635cqw),calc(var(--m)*-2.025cqw));transition:transform .9s cubic-bezier(.45,0,.2,1),opacity .3s}
+.xe{--m:6;left:18.353%;top:40.714%;width:41.412%}.ve{--m:1;opacity:0;left:34.941%;top:51.571%;width:42.118%}
+.thanh{left:15.412%;top:20.929%;width:22.588%;aspect-ratio:384/674;background:url(thanh-chan.webp) 0 0/400% 100%}
+.bien{left:13.7%;top:7.9%;width:38.2cqw;height:11.2cqw;transform:matrix(.788,-.3443,0,.829,0,0);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:800;line-height:1.05;color:#ffd23c;font-size:6.3cqw;white-space:nowrap}
+.bien small{font-size:max(15px,3.1cqw);color:#fff;font-weight:700}
+.b0 .bien{color:#5ff0a4}.bk .bien{color:#ff8d7d}
+.b0 .thanh{animation:nang .5s steps(1) forwards}@keyframes nang{0%{background-position:0 0}30%{background-position:33.333% 0}60%{background-position:66.667% 0}100%{background-position:100% 0}}
+.b0 .xe{--m:-6.4;transition:transform 1.8s .5s cubic-bezier(.5,0,.6,1)}
+.bk .xe{opacity:0}.bk .ve{opacity:1;--m:4.3}
+
+/* Câu hỏi */
+form{max-width:520px}.buoc{font-size:16px;font-weight:700;color:#dbe7ff}
+.cau{font-size:clamp(24px,6.6vw,30px);font-weight:800;line-height:1.18;margin:4px 0 6px;outline:0;letter-spacing:-.01em}
+.phu{font-size:16px;color:#dbe7ff;margin-bottom:8px}
+.chon{border-top:2px solid #fff;margin-top:10px}
+.chon button{display:flex;width:100%;min-height:49px;align-items:center;text-align:left;padding:10px 4px 6px;background:none;border:0;border-bottom:1px solid #7fa6e8;color:#fff;font-weight:600;line-height:1.3;cursor:pointer;border-radius:0}
+.chon button::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border:solid var(--vang);border-width:3px 3px 0 0;transform:rotate(45deg);margin-right:6px}
+.chon button:focus-visible{outline-offset:-3px}@media(hover:hover){.chon button:hover{background:#fff;color:var(--muc);padding-left:12px}}
+.lui{display:inline-flex;align-items:center;min-height:44px;line-height:1.4;background:none;border:0;padding:8px 0 4px;color:#fff;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.tien{display:flex;gap:8px;margin:12px 0 2px}.tien input{flex:1;min-width:0;height:56px;padding:6px 14px 2px;border:0;border-radius:4px;background:#fff;color:var(--muc);font-size:22px;font-weight:700}
+.kq p{max-width:30em}.kq h2{font-size:clamp(32px,8.8vw,46px);font-weight:900;max-width:13ch;outline:0;margin:6px 0 10px}
+.kq .nut{margin-top:16px}.kq .phai{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:6px}
+
+/* Phép tính của bạn */
+.phieu{background:var(--vang);padding:44px 0 48px}
+.tinh{font-weight:900;font-size:clamp(34px,8.6vw,84px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 14px}
+.tinh span{display:block}.tinh .kq2{border-top:5px solid var(--muc);padding-top:14px;margin-top:8px;width:fit-content}
+.phieu p{max-width:40em}.phieu p+p{margin-top:12px}
+.ly{margin:26px 0 0;padding:0;list-style:none;border-top:2px solid var(--muc);max-width:46em}.ly li{padding:12px 0 9px;border-bottom:1px solid #a47c00}
+
+section.k{padding:60px 0}.k h2+p{margin-top:14px;max-width:38em}
+table{border-collapse:collapse;width:100%;margin-top:26px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:13px 8px 9px 0;border-bottom:1px solid #c3c9d3;vertical-align:baseline}
+thead th{border-bottom:3px solid var(--muc);font-weight:800}
+.hoa td b{font-size:clamp(21px,3vw,30px);font-weight:800}.hoa small{display:block;font-size:15px;color:#4a5365}
+.dung{background:var(--nhua);color:#fff}
+.dung ol{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:30px}.dung h3{font-size:24px}.dung li p{margin:8px 0;color:#d9dfea}.dung li a{display:inline-flex;align-items:center;min-height:44px;color:var(--vang);font-weight:700;text-underline-offset:4px}
+.mau ul{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:26px 14px}.mau a{text-decoration:none;display:block}.mau img{width:100%}.mau b,.mau li span{display:block}.mau b{margin-top:12px;line-height:1.25}.mau li span{font-size:16px;line-height:1.35;color:#4a5365;margin-top:3px}
+.nho{border-top:3px solid var(--muc);margin-top:44px;padding-top:20px;font-size:20px;line-height:1.45;max-width:36em}
+details{border-bottom:1px solid #c3c9d3}summary{cursor:pointer;font-weight:700;font-size:19px;padding:17px 34px 13px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:26px;font-weight:600}details[open] summary::after{content:"–"}details p{padding-bottom:18px;max-width:42em}
+.hoi{padding-top:0!important}.hoi .d{margin-top:20px;border-top:3px solid var(--muc)}
+footer{background:var(--xanh);color:#fff;padding:32px 0 36px;font-size:16px}footer p{max-width:48em}footer p+p{margin-top:10px}
+@media(max-width:640px){.gia th:nth-child(n+4),.gia td:nth-child(n+4){display:none}.gia th:first-child{width:38%}}
+@media(min-width:641px){.gop{display:none}}
+@media(min-width:700px){.mau ul{grid-template-columns:repeat(4,1fr);gap:24px}.dung ol{grid-template-columns:repeat(3,1fr);gap:40px}.tinh span{display:inline}.tinh .kq2{display:block}}
+@media(min-width:1000px){
+.tram{min-height:max(54vw,760px)}.chu{width:40vw;padding:30px 0 0 max(32px,calc(50vw - 600px))}
+h1{font-size:clamp(44px,4.7vw,72px);margin:34px 0 18px;letter-spacing:-.025em}.chu .dan{font-size:20px}.mo .nut{margin-top:28px;font-size:21px;min-height:62px;padding:11px 32px 7px}
+.canh{position:absolute;right:0;bottom:0;width:62vw;margin:0}.canh .noi{display:block;right:100%;bottom:0;width:61.765%;max-width:none}
+form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:.01s!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="tram" id="tram">
+<div class="chu">
+ <p class="ten">Trạm <b>0đ</b></p>
+ <div class="mo" id="mo">
+  <h1>Tôi có cần trả tiền cho LadiPage không?</h1>
+  <p class="dan">Cho người chạy quảng cáo, bán khóa học, mở sự kiện. Trả lời 4 tới 5 câu, biết ngay gói 0đ đủ chưa, nên trả gói nào, hay đừng mua.</p>
+  <a class="nut" href="#dung" id="chay">Kiểm tra gói của tôi</a>
+ </div>
+ <form id="f" hidden onsubmit="return false"></form>
+ <div class="kq" id="kq" hidden></div>
+</div>
+<div class="canh" id="canh">
+ <img class="noi" src="duong-noi.jpg" width="1050" height="1400" alt="Đoạn đường chạy ra từ trạm">
+ <img class="nen" src="tram.jpg" width="1700" height="1400" alt="Trạm thu phí nhỏ bên đường, có bảng điện tử phía trên">
+ <img class="ve" id="ve" src="ve.webp" alt="Xe tải chở đơn quay đầu, đi hướng ngược lại">
+ <img class="xe" src="xe.webp" alt="Xe tải vàng chở đầy đơn hàng chạy tới trạm">
+ <i class="thanh"></i>
+ <div class="bien" id="bien" aria-hidden="true"><small>Phí qua trạm</small>? đồng</div>
+</div>
+</header>
+
+<section class="phieu" id="phieu" hidden aria-live="polite"><div class="w" id="phep"></div></section>
+
+<main>
+<section class="k" id="hoa"><div class="w">
+ <h2>Bao nhiêu đơn thì hòa tiền gói?</h2>
+ <p>Lấy giá gói một năm chia cho tiền quảng cáo bạn đang trả để có một đơn. Trang phải đem về thêm từng ấy đơn, với cùng số tiền quảng cáo, thì gói mới hòa.</p>
+ <table class="hoa"><thead><tr><th scope="col">Tiền mỗi đơn</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">30.000đ</th><td><b>112</b> <small>10/tháng</small></td><td><b>180</b> <small>15/tháng</small></td><td><b>240</b> <small>20/tháng</small></td></tr><tr><th scope="row">50.000đ</th><td><b>68</b> <small>6/tháng</small></td><td><b>108</b> <small>9/tháng</small></td><td><b>144</b> <small>12/tháng</small></td></tr><tr><th scope="row">70.000đ</th><td><b>48</b> <small>4/tháng</small></td><td><b>78</b> <small>7/tháng</small></td><td><b>103</b> <small>9/tháng</small></td></tr><tr><th scope="row">100.000đ</th><td><b>34</b> <small>3/tháng</small></td><td><b>54</b> <small>5/tháng</small></td><td><b>72</b> <small>6/tháng</small></td></tr><tr><th scope="row">150.000đ</th><td><b>23</b> <small>2/tháng</small></td><td><b>36</b> <small>3/tháng</small></td><td><b>48</b> <small>4/tháng</small></td></tr><tr><th scope="row">200.000đ</th><td><b>17</b> <small>2/tháng</small></td><td><b>27</b> <small>3/tháng</small></td><td><b>36</b> <small>3/tháng</small></td></tr></tbody></table>
+ <p style="margin-top:16px;max-width:38em">Số lớn là đơn thêm mỗi năm, đã làm tròn lên. Đây là phép chia, không phải lời hứa: không trang nào tự đem đơn về.</p>
+</div></section>
+
+<section class="k dung" id="dung"><div class="w">
+ <h2>Ba lúc đừng mua</h2>
+ <p>Hãng không hoàn phí sau khi nâng cấp, và gói tính theo năm. Rơi vào một trong ba ca này thì giữ tiền lại.</p>
+ <ol>
+  <li><h3>Khách chốt đơn trong tin nhắn</h3><p>Zalo, Messenger đang ra đơn đều thì thêm một trang là thêm một bước cho khách.</p><a href="?ca=1k-co-khong-nhan">Xem ca này</a></li>
+  <li><h3>Chưa biết một đơn tốn bao nhiêu</h3><p>Không có con số đó thì không tính được gói có đáng tiền không. Đo trước, mua sau.</p><a href="?ca=10k-co-can-sheet-0">Xem ca này</a></li>
+  <li><h3>Lượt xem quá ít so với số đơn cần thêm</h3><p>Phải có thêm hơn 1 đơn trên mỗi 100 lượt xem mới hòa thì khó. Mốc 1 trên 100 là của tụi mình, không phải của hãng.</p><a href="?ca=1k-co-can-email-20000">Xem ca này</a></li>
+ </ol>
+</div></section>
+
+<section class="k" id="gia"><div class="w">
+ <h2>Gói 0đ khác gói trả tiền ở đâu</h2>
+ <p>Đọc từ <a href="https://ladipage.vn/banggia" rel="noopener" target="_blank">bảng giá của hãng</a> ngày 28/12/2026. Giá có thể đổi, xem lại trước khi trả tiền.</p>
+ <table class="gia"><thead><tr><th scope="col">Khác nhau</th><th scope="col">Gói 0đ (Starter)</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">Giá một năm</th><td>0đ</td><td>3.360.000đ</td><td>5.400.000đ</td><td>7.200.000đ</td></tr><tr><th scope="row">Lượt xem mỗi tháng</th><td>1.000</td><td>100.000</td><td>500.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Ổ khóa https cho tên miền riêng</th><td>Không</td><td>Có</td><td>Có</td><td>Có</td></tr><tr><th scope="row">Đơn đổ về</th><td>Email</td><td>Email, Google Sheet, Telegram...</td><td>Như Core</td><td>Như Core</td></tr><tr><th scope="row">Số trang</th><td>10</td><td>100</td><td>1.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Số người cùng làm</th><td>1</td><td>1</td><td>3</td><td>5</td></tr></tbody></table>
+ <p class="gop" style="margin-top:16px"><b>Grow, 5.400.000đ:</b> như Core, thêm tới 500.000 lượt xem, 1.000 trang, 3 người.<br><b>Max, 7.200.000đ:</b> không giới hạn lượt xem và số trang, 5 người.</p>
+ <p style="margin-top:20px;max-width:42em"><b>Cách trạm chọn gói:</b> chỉ dựng thử, dưới 1.000 lượt, đơn về email thì gói 0đ. Chạy quảng cáo, cần https hoặc cần đơn vào Google Sheet thì Core. Trên 100.000 lượt mỗi tháng thì Grow, trên 500.000 thì Max. Sau đó mới xét ba ca đừng mua.</p>
+</div></section>
+
+<section class="k mau" style="padding-top:0"><div class="w">
+ <h2>Một trang bán hàng có thể trông ra sao</h2>
+ <p>Bốn trang mẫu Nori Studio tự viết, tự dựng hình. Doanh nghiệp trong trang không có thật.</p>
+ <ul><li><a href="../banh-chung/"><img src="mau-banh-chung.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Buổi học gói bánh chưng"><b>Buổi học gói bánh chưng</b><span>Bán chỗ, có số lượng, có ngày</span></a></li><li><a href="../gia-von/"><img src="mau-gia-von.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Khóa học tính giá vốn"><b>Khóa học tính giá vốn</b><span>Bán khóa online trả một lần</span></a></li><li><a href="../don-nha/"><img src="mau-don-nha.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Dọn nhà đón Tết"><b>Dọn nhà đón Tết</b><span>Dịch vụ đặt lịch, giá theo nhà</span></a></li><li><a href="../qua-tet/"><img src="mau-qua-tet.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Hộp quà Tết công ty"><b>Hộp quà Tết công ty</b><span>Đơn lớn, cần báo giá</span></a></li></ul>
+ <p class="nho"><b>Muốn nhờ dựng một trang như vậy?</b> Nhắn lại ở đúng chỗ bạn thấy đường dẫn này, kèm món bạn bán và giá bán. Tụi mình trả lời cả khi bạn chưa cần trang.</p>
+</div></section>
+
+<section class="k hoi"><div class="w">
+ <h2>Hỏi thẳng</h2>
+ <div class="d">
+ <details><summary>Trang này được lợi gì?</summary><p>Bạn mở tài khoản qua nút trên trang rồi sau đó mua gói thì hãng trả tụi mình hoa hồng. Kết quả "đừng mua" không có nút nào để bấm mua, và tụi mình không được gì từ kết quả đó.</p></details>
+ <details><summary>Chạy quảng cáo bằng gói 0đ được không?</summary><p>Khó. Điều khoản của hãng không cho dùng tên miền miễn phí để quảng cáo và bán hàng. Gói 0đ gắn được một tên miền riêng nhưng không bật được https, nên trình duyệt có thể báo trang không bảo mật.</p></details>
+ <details><summary>Mua rồi không hợp thì sao?</summary><p>Hãng ghi rõ là không hoàn phí sau khi nâng cấp. Trang hỏi đáp của hãng có nhắc bản dùng thử gói Max 14 ngày, không cần thẻ. Thử xong rồi hãy quyết.</p></details>
+ <details><summary>Câu trả lời của tôi đi đâu?</summary><p>Không đi đâu cả. Phép tính chạy ngay trên máy bạn. Câu trả lời nằm trên thanh địa chỉ, để bạn lưu lại hoặc gửi kết quả cho người khác xem.</p></details>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><p>Trạm 0đ do Nori Studio làm. Trang quảng cáo có hoa hồng, không phải trang của LadiPage và không đại diện cho hãng. Tên LadiPage thuộc về chủ sở hữu.</p><p>Giá và điều khoản đọc ngày 28/12/2026 tại <a href="https://ladipage.vn/banggia" rel="noopener">ladipage.vn/banggia</a>, <a href="https://ladipage.vn/chinhsachthanhtoan" rel="noopener">chính sách thanh toán</a> và <a href="https://ladipage.vn/dieukhoandichvu" rel="noopener">điều khoản dịch vụ</a>.</p></div></footer>
+
+<script>
+(function(){
+var GIA={"Core": 3360000, "Grow": 5400000, "Max": 7200000},LINK='https://ladipage.vn/?ref=donghequan',$=function(i){return document.getElementById(i)},so=function(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,'.')};
+var TRAN={'1k':1000,'10k':10000,'100k':100000,'500k':500000,'hon':Infinity,'chua':1000};
+var CAU=[
+ ['Trang của bạn có bao nhiêu lượt xem mỗi tháng?','',[['1k','Dưới 1.000'],['10k','1.000 tới 10.000'],['100k','10.000 tới 100.000'],['500k','100.000 tới 500.000'],['hon','Trên 500.000'],['chua','Chưa có trang, chưa biết']]],
+ ['Bạn có chạy quảng cáo dẫn khách không?','Facebook, TikTok, Google hay bất kỳ chỗ nào phải trả tiền.',[['co','Có, hoặc sắp chạy'],['khong','Không']]],
+ ['Có cần tên miền riêng, có ổ khóa https không?','Cần khi khách lạ để lại thông tin hoặc trả tiền ngay trên trang.',[['can','Cần'],['khong','Chưa, tôi dựng thử hoặc chốt đơn trong tin nhắn']]],
+ ['Bạn muốn đơn đổ về đâu?','',[['email','Email là đủ'],['sheet','Google Sheet, Telegram hoặc phần mềm khác'],['nhan','Khách nhắn Zalo, Messenger là xong']]]
+];
+var A=[],b=document.body,tram=$('tram');
+function goi(a){return a[0]=='hon'?'Max':a[0]=='500k'?'Grow':'Core'}
+function som(a){ // đã đủ để kết luận mà chưa cần câu 5
+ if(a[3]=='nhan'&&a[2]=='khong')return{k:'khong',ly:'nhan'};
+ if(a[1]=='khong'&&a[2]=='khong'&&a[3]=='email'&&(a[0]=='1k'||a[0]=='chua'))return{k:'0'};
+}
+function xet(a){
+ var s=som(a);if(s)return s;
+ var g=goi(a),c=+a[4]||0;if(!c)return{k:'khong',ly:'chua',g:g};
+ var nam=Math.ceil(GIA[g]/c),thang=GIA[g]/12/c,r={g:g,c:c,nam:nam,thang:Math.ceil(thang),toi:Math.ceil(TRAN[a[0]]/100)};
+ r.k=thang>TRAN[a[0]]/100?'khong':'mua';if(r.k=='khong')r.ly='it';return r}
+window.TRAM={xet:xet,CAU:CAU};
+function bien(n,t){$('bien').innerHTML='<small>'+n+'</small>'+t}
+function xe(m){document.querySelector('.xe').style.setProperty('--m',m)}
+function mo(i){$('mo').hidden=i!='mo';$('f').hidden=i!='f';$('kq').hidden=i!='kq';$('phieu').hidden=i!='kq'}
+function hoi(){
+ var i=A.length,f=$('f'),h;tram.className='tram';mo('f');xe([5,4,3,2,.9][i]);bien('Câu '+(i+1),i<4?'? đồng':'Tính tiền');
+ if(i<4){var q=CAU[i];h='<p class="buoc">Câu '+(i+1)+', còn '+(i<3?(3-i)+' tới '+(4-i):'nhiều nhất 1')+' câu nữa</p><h2 class="cau" tabindex="-1">'+q[0]+'</h2>'+(q[1]?'<p class="phu">'+q[1]+'</p>':'')+'<div class="chon">'+q[2].map(function(o){return'<button type="button" data-v="'+o[0]+'">'+o[1]+'</button>'}).join('')+'</div>'}
+ else{var ad=A[1]=='co';h='<p class="buoc">Câu cuối</p><h2 class="cau" tabindex="-1">'+(ad?'Mỗi đơn đang tốn bao nhiêu tiền quảng cáo?':'Mỗi đơn, trừ hết chi phí, bạn còn lời bao nhiêu?')+'</h2><p class="phu">'+(ad?'Tổng tiền quảng cáo chia cho số đơn có được.':'Không chạy quảng cáo thì lấy tiền lời để tính.')+'</p><div class="tien"><input id="t" inputmode="numeric" autocomplete="off" aria-label="Số tiền mỗi đơn, tính bằng đồng" placeholder="70.000"><button class="nut" type="button" id="xong">Xem kết quả</button></div><p class="phu" id="loi" role="alert"></p><div class="chon"><button type="button" data-v="0">Tôi chưa biết con số này</button></div>'}
+ f.innerHTML=h+'<button class="lui" type="button">Quay lại</button>';
+ f.querySelectorAll('.chon button').forEach(function(x){x.onclick=function(){tiep(x.dataset.v)}});
+ f.querySelector('.lui').onclick=function(){if(A.length){A.pop();hoi()}else{mo('mo');xe(6);bien('Phí qua trạm','? đồng');$('chay').focus()}};
+ if(i==4){var t=$('t'),g=function(){var v=+t.value.replace(/\D/g,'');if(v<1000){$('loi').textContent='Nhập số tiền từ 1.000đ trở lên, ví dụ 70.000.';t.focus();return}tiep(String(v))};t.oninput=function(){var v=t.value.replace(/\D/g,'').slice(0,9);t.value=v?so(+v):''};t.onkeydown=function(e){if(e.key=='Enter'){e.preventDefault();g()}};$('xong').onclick=g}
+ f.querySelector('.cau').focus({preventScroll:true});scrollTo(0,0)}
+function tiep(v){A.push(v);if(A.length==4&&som(A)||A.length==5)ra(1);else hoi()}
+function ra(sua){
+ var r=xet(A),ad=A[1]=='co',g=r.g,p=g&&GIA[g],T,D,P,L=[],nut='';mo('kq');
+ if(sua)try{history.replaceState(null,'','?ca='+A.join('-'))}catch(e){}
+ if(r.k=='0'){tram.className='tram b0';bien('Mời qua','0 đồng');
+  T='Gói 0đ là đủ';D='Bạn đang dựng thử, ít lượt xem, đơn về email là được. Chưa có lý do để trả tiền.';nut=['Mở gói 0đ','Link có hoa hồng: tụi mình chỉ có tiền nếu sau này bạn mua gói.'];
+  P='<h2>Phép tính của bạn</h2><p class="tinh"><span>0đ</span></p><p>Gói 0đ cho 10 trang và 1.000 lượt xem mỗi tháng. Dùng tới khi chạm một trong ba mốc dưới đây rồi quay lại trạm.</p>';
+  L=['Bạn bắt đầu chạy quảng cáo hoặc bán hàng thật trên trang. Hãng không cho dùng tên miền miễn phí để bán hàng, còn tên miền riêng ở gói 0đ thì không có https.','Lượt xem gần 1.000 mỗi tháng. Tụi mình chưa thấy hãng ghi rõ vượt mốc này thì trang ra sao.','Bạn cần đơn tự vào Google Sheet hoặc Telegram.']}
+ else if(r.k=='mua'){tram.className='tram';xe(.9);bien('Gói '+g+', một năm',so(p)+'đ');
+  T='Nên trả gói '+g;D=so(p)+'đ một năm. Hòa tiền khi trang đem về thêm '+so(r.nam)+' đơn mỗi năm, tức khoảng '+so(r.thang)+' đơn mỗi tháng.';nut=['Xem gói '+g,'Link có hoa hồng.'];
+  P=tinh(r,p,ad);
+  if(ad)L.push('Bạn chạy quảng cáo: hãng không cho dùng tên miền miễn phí để quảng cáo, và gói 0đ không bật được https cho tên miền riêng.');
+  if(A[2]=='can')L.push('Bạn cần https cho tên miền riêng: có từ gói Core.');
+  if(A[3]=='sheet')L.push('Đơn tự vào Google Sheet, Telegram: có từ gói Core. Gói 0đ chỉ gửi về email.');
+  if(A[0]!='1k'&&A[0]!='chua')L.push('Lượt xem của bạn vượt mức 1.000 mỗi tháng của gói 0đ'+(g=='Grow'?', và vượt luôn 100.000 của Core':g=='Max'?', và vượt luôn 500.000 của Grow':'')+'.');
+  L.push('Trước khi trả: hãng không hoàn phí sau khi nâng cấp. Dựng xong trang, ưng rồi hãy mua. Trang hỏi đáp của hãng có nhắc bản dùng thử gói Max 14 ngày.')}
+ else{tram.className='tram bk';bien('Quay đầu','Đừng mua');
+  if(r.ly=='nhan'){T='Không nên mua';D='Khách đang chốt đơn trong tin nhắn và bạn chưa cần bán trên trang. Một trang lúc này là thêm một bước cho khách.';P='<h2>Vì sao quay đầu</h2><p class="tinh"><span>Giữ lại</span> <span>'+so(GIA.Core)+'đ</span></p><p>Đó là giá gói trả tiền rẻ nhất trong một năm. Gói 0đ bạn cũng chưa cần.</p>';
+   L=['Lưu sẵn câu trả lời, bảng giá và ảnh món trong Zalo, Messenger để trả lời nhanh hơn.','Quay lại khi tin nhắn nhiều tới mức trả lời không kịp, hoặc khi bạn muốn khách tự đặt và tự trả tiền.']}
+  if(r.ly=='chua'){T='Chưa nên mua';D='Nhu cầu của bạn thuộc gói '+g+', '+so(p)+'đ một năm. Nhưng chưa biết mỗi đơn '+(ad?'tốn':'lời')+' bao nhiêu thì không ai tính được nó có đáng tiền không.';P='<h2>Phép tính còn thiếu một số</h2><p class="tinh"><span>'+so(p)+'đ</span> <span>÷ ?</span></p><p>Hãng không hoàn phí sau khi nâng cấp, nên tìm con số này trước.</p>';
+   L=[ad?'Lấy tiền quảng cáo 2 tuần gần nhất, chia cho số đơn có được trong 2 tuần đó.':'Lấy giá bán trừ tiền hàng, đóng gói, giao hàng của một đơn.','Chưa có đơn nào thì bán qua tin nhắn trước. Có đơn rồi mới có số để tính.','Muốn sờ thử trước: trang hỏi đáp của hãng có nhắc bản dùng thử gói Max 14 ngày, không cần thẻ.']}
+  if(r.ly=='it'){T='Không nên mua';D='Gói '+g+' cần thêm '+so(r.thang)+' đơn mỗi tháng mới hòa, mà bạn '+(A[0]=='chua'?'chưa có lượt xem nào để dựa vào':'có nhiều nhất '+so(TRAN[A[0]])+' lượt xem')+'. Quá khó.';P=tinh(r,p,ad);
+   L=[(A[0]=='chua'?'Tạm tính 1.000 lượt xem mỗi tháng. ':'')+'Mốc của tụi mình là thêm nhiều nhất 1 đơn trên mỗi 100 lượt, tức '+so(r.toi)+' đơn mỗi tháng. Bạn cần '+so(r.thang)+'.','Mốc này tụi mình tự đặt cho chắc tay, không phải số của hãng.','Có thêm lượt xem, hoặc bán món đáng tiền hơn, thì quay lại tính lần nữa.']}}
+ $('kq').innerHTML='<p class="buoc">Kết quả của bạn</p><h2 tabindex="-1">'+T+'</h2><p>'+D+'</p>'+(nut?'<a class="nut" id="mua" href="'+LINK+'" target="_blank" rel="sponsored nofollow noopener">'+nut[0]+'</a><span class="hh">'+nut[1]+'</span>':'')+'<div class="phai"><a class="lui" href="#phieu">Xem lý do</a><button class="lui" type="button" id="lai">Làm lại từ đầu</button></div>';
+ $('phep').innerHTML=P+'<ul class="ly">'+L.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul>';
+ $('lai').onclick=function(){A=[];try{history.replaceState(null,'',location.pathname)}catch(e){}hoi()};
+ if(sua){$('kq').querySelector('h2').focus({preventScroll:true});scrollTo(0,0)}}
+function tinh(r,p,ad){return'<h2>Phép tính của bạn</h2><p class="tinh"><span>'+so(p)+'đ</span> <span>÷ '+so(r.c)+'đ</span> <span class="kq2">= '+so(r.nam)+' đơn mỗi năm</span></p><p>'+(ad?'Với cùng số tiền quảng cáo, trang phải đem về thêm ':'Nhờ có trang, bạn phải bán thêm ')+so(r.nam)+' đơn mỗi năm so với cách bạn đang bán, khoảng '+so(r.thang)+' đơn mỗi tháng, thì gói mới hòa. Ít hơn là lỗ.</p>'}
+$('chay').onclick=function(e){e.preventDefault();A=[];hoi()};
+var c=(/[?&]ca=([\w-]+)/.exec(location.search)||[])[1];
+if(c){c=c.split('-');var ok=c.length>3&&c.length<6&&CAU.every(function(q,i){return q[2].some(function(o){return o[0]==c[i]})})&&(c[4]===undefined||/^\d{1,9}$/.test(c[4]));if(ok&&(c.length==5||som(c))){A=c;ra(0)}}
+})();
+</script>
+</body></html>

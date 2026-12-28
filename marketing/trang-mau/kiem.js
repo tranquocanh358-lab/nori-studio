@@ -6,7 +6,9 @@ const ma=H.replace(/<(script|style)[\s\S]*?<\/\1>/g,'');
 if(!/name="ladipage-rules" content="v2"/.test(H))L.push('thiếu thẻ ladipage-rules');
 if(!/name="robots" content="noindex"/.test(H))L.push('thiếu noindex cho trang mẫu');
 if(!/trang mẫu/i.test(ma))L.push('không ghi trang mẫu');
-if(/ladipage/i.test(ma.replace(/<meta[^>]*>/g,'')))L.push('có chữ LadiPage trên trang');
+// Riêng thư mục ladipage: trang nói về chính hãng nên được nhắc tên trong bài, nhưng hãng cấm đặt vào tên trang
+if(path.basename(D)=='ladipage'){if(/<title>[^<]*ladipage/i.test(H))L.push('tên trang có chữ LadiPage')}
+else if(/ladipage/i.test(ma.replace(/<meta[^>]*>/g,'')))L.push('có chữ LadiPage trên trang');
 if(/<ul/i.test(ma)&&!/list-style:\s*none/.test(H))C.push('ul còn dấu chấm mặc định, LadiPage sẽ làm teo');
 if((H.match(/<form/g)||[]).length!==1)C.push('nên có đúng một form');
 if(/—/.test(ma))C.push('còn dấu gạch dài trong chữ');
