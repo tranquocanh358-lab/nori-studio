@@ -8,9 +8,9 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 |---|---|---|---|
 | 1 Cầu thang thạch | Đo 72 giờ | Raphael đọc số | |
 | 2 Tiệm giặt aura | Hẹn giờ 12:00 28/12 | Metricool | Raphael: soi khung hình, ghi kèo trước giờ đăng |
-| GT Gom 10 giây cuối | Nét, 3 máy | Agent | Raphael: chữ đăng đã xong |
+| GT Gom 10 giây cuối | Chờ duyệt | Agent | Raphael: chữ đăng đã xong |
 | 3 Trà sữa nhảy | Nháp | Agent | Raphael: chữ đăng, 3 phim trà sữa cần tránh trùng ý |
-| 4 Đổ cả phố | Nét | Xưởng 2, máy riêng | Raphael: chưa cần làm gì |
+| 4 Đổ cả phố | Ghép tiếng | Xưởng 2, máy riêng | Raphael: chưa cần làm gì |
 | 5 Báo thức xin nghỉ | Viết | Xưởng 1 dựng thô từ phác | Raphael: xem `phac/tap-05-khoi.jpg` (đã có trên nhánh Claude), trả đúng một vòng sửa |
 
 | Hàng bán | Trạng thái | Đang ở tay |

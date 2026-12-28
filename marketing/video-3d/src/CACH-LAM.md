@@ -37,6 +37,8 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Giấy vụn bay ngoài khung vẫn đổ bóng thành vệt bẩn: tắt `castShadow`.
 - Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
 - Phim nối vòng: vật rời cảnh bằng lò xo phải ra **hẳn** ngoài khung trước mối nối. Máy kiểm vẫn báo ĐẠT, phải nhìn các khung quanh mối nối mới thấy.
+- Tiếng sau khi nén AAC có thể nhô thêm tới 0,6 dB. `kiem-het.sh` chê đỉnh thì **không ghép lại hình**: `ffmpeg -i phim.mp4 -i b.wav -map 0:v -map 1:a -c:v copy -af volume=-0.6dB -c:a aac -b:a 224k -shortest`, vài giây là xong.
+- Đừng vừa dựng khung vừa nén hai phim cùng lúc: nén giao thừa mất 8 phút thay vì 2.
 - Phim ngang cho màn LED: dùng `may-led.js`, `dung-led.js`, `kiem-led.py`, xem `../led/README.md`. Đừng sửa `may.js`.
 
 ## Lệnh (đứng trong thư mục này, S=/tmp/claude-0/s/851725501600/scratchpad/v3)
