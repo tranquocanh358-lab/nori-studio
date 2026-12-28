@@ -194,10 +194,10 @@ def mau_long(mau, ten):
     return me
 
 
-def phu_long(da, so, dai, xuoi, lon=None, loc=None, hat=1):
+def phu_long(da, so, dai, xuoi, lon=None, loc=None, hat=1, mau=('FFC21C', 'FFC520', 'FEBF1A')):
     """Gom mảng lông trên bề mặt `da`; `xuoi` = hướng lông nằm. Trả về các vật (dùng chung 3 lưới)."""
     r = random.Random(hat)
-    me = [mau_long(c, 'long') for c in ('FFC21C', 'FFC520', 'FEBF1A')]
+    me = [mau_long(c, 'long') for c in mau]
     da.data.calc_loop_triangles()
     co = [v.co.copy() for v in da.data.vertices]
     tri = [[co[i] for i in t.vertices] for t in da.data.loop_triangles]
@@ -239,7 +239,7 @@ class Vit:
     CANH, CANG = .15, .14      # cánh tay, cẳng tay
 
     def __init__(s):
-        s.vang = vl('FFC21C', .65, .15, 120, sss=.2)
+        s.vang = s.mi = vl('FFC21C', .65, .15, 120, sss=.2)
         s.cam = vl('F5820F', .45, .25, 90, sss=.2)
         s.ao = vl('12776E', .85, .5, 260, nhung=.25)
         s.tim = vl('8E62B8', .32, .03, 40, phu=.3)
@@ -297,8 +297,8 @@ class Vit:
             e['trong'] = chom('trongmat', r * 1.012, math.radians(34), nau)
             e['nguoi'] = chom('nguoi', r * 1.022, math.radians(20), s.den)
             e['dom'] = cau('dom', (r * .12,) * 3, vl('FFFFFF', .1))
-            e['mitren'] = chom('mitren', r * 1.075, math.radians(75), s.vang)
-            e['miduoi'] = chom('miduoi', r * 1.06, math.radians(62), s.vang)
+            e['mitren'] = chom('mitren', r * 1.075, math.radians(75), s.mi)
+            e['miduoi'] = chom('miduoi', r * 1.06, math.radians(62), s.mi)
             e['vien'] = ong('vienmi', [(r * 1.085 * math.sin(math.radians(75)) * math.cos(a), r * 1.085 * math.sin(math.radians(75)) * math.sin(a), r * 1.085 * math.cos(math.radians(75)))
                                         for a in (PI + PI * i / 20 for i in range(21))], [.0042] * 21, vl('8A4A0A', .6), 8)
             e['may'] = ong('may', [(i * .01, 0, 0) for i in range(9)], [.01] * 9, vl('4A2606', .75), 10)
