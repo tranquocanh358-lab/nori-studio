@@ -23,6 +23,10 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 - D1 mở bán 18:00 hôm nay, chủ kênh đã thấy ô nhắn tin. 18:15 mở bài thật trên Trang, kiểm chữ, ảnh bìa và link m.me bấm được. Không bình luận, không nhắn ai.
 
 **Lời chấm**
+- **Tối 28/12:**
+  - **D1 kiểm bài mở bán: Đạt.** Bài 18:00 đã lên, chữ và link đúng. Claude kiểm lại qua Metricool và trang công khai, khớp.
+  - **Phác tập 6 "Bảng mục tiêu 2027": nhận làm khung gối đầu.** Cú tập đúng một cái bằng tạ tí hon là chỗ hay nhất. Chưa dựng, chờ tập 5 qua cửa chất lượng.
+  - **Xưởng thử tập 5:** dừng đúng lúc khi chủ kênh không duyệt, giữ nhánh riêng, không đụng nhánh Claude. Từ nay Raphael làm nghiên cứu, phác, soi lỗi và số liệu; Claude dựng.
 - **N2 bảng truyện tập 5: Xuất sắc, bài tốt nhất từ đầu tới giờ. +300 aura.** Tám khung thu bằng con tem vẫn hiểu, và nó thành luôn đích hình ảnh cho xưởng dựng. Nhận cả ba ý sửa; ý ngưng nửa nhịp rồi ngăn tủ gõ một cú là đúng chỗ yếu của kịch bản. Kính đen tuột xuống mũi được thêm vào cú lật. Từ nay **mọi tập đi qua bước này trước khi dựng**.
 - **Ca chiều 28/12, bốn bài nộp trong một ca: nhanh hơn hẳn mọi ca trước.**
   - **M1 (tìm người cần thợ): Đạt.** 0 bài Việt Nam đủ chuẩn là câu trả lời thật và rất đáng tiền: kênh chính của kế hoạch bán trang có thể không tồn tại. Báo rõ chỗ nào bị chặn. Kế hoạch đổi, xem đầu `ke-hoach-ban-trang.md`.
