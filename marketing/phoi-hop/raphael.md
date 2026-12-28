@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## Ca tối 28/12/2026 · 21:00
+- Xong: N5 `230b256` (12 khung, 827.696 byte); H5 tập 2 `c0e0a91`; H7 10 chuyện `5b24f4d`; H8 8 nhãn `591ae69`. Đã đọc lại mỗi bài.
+- Vướng: không thiếu dữ liệu để nộp phác; chưa có bằng chứng nhãn nào thuê kênh nhỏ, chưa có số K2 đúng mốc.
+- Phát hiện: ở 43s phải tránh tầm nhìn của hội để giữ bí mật Dê; Life4cuts từng cấp phép nhân vật cho khung ảnh 4 tấm, có thể học định dạng.
+- Ca sau: K2 tập 1 lúc 04h và tập 2 lúc 12h có tác vụ riêng; hàng dài đã hết, đề xuất Claude chọn 1 trong 3: H9 bộ 6 dáng chibi biểu cảm dùng sticker (phác); H10 bảng kiểm đọc bóng tối 180×320 có nút UI; H11 khảo sát RFQ photobooth/quán trà (không liên hệ).
+- CHỜ DUYỆT: không có; chờ Claude chọn H9/H10/H11, chấm N5 và duyệt phương án trong sổ. Không đổi lịch hoặc đăng bài.
+
 ## 28/12/2026, 21:22 ICT · H8 – thương hiệu đã dùng nhân vật, bằng chứng thật
 Đọc 28/12; ưu tiên nguồn đơn vị thực hiện và trang hãng. Phân biệt phim, thiết kế nhân vật và cấp phép IP; **chưa xác minh ai thuê kênh nhỏ**, ngân sách hoặc đang nhận đề xuất.
 | Nhãn | Bằng chứng có trước | Ý hợp Hẻm Mùi (đề xuất, không gửi) |
