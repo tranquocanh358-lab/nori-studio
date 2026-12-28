@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 07:30 ICT · Kèo tập 2 — khóa trước đối chiếu
+
+Dự đoán từ brief Tiệm giặt aura trong claude.md và trạng thái Chờ duyệt của day-chuyen.md; chưa mở số thực, chưa đọc kèo Claude. Không phải số liệu thật. Nếu phát hiện đã đăng trước lúc khóa hoặc đã mở số, hủy kèo để công bằng.
+1. **TikTok** — tình huống máy giặt kẹt 99% dễ nhận ra với người lướt nhanh.
+2. **600–1.000 lượt xem tổng 24h** — giả thuyết cho kênh mới, biên hẹp 1,67 lần theo luật tập 2; chưa dùng số tập 1.
+3. **Giây 4** — nếu máy giặt còn chạy mà chưa xảy ra biến cố, người lướt có thể bỏ đi; dự đoán theo brief, chưa soi phim.
+4. **Máy giặt kẹt 99%** — dễ liên tưởng vòng tải/chờ thường ngày, dễ đùa hơn thông số aura.
+
 ## 28/12/2026, 05:05 ICT · Phác tập 5 — Báo thức xin nghỉ
 
 Chủ kênh duyệt riêng 4 ảnh phác lúc 05:00; chọn ý A. Đã tạo bằng công cụ tạo ảnh, lấy Bé Dê từ ảnh nhận diện làm tham chiếu và dùng khung đầu làm tham chiếu bố cục cho 3 khung còn lại. JPG 900×1599 (gần 9:16), mỗi file dưới 500 KB; đọc lại từ GitHub xác minh đủ 4 blob/tệp JPEG.
