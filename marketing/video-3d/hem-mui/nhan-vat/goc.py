@@ -198,7 +198,7 @@ def neo(s, goc, nen):
         s._neo = bpy.data.objects.new('neo', None)
         bpy.context.collection.objects.link(s._neo)
     p = V(goc[:3])
-    s._neo.matrix_world = T(*p) @ M.Diagonal((nen ** -.5, nen ** -.5, nen, 1)) @ T(*(-p))
+    s._neo.matrix_basis = T(*p) @ M.Diagonal((nen ** -.5, nen ** -.5, nen, 1)) @ T(*(-p))
     for o in _vat(s):
         o.parent = s._neo
 
