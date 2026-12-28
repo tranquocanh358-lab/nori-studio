@@ -585,7 +585,7 @@ class Trau:
         bantayT/P 0..1; tuiT,tuiP đút hẳn tay vào túi; nhin=(x,y); miT,miP 0..1; mayT,mayP -1..1; nghieng
         mieng=(mở, ngang, chu); cuoi -1..1; ma 0..1; muc=0|1|2 mức lông"""
         x,y,z,q=p.get('goc',(0,0,0,0));s.goc.location=(x,y,z);s.goc.rotation_euler=(0,0,math.radians(q))
-        nen=p.get('nen',0);s.goc.scale=(1/math.sqrt(1-nen),1/math.sqrt(1-nen),1-nen)
+        nen=p.get('nen',0);ti=getattr(s,'ti',1);s.goc.scale=(ti/math.sqrt(1-nen),ti/math.sqrt(1-nen),ti*(1-nen))
         def quay(tam,a):return Matrix.Translation(tam)@Euler([math.radians(v) for v in a]).to_matrix().to_4x4()@Matrix.Translation(-V(tam))
         K={}
         hong=quay((0,0,1.35),p.get('hong',(0,0,0)))
