@@ -3,8 +3,8 @@
 import bpy, math, sys, time
 from mathutils import Vector as V, Matrix as M
 from mathutils.bvhtree import BVHTree
-import vit
-from vit import (PI, X, Y, Z, T, Q, vl, vat, khoi, cau, ong, loft, doi_ong, cong, ik, phu_long, _nuong, MIENG, MAT)
+import goc as vit
+from goc import (PI, X, Y, Z, T, Q, vl, vat, khoi, cau, ong, loft, doi_ong, cong, ik, phu_long, _nuong, MIENG, MAT)
 
 
 def bez(a, b, c, d, n):
