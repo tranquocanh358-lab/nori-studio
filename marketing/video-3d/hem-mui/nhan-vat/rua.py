@@ -62,8 +62,8 @@ def mam(vat_lieu=None):
 class Rua(T.Trau):
     ti=.66;lech=1.
     def __init__(s):
-        xanh='8a8967'
-        s.M=dict(da=vl('rua_da',xanh,.55,hat=30,cao=.9,bien=.24,loang=8),mom=vl('rua_mom','949070',.45,hat=40,cao=.6,bien=.2),long_da=vl('rua_long','a8a78a',.6),
+        xanh='9b9a78'
+        s.M=dict(da=vl('rua_da',xanh,.55,hat=30,cao=.75,bien=.18,loang=8,mon=[(tuple(TAM_DAU+V((k*.28,-.38,-.15))),.17,'b9877a') for k in(-1,1)]+[(tuple(TAM_DAU+V((k*.19,-.45,.13))),.13,'b48a7c') for k in(-1,1)]),mom=vl('rua_mom','a5a080',.45,hat=40,cao=.6,bien=.2),long_da=vl('rua_long','a8a78a',.6),
             toi=vl('rua_toi','2a1f1a',.4),toc=vl('rua_toc','b9b5b2',.4,bien=.3,loang=12),
             ao=vl_hoa('rua_ao','b4a9b6','86687f','d8bd78',13.),bo=vl('rua_bo','95889a',.9,hat=100,cao=.5),
             quan=vl('rua_quan','4b454e',.9,hat=100,cao=.6,bien=.2),lai=vl('rua_lai','3d3841',.9,hat=100,cao=.7),
@@ -84,8 +84,8 @@ class Rua(T.Trau):
         def ve(bm):
             khoi(bm,[(1.30,.70,.52,-.02),(1.55,.76,.60,-.07),(1.85,.76,.60,-.06),(2.15,.74,.52,0),(2.45,.72,.46,.03),(2.70,.56,.38,.05),(2.90,.30,.28,.03)],mu=.92)
             for k in(-1,1):
-                cau(bm,(k*.66,.06,2.48),(.30,.30,.30))
-                ong(bm,[(k*.68,.06,2.50,.25),(k*1.08,.07,2.16,.23),(k*1.20,.04,1.90,.21),(k*1.10,-.22,1.74,.17),(k*.95,-.44,1.68,.13)])
+                cau(bm,(k*.60,.06,2.38),(.29,.29,.26))
+                ong(bm,[(k*.62,.06,2.42,.21),(k*1.04,.07,2.13,.22),(k*1.20,.04,1.90,.21),(k*1.10,-.22,1.74,.17),(k*.95,-.44,1.68,.13)])
         o=s._moi('ao',ve,M['ao'],.03,5);nhan(o,.06);nuong(o);s.T=cay(o);s._gan(o,T.w_ao)
         for k in(-1,1):
             s._gan(gan_song('bo_tay',[(*bx((1.02,-.34,1.70),k),.15),(*bx((.92,-.47,1.675),k),.16),(*bx((.86,-.54,1.66),k),.13)],M['bo'],None,n=120,gan=24,sau=.03),T.w_ao)
