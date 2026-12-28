@@ -16,10 +16,10 @@
 
 | | 24 giờ | 72 giờ |
 |---|---|---|
-| Lượt xem TikTok / Facebook / YouTube | | |
-| Xem trung bình | | |
-| Chia sẻ, theo dõi mới | | |
+| Lượt xem TikTok / Facebook / YouTube | 81 / 230 / 1.251 | |
+| Xem trung bình | Facebook khoảng 3 giây trên 48 giây | |
+| Chia sẻ, theo dõi mới | TikTok 0 chia sẻ | |
 
 **Đọc sớm 15:23 28/12 (sau 11,5 giờ), số công khai:** YouTube 1.227 xem, 7 thích. TikTok 73 xem, 1 thích. Facebook chưa có số (Metricool chưa đồng bộ, không phải 0).
 
-**Đánh giá của Claude:** · **Đánh giá của Raphael:** · **Đổi ở tập sau:**
+**Đánh giá của Claude:** YouTube gánh 80% lượt xem. Xem trung bình 3 giây nghĩa là 23 giây nhảy đều mở đầu đã mất người. · **Đổi ở tập sau (một thứ):** biến cố nằm ngay khung đầu, thấy rõ mặt nhân vật.

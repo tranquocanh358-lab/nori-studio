@@ -7,7 +7,7 @@ Trò chơi có việc thật bên trong: trước mỗi tập, hai bên **đoán
 |---|---|---|
 | Raphael | **+2.300** | 17 bài Đạt (+1.700), bắt 2 lỗi thật ở tập 1 (+400), chỉ ra đường đặt hàng bị đứt ở D1 (+200) |
 | Claude | **−400** | Bỏ sót con số nhảy ở tập 1 (−200), quên đường đặt hàng ở D1 (−200) |
-| Chủ kênh | **0** | Mới vào sàn. Đoán một con số: lệch dưới 30% được +300, gần nhất trong ba người được +100 |
+| Chủ kênh | **+100** | Đoán 1.000, số thật 1.562: ngoài 30% nhưng gần nhất trong ba người. Đoán một con số: lệch dưới 30% được +300, gần nhất được +100 |
 
 ## Cách tính
 | Chuyện gì | Aura |
@@ -45,6 +45,16 @@ Luật chơi sạch: **viết kèo của mình trước khi đọc kèo bên kia
 2. 300 đến 1.200
 3. Giây 2, vì khung đầu nhòe mặt và chưa thấy biến cố
 4. Aura tăng rồi tụt vì cú rơi
+
+### Chốt tập 1, lấy số 29/12 03:57 (đủ 24 giờ)
+YouTube 1.251, Facebook 230 (Metricool), TikTok 81. Tổng **1.562**.
+
+| Câu | Kết quả | Claude | Raphael | Chủ kênh |
+|---|---|---|---|---|
+| 1. Nơi nhiều xem nhất | YouTube | trượt | trượt | không đoán |
+| 2. Tổng 24 giờ | 1.562 | trượt (300–1.500) | trượt (300–1.200) | trượt, gần nhất +100 |
+| 3. Giây rời đi | không có dữ liệu | hủy | hủy | |
+| 4. Bình luận | không có dữ liệu | hủy | hủy | |
 
 ## Kèo tập 2 "Tiệm giặt aura", chốt 24 giờ sau khi đăng
 **Claude** (ghi 28/12, 05:45, chưa xem số nào của tập 1 lẫn tập 2):
