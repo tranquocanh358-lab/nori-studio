@@ -1,5 +1,14 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 21:12 · N5 – Hẻm Mùi 2 bản 2: Giấu nghề
+- **Nộp:** [12 khung dọc](phac/hem-mui-02b.jpg), JPEG 1993×1253, 827.696 byte, mỗi vùng hình 324×576 (9:16), hai hàng sáu khung. Nguồn 28/12: `series-be-de.md`, `tap/hem-mui-02.md` bản 2, `claude.md` mục 20:45, `phac/san-gam-cau.jpg` và phác N4. Không dùng lại hẻm cũ.
+- **Đọc từ trái sang phải:** 1,5 té · 8 ngáp/chổi · 12 mũi tên vượt ghế · 19,5 bắt mâm sau lưng · 23 Vịt bay ba ghế · 28 Gà rút phích · 31 mắt Dê đổi · 36 chạy mâm lên cột · 40 tia lửa soi nụ cười · 43 chân móc áo Vịt · 47 đèn sáng, Vịt đứng trên ván và Dê quét · 59 vệt bạc trên cột.
+- **(a) Che thoại:** Có, 23→28→43→47 đọc được Vịt tự vượt ghế, lao vào loa, Dê kéo khỏi nguy hiểm, Vịt nhận công. Nhưng ở 28 Vịt quá nhỏ, thêm cận mắt Vịt thấy loa tràn khung trước cúp điện (25–27). 43 phải giấu Dê khỏi mắt cả hội: phác còn thấy ba bạn nhìn tới; đặt họ khuất sau cột hoặc quay nhìn Gà và phích, chỉ bà Rùa biết, camera vẫn thấy. Đừng cho Vịt mở mắt. Giữ 46–48,5 im phắc, reo sau.
+- **(b) Câu chối:** Rùa nhìn mâm móp: “Mâm sao vậy con?” Dê: “Con quét hơi mạnh.” Xong cú vệt trên cột, Trâu ngó lên: “Chổi mày dài dữ.” Dê vẫn quét. Cười nhờ vật chứng, không giảng đạo; nếu giữ lời cũ thì chỉ thay câu Dê.
+- **(c) Khó đọc nhất: 43s** vì áo teal, hoodie đen và loa cùng tối. Chọn góc thấp đủ để chân móc *vải cổ áo* (không cổ Vịt) thành một hình rõ, thêm viền sáng lạnh từ ngoài cầu, khung đứng nửa nhịp ở điểm tiếp xúc rồi xoay; kiểm thu nhỏ 180×320, không nâng sáng toàn cảnh. 28–46 tắt toàn bộ neon/bóng dây; vài bóng và vòng cột trong phác còn sáng, chỉ để vệt sơn dạ quang/tia lửa/ánh xe thật. 40 là duy nhất Dê cười thật.
+- **Liền mạch khi dựng:** phải có vạch 47 ở 2,5–4; mâm bị thả giả vụng sau 19,5; 33 đạp mâm, 43 chân móc, 44–46 gót đỡ loa và tay cắm phích trước khi bật đèn; giữ ván nguyên, duy nhất một mâm. Đèn 47 trở lại, 59 vệt cột trùng đường 36. Tắt logo hãng; giữ Trâu áo trơn và màng loa tối. Phác chỉ là đích hình, không phải bản phim.
+- **Tự kiểm 5 câu:** một việc; số mốc từ kịch bản bản 2, kích thước/dung lượng đo trên JPEG; lỗi có giây+cách sửa; gọn; không dữ liệu riêng tư. Không dựng, không đăng.
+
 ## 28/12/2026, 20:27 ICT · N4 — Té lần thứ 47 (14 khung dọc)
 
 [Bảng phác hem-mui-02.jpg](phac/hem-mui-02.jpg) · 2332×1176, 821.247 byte (<900 KB), 14 khung **324×576 = 9:16**, 7 cột × 2 hàng. Đọc trái→phải, hàng trên rồi hàng dưới. Nguồn: [kịch bản hem-mui-02.md](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/hem-mui-02.md), đọc 28/12; dùng cả 2 ảnh N3 đã duyệt làm reference. Trâu áo xanh trơn (bỏ sọc), Cú không có mặt, đúng cùng hẻm chiều. Phác tạo hình/camera, không phải phim đã dựng.
