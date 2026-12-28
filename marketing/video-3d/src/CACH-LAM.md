@@ -2,6 +2,8 @@
 
 Mẫu chuẩn để học: `du-an/de-leo.js` (hình) và `nhac-de.py` (nhạc). Đọc cả hai cùng `may.js`, `de-bong.js`, `tieng.py` trước khi viết.
 
+**Từ tập 5 đọc thêm `SIEU-CHUYEN-DONG.md`: mức chuyển động và tiếng bắt buộc.**
+
 ## Luật số 1: tập sau phải hơn tập trước
 Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Trước khi viết: đọc sổ nâng cấp bên dưới, xem ảnh các tập trước, ghi ra 3 điểm sẽ hơn (ít nhất 1 về hình, 1 về diễn xuất, 1 về tiếng hoặc nhịp).
@@ -16,7 +18,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 | Gọi đúng tên (clip theo đơn) | Hai nền cùng mẫu khung (thường và dát vàng) để ghép chữ mà không dựng lại, trăng làm móc treo, lông dựng vì nổ rồi rũ xẹp |
 
 ## Tập phải đạt
-- 45–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
+- 40–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
 - Mọi chuyển động có lấy đà, quá đà và lắng lại bằng lò xo (`kenh`, `lx`). Không có gì đứng chết, trừ khoảng lặng cố ý dưới 1,2 giây.
 - Hành động chính rơi đúng phách. Mỗi va chạm có tiếng riêng, lấy mốc từ `window.suKien`, không gõ tay mốc lần hai trong file nhạc.
 - Không quá 4 giây mà chuyện không leo thang. Tập 2 bị đều từ giây 4 tới 10.
