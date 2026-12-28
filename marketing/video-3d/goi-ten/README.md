@@ -19,7 +19,7 @@ Clip dọc 10 giây, 1080×1920, 60 khung/giây. Mỗi đơn chỉ ghép chữ, 
 | `nen-vang.mp4` | cùng cảnh nhưng cả bảng dát vàng, từ lúc bảng bắt đầu bung, cắt phần dưới |
 | `du-lieu.npz` | lưới: mỗi điểm trên màn hình nằm ở đâu trên bảng, từng khung |
 | `nen.json` | số khung, khung bắt đầu của nền vàng |
-| `mau-*.mp4` | bản thử có dấu, tên giả |
+| `mau-dang.mp4` | bản mẫu sạch để đăng mời khách, tên giả |
 
 Không có file mặt nạ riêng: chỗ tay, tai, giấy vụn che trước bảng thì hai nền giống hệt nhau, nên chữ tự nằm sau.
 

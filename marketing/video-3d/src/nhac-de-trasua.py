@@ -1,7 +1,7 @@
 # python3 nhac-de-trasua.py su-kien.json ra.wav   Funk nảy 112,5 nhịp/phút, trầm tròn, bong bóng và tiếng nước; mốc lấy từ suKien, đuôi cuộn về đầu để lặp
 import json,sys,wave; from tieng import *
 P=json.load(open(sys.argv[1])); B=P['B']; D=P['dai']; Q=P['VONG']; N=int(round(R*D)); NN=N+3*R
-ROT,DUNG,DAU,CAM,CUOP,HUP,KET,BAN=(P[k] for k in('ROT','DUNG','DAU','CAM','CUOP','HUP','KET','BAN')); BUS={k:np.zeros((2,NN)) for k in('nhac','bass','kick','sfx','ong')}
+ROT,DUNG,DAU,CAM,CUOP,HUP,KET,BAN,BAT=(P[k] for k in('ROT','DUNG','DAU','CAM','CUOP','HUP','KET','BAN','BAT')); BUS={k:np.zeros((2,NN)) for k in('nhac','bass','kick','sfx','ong')}
 def add(s,b,g=1,pan=0,bus='sfx'):
     b=b%Q; i=int(b*B*R); s=s[:max(0,NN-i)]*g; q=BUS[bus]; q[0,i:i+len(s)]+=s*min(1,1-pan); q[1,i:i+len(s)]+=s*min(1,1+pan)
 hz=lambda m:440*2**((m-69)/12)
@@ -30,7 +30,7 @@ def hut(d=.24): # rột: hơi hút rung, cao dần
 # Rê dorian: Dm7 | G9 | Dm7 | Bbmaj7 A7
 CH=[(38,[60,65,69,72]),(43,[59,65,69,74]),(38,[60,65,69,76]),(34,[62,65,69,72])]; GIAI=[62,65,67,69,72,74,77,79]
 def nhip(b): return CH[int((b//4)%4)]
-im=lambda b:b<ROT+4 or CAM<=b<44 or 51.9<=b<HUP+1.2 or KET<=b<BAN or b>=85
+im=lambda b:b<ROT+4 or CAM<=b<44 or 51.9<=b<BAT-.05 or KET<=b<BAN or b>=85
 # ---- Bé Dê đáp lên trân châu: trống trầm theo cỡ viên, thêm một nốt bong bóng
 MEL=[0,3,2,4,5,3,4,1,2,4,6,5,7,5,4,3]; n=0
 for c in P['roi']:
@@ -45,7 +45,7 @@ for k,c in enumerate(sorted(sa,key=lambda c:-c['v'])[:26]): add(bop(1,150+4*((k*
 for q in range(Q*4):
     b=q/4; bar=int(b//4); r=b%4; sw=.045 if q%2 else 0
     if im(b): continue
-    trong_ong=HUP<b<KET; hut_=44<=b<51.9; no=24<=b<CAM or BAN<=b<85; bu='ong' if trong_ong else None; lo,ch=nhip(b); xiec=16<=b<22.7
+    trong_ong=BAT-.05<=b<KET; hut_=44<=b<51.9; no=24<=b<CAM or BAN<=b<85; bu='ong' if trong_ong else None; lo,ch=nhip(b); xiec=16<=b<22.7
     if 22.7<=b<24: continue
     if r in(0,2) or(r==1.75 and bar%2 and not hut_) or(r==3.5 and no): add(kick(47,8),b+sw,.95,0,bu or 'kick')
     if r in(1,3) and b>=8: add(vo(),b,.4 if no else .3,.05,bu or 'sfx'); add(snare(),b,.13,0,bu or 'sfx')
@@ -67,7 +67,8 @@ for b0,g in((24,.13),(BAN+.0,.15)):
 # ---- mở đầu: rơi, bẹp, hai viên vào đầu
 L=(ROT+4)*B; t=tt(L); gio=loc(rng.standard_normal(len(t)),300,2600)*(t/L)**1.6*np.minimum(1,(L-t)/.012); add(gio/np.abs(gio).max(),Q-4,.36)
 L2=(ROT+2.5)*B; t=tt(L2); s=np.sin(2*np.pi*np.cumsum(1500*(330/1500)**(t/L2)*(1+.012*np.sin(2*np.pi*6*t)))/R)*np.minimum(1,t/.3)*np.minimum(1,(L2-t)/.02); add(s,Q-2.5,.075)
-add(beee(520,.8),Q-.9,.36); add(beee(610,.5),.75,.4)
+add(thoi(74,.3),Q-1.2,.09); add(thoi(77,.3),Q-.6,.09); add(fm(1318,.4,9,1.5,1.2,10),0,.09); add(beee(640,.62),.62,.5)
+for i in range(7): add(phong(700+130*(i%4),.09),Q-3+i*.47,.14,.5*np.sin(i*2.3))
 add(kick(38,4),ROT,1.0); add(bung(80,.8),ROT,.7); add(nuoc(.7,420,3),ROT,.95); add(on(.25,14,150,1400),ROT,.4)
 add(slide(180,620,.3,5),ROT+.45,.28); add(vut(.5,300,4000),ROT+.5,.25); add(tom(96),DUNG,.9); add(nuoc(.4,600,4),DUNG,.5); add(kick(44,6),DUNG,.7)
 for i,c in enumerate(c for c in P['cham'] if c['k']=='dau'): add(bop(1,(430,360)[i%2]),c['b'],.75); add(bung((330,280)[i%2],.35),c['b'],.42); add(beee((700,640)[i%2],.18),c['b']+.12,.22)
@@ -98,10 +99,12 @@ for b,f in((52.1,330),(52.8,420),(53.5,300)): t=tt(.34); add(loc(np.tanh(3*np.si
 add(fm(1046,.05,70,1.5,1),56.12,.1); add(phong(900,.09),55.98,.3,.1); add(phong(1300,.07),56.06,.16,.1)          # chớp mắt, giọt rơi
 add(loc(rng.standard_normal(int(2.6*B*R)),2500,9000)*(rng.random(int(2.6*B*R))>.9985)*4,54.6,.05)
 # ---- húp
-L=1.25*B; t=tt(L); x=rng.standard_normal(len(t)); y=loc(x,350,1500)*(.5+.5*np.sign(np.sin(2*np.pi*(19*t+16*t*t)))); add(y*np.minimum(1,t/.03)*np.linspace(.6,1,len(t)),HUP,.6); add(slide(130,420,L,.3,(1,.4)),HUP,.3); add(beee(640,.6),HUP+.15,.45); add(kick(44,6),HUP,.6)
-add(phong(210,.3),HUP+1.25,1.0); add(kick(40,5),HUP+1.25,.9); L=(KET-HUP-1.25)*B; t=tt(L); k=t/L; w=rng.standard_normal(len(t)); y=loc(w,400,1500)*(.6+.4*np.sin(2*np.pi*(1.1*t+.12*t*t)))+loc(w,1800,5000)*k*.7; add(y*np.minimum(1,t/.1)*np.minimum(1,(L-t)/.02),HUP+1.25,.2)
+L=(BAT-HUP)*B; t=tt(L); x=rng.standard_normal(len(t)); y=loc(x,350,1500)*(.5+.5*np.sign(np.sin(2*np.pi*(19*t+16*t*t)))); add(y*np.minimum(1,t/.03)*np.linspace(.6,1,len(t)),HUP,.6); add(slide(130,420,L,.3,(1,.4)),HUP,.3); add(beee(640,.6),HUP+.15,.45); add(kick(44,6),HUP,.6)
+
+for j,b in enumerate((HUP+.4,HUP+1.3)): t=tt(.32); add(loc(np.tanh(3*np.sin(2*np.pi*np.cumsum((210+70*j)*(1+.5*t/.32+.05*np.sin(2*np.pi*27*t)))/R)),250,2800)*np.sin(np.pi*t/.32)**.7,b-.35,.2)
+add(phong(210,.3),BAT,1.0); add(kick(40,5),BAT,.9); L=(KET-BAT)*B; t=tt(L); k=t/L; w=rng.standard_normal(len(t)); y=loc(w,400,1500)*(.6+.4*np.sin(2*np.pi*(1.1*t+.12*t*t)))+loc(w,1800,5000)*k*.7; add(y*np.minimum(1,t/.1)*np.minimum(1,(L-t)/.02),BAT,.2)
 for i,b in enumerate((60.2,63.1,66,68.6)): add(beee(560+50*i,.5),b,.24,(-.3,.3)[i%2])
-for i in range(28): b=HUP+1.5+(1-(1-i/28)**1.2)*(KET-HUP-1.8); add(phong(260+46*i,.1),b,.2,.4*np.sin(i))
+for i in range(28): b=BAT+.2+(1-(1-i/28)**1.2)*(KET-BAT-.5); add(phong(260+46*i,.1),b,.2,.4*np.sin(i))
 # ---- kẹt, dồn, im, BỤP
 add(bung(120,.6),KET,.9); add(kick(42,5),KET,.95); add(on(.12,30,200,2500),KET,.4)
 for j in range(5): add(bop(1,240+30*j),KET+.12+j*.09,.3-.04*j,.3)
@@ -121,6 +124,6 @@ def vang(x,s,w):
     n=int(R*s); m=1<<int(np.ceil(np.log2(NN+n))); o=x.copy()
     for c in(0,1): r=loc(rng.standard_normal(n),300,6500)*np.exp(-np.arange(n)/R*(6.9/s)); r/=np.sqrt((r**2).sum()); o[c]+=w*np.fft.irfft(np.fft.rfft(x[c],m)*np.fft.rfft(r,m),m)[:NN]
     return o
-o=BUS['ong']; mo=np.clip((np.arange(NN)/R/B-HUP-1)/(KET-HUP-1),0,1)**2; tr=np.stack([loc(c,40,650) for c in o]); BUS['ong']=vang(tr*(1-mo)*1.25+o*mo,.5,.35)
+o=BUS['ong']; mo=np.clip((np.arange(NN)/R/B-BAT)/(KET-BAT),0,1)**2; tr=np.stack([loc(c,40,650) for c in o]); BUS['ong']=vang(tr*(1-mo)*1.25+o*mo,.5,.35)
 y=vang(BUS['nhac'],1.0,.18)+BUS['bass']+BUS['kick']*.9+vang(BUS['sfx'],.7,.13)+BUS['ong']; z=y[:,:N].copy(); z[:,:NN-N]+=y[:,N:]; z=z.T; z/=np.percentile(np.abs(z),99.9); z=np.tanh(z*.95); z*=.7/np.abs(z).max()
 w=wave.open(sys.argv[2],'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((z*32767).astype('<i2').tobytes())

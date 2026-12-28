@@ -1,6 +1,6 @@
 #!/bin/bash
 # may-dung.sh <dự án> <từ khung> <đến khung> <nhánh>   dựng từng khúc 200 khung, nén gần như không mất nét, đẩy lên nhánh tạm
-set -e; cd "$(dirname "$0")"; DA=$1; A=$2; B=$3; N=$4; K=/tmp/khung-$DA; R=/tmp/ra-$DA; URL=$(git remote get-url origin)
+set -e; cd "$(dirname "$0")"; DA=$1; A=$2; B=$3; N=$4; K=/tmp/khung-$DA${NHO:+-nhap}; R=/tmp/ra-$DA${NHO:+-nhap}; URL=$(git remote get-url origin)
 mkdir -p $K $R; cd $R; [ -d .git ] || { git init -q; git checkout -q --orphan "$N"; git remote add origin "$URL"; git config user.name Claude; git config user.email noreply@anthropic.com; }; cd - >/dev/null
 for ((i=A;i<B;i+=200)); do e=$((i+200)); ((e>B)) && e=$B
   VAR=$DA TAB=4 node dung.js $K $i $e; F=$(printf %05d $i)-$(printf %05d $e).mp4

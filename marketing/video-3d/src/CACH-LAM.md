@@ -13,7 +13,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 |---|---|
 | 1 Cầu thang thạch | Lông thật, áo quần vải, một cú máy liền nối vòng, nhạc khớp từng bước, mặt biết diễn (lông mày, liếc, mi mắt) |
 | 2 Tiệm giặt aura | Lồng giặt có đồ bay thật, bọt dâng ngập tiệm, lông xù 500%, lăn dính quần áo, cả tiệm nhìn được từ nhiều phía, 2 cú cười trong 3 giây đầu |
-| Gọi đúng tên (clip theo đơn) | Hai nền cùng mẫu khung (thường và dát vàng) để ghép chữ mà không dựng lại, trăng làm móc treo, lông dựng vì nổ rồi rũ xẹp, ống phồng chạy dọc |
+| Gọi đúng tên (clip theo đơn) | Hai nền cùng mẫu khung (thường và dát vàng) để ghép chữ mà không dựng lại, trăng làm móc treo, lông dựng vì nổ rồi rũ xẹp |
 
 ## Tập phải đạt
 - 45–58 giây, 1080×1920, 60 khung/giây, một cú máy liền. Khung cuối nối liền khung đầu (hình lẫn tiếng).
@@ -31,12 +31,11 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Nạp phông `phong/dela.ttf` TRƯỚC khi tạo `deBong`, nếu không chữ áo sai phông.
 - Vật trong suốt: tránh `transmission` (chậm, hỏng ở SwiftShader); dùng MeshStandardMaterial transparent + viền fresnel.
 - Bóng đổ có khung khoảng ±11 đơn vị quanh điểm nhìn.
-- Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
-
-- Chữ thay được theo đơn: `chup(...,hai)` trong `may.js` vẽ thêm lượt thứ hai cho vật ở lớp 1, ra `NNNNNg.jpg`. Cách làm đơn ở `../goi-ten/README.md`.
-- Vật nhỏ sáng ở nền xa (sao) bị xóa phông thành chùm chấm theo số khung phụ: làm đốm mềm to hơn độ nhòe.
-- Vật bay ngoài khung vẫn đổ bóng thành vệt bẩn lên mặt phẳng lớn: tắt `castShadow` của giấy vụn.
+- Chữ thay được theo đơn: `chup(...,hai)` trong `may.js` vẽ thêm lượt thứ hai cho vật ở lớp 1. Cách làm đơn ở `../goi-ten/README.md`.
+- Vật nhỏ sáng ở nền xa (sao) bị xóa phông thành chùm chấm: làm đốm mềm to hơn độ nhòe.
+- Giấy vụn bay ngoài khung vẫn đổ bóng thành vệt bẩn: tắt `castShadow`.
 - File `du-an/goi-*.js` bị `.gitignore` bỏ qua: phải `git add -f`.
+- Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
 
 ## Lệnh (đứng trong thư mục này, S=/tmp/claude-0/s/851725501600/scratchpad/v3)
 - Gói: `sh goi.sh <dự án> $S`
@@ -52,3 +51,4 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 ## Lỗi tập 1 không được lặp lại
 - Mối nối: mọi **con số trên màn hình** ở khung cuối phải bằng khung 0, không chỉ hình. Tập 1 bị +800 nhảy về +100.
 - Khung 0: mặt nhân vật phải nét. Đặt cú động mạnh sau khung 0, không đặt đúng khung 0.
+- Tiếng: tập 1 có thể có tiếng tách nhỏ ở mối nối vì bộ chặn đỉnh trễ 2 ms. `am.sh` đã sửa; đừng tự gọi `alimiter` chỗ khác.
