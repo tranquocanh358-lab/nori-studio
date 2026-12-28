@@ -36,3 +36,11 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 
 ## Học sau mỗi việc
 Mắc lỗi hoặc bị nhắc thì ghi **ngay** cách tránh vào đúng file ở bảng trên, một dòng, rồi mới làm tiếp. Số liệu 24 và 72 giờ sau khi đăng thì rút một điều, đổi đúng một thứ ở tập sau.
+
+## Quota Lite — áp dụng khi làm việc
+- Mỗi phiên một đầu ra; đọc đúng mục việc được giao, ưu tiên `rg -n` + phạm vi dòng. Nhật ký Raphael: xem đầu 50 dòng rồi chỉ mở mục liên quan. Không nạp lịch sử, ảnh/video hay cả repo vào context.
+- CLI: `git status --short`, `git diff --stat`, `git log -5 --oneline`; chỉ mở diff file liên quan. Render/test: lưu log đầy đủ ngoài repo, giữ exit code gốc, đưa vào context tóm tắt + lỗi thật + 30–60 dòng liên quan; đọc thêm khi chẩn đoán cần. Không lọc mất lỗi hoặc bằng chứng.
+- Dùng model/effort nhẹ cho đọc số, caption, tra file nếu có; dùng mạnh cho kịch bản, kiến trúc, dựng và QC khó. Không thêm agent khi việc độc lập chưa rõ; không gọi agent chỉ để lặp lại việc đã làm.
+- Mỗi lần sửa code: kiểm tái hiện/lỗi trước, sửa nhỏ nhất, chạy kiểm tương ứng; giữ cửa kiểm phim, duyệt, an toàn và chất lượng. Không bỏ test để giảm quota.
+- Trước chuyển việc: lưu 5 dòng đầu ra, file/commit, bằng chứng, lỗi, bước kế tiếp. /clear khi đổi hẳn việc; /compact với mục tiêu khi cần giữ mạch (không xóa context đang làm dở). Giữ MCP/skill cần dùng; không cài hook/proxy lạ, không tắt quyền xác nhận hay gửi secret.
+- Đo trước/sau trên cùng việc: /context, /usage nếu có, số lượt tool, lượng output, thời gian và chất lượng; không coi % giảm từng log là % quota thực tế.
