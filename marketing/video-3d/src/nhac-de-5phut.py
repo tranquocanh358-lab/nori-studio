@@ -13,8 +13,6 @@ den=[b+r for a,z in CHAY for b in range(a,z,4) for r in(0,1,2,3) if b+r<z]
 dep_=[b+r for a,z in CHAY for b in range(a,z,4) for r in(1,3,3.5) if max(a,16)<=b+r<z and not(r==3.5 and b%8==4)]
 ngan=[(b+r,m) for a,z in CHAY for b in range(a,z,4) for r,m in((.5,0),(1.25,3),(1.75,5),(2.5,0),(2.75,3),(3.25,7),(3.75,5)) if max(a,20)<=b+r<z]
 ga_=[];am_=[];sao_=[]
-for r,m in CAU[0]:                                                                          # đồng hồ gọi hội bằng nửa câu
-    if r<2: sao_.append((GOI_HOI+r,m+12,.22))
 for b0,c in((14,1),(18,2),(22,3)):                                                          # cuối mỗi món, đồng hồ huýt nửa câu trả lời
     for r,m in CAU[c]:
         if r>=2: sao_.append((b0+r-2,m+12,.2))
@@ -27,7 +25,10 @@ for bar in range(5):
         if bar in(2,4) or (bar in(1,3) and r>=2): am_.append((b0+r,m+12,.24))
         if bar in(2,4): sao_.append((b0+r,m+12,.2))
 for i,(r,m) in enumerate(((52,70),(52.5,70),(52.75,72),(53.25,74),(53.5,77),(54.5,72),(54.75,74),(55.25,76),(55.5,79),(56,79),(56.5,79),(56.75,81),(57.25,82),(57.5,84))): ga_.append((r,m)); am_.append((r,m+12 if m<80 else m,.22))
-NHIP=dict(den=den,dep=dep_,ngan=[[b,m] for b,m in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.5,30],goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
+NGUNG=(23,23.7); TRA=[11,11.5]; GO=[10,10.5]; CU=23.75                              # nhạc trưởng gõ, dép đáp; sau món thứ ba ngưng nửa nhịp, ngăn tủ gõ đúng một cú
+im=lambda b:23<=b<24
+den=[b for b in den if not im(b)]; dep_=[b for b in dep_ if not im(b)]; ngan=[(b,m) for b,m in ngan if not im(b) or b==CU]; sao_=[x for x in sao_ if not im(x[0])]
+NHIP=dict(TRA=TRA,GO=GO,CU=CU,den=den,dep=dep_,ngan=[[b,m] for b,m in ngan],ga=sorted([b,m] for b,m in ga_),am=sorted([b,m,d] for b,m,d in am_),sao=sorted([b,m,d] for b,m,d in sao_),chan=[28.5,29,29.5,30],goi=GOI4,DAP=DAP,MAY=MAY,BANG=BANG,GOI_HOI=GOI_HOI,VAO=VAO,TAT=TAT,THA=THA,VIEC=VIEC,DI=DI,DANG=DANG,NAM=NAM,LICH=LICH,NHINLICH=NHINLICH,NHINMAY=NHINMAY,BICH=BICH,LEN=LEN,VAN=VAN,DO=DO,NGA=NGA,CHUI=CHUI,MO=MO)
 if sys.argv[1]=='nhip': json.dump(NHIP,open(sys.argv[2],'w')); print('đã viết nhịp'); sys.exit()
 BUS={k:np.zeros((2,NN)) for k in('nhac','tram','trong','do_','le')}; SO={}
 def add(s,b,g=1,pan=0,bus='le',lac=0):
@@ -51,7 +52,9 @@ for q in range(160):
     if nh(b,2,12) or nh(b,28,32) or nh(b,64,79.6): add(tic(q%2),b,(.10 if b<28 or b>=64 else .16),(-.3,.3)[q%2],'nhac')
 for a,z in CHAY:
     for q in range((z-a)*4):
-        b=a+q/4; to=.5 if b<16 else .8 if b<32 else 1
+        b=a+q/4
+        if im(b): continue
+        to=.5 if b<16 else .8 if b<32 else 1
         add(tron(tic(q%2)*.7,hat()*.9) if b>=32 else tic(q%2)*.7,b,(.07,.035,.12,.045)[q%4]*to,(-.35,.35)[q%2],'nhac',1)
 for bar in range(5):                                                                          # thả nhạc: trầm nảy, phím đánh lệch phách, vỗ dày
     b0=32+4*bar; lo,hop=HOA[bar%4]
@@ -74,7 +77,10 @@ k('RENG buổi sáng',rengc(.93,1,0),0,.62,.2); add(bup(60),0,.3,0,'trong')
 k('Móng quờ quạng',nl((0,giay_(.12)),(.16,giay_(.14))),1.05,.3,-.2); k('Lấy đà',hut(.16),1.62,.35)
 k('Đập trúng đồng hồ',nl((0,bep(1.1)),(0,moc(150)),(.01,E8(cat(rengc(.12,1,-3),900,6000),.4))),DAP,1.0,.2); add(kick(44,6),DAP,.9,0,'trong'); k('Đồng hồ rên bẹp',sao(520,180,.4,.05),DAP+.18,.20,.3)
 k('Bé Dê ngáy',ngay_(.85),3.1,.34,-.2); k('Bong bóng mũi phồng xẹp',nl((0,sao(420,700,.42)),(.5,sao(700,420,.42))),4.7,.07,-.2); k('Mỉm cười ngủ tiếp',tone(1568,.3,10,(1,.2)),4,.10)
-k('Gỡ mình khỏi mặt tủ',nl((0,rit(300,700,.2)),(.22,nut(420)),(.26,loxo(260,.4,17))),MAY-.3,.5,.3); k('Dán băng cá nhân',nl((0,cat(on(.10,18,1500,9000),1500)),(.13,phich(.5)),(.13,nut(900))),BANG,.5,.3); k('Mắt liếc sang khán giả',nl((0,tone(1318,.1,30,(1,.3))),(.11,tone(1760,.16,20,(1,.3)))),9,.24,.2); k('Hít hơi',hut(.2),GOI_HOI-.45,.25,.2)
+k('Gỡ mình khỏi mặt tủ',nl((0,rit(300,700,.2)),(.22,nut(420)),(.26,loxo(260,.4,17))),MAY-.3,.5,.3); k('Dán băng cá nhân',nl((0,cat(on(.10,18,1500,9000),1500)),(.13,phich(.5)),(.13,nut(900))),BANG,.5,.3); k('Mắt liếc sang khán giả',nl((0,tone(1318,.1,30,(1,.3))),(.11,tone(1760,.16,20,(1,.3)))),9,.24,.2); k('Chỉ tay cái vút',vut(.12,600,5000),GOI_HOI-.45,.25,.2)
+for b in GO: k('Nhạc trưởng gõ nhịp',nl((0,go_(1150)),(0,tone(2300,.05,70,(1,.4)))),b,.5,.25)
+for i,b in enumerate(TRA): k('Đôi dép đáp lại',dep(i),b,.6,.05)
+k('Bé Dê thở phào',tron(tho(.3,1),.25*cat(be(330,.22,7),80,900)),23.2,.5,-.2); k('Ngăn tủ gõ một cú trả lời',nl((0,ngan_vo(-5)*1.4),(0,moc(150)*.7)),CU,.85,.1)
 # ---------- chồng gối, mỗi cái một nốt lên cao
 for i,b in enumerate(GOI4): k('Chồng gối lên đầu',nl((0,phich(1.1)),(.0,sao(300+80*i,420+110*i,.1))),b,.5,-.35); add(vut(.16,300,2500),b-.35,.22,-.35); k('Bé Dê càu nhàu trong gối',cat(be((300,280,260,240)[i],.24,7),80,1100-150*i),b+.35,.36,-.3)
 for t,(n,s) in dict(den=('Đèn duỗi cổ kẽo kẹt',rit(500,1100,.16)),dep=('Dép nhảy vào chỗ',nl((0,phich(.6)),(.09,phich(.6)))),ngan=('Ngăn tủ khục khặc',rung_(.2,110)),ga=('Gà bị bóp thử',ga(60,.12,.5)),am=('Ấm nước sôi lục bục',nl(*[(.03*i,bong_(260+40*(i%3))*.5) for i in range(6)]))).items(): k(n,s,VAO[t]-.55,.34,.2)
