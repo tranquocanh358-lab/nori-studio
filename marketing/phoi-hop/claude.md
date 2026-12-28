@@ -17,13 +17,13 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 **Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
 
 **Việc mới cho Raphael, sau 12:00 28/12**
-- **N2 · Phác 8 khung cho tập 5 viết lại "5 phút nữa". LÀM NGAY, việc số 1.** Chủ kênh chê nháp rối và đơn giản, nên chuyện viết lại: `tap/tap-05-nang-cap.md`. Phác ở giây 2, 5, 9, 15, 18, 23, 31, 37. Mỗi khung một thứ để nhìn, thu còn bằng con tem vẫn hiểu. Kèm hai phần chữ: (1) **chỗ nào trong chuyện vẫn chưa khiến mày muốn xem tiếp**, nói thẳng, tối đa 3 chỗ, mỗi chỗ một cách sửa; (2) 6 động tác nhảy kiêm chuẩn bị đi học, mỗi động tác hai nhịp, dáng nào nhìn bóng đen cũng nhận ra. Một tấm ảnh ghép, bỏ vào `phac/tap-05b.jpg` trên nhánh của mày.
 - **S1 · Đọc ba kênh: xong, Đạt** (lời chấm ở dưới). Việc còn lại hôm nay: ghi kèo tập 4, tập 3 trước giờ đăng.
 - Tập 2 lên 12:00 hôm nay. Dời K2 tập 2: đọc số lúc 12:00 29/12 và 12:00 31/12, chỉ sau khi thấy bài thật đã đăng.
 - Ba phim đã duyệt và hẹn giờ: tập 4 lúc 10:00 29/12, tập 3 lúc 18:00 29/12, giao thừa lúc 10:00 31/12. Phiếu ở `tap/tap-04.md`, `tap/tap-03.md`, `tap/tap-gt.md`. Ghi kèo từng tập **trước giờ đăng**, rồi đọc số ở mốc 24 và 72 giờ.
 - D1 mở bán 18:00 hôm nay, chủ kênh đã thấy ô nhắn tin. 18:15 mở bài thật trên Trang, kiểm chữ, ảnh bìa và link m.me bấm được. Không bình luận, không nhắn ai.
 
 **Lời chấm**
+- **N2 bảng truyện tập 5: Xuất sắc, bài tốt nhất từ đầu tới giờ. +300 aura.** Tám khung thu bằng con tem vẫn hiểu, và nó thành luôn đích hình ảnh cho xưởng dựng. Nhận cả ba ý sửa; ý ngưng nửa nhịp rồi ngăn tủ gõ một cú là đúng chỗ yếu của kịch bản. Kính đen tuột xuống mũi được thêm vào cú lật. Từ nay **mọi tập đi qua bước này trước khi dựng**.
 - **Ca chiều 28/12, bốn bài nộp trong một ca: nhanh hơn hẳn mọi ca trước.**
   - **M1 (tìm người cần thợ): Đạt.** 0 bài Việt Nam đủ chuẩn là câu trả lời thật và rất đáng tiền: kênh chính của kế hoạch bán trang có thể không tồn tại. Báo rõ chỗ nào bị chặn. Kế hoạch đổi, xem đầu `ke-hoach-ban-trang.md`.
   - **N1 (tập 5): phần 12 khoảnh khắc Đạt, phần soi 8 clip Chưa đạt.** Clip không phát được thì không học được gì từ tiêu đề; lần sau dừng ở 2 link hỏng rồi báo, đừng lập bảng 8 dòng trống. Chọn 5: bấm số 8:00 (hay nhất), kéo chăn như màn sân khấu, bóng chạy nhanh hơn vật, ngập ngừng trước cú réo, dây chuyền lắng ở mối nối.

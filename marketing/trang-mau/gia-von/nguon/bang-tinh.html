@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="vi"><meta charset="utf-8">
+<!-- Hình bảng tính trên trang. Chụp: khung 700 điểm, tỉ lệ 2. Số lấy từ tinh.js, không gõ tay. -->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{width:700px;font:400 21px/1 'Hanken Grotesk',sans-serif;color:#22252F;background:#fff}
+.ct{display:flex;align-items:center;height:50px;border-bottom:1px solid #C9CDD8;font-size:20px}
+.ct b{width:64px;text-align:center;font-weight:500;border-right:1px solid #C9CDD8;line-height:30px}.ct i{padding:0 14px;color:#7A8092;font-size:20px}
+table{border-collapse:collapse;width:700px;table-layout:fixed}td,th{border:1px solid #DDE0E8;height:47px;padding:0 9px;white-space:nowrap;overflow:hidden;text-align:right;font-weight:400;font-variant-numeric:tabular-nums}
+tr>:first-child{width:34px;background:#F3F4F8;color:#6B7080;text-align:center;padding:0;font-size:17px;border-left:0}
+.cot th{height:32px;background:#F3F4F8;color:#6B7080;text-align:center;font-size:17px}.cot .o,.so.o{background:#D9DEF7!important;color:#1D2B8C!important;font-weight:700}
+.t{text-align:left}.dau td{background:#1D2B8C;color:#fff;font-weight:500;font-size:19px}.dau td:first-child,.ten td:first-child{background:#F3F4F8;color:#6B7080;font-weight:400;font-size:17px}
+.ten td{font-weight:700;font-size:23px}.nhap{color:#1D2B8C;font-weight:500}.tong td{font-weight:700;background:#FBDFE4}.tong td:first-child{background:#F3F4F8;font-weight:400}
+.chon{outline:3px solid #1D2B8C;outline-offset:-2px;position:relative;font-weight:700}
+.trang{display:flex;height:54px;background:#F3F4F8;border-top:1px solid #C9CDD8;font-size:19px;color:#555B6E;align-items:stretch;padding-left:34px}
+.trang span{padding:0 17px;display:flex;align-items:center;border-right:1px solid #DDE0E8;white-space:nowrap}.trang .mo{background:#fff;color:#1D2B8C;font-weight:700;border-bottom:4px solid #1D2B8C}
+</style><body><script src="tinh.js"></script><script>
+const V=tinh(),h=[];h.push(`<div class=ct><b>D4</b><i>fx</i>=B4/(1-C4)</div><table><tr class=cot><th></th>${[...'ABCDEF'].map((c,i)=>`<th class="${c=='D'?'o':''}" style="width:${[190,86,64,102,112,112][i]}px">${c}</th>`).join('')}</tr>`);
+let n=0;const d=(lop,o)=>{n++;h.push(`<tr class="${lop}"><td class="so ${n==4?'o':''}">${n}</td>${o}</tr>`)};
+d('ten',`<td class=t colspan=6>Cà phê sữa đá, ly mang đi</td>`);
+d('',`<td class=t>Giá bán</td><td colspan=4></td><td class=nhap>${so(V.ban)}</td>`);
+d('dau',`<td class=t>Nguyên liệu</td><td>Dùng</td><td>Hao</td><td>Phải mua</td><td>Đơn giá</td><td>Tiền</td>`);
+V.dong.forEach((r,i)=>d('',`<td class=t>${r.ten}</td><td class=nhap>${so(r.dung)} ${r.dv}</td><td class=nhap>${r.hao}%</td><td class="${i?'':'chon'}">${so(r.mua)} ${r.dv}</td><td>${so(r.gia)}</td><td>${so(r.tien)}</td>`));
+d('tong',`<td class=t colspan=5>Giá vốn một ly</td><td>${so(V.von)}</td>`);
+d('',`<td class=t colspan=5>Giá vốn trên giá bán</td><td>${so(V.von/V.ban*100)}%</td>`);
+d('',`<td class=t colspan=5>Còn lại mỗi ly</td><td>${so(V.ban-V.von)}</td>`);
+h.push('</table><div class=trang><span>Giá nhập</span><span class=mo>Cà phê sữa đá</span><span>Trà tắc</span><span>Bún thịt nướng</span><span>So giá bán</span></div>');document.body.innerHTML+=h.join('')</script>

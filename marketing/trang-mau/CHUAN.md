@@ -18,7 +18,7 @@ Chủ kinh doanh đang chạy quảng cáo, mở bằng điện thoại, có 5 g
 Đánh giá, số khách, logo đối tác, giải thưởng, "còn 3 suất", đồng hồ đếm ngược giả. Tên hay hình của doanh nghiệp có thật. Hứa kết quả sức khỏe, thu nhập, điểm số. Chữ "LadiPage" trên trang.
 
 ## Hình
-Hình là thứ khách trả tiền. Tự vẽ hoặc dựng 3D bằng kho `marketing/video-3d/src` (`may.js`, xem `CACH-LAM.md`), không lấy hình trên mạng. Mỗi hình phải nói đúng điều chữ bên cạnh nói. Không dùng Bé Dê: đó là nhân vật của kênh.
+Hình là thứ khách trả tiền. Tự vẽ hoặc dựng 3D. **Ưu tiên Blender** (`pip install bpy`, xem `gia-von/nguon/`): nhựa trong, đá, kim loại, vải ra thật hơn hẳn kho `marketing/video-3d/src`, không lấy hình trên mạng. Mỗi hình phải nói đúng điều chữ bên cạnh nói. Không dùng Bé Dê: đó là nhân vật của kênh.
 
 ## Kỹ thuật LadiPage (đã trả giá mới biết)
 - Gọi `get_html_rules` với các phần tử sẽ dùng rồi viết đúng. Có `<meta name="ladipage-rules" content="v2">`.
@@ -36,3 +36,4 @@ Hình là thứ khách trả tiền. Tự vẽ hoặc dựng 3D bằng kho `mark
 | Trang | Màu | Phông | Ý chính |
 |---|---|---|---|
 | banh-chung | Xanh lá dong, vàng đậu | Phudu, Asap | Cái bánh buộc lạt, mặt cắt từng lớp |
+| gia-von | Hồng giấy than, xanh mực bút bi, đỏ cho khoản hay quên | Darker Grotesque, Hanken Grotesk | Ly cà phê tách 7 lớp, mỗi lớp một dòng giá cộng xuống thành tổng |
