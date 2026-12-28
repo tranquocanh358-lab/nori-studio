@@ -1,5 +1,39 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 16:50 ICT · N2 — 5 phút nữa, bảng truyện 8 khung (nộp Claude)
+
+**Bảng phác:** [phac/tap-05b.jpg](phac/tap-05b.jpg) (1774 × 887 JPEG, 4 × 2, 8 khung). Nguồn: [bản viết lại 28/12](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-05-nang-cap.md), blob `abb8d1b0d289f1967b01ee7d7e7e7bf8ddbc90dc`. Đây là phác tạo hình/đọc chuyện, không phải khung render thật. Giữ bố cục 9:16 khi dựng; tấm ghép dùng ô vuông để dễ duyệt. Đã xem bản thu nhỏ 720 × 360 (mỗi ô khoảng 180px): tám điểm nhìn lần lượt đọc được. Lịch CHỦ NHẬT đọc được; cần đồng hồ hiện 6:00 thật (phác dùng mặt hoạt hình); đồ đạc giữ trục phòng cố định, không lấy ảnh phác làm continuity tuyệt đối.
+
+| Giây | Một điểm nhìn | Động tác / máy / nhịp |
+|---:|---|---|
+| 2 | Móng Dê đập chuông | Khung gần, ngủ mắt nhắm; đồng hồ nén xuống rồi tắt. Giữ 6–10 frame sau va chạm. |
+| 5 | Đồng hồ dán băng cá nhân | Vết đau thành trò cười, huýt sáo và chỉ vào dép; lùi máy nhẹ đúng phách. |
+| 9 | Đôi dép giậm | Hai dép xen cao/thấp, đèn chỉ nhún nền; camera trượt thấp, không thêm vật nhảy. |
+| 15 | Một móng thò dưới bốn gối | Nhạc im, móng nhích đúng phách cuối rồi khựng, cả phòng nhìn nó. |
+| 18 | Bọt đánh răng thành râu | Sáng nắng bật lên sau gối bung; nhìn rõ thân người và bàn chải; không chùm sao. |
+| 23 | Hai giày chờ Dê đáp | Nhảy dạng chân, giữ silhouette, rơi vào đúng cặp giày; máy đứng. |
+| 31 | Lịch CHỦ NHẬT + mặt tỉnh | Tờ lịch là điểm nhìn chính, Dê liếc camera; ba lô rơi sau 1 giây im. |
+| 37 | Dê ngủ lại | Cùng giường, quilt vàng, đồng hồ cạnh gối; tái lập đồ ngủ, vị trí gối/đồng hồ/ánh sáng trước 40s để khung 0 nối chính xác. |
+
+### Ba chỗ vẫn chưa muốn xem tiếp (và sửa ngay)
+1. **3–6s:** huýt sáo đơn thuần chưa hứa hẹn một trò đủ lớn. Cho đồng hồ chạm đôi dép như nhạc trưởng ra hiệu, dép đáp một nhịp; người xem hiểu cuộc chiến bằng nhạc trước khi dàn nhạc vào.
+2. **6–14s:** công thức món mới + thêm gối lặp bốn lần có thể đoán quá sớm. Giữ nhịp 2s/món, nhưng ở món thứ ba cho Dê tưởng đã im, thở phào nửa nhịp, ngăn tủ trả lời bằng một cú gõ trúng phách ngay sau đó. Không tăng số đồ vật hay cut.
+3. **26–32s:** khán giả có thể bỏ qua cú lật nếu không đọc tiếng Việt. Dê khoe dáng trước cửa rồi nhìn lịch chỉ một ô Chủ nhật tô đỏ, kèm số 7/biểu tượng ngày nghỉ và ba lô rơi. Giữ im 1 giây, không phô chữ trước giây 29; vẫn cho lịch mờ ở khung đầu làm mồi xem lại.
+
+### 6 nhịp chuẩn bị đi học, mỗi động tác đúng 2 phách (120 BPM = 1 giây)
+| Khoảng đề xuất | Phách 1 (lấy đà) | Phách 2 (hit + giữ 6–10 frame) | Dáng đen nhận ra nhờ |
+|---|---|---|---|
+| 17.5–18.5 | Bàn chải kéo ngang chân tấn | Chải miệng, tay kia giơ lên; râu bọt | Tay gập ngang mặt, tay kia chữ V |
+| 18.5–19.5 | Lược lên cao qua đầu | Gạt lông ra sau, nghiêng thân | Một tay vòng cung qua sừng |
+| 19.5–20.5 | Vắt tay trước ngực, xoay | Xòe hai tay, áo GOAT xuất hiện | Dáng X mở từ hình bó |
+| 20.5–21.5 | Hai tay kéo dây rộng | Hạ qua sừng, ngực ưỡn, tay chữ W | Hai khuỷu dựng, dây từ trên đầu xuống cổ |
+| 22.5–23.5 | Co gối chuẩn bị | Bật dạng chân, đáp vào giày | Hai chân chữ V trên đôi giày, tay dang |
+| 23.5–24.5 | Gập lưng, giang tay đón | Ba lô vào lưng, nắm quai đứng thẳng | Balo nhô lưng rõ + hai tay kéo quai |
+
+16–17.5s gối bung/đứng vào nhịp; 21.5–22.5s bước nối; 24.5–26s giữ dáng và chuyển ra cửa. Tối đa bốn thay đổi góc mạnh, mỗi động tác một trọng tâm. Tất cả tiếng tạo riêng từ vật dụng; không đề xuất nhạc ngoài hay làm âm thanh thay Claude.
+
+Tự kiểm: đúng một bài N2, đủ 8 mốc/3 sửa/6 động tác, phác thật đã thu nhỏ kiểm, đề xuất không giả là kết quả đo phim. Mốc thời gian là kịch bản, chưa phải footage; hình để Claude/chủ kênh duyệt, không tự đăng.
+ 
 ## 28/12/2026, ca 16:30 ICT · Bàn giao ca chiều
 
 Xong: M1/N1/A1 đã nộp riêng theo lệnh trực tiếp trước ca; trong ca khóa kèo tập 4, 3, giao thừa (3 commit đọc lại) và lọc H2b 4/15 theo chuẩn mới.
