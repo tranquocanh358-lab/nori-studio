@@ -72,5 +72,5 @@ def dat(t):
     from c_21 import dat_tren_van
     dat_tren_van(v, cho, dv, int(t * 30))
     rung = math.exp(-max(0, t - CUP) * 7) * (t >= CUP)
-    C.quay((.62, -2.50 + .10 * muot(27.4, 29, t), .34 + .012 * rung * math.sin(t * 80)), (.66, 1.0, .82), mm=25, lac=1.6 * rung * math.sin(t * 66))
+    C.quay((.62, -2.50 + .10 * muot(27.4, 29, t), .34 + .012 * rung * math.sin(t * 80)), (.86, 1.0, .80), mm=25, lac=1.6 * rung * math.sin(t * 66))
     C.roi((CHO_GA.x, CHO_GA.y, .2))

@@ -53,6 +53,7 @@ def dat(t):
     h = V(cho.h).normalized()
     dau = v.nv._neo.matrix_world @ v.nv.M['dau'] @ V((0, 0, .66))
     mat = (v.cum.matrix_world.to_3x3() @ V((0, -1, 0))).normalized()           # hướng mặt Vịt
+    C.cam.clip_start = .48 if 25.32 <= t < 26.7 else .03    # cận mặt: cắt bỏ quầy, sào chắn giữa máy và Vịt
     if t < 25.32:                                  # đáp: nén rồi sướng, máy trước mặt
         vi = p + mat * (2.5 - .4 * muot(24.5, 25.32, t)) + h * .5 + V((0, 0, .45))
         C.quay(vi, p + V((0, 0, .46)), mm=36, lac=3 * math.exp(-(t - 24.5) * 9) * math.sin(t * 60))
