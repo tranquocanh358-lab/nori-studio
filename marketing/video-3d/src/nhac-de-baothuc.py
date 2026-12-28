@@ -92,7 +92,7 @@ for k in range(5): add(vut(.26,300,3000),XOAY[0]+.1+k*.36,.4,(-1)**k*.7)
 for i in range(6): add(phim([65,69,72,76,79,84][i],1.2),50+i*.22,.09,(i-2.5)*.2,'nhac')
 add(on(1.4*B,-1.2,60,240),50,.3); [add(go_(300+i*30),50+i*.2,.12+.03*i) for i in range(7)]
 # ---------- tiếng theo hình
-for b0,d,v,p in((-.05,.92,.34,.45),(94,1.0,.34,.45),(LENDAU+.15,.62,.36,0),(8.2,.28,.30,.4),(9.05,.2,.26,.4),(HET[0],.95,.42,.2),(LEN,.5,.26,.4)): add(reng(d),b0,v,p)
+for b0,d,v,p in((-.05,.92,.34,.45),(94,1.0,.34,.45),(LENDAU+.15,.62,.36,0),(8.2,.28,.30,.4),(9.05,.2,.26,.4),(HET[0],.38,.34,.3),(THOI,.66,.56,.3),(LEN,.5,.26,.4)): add(reng(d),b0,v,p)
 for b in range(40,52): add(reng(.17,1,[0,0,2,-1][b%4]),b+.02,.17,.45)
 for c in TAT: add(vut(.22,500,4500),c-.42,.4,.3); add(bep(),c-.03,.8,.3); add(slide(500,1500,.12,9,(1,.2)),c+.02,.16,.45)
 add(cuoi_(980,3),2.2,.10,.4); add(cuoi_(1050,3),3.2,.10,.4)
@@ -110,6 +110,8 @@ add(kick(40,5),KET,1.0,0,'kick'); add(on(.2,18,300,5000),KET,.7); add(tone(155,.
 for i in range(5): add(go_(430+20*(i%2)),KET+.75+i*.37,.05,(-1)**i*.2)                       # chân đung đưa kẽo kẹt
 for i in range(7): add(go_(900 if i%2 else 1050),DI[0]+i*.24,.24,.6-.05*i)                  # lộp cộp đi trên trần
 for i in range(14): add(on(.03,90,900,7000),HET[0]+.2+i*.12,.05+.02*i,(-1)**i*.3)              # trần nứt
+t=tt((ROI-THOI)*B*.95); add(loc(rng.standard_normal(len(t)),260,2400)*np.sin(np.pi*t/t[-1])**.5*(.75+.25*np.sin(2*np.pi*10*t)),THOI,.30,-.2); add(slide(300,900,.2,3,(1,.2)),THOI-.4,.16,.3)      # hít hơi rồi thổi bay tai
+for i in range(6): add(on(.05,40,200,1500),THOI+.2+i*.2,.16,-.4)                           # tai vỗ phần phật
 add(on(.35,9,200,6000),ROI,.8); add(be(610,.55,12),ROI+.1,.42); add(slide(1250,210,.62,.4,(1,.2)),ROI+.05,.18); add(kick(36,3.4),BICH,1.1,0,'kick'); add(bing(72,.9),BICH,.8); add(phich(1.3),BICH,.8); add(go_(700),LEN,.35,.4)
 for b in range(40,48): add(tron(kick(42,6),on(.12,24,120,1400)*.6),b,.55,(-1)**b*.15); add(bing(96+8*(b%2),.3),b+.04,.28); add(slide(420,300,.12,14),b+.5,.06)
 for b in(40.5,43.5,46.5): add(on(.05,40,1800,12000),b,.55,-.4); add(vut(.16,1200,8000),b-.3,.3,-.4)           # quất roi

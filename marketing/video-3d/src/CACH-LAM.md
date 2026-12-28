@@ -41,6 +41,7 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Vật nhân vật cưỡi mà xoay vòng: trừ góc xoay khỏi nhân vật để mặt luôn về máy, và cho máy quay đi theo nửa quãng.
 - Vật che kín ống kính: tối đa 0,2 giây rồi phải lộ mặt. Lỗ, hố tối màu nhìn nghiêng thành đĩa dẹt: thêm mép vụn thòng ra.
 - Hàm lún, sóng va chạm phải bắt đầu từ 0 (nhân `em(e/.075)`), không thì cả mặt nệm và nhân vật tụt trong một khung, máy báo giật.
+- Lộn nhào thì quay quanh trục nhìn của máy (`rz`), đừng lộn về trước (`rx`): lộn về trước là mất mặt, nhất là khi đầu đang đội gì đó.
 - Tay với xa: truyền `voi` lớn hơn 1.2 cho `dat`, tay tự cong và lộ lông.
 - Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
 

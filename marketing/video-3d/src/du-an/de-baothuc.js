@@ -6,7 +6,7 @@ const B=.5,N=96,DAI=N*B,PI=Math.PI,V2=PI*2,V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z)
 const vong=t=>((t%DAI)+DAI)%DAI,nh=(b,x,y)=>b>=x&&b<y;
 // ---------- Mốc (nhịp)
 const TAT=[2,3,4],LENDAU=5,TUTAT=7,XACH=8.3,NEM=10,KINH=11,DUNGD=14.6,DAP=[[16,-1.1,.9],[17,1.2,.5],[18,-.2,1.5],[19,1.3,1.4],[19.5,-1.2,.5],[20,.9,1.1],[20.5,-.5,.6],[21,1.0,.4],[21.5,-1.2,1.3]],NEN=24;
-const DOI=26,NHUN=[27.5,29.4],KET=31,DI=[33.2,34.8],HET=[35,36.9],ROI=37,BICH=38.3,LEN=39,BO=[40,52],PHONG=44,XOAY=[48,50],HAT=52,DAPD=54;
+const DOI=26,NHUN=[27.5,29.4],KET=31,DI=[32.3,33.8],HET=[34,36.9],THOI=35.4,ROI=37,BICH=38.3,LEN=39,BO=[40,52],PHONG=44,XOAY=[48,50],HAT=52,DAPD=54;
 const NGAP=57,CHUI=59,NGAY=60,NHIN=60.6,DIB=[61.8,63.6],CHOC=64.4,TUA=[65,68],LENTU=70,HIT=71.2,BE=[72,76],THO=77.4,IM=78.4,TACH=79,DO=81,NGA=84,NGOI=86,VETU=87,TINH=89.2,DEU=91,RENG=94;
 const e0=(b,c)=>(b-c)*B,ph=(b,c,f=6,k=22)=>b<c?0:Math.exp(-e0(b,c)*f)*Math.cos(e0(b,c)*k),dl=(b,c,f=6,k=22)=>b<c?0:Math.exp(-e0(b,c)*f)*Math.sin(e0(b,c)*k);
 const bac=(P,b)=>{let v=P[0][1];for(const[a,x]of P)if(b>=a)v=x;return v},kf=(P,b)=>{if(b<=P[0][0])return P[0][1];for(let i=1;i<P.length;i++)if(b<P[i][0])return mix(P[i-1][1],P[i][1],em((b-P[i-1][0])/(P[i][0]-P[i-1][0])));return P[P.length-1][1]};
@@ -22,6 +22,7 @@ const tua=b=>b<TUA[0]?0:b>=TUA[1]?1:em((b-TUA[0])/(TUA[1]-TUA[0])),phut=b=>b<TUA
 const bd=b=>b<TUA[0]?b:mix(TUA[0],NEN-1,tua(b));                                                         // giờ của mảnh vụn: chạy ngược lúc tua
 // ---------- Giường hóa bò tót
 const cuoi=b=>nh(b,XOAY[0]-.5,XOAY[1]+.4)?em((b-XOAY[0]+.45)/.5)*(1-em((b-XOAY[1]+.05)/.4)):0;
+const gio_=b=>nh(b,THOI,ROI)?em((b-THOI)/.22)*(1-em((b-ROI+.2)/.18)):0;
 const manh=b=>nh(b,LEN,HAT+1)?kf([[LEN,0],[40,.55],[43.9,.75],[44.2,1.15],[47.9,1.4]],b):0;
 function giuong(b){let y=0,rx=0,rz=0,ry=0,z=1.7*(kf([[LEN,0],[40,1],[53,1],[54.4,0]],b));const A=manh(b);
   if(nh(b,40,XOAY[0])){const p=b%1,n=Math.floor(b);y=A*1.05*4*p*(1-p);rx=A*.26*Math.sin(V2*p)*(n%2?1:-1);rz=A*.17*Math.sin(PI*p)*(n%2?1:-1);ry=A*.13*Math.sin(PI*(b-40)/2)}
@@ -107,22 +108,22 @@ const K=KV({
  // đồng hồ
  cmi:{p:b=>nh(b,TINH,DEU-.4)?0:nh(b,DEU-.4,RENG-.2)?.4:nh(b,LENDAU,TUTAT-.4)?.35:nh(b,NEM-.35,NEM+.9)?.9:nh(b,DI[0],HET[0])?.42:bo(b)?.12:nh(b,DAPD,NGAP)?.45:nh(b,NGAP,CHUI-.4)?.8:nh(b,CHUI-.4,BE[0]+.2)?1:nh(b,BE[0]+.2,74)?.55:nh(b,74,TACH+.4)?.45:nh(b,TACH+.4,TINH)?1:.28,f:5,z:.7},
  cgi:{p:b=>nh(b,CHUI-.5,BE[0])?0:nh(b,BE[0]+.2,TACH+.3)?.8:nh(b,TACH+.3,DEU-.4)?0:nh(b,NGAP-1,CHUI)?-.5:.9,f:4,z:.6},
- cmo:{p:b=>b<1.8||b>=RENG?.75:nh(b,2.2,2.7)||nh(b,3.2,3.7)?.0:nh(b,LENDAU+.2,TUTAT-.5)?.8:nh(b,8,NEM-.4)?.6:nh(b,DOI,DOI+3)?.6:nh(b,HET[0],HET[1])?1:bo(b)?.85:nh(b,NGAP,NGAP+1)?.9:nh(b,TINH,TINH+.8)?.4:nh(b,BE[0],74)?.0:0,f:4.5,z:.6},
+ cmo:{p:b=>b<1.8||b>=RENG?.75:nh(b,2.2,2.7)||nh(b,3.2,3.7)?.0:nh(b,LENDAU+.2,TUTAT-.5)?.8:nh(b,8,NEM-.4)?.6:nh(b,DOI,DOI+3)?.6:nh(b,HET[0],THOI-.45)?.75:nh(b,THOI-.45,THOI)?.15:nh(b,THOI,HET[1])?1:bo(b)?.85:nh(b,NGAP,NGAP+1)?.9:nh(b,TINH,TINH+.8)?.4:nh(b,BE[0],74)?.0:0,f:4.5,z:.6},
  ccu:{p:b=>nh(b,NGAP,CHUI-.4)?-.3:nh(b,CHUI-.4,BE[0])?.5:nh(b,BE[0],TACH)?-.8:nh(b,TACH,TINH)?.6:nh(b,TINH,DEU-.4)?-.2:.9,f:4,z:.6},
  cle:{p:b=>nh(b,2.1,5)||nh(b,DEU-.3,RENG)||nh(b,DI[0]-.5,HET[0])?1:0,f:4,z:.5},cnx:{p:b=>b<4?-1:nh(b,4,8)?0:nh(b,NEM-.6,KINH)?-.6:nh(b,DOI,HET[1])?-1:nh(b,TINH+.2,DEU-.3)?-1:nh(b,DEU-.3,RENG)?0:nh(b,74,TACH)?1:0,f:5,z:.8},
- creng:{p:b=>b<1.7||b>=RENG||nh(b,LENDAU+.15,TUTAT-.5)||nh(b,8.2,NEM-.5)&&b%1<.55||nh(b,...HET)||nh(b,LEN,HAT-.2)?1:0,f:7,z:1},
- csq:{p:b=>nh(b,NEM-.4,NEM+.75)?-.42:nh(b,CHUI-1.4,CHUI-1.1)?-.2:nh(b,RENG-1,RENG-.2)?-.26:nh(b,NGAP,NGAP+.8)?.16:0,f:4.5,z:.42,da:[[2,-2],[3,-3],[4,-3],[LENDAU,-3],[8,-4.5],[DOI,-4],[LEN,-5],[CHUI,-3.5],[CHOC,-1.5],[VETU,-6],...[72,73,74,75,76,77].map(c=>[c,2.4])]}});
-const CM=KV({x:{p:[[0,.56],[LENDAU-.6,.25],[TUTAT,.3],[NEM-.4,.15],[13,-.5],[NEN-.5,-.2],[DOI-.4,.35],[KET-.2,.7],[ROI,-.3],[HAT,.25],[DAPD+.4,.7],[DIB[0],.7],[TUA[0],.3],[LENTU-1.5,1.05],[LENTU-.1,2.3],[BE[0]-.2,1.05],[THO-.2,1.5],[TACH+.6,1.05],[NGA-1,.35],[NGOI+.5,.6],[88,.72]],f:.8,z:1},
+ creng:{p:b=>b<1.7||b>=RENG||nh(b,LENDAU+.15,TUTAT-.5)||nh(b,8.2,NEM-.5)&&b%1<.55||nh(b,HET[0],THOI-.45)||nh(b,THOI,HET[1])||nh(b,LEN,HAT-.2)?1:0,f:7,z:1},
+ csq:{p:b=>nh(b,THOI-.45,THOI)?-.24:nh(b,THOI,HET[1])?.2:nh(b,NEM-.4,NEM+.75)?-.42:nh(b,CHUI-1.4,CHUI-1.1)?-.2:nh(b,RENG-1,RENG-.2)?-.26:nh(b,NGAP,NGAP+.8)?.16:0,f:4.5,z:.42,da:[[2,-2],[3,-3],[4,-3],[LENDAU,-3],[8,-4.5],[DOI,-4],[LEN,-5],[CHUI,-3.5],[CHOC,-1.5],[VETU,-6],...[72,73,74,75,76,77].map(c=>[c,2.4])]}});
+const CM=KV({x:{p:[[0,.56],[LENDAU-.6,.25],[TUTAT,.3],[NEM-.4,.15],[13,-.5],[NEN-.5,-.2],[DOI-.4,.35],[KET-.2,.75],[THOI-.6,.45],[ROI,-.3],[HAT,.25],[DAPD+.4,.7],[DIB[0],.7],[TUA[0],.3],[LENTU-1.5,1.05],[LENTU-.1,2.3],[BE[0]-.2,1.05],[THO-.2,1.5],[TACH+.6,1.05],[NGA-1,.35],[NGOI+.5,.6],[88,.72]],f:.8,z:1},
  y:{p:[[0,4.7],[LENDAU-.7,5.9],[TUTAT+.3,5.2],[NEM-.4,4.7],[13,4.55],[NEN-2.1,6.6],[NEN-.1,7.6],[NEN+1.4,9.4],[NHUN[1]-.7,9.2],[KET-.2,10.3],[ROI,8.8],[ROI+.2,5.3],[40,6.0],[XOAY[0]-.3,7.2],[50,6.0],[HAT,6.6],[DAPD-.5,4.6],[DAPD+1,4.35],[DIB[0],4.7],[TUA[0],6.1],[LENTU-1,5.4],[LENTU,6.15],[BE[0],5.6],[THO,5.75],[TACH+.6,5.4],[NGA-1.5,5.1],[NGOI+.5,4.8],[88,4.35],[RENG,4.7]],f:1.35,z:.95},
  z:{p:[[0,-1.2],[13,0],[HAT+.3,4],[DIB[0]-.3,.4],[TUA[0],0],[NGOI,-1.2]],f:.8,z:1},
- d:{p:[[0,22],[LENDAU-.7,24],[TUTAT+.3,23],[NEM-.5,24.5],[12,23.5],[NEN-2,27],[NEN-.3,23.5],[NEN+1.4,29],[KET-.2,20.5],[ROI,25.5],[40,30.5],[PHONG,32.5],[XOAY[0]-.5,35],[HAT-.8,33],[DAPD-.4,21.5],[56,20.5],[DIB[0]-.3,22],[TUA[0]-.2,29],[LENTU-1,25],[LENTU-.1,16],[BE[0]-.2,25.5],[THO-.2,18.5],[TACH+.6,24],[NGA-.5,25],[NGOI+1,22],[88,19.4],[RENG-.1,22]],f:.85,z:1},
+ d:{p:[[0,22],[LENDAU-.7,24],[TUTAT+.3,23],[NEM-.5,24.5],[12,23.5],[NEN-2,27],[NEN-.3,23.5],[NEN+1.4,29],[KET-.2,22.5],[THOI-.6,24.5],[ROI,25.5],[40,30.5],[PHONG,32.5],[XOAY[0]-.5,35],[HAT-.8,33],[DAPD-.4,21.5],[56,20.5],[DIB[0]-.3,22],[TUA[0]-.2,29],[LENTU-1,25],[LENTU-.1,16],[BE[0]-.2,25.5],[THO-.2,18.5],[TACH+.6,24],[NGA-.5,25],[NGOI+1,22],[88,19.4],[RENG-.1,22]],f:.85,z:1},
  e:{p:[[0,.13],[13,.32],[NEN-1.8,.14],[KET-.8,-.05],[ROI,.13],[40,.15],[HAT,.12],[DAPD,.13],[DIB[0],.17],[NGOI,.13]],f:.7,z:1},o:{p:[[0,-.05],[LENDAU,.06],[13,-.06],[KET,.08],[40,-.12],[PHONG,.12],[XOAY[0],.05],[HAT,0],[DIB[0],.05],[LENTU,-.06],[NGOI,-.05]],f:.4,z:1}});
 // ---------- Bé Dê ở đâu
 const DGD=duong([[0,.1,...NG,0],[DUNGD,.9,DX,MAT+.1,-1.95,.45],[NEN,1.35,DX,MAT+.1,-.6,2.3],[NHUN[0],1.5,DX,MAT+.1,-.6,1.9],[NHUN[1],1.9,DX,MAT+.1,-.6,3.6],[KET+1.9,3.5,DX,MAT+.1,-.6,0]]);
 const KETY=TRAN-5.05;
 function goc(b){let r;if(b<NHUN[1])r=DGD(b);else if(b<KET){const u=(b-NHUN[1])/(KET-NHUN[1]);r={x:DX,y:mix(MAT+.1,KETY,1-(1-u)**1.7),z:-.6}}
-  else if(b<ROI)r={x:DX,y:KETY+.05*dl(b,KET,3,20)-.03*em((b-HET[0])/1.9)*Math.sin(b*V2*4),z:-.6,rz:.09*Math.sin((b-KET)*1.9)*Math.exp(-(b-KET)*.12)};else if(b<BICH){const u=(b-ROI)/(BICH-ROI);r={x:DX,y:mix(KETY,1.4,u*u),z:-.6}}
-  else if(b<HAT){const k=cuoi(b);r={x:mix(DX-.62*em((b-BICH-.3)/.9),GX-.8,k),y:mix(1.4,4.72,k)+1.1*4*k*(1-k),z:mix(-.45,GZ-3.75,k),giu:1}}else if(b<DAPD){const u=(b-HAT)/(DAPD-HAT);r={x:mix(DX-.62,1.75,u),y:mix(4.6,0,u)+4*4.1*u*(1-u),z:mix(3.2,5.4,u),rx:V2*em(u*1.04),pv:2.4}}
+  else if(b<ROI)r={x:DX,y:KETY+.05*dl(b,KET,3,20)-.03*em((b-HET[0])/1.9)*Math.sin(b*V2*4),z:-.6,pv:4.6,rz:.09*Math.sin((b-KET)*1.9)*Math.exp(-(b-KET)*.12)-gio_(b)*(.24+.05*Math.sin(b*V2*4))};else if(b<BICH){const u=(b-ROI)/(BICH-ROI);r={x:DX,y:mix(KETY,1.4,u*u),z:-.6}}
+  else if(b<HAT){const k=cuoi(b);r={x:mix(DX-.62*em((b-BICH-.3)/.9),GX-.8,k),y:mix(1.4,4.72,k)+1.1*4*k*(1-k),z:mix(-.45,GZ-3.75,k),giu:1}}else if(b<DAPD){const u=(b-HAT)/(DAPD-HAT);r={x:mix(DX-.62,1.75,u),y:mix(4.6,0,u)+4*4.1*u*(1-u),z:mix(3.2,5.4,u),rx:.62*(1-em(u/.35)),rz:-V2*em(u*1.04),pv:2.4}}
   else if(b<DIB[0])r={x:1.75,y:0,z:5.4};else if(b<LENTU-1.2){const u=cl((b-DIB[0])/(DIB[1]-DIB[0]));r={x:mix(1.75,2.25,em(u*1.4)),y:.12*Math.abs(Math.sin(u*PI*4))*(u<1?1:0),z:mix(5.4,-.35,em(u)),buoc:u}}
   else if(b<LENTU){const u=(b-LENTU+1.2)/1.2;r={x:mix(2.25,TUX,u),y:mix(0,TUY,u)+4*1.5*u*(1-u),z:mix(-.35,TUZ+.1,u)}}
   else if(b<DO){r={x:TUX,y:TUY,z:TUZ+.1};if(nh(b,BE[0],IM+.1))r.y+=(1-em((b-IM+.15)/.25))*mix(.2,.5,em((b-73.5)/2))*Math.abs(Math.sin((b-BE[0])*PI*2))}
@@ -138,8 +139,8 @@ function dhO(b){if(b<LENDAU){const r=DHD(b);if(b<1.45)r.y+=.42*Math.abs(Math.cos
   if(b<KINH+.6){const y=nh(b,8,NEM-.5)?.2*Math.abs(Math.sin(b*V2)):0;return{x:GX+FP[0],y:FP[1]+y,z:GZ+FP[2],rz:0}}
   if(b<NEN)return{an:1,x:0,y:0,z:0};
   if(b<DOI){const u=(b-NEN)/(DOI-NEN);return{x:mix(GX+1.7,2.25,em(u*1.8)),y:mix(2,TRAN-2.6,1-(1-u)**2.4),z:mix(1.1,-.7,u),rz:PI*3*em(u)}}
-  if(b<ROI+.25){const u=cl((b-DI[0])/(DI[1]-DI[0]));return{x:mix(2.25,1.95,u),y:TRAN-.16*Math.abs(Math.sin(b*V2))*(nh(b,...HET)?1:0),z:mix(-.7,.35,u),rz:PI*3,di:nh(b,...DI)?1:0,ng:1}}
-  if(b<LEN){const u=(b-ROI-.25)/(LEN-ROI-.25);return{x:mix(1.95,GX+HP[0],u),y:mix(TRAN-2.6,HP[1],u*u),z:mix(.35,GZ+HP[2],u),rz:PI*mix(3,4,em(u))}}
+  if(b<ROI+.25){const u=cl((b-DI[0])/(DI[1]-DI[0]));return{x:mix(2.25,2.5,u)-.18*gio_(b),y:TRAN-.16*Math.abs(Math.sin(b*V2))*(nh(b,HET[0],THOI-.45)||nh(b,THOI,HET[1])?1:0),z:mix(-.7,-.35,u),rz:PI*3-.16*gio_(b),di:nh(b,...DI)?1:0,ng:1}}
+  if(b<LEN){const u=(b-ROI-.25)/(LEN-ROI-.25);return{x:mix(2.5,GX+HP[0],u),y:mix(TRAN-2.6,HP[1],u*u),z:mix(-.35,GZ+HP[2],u),rz:PI*mix(3,4,em(u))}}
   if(b<CHUI-1.1)return{giu:1,x:HP[0],y:HP[1]+(b<HAT?.18*Math.abs(Math.sin(b*V2)):0),z:HP[2]};
   if(b<CHUI){const u=(b-CHUI+1.1)/1.1;return{x:mix(GX+HP[0],GX+CS.x,u),y:mix(HP[1],2.0,u)+4*.9*u*(1-u),z:mix(GZ+HP[2],GZ+CS.z,u),rx:-.36*em(u*1.4-.4)}}
   if(b<NGA)return{x:GX+CS.x,y:2.0+(nh(b,BE[0],IM+.1)?.24*(1-em((b-IM+.15)/.25))*Math.abs(Math.sin((b-BE[0]-.12)*PI*2)):0),z:GZ+CS.z,rx:-.36,rz:nh(b,CHOC,CHOC+1)?-.12*dl(b,CHOC,4,16):0};
@@ -211,11 +212,11 @@ function datDe(b){const g=goc(b),ngoi=b<13.8||b>=NGA+1||nh(b,BICH,HAT),r=DE.root
   const vu=K.vu(b),cam=nh(b,14.3,NEN+.3),vx=K.vx(b),treo=nh(b,KET,ROI),run=nh(b,BE[0],IM+.1)?em((b-BE[0])/.1)*(1-em((b-IM+.15)/.25)):0,w=Math.sin(b*V2*8),kc=em((b-14.3)/.4)*(1-em((b-NEN)/.3));let tl=[K.lx(b),K.ly(b),K.lz(b)],tr=[K.rx(b),K.ry(b),K.rz(b)],cL=[.46,0,.1],cR=[.46,0,.1];
   if(cam){const k=em((b-14.3)/.4),y=mix(4.35,1.7,vu),z=mix(.1,1.3,vu);tl=tl.map((v,i)=>mix(v,[.25-.32*vx,y,z][i],k));tr=tr.map((v,i)=>mix(v,[.25+.32*vx,y,z][i],k))}
   if(ngoi&&!bn){cL=[.42,.72,1.35,-1.1];cR=[.42,.72,1.35,-1.1]}if(bn||nh(b,BICH,40)){const f=.35*Math.sin(b*V2);cL=[1.15,.35+.3*Math.max(0,f),.55,-.3];cR=[1.15,.35+.3*Math.max(0,-f),.55,-.3]}
-  if(treo){const q=Math.sin(b*PI*1.1)*.35;cL=[.36,.25+.2*q,.2+q,.5];cR=[.36,.25-.2*q,.2-q,.5]}const tren=nh(b,DOI,KET)||nh(b,ROI,BICH);if(tren||g.pv){const q=.4*Math.sin(b*PI*2);cL=[.55,.35+q*.4,.3-q,.3];cR=[.55,.35-q*.4,.3+q,.3]}
+  if(treo){const q=Math.sin(b*PI*1.1)*.35;cL=[.36,.25+.2*q,.2+q,.5];cR=[.36,.25-.2*q,.2-q,.5]}const tren=nh(b,DOI,KET)||nh(b,ROI,BICH);if(tren||g.pv&&!treo){const q=.4*Math.sin(b*PI*2);cL=[.55,.35+q*.4,.3-q,.3];cR=[.55,.35-q*.4,.3+q,.3]}
   if(g.buoc>0&&g.buoc<1){const q=g.buoc*PI*4;cL=[.44,.45*Math.max(0,Math.sin(q)),.1+.55*Math.cos(q),.3*Math.sin(q)];cR=[.44,.45*Math.max(0,-Math.sin(q)),.1-.55*Math.cos(q),-.3*Math.sin(q)];tl[2]+=.6*Math.cos(q)*-1;tr[2]+=.6*Math.cos(q)}
   const sg=nh(b,NEN,NEN+.6)?-.2:0,flop=bn?giuong(b):{rz:0,rx:0},qu=treo?.5*Math.sin((b-KET)*1.9)*Math.exp(-(b-KET)*.15):0;
-  DE.dat(P({voi:nh(b,.5,8)?2.7:nh(b,DIB[1],TUA[0]+.6)?2.2:1.2,sq:cl(K.sq(b)+.014*Math.sin(b*PI/2)+sg+.04*run*w,-.38,.4),nang:0,trz:K.trz(b)-flop.rz*1.6-.16*vx*vu+.3*qu*.3+.03*run*w,trx:K.trx(b)+kc*(.3*vu-.12*(1-vu))-flop.rx*.9,drx:K.drx(b)-kc*.16*vu+flop.rx*.6,dry:K.dry(b)+kc*.3*vx-g.rz*0,drz:K.drz(b)-K.trz(b)*.5+flop.rz*1.1+.05*run*w,
-   tai:cl(K.tai(b)-(bn?.5*Math.sin(b*V2):0)+run*(-.75-.55*Math.sin(b*V2*4)),-1.35,.7),taiy:run*.8,rau:K.rau(b),rauz:K.rauz(b)-flop.rz*2,duoiz:.35*Math.sin(b*PI),nhayl:chop(b),nhayr:chop(b,.03),vui:nh(b,TACH+.12,RENG+.5)?1:0,mi:cl(K.mi(b)),nhinx:K.nx(b),nhiny:K.ny(b),mayl:K.mayl(b),mayr:K.mayr(b),mato:K.mato(b),nghieng:K.ngh(b),ha:cl(K.ha(b)),tl,tr,cl:cL,cr:cR,vai:cl(.5*dl(b,DAPD,4,16)+(nh(b,ROI,BICH)||nh(b,HAT,DAPD)?.8:0),-1,1),gio:[.1*Math.sin(b*2)-flop.rz*2,-.35+(nh(b,ROI,BICH)?1.3:0),.1]}));
+  DE.dat(P({voi:nh(b,.5,8)?2.7:nh(b,DIB[1],TUA[0]+.6)?2.2:1.2,sq:cl(K.sq(b)+.014*Math.sin(b*PI/2)+sg+.04*run*w,-.38,.4),nang:0,trz:K.trz(b)-flop.rz*1.6-.16*vx*vu+.3*qu*.3+.03*run*w,trx:K.trx(b)+kc*(.3*vu-.12*(1-vu))-flop.rx*.9,drx:K.drx(b)-kc*.16*vu+flop.rx*.6,dry:K.dry(b)+kc*.3*vx-g.rz*0,drz:K.drz(b)+.2*gio_(b)-K.trz(b)*.5+flop.rz*1.1+.05*run*w,
+   tai:cl(K.tai(b)-(bn?.5*Math.sin(b*V2):0)+run*(-.75-.55*Math.sin(b*V2*4))+gio_(b)*(.45+.6*Math.sin(b*V2*5)),-1.35,gio_(b)>0?1.25:.7),taiy:run*.8-.3*gio_(b),rau:K.rau(b),rauz:K.rauz(b)-flop.rz*2-gio_(b)*(.8+.2*Math.sin(b*V2*4)),duoiz:.35*Math.sin(b*PI),nhayl:chop(b),nhayr:chop(b,.03),vui:nh(b,TACH+.12,RENG+.5)?1:0,mi:cl(K.mi(b)+.14*gio_(b)),nhinx:K.nx(b),nhiny:K.ny(b),mayl:K.mayl(b),mayr:K.mayr(b),mato:K.mato(b),nghieng:K.ngh(b),ha:cl(K.ha(b)),tl,tr,cl:cL,cr:cR,vai:cl(.5*dl(b,DAPD,4,16)+(nh(b,ROI,BICH)||nh(b,HAT,DAPD)?.8:0),-1,1),gio:[.1*Math.sin(b*2)-flop.rz*2-gio_(b)*(1.7+.4*Math.sin(b*V2*5)),-.35+(nh(b,ROI,BICH)?1.3:0)+.3*gio_(b),.1-.3*gio_(b)]}));
   r.rotation.order='YXZ';EU.set(g.rx,K.xo(b)-(nh(b,...XOAY)?giuong(b).ry:0),g.rz,'YXZ');QA.setFromEuler(EU);P1.set(g.x,g.y,g.z);
   if(g.giu){P1.set(g.x-GX,g.y+nem(.35,-.3,b)*.6*(1-cuoi(b)),g.z-GZ).applyMatrix4(GI.matrixWorld);GI.getWorldQuaternion(QB);QA.premultiply(QB)}else if(b<14||b>=NGA)P1.y+=nem(.35,-2,b)*(b>NGA&&b<NGOI?0:b<NGA?.6*(1-em((b-13.6)/.4)):.6);else if(nh(b,14.2,NEN-1.35)||nh(b,NEN,DOI))P1.y+=nem(.35,-1.7,b)*.8*(b<NEN?em((b-14.2)/.4)*(1-em((b-NEN+1.6)/.25)):1);
   if(g.pv){P2.set(0,g.pv,0).applyQuaternion(QA);P1.y+=g.pv;P1.sub(P2)}r.position.copy(P1);r.quaternion.copy(QA);r.updateMatrixWorld()}
@@ -228,7 +229,7 @@ function datDH(b){const o=dhO(b),r=DH.root;r.visible=!o.an;const sl=nh(b,CHUI,NG
   DH.dat(p);P1.set(o.x,o.y,o.z);EU.set(o.rx||0,nh(b,...XOAY)?-giuong(b).ry:0,o.rz||0,'XYZ');QA.setFromEuler(EU);if(o.giu){P1.applyMatrix4(GI.matrixWorld);GI.getWorldQuaternion(QB);QA.premultiply(QB)}
   else if(sl||nh(b,CHUI,NGA))P1.y+=.6*nem(CS.x,CS.z,b);
   if(nh(b,6.75,8)||nh(b,NEN,DOI)||nh(b,ROI+.25,LEN)||nh(b,NGA,VETU)||nh(b,4,LENDAU)){P2.set(0,1.3,0).applyQuaternion(QA);P1.y+=1.3;P1.sub(P2)}
-  r.position.copy(P1);r.quaternion.copy(QA);r.updateMatrixWorld();
+  r.position.copy(P1);r.quaternion.copy(QA);r.scale.setScalar(1+.2*gio_(b));r.updateMatrixWorld();
   VACH[0].visible=reng>.4&&!o.an;VACH[0].position.copy(P2.set(0,2.15,.1).applyMatrix4(r.matrixWorld));VACH[0].quaternion.copy(QA);VACH[0].children.forEach(c=>{const u=(b*4+c.i*.33)%1;c.scale.setScalar(1+.5*u);c.visible=(Math.floor(b*8)+c.i)%3!=0;c.position.x=c.s*(.75)})}
 function datGoi(b,ct){GOI.forEach((g,i)=>{g.visible=true;const q=NGH[i];g.position.set(q[0],q[1]+.3*nem(q[0]-GX,-3,b),q[2]);g.rotation.set(q[3],q[4],q[5]);g.scale.set(1,1,1)});const bn=giuong(b);
   if(nh(b,LEN,DAPD+.5)){const g=GOI[0],q=NGH[0];P1.set(q[0]-GX,q[1],q[2]-GZ).applyMatrix4(GI.matrixWorld);g.position.copy(P1);GI.getWorldQuaternion(QB);g.quaternion.setFromEuler(EU.set(q[3],q[4],q[5],'XYZ')).premultiply(QB)}
@@ -265,4 +266,4 @@ window.ready=(async()=>{may=san(window.NHO?{w:540,h:960}:{w:1080,h:1920});await 
   GOI=[taoGoi(nhua('#fff0dc',{roughness:.9}),3.1,2.0,.8),taoGoi(new T.MeshStandardMaterial({map:soc,roughness:.9})),taoGoi(new T.MeshStandardMaterial({map:cham,roughness:.9}))];
   DE=deBong({do:{ao:'#1b1722',in:'#ffd23a',quan:'#6f9fe6'}});the.add(DE.root);DH=taoDH();taoLV();const mv=nhua('#5a2f2a',{roughness:.6});VACH=[vach(mv),vach(mv)];
   HOI=[0,1].map(()=>{const o=new T.Mesh(new T.SphereGeometry(1,28,20),new T.MeshStandardMaterial({color:'#dff4ff',transparent:true,opacity:.55,roughness:.05,envMapIntensity:3}));the.add(o);return o});BONGD=[new T.Group];
-  window.suKien={B,dai:DAI,TAT,LENDAU,TUTAT,NEM,KINH,DUNGD,DAP:DAP.map(d=>d.slice(0,2)),NEN,DOI,NHUN,KET,DI,HET,ROI,BICH,LEN,BO,PHONG,XOAY,HAT,DAPD,NGAP,CHUI,NGAY,NHIN,DIB,CHOC,TUA,LENTU,HIT,BE,THO,IM,TACH,DO,NGA,NGOI,VETU,TINH,DEU,RENG,GIO:GIO.map(g=>g[0]),NHO:NHO.map(n=>n.slice(0,3))}})();
+  window.suKien={B,dai:DAI,TAT,LENDAU,TUTAT,NEM,KINH,DUNGD,DAP:DAP.map(d=>d.slice(0,2)),NEN,DOI,NHUN,KET,DI,HET,THOI,ROI,BICH,LEN,BO,PHONG,XOAY,HAT,DAPD,NGAP,CHUI,NGAY,NHIN,DIB,CHOC,TUA,LENTU,HIT,BE,THO,IM,TACH,DO,NGA,NGOI,VETU,TINH,DEU,RENG,GIO:GIO.map(g=>g[0]),NHO:NHO.map(n=>n.slice(0,3))}})();
