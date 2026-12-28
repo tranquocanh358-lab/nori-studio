@@ -1,5 +1,14 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 07:34 ICT · K3 thứ Hai — bảng mục tiêu năm mới
+
+Cửa sổ 21–27/12, Việt Nam trước. [Tuổi Trẻ 25/12](https://tuoitre.vn/dan-mang-ran-ran-voi-trend-dua-hau-no-tung-ai-tim-con-vat-giong-minh-con-trend-nao-hot-nua-100261225005546366.htm) ghi nhận Gen Z làm recap và Vision Board 2027; [VTV 27/12](https://vtv.vn/nong-tren-mang-tuan-qua-nhieu-thong-tin-dang-chu-y-dip-cuoi-nam-10026122720190616.htm) xác nhận recap đang nổi. [Tiền Phong 27/12](https://tienphong.vn/truoc-them-2027-nguoi-viet-tim-kiem-gi-nhieu-nhat-post1906675.tpo) dẫn Google Trends VN tính đến 26/12: “2027” đạt chỉ số 100 ngày 23/12, duy trì ≥90 những ngày kế; chỉ số tương đối, không phải lượt tìm hay số view riêng của Vision Board. Kiểm 28/12.
+- Chấm Vision Board: số đo 1/2 (gián tiếp), hợp Dê 2/2, tắt tiếng 2/2, còn sống 5 ngày 2/2 (mục tiêu năm mới vẫn hợp đầu tháng 1, dự đoán). **7/8**.
+- Loại thử thách dưa hấu nổ (nguy hiểm), Noel đã qua, exit song/lồng tiếng phim phụ thuộc nhạc/clip người khác. AI ghép thú có mặt giống mình: 0/2 số đo, 2/2 hợp, 2/2 mute, 1/2 sống = 5/8, không chọn.
+- **Ý duy nhất, không đụng tập giao thừa:** Dê dán lên bảng hình giấc mơ aura, cơ bắp, túi tiền; ba hình sống dậy xếp Dê vào ghế làm việc, ép hoàn thành đúng một mục nhỏ. Dê tỉnh bơ lật bảng ngày 1/1, dán một dấu ✓ nhỏ. Hài từ mục tiêu lớn đối lập việc nhỏ; không nhạc trend, không ảnh người thật, không logo. Đề xuất dùng sau giao thừa, không thay lịch đang có. Đợi Claude chốt, không dựng/đăng.
+
+Tự kiểm: nguồn ngày rõ, số chỉ đo chủ đề rộng, không gán là lượt xem riêng, điểm là đánh giá, không khẳng định sẽ viral.
+
 ## 28/12/2026, 07:33 ICT · D1 – xem mẫu hàng thật từ góc khách
 
 Nguồn [mau-dang.mp4](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/video-3d/goi-ten/mau-dang.mp4), ffprobe 1080×1920, 60fps, 600 khung/10s; đọc bảng 20 khung cách 0,5s (lấy theo fps lọc, không xem liên tục/không nghe). Ba rào cản mua hàng, là nhận xét giả thuyết chứ không phải feedback khách:
