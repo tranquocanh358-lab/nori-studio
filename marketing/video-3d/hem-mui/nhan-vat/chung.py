@@ -287,7 +287,7 @@ class NhanVat:
         """điểm đích: (x,y,z) theo gốc nhân vật, hoặc ('tên xương',(x,y,z) lúc nghỉ)"""
         return ap(M[x[0]],np.asarray(x[1],float)[None])[0] if isinstance(x[0],str) else ap(M['goc'],np.asarray(x[:3],float)[None])[0]
     def tinh_xuong(s,p):
-        g=p['goc'];n=p['nen'];q=1/math.sqrt(1+n);J=s.J;M={'goc':ma(quay(A(0,0,1),g[3] if len(g)>3 else 0),A(0,0,0),np.asarray(g[:3],float))};S=np.eye(4);S[0,0]=S[1,1]=q;S[2,2]=1+n;M['nen']=M['goc']@ma(xoay(*p['lan']),J['hong'])@S;kd=getattr(s,'CO_DAU',1.)
+        g=p['goc'];n=p['nen'];q=1/math.sqrt(1+n);J=s.J;M={'goc':ma(quay(A(0,0,1),g[3] if len(g)>3 else 0),A(0,0,0),np.asarray(g[:3],float)) if p.get('goc4') is None else np.asarray(p['goc4'],float)};S=np.eye(4);S[0,0]=S[1,1]=q;S[2,2]=1+n;M['nen']=M['goc']@ma(xoay(*p['lan']),J['hong'])@S;kd=getattr(s,'CO_DAU',1.)
         h=p['hong'];d=p.get('dich_hong',(0,0,0));M['hong']=M['nen']@ma(xoay(*h),J['hong'],J['hong']+np.asarray(d,float))
         for b in('bung','nguc','co','dau'):M[b]=M[s.CHA[b]]@ma(xoay(*p[b])*(kd if b=='dau' else 1),J[b],J[b]+(np.asarray(getattr(s,'NHAC_DAU',(0,0,0))) if b=='dau' else 0))
         for c,cha,hai in(('tay','nguc',('vai','khuyu','cotay')),('chan','hong',('hang','goi','mat'))):
@@ -318,6 +318,7 @@ class NhanVat:
         return p
     def dat(s,khung=None,**k):
         p=s.p=s.nam(s.day(k));M=s.M=s.tinh_xuong(p);s.lx=s.vang.get(khung,{})
+        if p.get('gio_tai') is not None:s.lx={k:v+(np.linalg.inv(M['dau'])[:3,:3]@np.asarray(p['gio_tai'],float) if k.startswith('tai') else 0) for k,v in {'taiT':np.zeros(3),'taiP':np.zeros(3),**s.lx}.items()}
         for l,W,L in s.mon:
             V=l.V0
             if hasattr(l,'bien'):V=l.bien(p)

@@ -374,3 +374,4 @@ def quet_san(t,T=1.3):
     """quét qua quét lại, trùm nón, người đung đưa. Trả thêm chổi: r['choi']=(chân chổi, đầu cán), nhớ lấy ra trước khi dat"""
     a=2*PI*t/T;S,C=math.sin(a),math.cos(a);r={**TU_THE['quet'],**NET['tinh_bo']};k=(-.42+.20*S,-.62-.05*C,.02+.05*max(0,-C)**2);d=(.09-.05*S,-.40,1.10);p=lambda u:tuple(mix(np.array(k),np.array(d),u))
     r.update(namT=p(.90),namP=p(.60),nguc=(.24,.03*S,-.15-.16*S),hong=(.06,.02*S,-.10-.08*S),dau=(-.02,.05,.10*S),dich_hong=(.02*S,0,-.02-.012*math.cos(2*a)),choi=(k,d));return r
+MAC47=dict(cam_day=0.,tayT=None,tayP=None,gio=(0,0,0))   # nền chung cho cảnh phim: thả dây, tay tự do
