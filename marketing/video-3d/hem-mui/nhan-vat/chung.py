@@ -170,7 +170,8 @@ class LoXo:
 class DauMieng:
     """Mặt là một tấm lưới cực quanh đường môi (toạ độ elip): vòng 0 là khe môi, vòng cuối là gáy. Há, ngang, chu, cười chỉ dời đỉnh nên lông không nhảy.
     sdf: hàm khoảng cách của đầu (hình sao nhìn từ tam); huong: hướng từ tam tới miệng; c: nửa bề ngang khe môi (rad); ban_le: trục quay hàm"""
-    def __init__(s,sdf,tam,huong,c=.3,ban_le=None,nt=192,nm=120,tui=.17,day_moi=.011,cong=0.):
+    def __init__(s,sdf,tam,huong,c=.3,ban_le=None,nt=192,nm=120,tui=.17,day_moi=.011,cong=0.,goc_ham=.46,be_ham=.30):
+        s.goc_ham,s.be_ham=goc_ham,be_ham
         s.sdf,s.tam=sdf,np.asarray(tam,float);m=s.m=chuan(np.asarray(huong,float));u=s.u=A(1,0,0);v=s.v=np.cross(m,u)*-1;v=s.v=v if v[2]>0 else -v;s.c=c;s.nt=nt;s.ban_le=s.tam if ban_le is None else np.asarray(ban_le,float)
         th=s.th=np.arange(nt)/nt*2*PI;q=np.linspace(0,1,nm);r=PI*(.30*q+.70*q**2.1);r[0]=0;mu=np.arcsinh(r/c);X=c*np.cosh(mu)[:,None]*np.cos(th);Y=c*np.sinh(mu)[:,None]*np.sin(th);a=np.hypot(X,Y);k=ss(.35,.95,q)[:,None];a2=mix(a,np.broadcast_to(r[:,None],a.shape),k);a2=np.minimum(a2,PI-.004);X,Y=X/np.maximum(a,1e-9),Y/np.maximum(a,1e-9)
         s.Xg,s.Yg=(X*a2),(Y*a2);s.Yg=s.Yg+cong*(s.Xg/c)**2*np.exp(-(r/.35)**2)[:,None];a2=np.maximum(np.hypot(s.Xg,s.Yg),1e-9);d=np.cos(a2)[...,None]*m+np.sin(a2)[...,None]*((s.Xg/a2)[...,None]*u+(s.Yg/a2)[...,None]*v);d=d.reshape(-1,3);s.r=np.repeat(r,nt);s.sin=np.tile(np.sin(th),nm);s.X=s.Xg.ravel();V=s.chieu(d);R=.5
@@ -190,14 +191,14 @@ class DauMieng:
         hi=lo+T[1]-T[0]
         for _ in range(18):g=(lo+hi)/2;k=s.sdf(s.tam+d*g[:,None])<0;lo=np.where(k,g,lo);hi=np.where(k,hi,g)
         return s.tam+d*lo[:,None]
-    def ham(s,mo):return ma(quay(A(1,0,0),mo*.46),s.ban_le)
+    def ham(s,mo):return ma(quay(A(1,0,0),mo*s.goc_ham),s.ban_le)
     def bien(s,mieng=(0,0,0),cuoi=0.,ma_=0.,lech=0.):
         """mieng=(mở 0..1, ngang -1..1, chu 0..1); cuoi -1..1 khoé xuống/lên; ma_ má phồng; lech -1..1 môi lệch một bên"""
         mo,ng,ch=mieng;V=s.V0[:s.nmat].copy();r=s.r*s.R;X=s.X;c=s.c;w=np.exp(-(r/.125)**2);w1=np.exp(-(r/.075)**2);d0=(V-s.tam)
         x=(V@s.u)-s.tam@s.u;V=V+s.u*(x*(.34*ng-.50*ch)*w)[:,None]+s.m*((.050*ch-.012*max(0,ng))*w)[:,None]+s.v*((.05*cuoi+.016*max(0,ng))*np.minimum(1.6,(X/c)**2)*w)[:,None]+(s.u*.02+s.v*.02)[None]*(lech*w*np.sign(X+1e-9)*np.minimum(1,np.abs(X/c)))[:,None]
         k=ss(.01,.12,r);g=lambda q:mix(cl(q)**.82,cl(q*2.2)*(2-cl(q*2.2)),k*.7);tr,du=g(s.sin),g(-s.sin);V=V+s.v*((.045*mo+.012*ch*mo)*tr*w1)[:,None]
         if mo:
-            J=du*np.exp(-(r/.30)**2.0);Q=ap(s.ham(mo),V);V=V+(Q-V)*J[:,None]
+            J=du*np.exp(-(r/s.be_ham)**2.0);Q=ap(s.ham(mo),V);V=V+(Q-V)*J[:,None]
         if ma_:
             g=np.exp(-(((np.abs(V[:,0])-.26)/.13)**2+((V[:,2]-(s.tam[2]-.02))/.12)**2))*(V[:,1]<s.tam[1]);V=V+chuan(d0)*(g*.045*ma_)[:,None]
         L=V[:s.nt];C=L.mean(0);B=[]
