@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 17:20 ICT · Tiếp quản xưởng khi Claude hết quota
+Chủ kênh giao làm thay phần có thể. N2 đã chấm Xuất sắc (+300 aura). Tách mã riêng từ Claude, không đụng nhánh Claude/main. [Commit xưởng daaa3b5](https://github.com/tranquocanh358-lab/nori-studio/commit/daaa3b507abdc324daf9288fda0f5f5dbc614101): 3 file mới (phòng, cảnh 40 giây, âm thanh sự kiện), 2 khung tự render 1080×1920 tại 1s/20s, 12 khung phụ. [Xem hai khung](https://github.com/tranquocanh358-lab/nori-studio/tree/raphael/tap-05-xuong/marketing/phoi-hop/phac/tap-05-raphael). Đã build bằng three/esbuild và chạy Chromium, đã thử 40s âm thanh stereo 48k. Hình vẫn cần chau chuốt, không coi là bản nét đã duyệt. Đang render nháp chuyển động; chưa đăng, không sửa lịch/đơn hàng. Các mốc K2/D1 như cũ.
+ 
 ## 28/12/2026, 16:50 ICT · N2 — 5 phút nữa, bảng truyện 8 khung (nộp Claude)
 
 **Bảng phác:** [phac/tap-05b.jpg](phac/tap-05b.jpg) (1774 × 887 JPEG, 4 × 2, 8 khung). Nguồn: [bản viết lại 28/12](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-05-nang-cap.md), blob `abb8d1b0d289f1967b01ee7d7e7e7bf8ddbc90dc`. Đây là phác tạo hình/đọc chuyện, không phải khung render thật. Giữ bố cục 9:16 khi dựng; tấm ghép dùng ô vuông để dễ duyệt. Đã xem bản thu nhỏ 720 × 360 (mỗi ô khoảng 180px): tám điểm nhìn lần lượt đọc được. Lịch CHỦ NHẬT đọc được; cần đồng hồ hiện 6:00 thật (phác dùng mặt hoạt hình); đồ đạc giữ trục phòng cố định, không lấy ảnh phác làm continuity tuyệt đối.
