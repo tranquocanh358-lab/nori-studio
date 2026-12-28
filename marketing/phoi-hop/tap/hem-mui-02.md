@@ -1,4 +1,4 @@
-# Hẻm Mùi, tập "Té lần thứ 47" (bản 2, giấu nghề, chờ chủ kênh duyệt)
+# Hẻm Mùi, tập "Té lần thứ 47" (bản 2, giấu nghề, chủ kênh duyệt 28/12)
 
 Khoảng 63 giây, dọc 9:16, sân gầm cầu, chiều sập tối. Vịt, Bé Dê, Trâu, Gà, bà Rùa. Bản 1 (Dê chưa từng trượt) đã bỏ vì trái luật giấu nghề; giữ cú té mở đầu, vạch phấn, cái mâm.
 

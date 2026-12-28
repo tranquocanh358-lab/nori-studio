@@ -1,8 +1,16 @@
-# python chup-san3d.py ra.png tỉ_lệ mẫu [chieu|dem] [góc]
+# python chup-san3d.py ra.png tỉ_lệ mẫu [chieu|dem|cup_dien] [góc trong may.py] [tap: 2 hoặc bỏ trống] [diễn: xem DIEN]
 import sys,math,time,os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import bpy;from mathutils import Vector;bpy.ops.wm.read_factory_settings(use_empty=True);import san
-ra,tl,mau=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]);gio=(sys.argv+['']*2)[4]or'chieu';goc=(sys.argv+['']*3)[5]or'toan';S=bpy.context.scene;t=time.time();san.dung(gio);print('dựng khối',round(time.time()-t,1),len(bpy.data.objects))
-MAY={'toan':((.75,-8.1,1.05),(-.12,2.5,2.2),25),'dj':((-1.5,-1.3,1.15),(.1,3.6,1.85),30),'doc':((1.9,-5.6,.45),(-2.2,-.2,1.35),27),'dat':((.4,-5.9,.28),(.1,1.5,1.55),24)}
+import may;from may import MAY
+V=(sys.argv[1:]+['']*8)[:8];ra,tl,mau=V[0],float(V[1]),int(V[2]);gio=V[3]or'chieu';goc=V[4]or'toan';tap=2 if V[5]=='2'or goc in may.TAP2 else None;S=bpy.context.scene;t=time.time();san.dung(gio,tap)
+# diễn thử bằng hình nhân: mỗi mục "vịt:giây" hoặc "dê:giây" là đứng trên đường chạy ở giây đó; "xe:giây" là đèn xe quét
+for q in V[6].split():
+    import nguoi,duong;k,x=q.split(':')
+    if k=='xe':import tap2;tap2.den_xe(float(x))
+    elif k=='vit':d=duong.duong_vit(float(x));nguoi.vit(d.p,d.h,d.n)
+    elif k=='de':d=duong.duong_de(float(x));nguoi.de(d.p,d.h,d.n,mam=True)
+    elif k=='dung':nguoi.de([float(e)for e in x.split(',')])
+print('dựng khối',round(time.time()-t,1),len(bpy.data.objects))
 a,b,f=MAY[goc];c=bpy.data.cameras.new('c');c.lens=f;C=bpy.data.objects.new('c',c);S.collection.objects.link(C);C.location=a;C.rotation_euler=(Vector(b)-Vector(a)).to_track_quat('-Z','Y').to_euler();S.camera=C
 R=S.render;R.engine='CYCLES';y=S.cycles;y.samples=mau;y.use_denoising=True;y.max_bounces=5;y.diffuse_bounces=3;y.sample_clamp_indirect=6;R.resolution_x=int(1080*tl);R.resolution_y=int(1920*tl);R.threads_mode='FIXED';R.threads=2;S.view_settings.view_transform='AgX';S.view_settings.look='AgX - Medium High Contrast';S.view_settings.exposure=.1
 R.filepath=ra;t=time.time();bpy.ops.render.render(write_still=True);

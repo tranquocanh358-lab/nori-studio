@@ -36,7 +36,10 @@ def ong(ten,pts,r,m,kin=False,cyc=False):
     for p,q in zip(s.points,pts):p.co=(*q,1)
     cu.materials.append(m);o=bpy.data.objects.new(ten,cu);col().link(o);return o
 def vong(a,b,trung,n=24): return[(a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t-trung*4*t*(1-t))for t in(i/n for i in range(n+1))]
-def dung(gio='chieu'):
+def dung(gio='chieu',tap=None):
+    """gio: chieu | dem | cup_dien. tap=2: thêm đồ và chỗ diễn của tập 2 (xem tap2.py, duong.py)"""
+    import duong as DG,tap2
+    t2=tap==2;cup=gio=='cup_dien';gio='dem'if cup else gio;by0,by1=(DG.BE['y0'],DG.BE['y1'])if t2 else(-2.2,.4)
     bt=vl_bt();den=vl_nhua('nhua-den','#1d1a24',.45);tim=vl_nhua('mang-tim','#7a35d8',.35);thep=van.vl_kl('thep-ong','#b4b6c0',.25);go=vl_go('go-dan','#a9753f','#d9ab6c');gd=vl_go('go-thung','#4a2c1d','#84532f');vang=van.vl_kl('kl-vang','#e8b13a',.25);bia=vl_nhua('bia-cung','#b98a5a',.85,.6)
     H_=vl_sang('neon-hong','#ff2f86',16);N_=vl_sang('neon-ngoc','#19e6cc',12);B_=vl_sang('bong-den','#ffb45a',26)
     tam('san',[(-7,-7,0),(7,-7,0),(7,13,0),(-7,13,0)],vl_san());tam('san-xa',[(-30,-20,-.01),(30,-20,-.01),(30,30,-.01),(-30,30,-.01)],bt)
@@ -72,11 +75,11 @@ def dung(gio='chieu'):
     for yy in(y0+.1,(y0+y1)/2,y1-.1):ong('lan-can',[(xc-1.05,yy,zc),(xc-1.05,yy,zc+.85)],.024,thep)
     ong('lan-can',[(xc-1.05,y0+.1,zc+.85),(xc-1.05,y1-.1,zc+.85)],.024,thep)
     # ----- bệ mài và thanh trượt bên phải
-    sb=vl_son('son-be','hong.jpg','#8f8890',.6);o=hop('be-mai',.62,2.6,.42,sb,.015);u=o.data.uv_layers.new()
+    sb=vl_son('son-be','hong.jpg','#8f8890',.6);o=hop('be-mai',.62,by1-by0,.42,sb,.015);u=o.data.uv_layers.new()
     for p in o.data.polygons:
         for i in p.loop_indices:c=o.data.vertices[o.data.loops[i].vertex_index].co;u.data[i].uv=((c.y+1.3)/2.6 if abs(p.normal.x)>.5 else(c.x+c.y)/2.6+.4,(c.z+.21)/.9+(.2))
-    vat(o,(2.35,-.9,.21))
-    for x in(-.31,.31):vat(hop('nep-thep',.05,2.6,.05,thep,.006),(2.35+x,-.9,.405))
+    vat(o,(2.35,(by0+by1)/2,.21))
+    for x in(-.31,.31):vat(hop('nep-thep',.05,by1-by0,.05,thep,.006),(2.35+x,(by0+by1)/2,.405))
     ong('thanh-truot',[(1.42,-3.4,0),(1.42,-3.4,.36),(1.42,-3.3,.42),(1.42,-.3,.42),(1.42,-.2,.36),(1.42,-.2,0)],.03,van.vl_kl('ong-vang','#f0b21c',.35,1.5,.35))
     # ----- bục DJ
     for i,x in enumerate((-1.2,0,1.2)):
@@ -135,7 +138,7 @@ def dung(gio='chieu'):
     # ----- mic đứng, đèn rọi
     ong('chan-mic',[(.0,1.35,.03),(0,1.35,1.2),(0,1.2,1.32)],.013,thep);vat(tron_xoay('de-mic',[(.15,0),(.15,.02),(.03,.035)],den,40,'z'),(0,1.35,0));o=vat(tron_xoay('mic',[(.018,-.16),(.026,0),(.045,.02),(.05,.055),(.038,.09),(.01,.105)],thep,28,'z'),(0,1.12,1.37),(62,0,0));ong('day-mic',[(.0,1.33,1.15),(.05,1.33,.6),(.1,1.25,.05),(.35,1.0,.012),(.15,.7,.012),(.6,.75,.012),(.9,1.5,.012),(1.0,2.2,.012)],.009,den)
     # bìa cứng nhảy breakdance, dán băng keo
-    for x,y,r in((-.45,-1.35,8),(.5,-1.75,-11),(.1,-2.35,30)):hop_=vat(hop('bia',1.15,.85,.012,bia,.003),(x,y,.012+abs(r)*.0006),(0,0,r));[vat(hop('keo',.3,.07,.003,ke[3],.0),(sx*.55,sy*.3,.008),cha=hop_)for sx in(-1,1)for sy in(-1,1)]
+    for x,y,r in(DG.BIA if t2 else((-.45,-1.35,8),(.5,-1.75,-11),(.1,-2.35,30))):hop_=vat(hop('bia',1.15,.85,.012,bia,.003),(x,y,.012+abs(r)*.0006),(0,0,r));[vat(hop('keo',.3,.07,.003,ke[3],.0),(sx*.55,sy*.3,.008),cha=hop_)for sx in(-1,1)for sy in(-1,1)]
     # cát-sét
     g=nhom('cat-set',(-1.05,-3.75,.2),(0,0,24));vat(hop('c',.62,.2,.32,den,.03),cha=g)
     for x in(-.19,.19):
@@ -147,7 +150,7 @@ def dung(gio='chieu'):
         for a in(-1,1):
             for b in(-1,1):q=hop('g',.05,.05,.37,m,.01);vat(q,(a*.135,b*.135,.185),(b*4,-a*4,0),cha=g)
             vat(hop('g',.03,.26,.03,m,.006),(a*.145,0,.13),cha=g);vat(hop('g',.26,.03,.03,m,.006),(0,a*.145,.17),cha=g)
-    do=vl_nhua('ghe-do','#e8323c',.35,.5);xanh=vl_nhua('ghe-xanh','#3a55d8',.35,.5);ghe(-1.62,-4.75,18,do);ghe(2.55,.95,-15,xanh);ghe(2.95,1.9,30,do)
+    do=vl_nhua('ghe-do','#e8323c',.35,.5);xanh=vl_nhua('ghe-xanh','#3a55d8',.35,.5);ghe(-1.62,-4.75,18,do);ghe(*(DG.GHE_XANH if t2 else(2.55,.95,-15)),xanh);ghe(*(DG.GHE_DO if t2 else(2.95,1.9,30)),do)
     vat(tron_xoay('ly',[(.028,0),(.036,.1),(.034,.1),(.027,.01)],vl_nhua('tra','#c4621a',.08,.05),28,'z'),(-1.62,-4.76,.42));ong('ong-hut',[(-1.62,-4.76,.44),(-1.59,-4.74,.6)],.004,ke[0])
     # ----- chổi của Bé Dê, ván, đống bụi
     g=nhom('choi',(1.98,-3.05,0),(0,0,0));ong('can',[(0,0,.34),(-.1,.3,1.5)],.014,go).parent=g
@@ -155,7 +158,7 @@ def dung(gio='chieu'):
     vat(hop('dai',.075,.075,.05,ke[0],.01),(0,0,.4),cha=g)
     k=van.dung();k.rotation_mode='XYZ';k.matrix_world=Matrix.Translation((1.98,-2.32,.425))@Matrix.Rotation(math.radians(68),4,'Z')@Matrix.Rotation(math.radians(0),4,'Y')@Matrix.Rotation(math.radians(-72),4,'X')@Matrix.Scale(.101,4)
     k.matrix_world=Matrix.Translation((1.79,-2.7,.2))@Matrix.Rotation(math.radians(-18),4,'Z')@Matrix.Rotation(math.radians(-14),4,'X')@Matrix(((0,1,0,0),(0,0,1,0),(1,0,0,0),(0,0,0,1)))@Matrix.Scale(.101,4);k.location.z=.42
-    for i in range(26):vat(tron_xoay('chai-son',[(.031,0),(.033,.01),(.033,.15),(.026,.17),(.012,.175),(.013,.2),(.001,.2)],ke[i%4]if i%5 else thep,18,'z'),((-2.9+rd.random()*.9,2.1+rd.random()*.6,0)if i<12 else(2.0+rd.random()*.7,-1.9+rd.random()*2,.435)if i<17 else(rd.uniform(-1.9,1.9),rd.uniform(1.4,2.0),.033)),(0,0,0)if i<17 else(90,0,rd.random()*360))
+    for i in range(26):vat(tron_xoay('chai-son',[(.031,0),(.033,.01),(.033,.15),(.026,.17),(.012,.175),(.013,.2),(.001,.2)],ke[i%4]if i%5 else thep,18,'z'),((-2.9+rd.random()*.9,2.1+rd.random()*.6,0)if i<12 else(2.0+rd.random()*.7,-1.9+rd.random()*(1.88 if t2 else 2),.435)if i<17 else(rd.uniform(-1.9,1.9),rd.uniform(1.4,2.0),.033)),(0,0,0)if i<17 else(90,0,rd.random()*360))
     for i in range(90):x,y=rd.uniform(-3.5,3.5),rd.uniform(-6,4.5);la=tam('la',[(-.035,0,0),(0,-.018,.008),(.035,0,.002),(0,.018,.01)],ke[2]if i%3 else gd);vat(la,(x,y,.012),(0,0,rd.random()*360),rd.uniform(.7,1.4))
     # ----- dây đèn, dây vắt giày
     for a,b,t in(((-2.9,1.2,5.4),(2.9,1.2,5.4),.75),((-2.9,1.2,5.5),(.6,4.9,5.0),.5),((2.9,1.2,5.5),(-.8,4.9,5.0),.5),((-3.2,-6.8,5.7),(2.9,1.2,5.6),.9)):
@@ -183,3 +186,5 @@ def dung(gio='chieu'):
     b.inputs[1].default_value=.95 if ch else .5
     if ch:dien('nang','SUN',(-9,-5.5,5.2),(0,1.5,0),15,'#ffb06a',.012)
     dien('tran-am','AREA',(0,-1.5,5.6),(0,-1,0),150 if ch else 60,'#ffc58a',3.5);q=1. if ch else 1.5;dien('hong','SPOT',(-2.7,2.4,4.9),(.6,-1.2,0),820*q,'#ff2f86',.12,58);dien('ngoc','SPOT',(2.7,2.4,4.9),(-.7,-1.0,0),820*q,'#19e6cc',.12,58);dien('roi-tranh','AREA',(0,2.6,5.4),(0,5,3.2),230 if ch else 190,'#ffe2b8',2.6);dien('dj','SPOT',(0,.6,5.6),(0,2.8,1.4),420,'#c9a0ff',.1,34);dien('sau','AREA',(0,-8.5,3),(0,0,1.2),110 if ch else 60,'#9a86ff',4);dien('neon','POINT',(0,3.9,2.4),(0,0,0),18,'#ff5fa0',.2)
+    if t2:tap2.them(gd,thep)
+    if cup:tap2.dung_cup()
