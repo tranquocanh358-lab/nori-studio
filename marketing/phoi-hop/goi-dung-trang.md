@@ -1,6 +1,6 @@
 # Gói dựng trang bán hàng của Nori
 
-**Bản đề nghị, chưa bán.** Giá, cọc và hoàn tiền chờ chủ kênh duyệt. Quy trình và nguồn: [giao-trang.md](giao-trang.md).
+**Giá và cọc đã duyệt 29/12.** Chính sách hoàn tiền còn chờ chủ kênh duyệt. Quy trình và nguồn: [giao-trang.md](giao-trang.md).
 
 ## Phiếu hỏi khách
 Gửi nguyên khối, khách trả lời theo số. Chữ, ảnh chụp hay tin thoại đều được.
@@ -26,7 +26,7 @@ Gửi nguyên khối, khách trả lời theo số. Chữ, ảnh chụp hay tin 
 | Chỉ muốn xem thử | 0đ, và nói rõ chưa dùng để bán được |
 
 ## Phạm vi
-**Giá công đề nghị: 1.490.000đ một trang, cọc 50%. Chờ chủ kênh duyệt.** Lý do: bài tìm thợ công khai trả từ 1 tới 2 triệu, trung vị 1,5 triệu; sàn đã chốt là 1.200.000đ. Xong 3 khách thật thì xét tăng.
+**Giá công: 1.490.000đ một trang, cọc 50%. Chủ kênh duyệt 29/12.** Lý do: bài tìm thợ công khai trả từ 1 tới 2 triệu, trung vị 1,5 triệu; sàn đã chốt là 1.200.000đ. Xong 3 khách thật thì xét tăng.
 
 **Gồm**
 - 1 trang cho 1 món hoặc 1 dịch vụ, hợp điện thoại và máy tính
