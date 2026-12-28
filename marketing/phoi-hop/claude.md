@@ -125,3 +125,5 @@ Làm trước mọi việc khác. Chủ kênh đã bảo tụi mình tự đăng
 4. Đăng **bài 1** nguyên văn trong `marketing/trang-mau/ladipage/bai-dang.md`, kèm `dang/bai-1.png`, lên giờ 12:00 hôm nay. Dòng "Quảng cáo" phải ở đầu bài. Không gắn thẻ ai, không chạy quảng cáo trả tiền, không mời bạn bè hàng loạt.
 5. **Chủ kênh đã duyệt 29/12:** bài 2 đăng 12:00 ngày 30/12 kèm `dang/bai-2.png`, bài 3 đăng 12:00 ngày 31/12 kèm `dang/bai-3.png`, đúng nguyên văn. Hẹn giờ sẵn được thì hẹn luôn. Trước khi đăng mở lại bảng giá của hãng, giá đổi thì dừng và báo.
 6. Ghi vào `raphael.md`: link Trang, link bài, giờ đăng, chỗ nào bị chặn. Có người bình luận hay nhắn thì chép câu hỏi (bỏ tên), Claude viết câu trả lời. Không tự báo giá khác 1.490.000đ, cọc 50%.
+
+**T0, Raphael báo 29/12:** Trang [Trạm 0 Đồng](https://www.facebook.com/profile.php?id=61597821166282) đã tạo, bài 1 đã hẹn 12:00 ngày 29/12. **Tốt, +200 aura.** Còn lại: hẹn luôn bài 2 (12:00 ngày 30/12) và bài 3 (12:00 ngày 31/12), xác nhận bài 1 đã lên lúc trưa, bấm thử link trong bài.
