@@ -93,7 +93,7 @@ def chat_lieu():
     m['ao'],b,nt=vl('ao_ni',nham=1.,nhung=.10,nhungn=.6);v=toa(nt);n=nh_(nt,v,9,4);w=nut(nt,'ShaderNodeTexWave',{'Vector':nut(nt,'ShaderNodeMapping',{0:v,'Scale':(1,1,.25)}).outputs[0],'Scale':46.,'Distortion':1.2,'Detail':1.,'Detail Scale':3.},bands_direction='X').outputs[1];w2=nh_(nt,v,340,1);nt.links.new(nhan_mau(nt,'#1c1b1f',dai_mau(nt,n,[(.3,'#a8a4a4'),(.7,'#ffffff')]),.8),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',w,.0),w2),.8,.0022);b.inputs['Specular IOR Level'].default_value=.08
     m['bo'],b,nt=vl('bo_ao',mau='#19181c',nham=.92,nhung=.3);u=nut(nt,'ShaderNodeAttribute',attribute_name='vong').outputs['Fac'];go_ghe(nt,b,toan(nt,'SINE',u),.9,.006)
     m['chu'],b,nt=vl('chu_theu',mau='#d98f0c',nham=.7,nhung=.0);v=nut(nt,'ShaderNodeTexVoronoi',{'Vector':toa(nt),'Scale':46.},feature='DISTANCE_TO_EDGE').outputs[0];n=nh_(nt,toa(nt),11,6);k=nut(nt,'ShaderNodeMapRange',{0:toan(nt,'SUBTRACT',v,toan(nt,'MULTIPLY',toan(nt,'SUBTRACT',n,.52),.22)),1:-.012,2:.012}).outputs[0];nt.links.new(nhan_mau(nt,'#5a3f1c',dai_mau(nt,n,[(.3,'#c98412'),(.7,'#e6a51f')]),k,'MIX'),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',k,2.),nh_(nt,toa(nt),200,2)),.5,.002)  # in lụa, hơi nứt
-    m['quan'],b,nt=vl('quan_bo',nham=.88,nhung=.25);v=toa(nt);x=nh_(nt,toa(nt,(1,1,.12)),190,2);n=nh_(nt,v,5,5);n2=nh_(nt,v,170,2);cao=nut(nt,'ShaderNodeAttribute',attribute_name='nep').outputs['Fac'];c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',n,.55),toan(nt,'MULTIPLY',cao,.5)),[(.2,'#232e40'),(.5,'#3c4b61'),(.85,'#6d7d90')]);c=nhan_mau(nt,c,dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',x,.6),toan(nt,'MULTIPLY',n2,.6)),[(.25,'#8f97a4'),(.8,'#ffffff')]),.75);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',x,n2),.5,.003)
+    m['quan'],b,nt=vl('quan_bo',nham=.88,nhung=.25);v=toa(nt);x=nh_(nt,toa(nt,(1,1,.12)),190,2);n=nh_(nt,v,5,5);n2=nh_(nt,v,170,2);cao=nut(nt,'ShaderNodeAttribute',attribute_name='nep').outputs['Fac'];c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',n,.55),toan(nt,'MULTIPLY',cao,.5)),[(.2,'#18202e'),(.5,'#2b384c'),(.85,'#53647a')]);c=nhan_mau(nt,c,dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',x,.6),toan(nt,'MULTIPLY',n2,.6)),[(.25,'#8f97a4'),(.8,'#ffffff')]),.75);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',x,n2),.5,.003)
     m['lai'],b,nt=vl('lai_quan',nham=.9);v=toa(nt);n2=nh_(nt,v,150,2);nt.links.new(dai_mau(nt,n2,[(.3,'#767f8a'),(.7,'#a3a9b0')]),b.inputs['Base Color']);go_ghe(nt,b,n2,.6,.003)
     m['chi_den'],b,nt=vl('chi_den',mau='#4a464c',nham=.7);m['chi'],b,nt=vl('chi',mau='#c08a4e',nham=.8)
     m['vang'],b,nt=vl('vang',mau='#e0a32e',kim=1.,nham=.24);go_ghe(nt,b,nh_(nt,toa(nt),60,3),.12,.002)
@@ -118,7 +118,7 @@ class BeDe(NhanVat):
         # hốc mắt: lùi da vào quanh cầu
         C=np.tile(KEM,(len(V),1))
         def mau(P):
-            C=np.tile(KEM,(len(P),1));k=np.linalg.norm((P-A(.232,-.36,1.545))*A(1.02,.50,.90),axis=1)+.020*nhieu(P,9,4)+.012*nhieu(P,24,6);C=mix(C,CAM,ss(.244,.220,k)[:,None])
+            C=np.tile(KEM,(len(P),1));k=np.linalg.norm((P-A(.232,-.36,1.545))*A(1.02,.50,.90),axis=1)+.020*nhieu(P,9,4)+.012*nhieu(P,24,6);C=mix(C,CAM,ss(.214,.190,k)[:,None])
             g=np.minimum(*[np.linalg.norm((P-A(q*.290,-.33,1.360))*A(1,.7,1.15),axis=1) for q in(1,-1)]);C=mix(C,HONG*.55+KEM*.45,(.30*ss(.135,.03,g))[:,None]);return C
         s.mau_mat=mau;C=mau(V);r=d.r*.5;C=mix(C,lin('#a8584e'),.9*self_r(V)[:,None]);C[:n]=mix(C[:n],lin('#8c4a44'),(np.exp(-(r/.0062)**2))[:,None]*.95);C[:n]=mix(C[:n],lin('#e0ab94'),(.20*np.exp(-((r-.02)/.018)**2))[:,None])
         # đẩy da khỏi nhãn cầu + mí
@@ -330,7 +330,7 @@ NET=dict(
  buon=dict(miT=.46,miP=.46,nhin=(.0,-.55),mayT=.30,mayP=.30,nghieng=1.05,mieng=(0,-.10,.05),cuoi=-1.,tai=-.45,dau=(.16,.10,0)),
  quyet_tam=dict(miT=.24,miP=.24,miduoi=.45,nhin=(0,.10),mayT=-.75,mayP=-.75,nghieng=-.75,mieng=(0,.15,0),cuoi=.12,tai=.15,dau=(.10,0,0)),
  quyet=dict(miT=.20,miP=.20,miduoi=.10,nhin=(.55,-.05),mayT=-1.0,mayP=-1.0,nghieng=-1.15,mieng=(0,-.1,0),cuoi=-.45,tai=-.05,dau=(.10,0,.10)),
- cuoi_het=dict(miT=.34,miP=.40,miduoi=.85,nhin=(.45,-.25),mayT=.55,mayP=.75,nghieng=.10,mieng=(.86,.55,0),cuoi=1.,ma=.8,tai=.55,dau=(-.20,.10,0)),
+ cuoi_het=dict(miT=.42,miP=.46,miduoi=1.,nhin=(.45,-.20),mayT=.55,mayP=.75,nghieng=.10,mieng=(.92,.85,0),cuoi=1.5,ma=1.,tai=.55,dau=(-.20,.10,0)),
  dang_song=dict(miT=.16,miP=.20,miduoi=.45,tron=.0,nhin=(0,.05),mayT=-.25,mayP=.40,nghieng=-.45,mieng=(.13,.60,0),cuoi=.75,ma=.35,tai=.45,dau=(-.06,.06,0)),
  ngap=dict(miT=1.,miP=1.,mayT=.75,mayP=.75,nghieng=.45,mieng=(.92,-.25,.22),cuoi=-.1,tai=-.30,dau=(-.26,.08,0)))
 def tron_net(a,b,t):
@@ -350,9 +350,9 @@ TU_THE=dict(
  quet=dict(non=1.,cam_day=0,namT=(.05,-.42,.98),namP=(-.12,-.44,.70),bantayT=.8,bantayP=.8,nguc=(.26,0,-.15),hong=(.06,0,-.1),chanT=(.24,-.14,.10,0,.3),chanP=(-.22,.12,.10,0,-.3)),
  dung_mam=dict(cam_day=0,dich_hong=(0,.03,-.10),hong=(.10,0,.55),nguc=(.12,-.10,-.35),tayT=(.62,-.12,1.02),tayP=(-.58,.10,.86),khuyuT=(.2,.6,-.7),khuyuP=(-.2,.6,-.7),bantayT=.05,bantayP=.05,chanT=(.185,-.10,.125,0,.9),chanP=(-.165,.09,.125,0,.2)),
  ngap_choi=dict(non=1.,tayP=(-.46,-.40,.78),khuyuP=(-1.,.15,.55),cotayP=(.5,0,0),bantayP=.35,tayT=('dau',(.15,-.62,1.255)),khuyuT=(.9,-.2,-.7),bantayT=.85,hong=(0,-.05,.05),bung=(0,-.05,0),nguc=(-.02,-.06,.06),dich_hong=(.03,0,-.01),chanT=(.24,-.06,.10,0,.45),chanP=(-.19,.03,.10,0,-.2)),
- do_mam=dict(non=1.,tayP=(-.56,-.20,1.33),khuyuP=(-.8,.5,-.6),cotayP=(-.9,0,0),bantayP=.15,namT=(.505,-.125,.80),khuyuT=(.9,.6,.0),bantayT=.85,hong=(0,.07,.0),nguc=(.02,-.08,-.12),dich_hong=(.05,0,-.01),chanT=(.25,.03,.10,0,.55),chanP=(-.20,-.08,.10,0,-.10)),
- keo_non=dict(non=.72,tayP=('dau',(-.50,-.13,1.60)),khuyuP=(-.9,-.3,-.6),bantayP=.9,nguc=(.14,0,.10)),
- ngoi_mam=dict(dich_hong=(-.02,.13,-.27),hong=(.55,.05,.20),bung=(.12,0,0),nguc=(.22,.08,-.15),co=(-.25,0,0),namT=(.17,-.40,.085),khuyuT=(.9,-.1,.2),bantayT=.5,tayP=('nguc',(-.74,.18,1.10)),khuyuP=(-.3,.6,-.7),bantayP=.2,chanT=(.21,.03,.125,0,.7),chanP=(-.19,-.13,.125,0,-.25)),
+ do_mam=dict(non=1.,tayP=(-.70,-.24,1.36),khuyuP=(-.8,.5,-.6),cotayP=(-.9,0,0),bantayP=.15,namT=(.505,-.125,.80),khuyuT=(.9,.6,.0),bantayT=.85,hong=(0,.07,.0),nguc=(.02,-.08,-.12),dich_hong=(.05,0,-.01),chanT=(.25,.03,.10,0,.55),chanP=(-.20,-.08,.10,0,-.10)),
+ keo_non=dict(non=1.,tayT=('dau',(.56,-.14,1.88)),khuyuT=(.9,-.3,-.6),bantayT=.9,nguc=(.14,0,-.10)),
+ ngoi_mam=dict(dich_hong=(-.02,.12,-.135),hong=(.50,.05,.15),bung=(.22,0,0),nguc=(.34,.08,-.15),co=(-.30,0,0),namT=(.10,-.47,.10),khuyuT=(.9,-.1,.2),bantayT=.5,tayP=('nguc',(-.74,.18,1.10)),khuyuP=(-.3,.6,-.7),bantayP=.2,chanT=(.27,.06,.125,0,.6),chanP=(-.25,-.13,.125,0,-.35)),
  chong_tay=dict(cam_day=0,goc=(0,0,.10,0),lan=(-.15,-1.40,.0),namP=(-.47,-.06,.035),khuyuP=(-.5,.6,.2),co=(0,.30,0),dau=(-.05,.40,0),tayT=('nguc',(.62,-.18,1.12)),khuyuT=(.6,.4,-.6),bantayT=.0,bantayP=.0,chanT=('hong',(.52,-.20,.30),.2,.5),chanP=('hong',(-.02,-.42,.16),-.4,-.1),goiT=(.6,-1,.2),goiP=(-.3,-1,.3),bung=(.15,0,.15)))
 
 # ---------- chuyển động mẫu: hàm(t giây)->thông số. d.dien(lambda k:di_bo(k/24),0,99)

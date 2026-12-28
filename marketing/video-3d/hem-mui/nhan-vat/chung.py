@@ -212,7 +212,7 @@ class Mat:
         s.E,s.r,s.ben=np.asarray(E,float),r,ben;z=chuan(np.asarray(ra,float));x=chuan(np.cross(A(0,0,1),z))*1.;y=np.cross(z,x);R=np.stack([x,y,z],1);s.R=R@quay(A(0,0,1),nghieng);s.g=(mo_tren,mo_duoi,nham);s.na,s.nb,s.day=na,nb,day;s.al=np.linspace(.03,.97,na)*PI
     def mi(s,nham=0.,nghieng=0.,duoi=0.,tron=0.):
         """-> (V trên, V dưới). nham 0 mở .. 1 nhắm; nghieng>0 khoé trong nhấc lên (lo), <0 cụp xuống (giận); duoi 0..1 mí dưới đẩy lên; tron 0..1 trợn"""
-        t,d,n=s.g;al=s.al;ho=np.sin(al)**.55;sg=np.cos(al)*s.ben;k=nham;tr=mix((t+16*tron)*ho,n*np.sin(al)**.8,k)-nghieng*13*sg*(1-.6*k);du=mix((d-8*tron)*ho,(n-1.5)*np.sin(al)**.8,np.maximum(0,(k-.55)/.45)**1.5 if k>.55 else 0.);du=mix(du,-12*ho,duoi*.55*(1-k));tr=np.maximum(tr,du+1.2);R_=[]
+        t,d,n=s.g;al=s.al;ho=np.sin(al)**.55;sg=np.cos(al)*s.ben;k=nham;tr=mix((t+16*tron)*ho,n*np.sin(al)**.8,k)-nghieng*13*sg*(1-.6*k);du=mix((d-8*tron)*ho,(n-1.5)*np.sin(al)**.8,np.maximum(0,(k-.55)/.45)**1.5 if k>.55 else 0.);du=mix(du,-5*ho,duoi*.62*(1-k));tr=np.maximum(tr,du+1.2);R_=[]
         for e,xa in((tr,118.),(du,-118.)):
             q=np.linspace(0,1,s.nb-3);g=e[None]+(xa-e)[None]*q[:,None]**1.15;rr=(1+s.day)*np.ones_like(g)-.02*q[:,None];sg_=np.sign(xa);dau=[]
             for a,b in((1.0,3.2),(1+s.day*.45,-.4),(1+s.day*.85,-1.0)):dau.append((e+b*sg_,np.full_like(e,a)))

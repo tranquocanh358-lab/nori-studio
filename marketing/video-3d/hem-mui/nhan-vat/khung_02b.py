@@ -11,11 +11,11 @@ def chieu():
 NEN={2:'#a8706c',4:'#a8706c',7:'#26345c',9:'#26345c'}
 CAI={2:('ngap_choi','ngap',dict(miT=.86,miP=.80,nhin=(.5,-.1),dau=(-.14,-.10,.12)),((-1.1,-6.6,1.15),(-.05,0,1.10),84)),
  4:('do_mam','nghi_ngo',dict(miT=.56,miP=.60,mayT=.2,mayP=.1,nhin=(.75,.0),lech=0,cuoi=-.75,dau=(-.10,.06,.28)),((-.6,-6.6,1.0),(-.04,0,1.12),82)),
- 7:('keo_non','quyet',dict(dau=(.12,.02,.42)),((-.9,-4.1,1.55),(-.05,-.1,1.50),100)),
- 9:('ngoi_mam','cuoi_het',dict(dau=(-.42,.16,.10)),((-1.6,-5.6,.75),(.0,-.05,.80),88))}
+ 7:('keo_non','quyet',dict(dau=(.12,-.02,-.30),nhin=(-.5,-.05)),((.55,-4.2,1.50),(.04,-.1,1.50),92)),
+ 9:('ngoi_mam','cuoi_het',dict(dau=(-.46,.14,-.22),nhin=(-.3,-.15)),((-.5,-5.7,1.25),(-.04,-.05,.78),80))}
 for k in map(int,a.khung.split(',')):
     canh(810,1080,a.mau,a.ti,nen=NEN[k]);(chieu if k<5 else dem)();d=B.dung(a.long);t,n,them,may=CAI[k];d.dat(1,**{**B.TU_THE[t],**B.NET[n],**them})
     if k==2:D.choi(*B.CHOI_NGAP)
-    if k==4:D.choi(*B.CHOI_DUNG);D.mam(d.diem('tayP')+A(-.02,0,.085),xoay(.10,-.16,0))
-    if k==9:D.mam((0,-.05,.035),xoay(.0,.0,0))
+    if k==4:D.choi(*B.CHOI_DUNG);D.mam(d.diem('tayP')+A(-.10,-.02,.105),xoay(.22,-.20,0))
+    if k==9:D.mam((0,-.14,.055),to=1.55)
     may_quay(*may,f=7);print(k,round(chup(f'{a.ra}/k{k}.png'),1),flush=True)

@@ -7,8 +7,8 @@ def choi(a,b):
         g=r.random()*6.28;R=r.random()**.5;p=u*math.cos(g)*R+w*math.sin(g)*R*.45;D=duong([c+p*.035,c+p*.06-x*.10,a+p*.17+x*r.random()*.05],7);V,F=ong_cong(D,.0034,5);Vs.append(V);Fs.append(F+k);k+=len(V)
     Luoi('ngon',np.concatenate(Vs),np.concatenate(Fs),vl('rom',mau='#c79a55',nham=.8)[0])
     for t in(.0,.05):Luoi('buoc',*ong_cong(np.stack([c-x*t+u*math.cos(g)*.045+w*math.sin(g)*.036 for g in np.linspace(0,6.29,40)]),.006,8),vl('day',mau='#b5442c',nham=.6)[0])
-def mam(tam,R=np.eye(3)):
-    P=[(.001,-.030),(.28,-.030),(.315,.006),(.335,.008),(.335,-.002),(.318,-.004),(.285,-.040),(.001,-.040)];n=72;g=np.arange(n)/n*2*PI;V=np.concatenate([np.c_[r*np.cos(g),r*np.sin(g),np.full(n,z)] for r,z in P]);m,b,nt=vl('nhom',mau='#c9ccd0',kim=1.,nham=.3);Luoi('mam',V@np.asarray(R).T+np.asarray(tam),luoi_o(len(P),n),m)
+def mam(tam,R=np.eye(3),to=1.):
+    P=[(.001,-.030),(.28,-.030),(.315,.006),(.335,.008),(.335,-.002),(.318,-.004),(.285,-.040),(.001,-.040)];n=72;g=np.arange(n)/n*2*PI;V=np.concatenate([np.c_[r*np.cos(g),r*np.sin(g),np.full(n,z)] for r,z in P]);m,b,nt=vl('nhom',mau='#c9ccd0',kim=1.,nham=.3);Luoi('mam',V*to@np.asarray(R).T+np.asarray(tam),luoi_o(len(P),n),m)
 def cha(ten,truoc):
     o=bpy.data.objects.new(ten,None);bpy.context.scene.collection.objects.link(o)
     for x in set(bpy.data.objects)-truoc-{o}:x.parent=o
