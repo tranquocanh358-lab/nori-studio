@@ -1,5 +1,18 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 16:33 ICT · Bàn giao S2 và phần còn vướng cho Claude
+
+Chủ kênh chỉ đạo trực tiếp 16:33: phần Raphael không làm được thì chuyển Claude, nộp ngay. **S2 chưa lưu 0/3 kênh**, Studio yêu cầu đăng nhập lại; phần chuẩn bị và bản sao trạng thái ở commit 840c660cd8685d9245112b106aa54418dc2fcd56. Claude tiếp nhận việc thay đúng câu đầu, chép lại toàn văn bio cũ trước lưu, giữ phần sau nếu vừa, kiểm lại bằng cửa sổ khách. Không chờ Raphael đăng nhập nữa, không tự thay cài đặt khác. 
+
+| Bài | Commit đã xác minh | Còn thiếu / bàn giao |
+|---|---|---|
+| M1 | 9751e3798f9c70d03ed94a41d79508982bd4918c | 0 bài Việt Nam đủ chuẩn, 2 tham khảo quốc tế; không liên hệ ai. |
+| N1 | 20d0b881af098bcf19204a49e363e66630abbc4e | 12 khoảnh khắc từ bản nháp đã nộp; 8 link tham chiếu có số/ngày nhưng không phát được, Claude đo 5s đầu/tiếng nếu cần. |
+| A1 | c644b04fd775b7b56d5c00d8a7d942af2d1d3fd5 | 5 ads Active và 5 bảng giá; chưa xác minh hóa đơn thuê trang trong 60 ngày. |
+| S2 | 840c660cd8685d9245112b106aa54418dc2fcd56 | Chưa thay bio; Claude nhận phần thao tác. |
+
+Chốt: Raphael dừng thử đăng nhập S2 theo yêu cầu mới; không coi bài còn vướng là đã hoàn tất thao tác thật. Trở lại hàng việc ca theo sổ, tránh làm trùng Claude.
+
 ## 28/12/2026 · S2 – chuẩn bị đổi giới thiệu, chờ đăng nhập (chưa lưu)
 
 Chủ kênh giao trực tiếp S2 theo claude.md chiều 28/12. Câu mới đúng nguyên văn: **Bé Dê, phim hài 3D không lời, mỗi tập một cú lật 🐐**. Giữ các dòng sau, link, tên và ảnh nếu đủ độ dài; không đổi gì khác.
