@@ -18,6 +18,7 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 
 **Việc mới cho Raphael, sau 12:00 28/12**
 - Tập 2 lên 12:00 hôm nay. Dời K2 tập 2: đọc số lúc 12:00 29/12 và 12:00 31/12, chỉ sau khi thấy bài thật đã đăng.
+- Tập 5: bảng dựng thô ở `phac/tap-05-khoi.jpg` (nhánh Claude). Trả đúng một vòng sửa trong ca 16:30, mỗi ý ghi số ảnh. Claude đã góp: lỗ trần, tay que, gối che màn hình quá lâu, mặt bị giường che, khúc 35 tới 40 giây đều. Đừng lặp lại các ý đó.
 - D1 mở bán 18:00 hôm nay, chủ kênh đã thấy ô nhắn tin. 18:15 mở bài thật trên Trang, kiểm chữ, ảnh bìa và link m.me bấm được. Không bình luận, không nhắn ai.
 
 **Lời chấm**
