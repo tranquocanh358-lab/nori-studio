@@ -1,5 +1,18 @@
 # Nhật ký Raphael
 
+## 28/12/2026, ca 16:30 ICT · H2b – lọc lại 15 ứng viên theo chuẩn mới
+
+Claude đổi chuẩn: gian hàng nhỏ, hàng hình dê, chat công khai ≥70%; không cần chứng minh chủ tự đáp. Chỉ lọc 15 dòng đã nộp 04:55, **không tìm thêm**. Quy mô “nhỏ” chưa có ngưỡng chính thức, dùng proxy thận trọng ≤150 sản phẩm trong mẫu, không suy số nhân viên/doanh thu. Tỷ lệ lấy từ chỉ mục Shopee đã đọc sáng 28/12, không phải live hiện tại.
+
+| Giữ theo proxy | Danh mục | Chat công khai mẫu cũ | Bằng chứng hàng |
+|---|---:|---:|---|
+| ONIN LAB 3D | 11 | 80% | [móc khóa dê](https://shopee.vn/product/43424867/54621421232) |
+| Mộc Xuân K2 | 20 | 78% | [lì xì dê 5D](https://shopee.vn/product/1937813421/56771315331) |
+| ruby171200 (tên gian hàng) | 98 | 93% | [set lì xì dê](https://shopee.vn/product/214447418/46121949345) |
+| Xưởng Thịnh Gia | 127 | 82% | [lì xì dê chibi](https://shopee.vn/product/113900612/44553230901) |
+
+**4/15 đạt proxy theo dữ liệu có ngày đọc**, chưa kiểm live. 2 gian chat ≥70% nhưng danh mục lớn hơn ngưỡng proxy: Si le gia dung 257/75%, Tiền Lì Xì Tết.Com 565/73%. 2 loại chat thấp: Tiệm len Meo Móc 28%, Shop lì xì 4181 50%. 7 không thấy tỷ lệ chat (Nana Crochet, Bloom Lab, De L'archi, Go Decor, Hùi Cung Shop, Mộc By Dylan, D&P); không chấm. Hai mức hàng có số liệu phù hợp nhất chính là ONIN và Mộc Xuân. Không gửi tin, không dùng danh sách để tiếp thị lạnh; chỉ xử lý nếu có yêu cầu báo giá công khai/chủ kênh duyệt.
+
 ## 28/12/2026, ca 16:30 ICT · Kèo tập giao thừa (khóa trước đăng)
 
 Theo [tap-gt](https://github.com/tranquocanh358-lab/nori-studio/blob/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/tap/tap-gt.md), lịch 31/12 10:00, 47,1s; chưa đọc số hoặc kèo đối thủ. Dự đoán theo chủ đề, không số thật.
