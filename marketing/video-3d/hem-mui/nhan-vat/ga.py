@@ -1,6 +1,6 @@
 # Gà Cồ. Cùng bộ điều khiển với vit.py (dat, long). Thử: python ga.py anh.png [--long 1] [--mau 40]
 # Đầu dựng cùng hệ tọa độ với Vịt (tâm (0,0,.825)) rồi thu nhỏ đặt lên cổ, nên mắt, mí, mày, miệng dùng chung mã.
-import bpy, math, sys, time
+import bpy, math, random, sys, time
 from mathutils import Vector as V, Matrix as M
 from mathutils.bvhtree import BVHTree
 import goc as vit
@@ -10,6 +10,81 @@ from goc import (PI, X, Y, Z, T, Q, vl, vat, khoi, cau, ong, loft, doi_ong, cong
 
 def bez(a, b, c, d, n):
     return [a * (1 - t) ** 3 + b * 3 * t * (1 - t) ** 2 + c * 3 * t * t * (1 - t) + d * t ** 3 for t in (i / n for i in range(n + 1))]
+
+
+def lo_xo(muc_tieu, cung=.22, can=.72):
+    """Chuỗi góc theo từng khung -> chuỗi trễ nhịp rồi nảy (đuôi, mào)."""
+    x, v, ra = muc_tieu[0], 0., []
+    for t in muc_tieu:
+        v = (v + (t - x) * cung) * can
+        x += v
+        ra.append(x)
+    return ra
+
+
+def _luoi_moi(ten, m):
+    o = bpy.data.objects.new(ten, bpy.data.meshes.new(ten))
+    bpy.context.scene.collection.objects.link(o)
+    o.data.materials.append(m)
+    return o
+
+
+def _dai(V_, F_, a, b, rong, phap):
+    """Một nét dẹt từ a tới b, nhọn dần."""
+    n = (b - a).cross(phap).normalized() * rong
+    i = len(V_)
+    V_ += [a - n, a + n, b + n * .25, b - n * .25]
+    F_.append((i, i + 1, i + 2, i + 3))
+
+
+def net(o, duongs, buoc, dai, rong, tam):
+    """Đường chỉ: nét đứt chạy theo từng đường, mặt quay ra khỏi trục `tam`."""
+    Vs, Fs = [], []
+    for pts in duongs:
+        du = 0.
+        for a, b in zip(pts, pts[1:]):
+            L = (b - a).length
+            h = (b - a) / max(L, 1e-6)
+            while du < L:
+                p = a + h * du
+                _dai(Vs, Fs, p, p + h * dai, rong, tam(p))
+                du += buoc
+            du -= L
+    o.data.clear_geometry()
+    o.data.from_pydata(Vs, [], Fs)
+    o.data.update()
+
+
+def long_vu(pts, rong, mau, mau_song, hat):
+    """Lông đuôi: sống lông nổi, tơ ngang xiên về ngọn, mép tưa, vài khe và sợi gãy."""
+    r = random.Random(hat)
+    n = len(pts) - 1
+
+    def diem(s):
+        i = min(n - 1, int(s * n))
+        return pts[i].lerp(pts[i + 1], s * n - i), (pts[i + 1] - pts[i]).normalized()
+    Vs, Fs, N = [], [], 90
+    for j in range(N):
+        s = .03 + .97 * j / N
+        p, d = diem(s)
+        ngang = d.cross(Y).normalized()
+        w = rong * math.sin(PI * (.1 + .86 * s)) ** .7
+        for b in (-1, 1):
+            if r.random() < .05:
+                continue                                   # khe tưa
+            L = w * r.uniform(.78, 1.18) * (.6 if r.random() < .06 else 1)
+            cuoi = p + ngang * b * L + d * L * r.uniform(.9, 1.5) + Y * r.uniform(-.006, .006)
+            _dai(Vs, Fs, p + Y * r.uniform(-.002, .002), cuoi, .0058, Y)
+    for j in range(9):                                     # sợi gãy chĩa ra
+        p, d = diem(r.uniform(.25, .97))
+        ngang = d.cross(Y).normalized() * r.choice((-1, 1))
+        giua = p + ngang * rong * r.uniform(.8, 1.5) + d * .05
+        _dai(Vs, Fs, p, giua, .0028, Y)
+        _dai(Vs, Fs, giua, giua + (ngang * r.uniform(-.2, .8) + d).normalized() * .05, .0012, Y)
+    o = _luoi_moi('longduoi', vl(mau, .55, .2, 60, nhung=.3, phu=.1))
+    o.data.from_pydata(Vs, [], Fs)
+    song = ong('song', [p - Y * .009 for p in pts], [.0062 * (1 - .8 * i / n) for i in range(n + 1)], vl(mau_song, .45), 8)
+    return o, song
 
 
 class Ga(vit.Vit):
@@ -25,7 +100,7 @@ class Ga(vit.Vit):
         s.long_co = v('F1D9A6', 'F8E8C2', (.6, .85), 18, .4, 200, sss=.2, nhung=.3)
         s.long_tay = v('D9601C', 'E8772A', (.6, .85), 18, .4, 200, sss=.2, nhung=.3)
         s.do = v('C81E1E', 'E0352A', (.4, .65), 20, .7, 110, .006, ban=('7A0E12', .7, 16), sss=.3, ten='ga-mao')
-        s.mi = v('D8452A', 'E55C36', (.45, .7), 30, .4, 200, .004, sss=.2, ten='ga-mi')
+        s.mi = v('E59A62', 'EFAE76', (.45, .7), 30, .4, 200, .004, sss=.2, ten='ga-mi')
         s.ao = v('7C1730', '962140', (.7, .95), 10, .8, 300, .005, ban=('4A0C1C', .7, 6), nhung=.35, ten='ga-ao')
         s.kem = v('EDE3CF', 'DCCFB2', (.6, .9), 14, .8, 320, .004, ban=('A8957A', .5, 9), ten='ga-kem')
         s.trang = v('F1EEE8', 'E4DED2', (.75, .95), 12, .6, 340, .003, ban=('B9AC98', .45, 6), ten='ga-thun')
@@ -43,6 +118,7 @@ class Ga(vit.Vit):
         s._duoi_ga()
         s._mic()
         s._chi_tiet()
+        s._nep_may()
         s.van = None
         s._muc = None
         s.to = {}
@@ -92,17 +168,19 @@ class Ga(vit.Vit):
         s.matna = []
         for b in (-1, 1):
             p = s._mat_da(b * .082, .875)
-            s.matna.append(khoi('matna', [((p.x, p.y + .03, p.z), (.085, .035, .085))], s.do, .006))
+            s.matna.append(khoi('matna', [((p.x, p.y + .03, p.z), (.077, .032, .077))], s.do, .006))
         # mào: các múi vuốt ra sau
         mao = []
-        for y, z, dy, dz, r in [(-.105, .99, -.03, .09, .040), (-.055, 1.02, -.012, .14, .050), (.01, 1.02, .03, .17, .056), (.075, .995, .075, .14, .050), (.12, .945, .10, .08, .040)]:
-            a = V((0, y, z - .03))
+        for j, (y, z, dy, dz, r) in enumerate([(-.105, .99, -.03, .09, .044), (-.055, 1.02, -.012, .135, .055), (.01, 1.02, .03, .165, .062),
+                                                (.075, .995, .075, .135, .055), (.12, .945, .10, .08, .044)]):
+            lech = (-1) ** j * .026
+            a = V((lech * .4, y, z - .03))
             for i in range(6):
                 t = i / 5
-                p = a + V((0, dy * t * t, dz * t))
-                k = r * (1 - .6 * t * t)
-                mao.append((p, (k * .7, k * .95, k)))
-        mao.append(((0, 0, .99), (.035, .14, .045)))
+                p = a + V((lech * 1.7 * t, dy * t * t, dz * t))
+                k = r * (1 - .52 * t * t)
+                mao.append((p, (k * 1.05, k * .95, k)))
+        mao.append(((0, 0, .99), (.055, .14, .048)))
         s.mao = khoi('mao', mao, s.do, .007, 4, .35)
         s.yem = [khoi('yem', [((b * .032, -.135, .71 - .02 * i), (.022 + .004 * i, .018 + .002 * i, .026)) for i in range(4)] + [((b * .03, -.13, .73), (.02, .02, .03))],
                       s.do, .005) for b in (-1, 1)]
@@ -208,18 +286,27 @@ class Ga(vit.Vit):
             dinh = V((-.22 - .30 * u, .16 + .10 * math.sin(3 * u), 1.40 - .50 * u))
             cuoi = V((-.40 - .22 * math.sin(2.6 * u), .22, 1.02 - .66 * u))
             pts = bez(a, a.lerp(dinh, .6) + V((.04, .05, .14)), dinh + V((-.14, .02, .08)), cuoi, 16)
-            vg = []
-            for j, p in enumerate(pts):
-                t = j / 16
-                d = (pts[min(j + 1, 16)] - pts[max(j - 1, 0)]).normalized()
-                n = d.cross(Y).normalized()
-                w = .045 * math.sin(PI * (.1 + .88 * t)) ** .8 + .003
-                q = Y * (.008 * (1 - t) + .002)
-                vg.append([p + n * w * math.cos(k / 10 * 2 * PI) + q * math.sin(k / 10 * 2 * PI) + Y * (.012 * math.cos(k / 10 * 2 * PI) ** 2) for k in range(10)])
-            o = loft('longduoi', vg, vl(c, .5, .2, 60, nhung=.3, phu=.15))
-            o.parent = s.duoi
-            song = ong('song', [p - Y * .012 for p in pts[:15]], [.0035] * 15, vl('F0A030', .5), 6)
-            song.parent = s.duoi
+            for o in long_vu(pts, .058, c, 'F0A030' if i % 2 else 'E8781C', 40 + i):
+                o.parent = s.duoi
+
+    def _nep_may(s):
+        for f in s.chan:
+            f['chi'] = _luoi_moi('chiquan', s.chi)
+            f['tua'] = _luoi_moi('tuagau', s.lai)
+            f['nep'] = [ong('nepquan', [(i * .01, 0, 0) for i in range(9)], [.008] * 9, s.jean, 8) for _ in range(5)]
+        for d in s.tay:
+            d['nep'] = [ong('nepao', [(i * .01, 0, 0) for i in range(9)], [.008] * 9, s.ao, 8) for _ in range(3)]
+
+    def _nep(s, o, tam, h, truoc, bk, goc, day, lech):
+        """Một nếp gấp: cung tròn ôm ống quần/tay áo, phình giữa, vuốt hai đầu."""
+        u = (truoc - h * truoc.dot(h)).normalized()
+        w = h.cross(u)
+        pts = []
+        for i in range(9):
+            t = i / 8 - .5
+            a = t * goc
+            pts.append(tam + (u * math.cos(a) + w * math.sin(a)) * bk + h * (lech * t + .006 * math.sin(3 * PI * t)))
+        doi_ong(o, pts, [day * math.sin(PI * (.06 + .88 * i / 8)) for i in range(9)])
 
     def _mic(s):
         s.mic = bpy.data.objects.new('mic', None)
@@ -249,13 +336,14 @@ class Ga(vit.Vit):
               moi.To(s.dau, int(14000 * k), .02, (0, .7, -.6), mat_loc, 4, 'F0CE88', 'FFF4D4', .00075 * day, .4)]
         for i, d in enumerate(s.tay):
             ds.append(moi.To(d['ban'], int(1200 * k), .016, (0, 0, -1), None, 6 + i, 'C85217', 'FF9A3C', .0008 * day))
+        ds.append(moi.To(s.thanao, int(7000 * k), .006, (0, 0, -1), None, 20, '6E1228', 'A8304E', .00045 * day, .9))
         s.to[muc] = ds
 
     def dat(s, khung, goc=(0, 0, 0, 0), hong=(0, 0, 0), bung=(0, 0, 0), nguc=(0, 0, 0), co=(0, 0, 0), dau=(0, 0, 0), nen=1.,
             tayT=(.215, -.20, 1.34), tayP=(-.20, -.13, .91), chanT=(.13, -.01, 0), chanP=(-.13, .01, 0),
             bantayT=.9, bantayP=.7, nhin=(0, 0), miT=.3, miP=.3, mayT=0., mayP=0., nghieng=0., mieng=(0, 0, 0), ma=0.,
             goT=0., goP=0., xoay_chanT=18., xoay_chanP=-18., duoi=(0, 0), mic=True, day=0.,
-            nga=(0, 0), vuon=1., xoe=.25, cai=False, vuong=False, van=None):
+            nga=(0, 0), vuon=1., xoe=.25, cai=False, vuong=False, van=None, mao=0.):
         """Như Vit.dat. mic=False thì giấu mic; day: độ búng dây mic, -1..1."""
         vit.thao(s)
         G = T(*goc[:3]) @ Q((0, 0, goc[3])) @ T(0, 0, .9) @ Q((nga[0], nga[1], 0)) @ T(0, 0, -.9)
@@ -276,8 +364,9 @@ class Ga(vit.Vit):
         for o in s.may_ao:
             o.matrix_world = B
         s.cokho.matrix_world = C
-        for o in [s.dau, s.mao, *s.matna, *s.yem]:
+        for o in [s.dau, *s.matna, *s.yem]:
             o.matrix_world = DD
+        s.mao.matrix_world = DD @ T(0, 0, .99) @ Q((mao * .5, mao, 0)) @ T(0, 0, -.99)      # mao: độ nghiêng (độ)
         s.duoi.matrix_world = H @ T(0, .07, .80) @ Q((duoi[0], 0, duoi[1])) @ T(0, -.07, -.80)
         s._mat_dat(DD, nhin, miT, miP, mayT, mayP, ma)
         mo = min(1, mieng[0])
@@ -301,6 +390,11 @@ class Ga(vit.Vit):
             cua = co_tay - h * .025
             doi_ong(d['ao'], [vai.lerp(khuyu, t) for t in (-.06, .12, .3, .5, .7, .88)] + cong(khuyu, khuyu.lerp(cua, .25), khuyu.lerp(cua, .5), 2)[1:] +
                     [khuyu.lerp(cua, t) for t in (.65, .8, .92, 1)], [.064, .062, .058, .054, .052, .052, .052, .050, .048, .046, .043, .040])
+            tr = (cua - khuyu).normalized()
+            gap = ((vai - khuyu).normalized() + tr).normalized() + V((0, -.35, 0))
+            for j, (o, l) in enumerate(zip(d['nep'], (-.035, .0, .038))):
+                tam = khuyu + (tr if l > 0 else (khuyu - vai).normalized()) * l
+                s._nep(o, tam, tr, gap, .050, 3.4 - .5 * j, .0085, (.035, -.03, .025)[j])
             u = h.orthogonal().normalized()
             w = h.cross(u)
             for j, o in enumerate(d['bo']):
@@ -337,11 +431,42 @@ class Ga(vit.Vit):
             F = G @ T(*dich) @ Q((0, 0, xo)) @ Q((-go, 0, 0))
             co_chan = F @ V((0, .0, .10))
             goi, that = ik(ben, co_chan, s.DUI, s.ONG, G.to_3x3() @ V((b * .1, -1, 0)))
-            duong = [ben.lerp(goi, i / 4) for i in range(5)] + [goi.lerp(that, i / 6) for i in range(1, 7)]
+            duong = [ben.lerp(goi, i / 4) for i in range(4)] + cong(ben.lerp(goi, .84), goi, goi.lerp(that, .16), 2) + [goi.lerp(that, t) for t in (.36, .57, .78, 1)]
             doi_ong(f['ong'], duong, [.084, .088, .084, .082, .087, .087, .096, .100, .114, .110, .115])
             h = (that - goi).normalized()
             u = h.orthogonal().normalized()
             w = h.cross(u)
+            bk = [.084, .088, .084, .082, .087, .087, .096, .100, .114, .110, .115]
+            truoc = G.to_3x3() @ V((b * .1, -1, 0))
+            d1, d2 = (goi - ben).normalized(), (that - goi).normalized()
+            for j, (o, l) in enumerate(zip(f['nep'][:3], (-.035, .012, .06))):
+                hh = d1 if l < 0 else d2
+                s._nep(o, goi + hh * l, hh, truoc, (.084, .086, .089)[j], 3.6 - .4 * j, .010, (.05, -.045, .03)[j])
+            for j, (o, l) in enumerate(zip(f['nep'][3:], (.10, .048))):
+                s._nep(o, that - d2 * l, d2, truoc, (.108, .111)[j], 4.4, .0105, (-.04, .035)[j])
+            chi = []
+            for goc_chi in (-1.45 * b, -.12, .12, PI):              # sườn ngoài, hai ly trước, đường sau
+                pts = []
+                for j, p in enumerate(duong):
+                    hh = (duong[min(j + 1, 10)] - duong[max(j - 1, 0)]).normalized()
+                    uu = (truoc - hh * truoc.dot(hh)).normalized()
+                    ww = hh.cross(uu)
+                    pts.append(p + (uu * math.cos(goc_chi) + ww * math.sin(goc_chi)) * (bk[j] + .0035))
+                chi.append(pts)
+            uu = (truoc - d2 * truoc.dot(d2)).normalized()
+            ww = d2.cross(uu)
+            vong = lambda l, r_: [that - d2 * l + (uu * math.cos(a) + ww * math.sin(a)) * r_ for a in (i / 40 * 2 * PI for i in range(41))]
+            chi.append(vong(.030, .122))
+            net(f['chi'], chi, .022, .014, .0028, lambda p, a_=ben, c_=that: p - (a_ + c_) / 2)
+            r_ = random.Random(7 + b)
+            Vs, Fs = [], []
+            for i in range(130):
+                a = r_.uniform(0, 2 * PI)
+                ra = uu * math.cos(a) + ww * math.sin(a)
+                p = that - d2 * .004 + ra * .112
+                _dai(Vs, Fs, p, p + d2 * r_.uniform(.008, .032) + ra * r_.uniform(0, .014), .0016, ra)
+            f['tua'].data.clear_geometry()
+            f['tua'].data.from_pydata(Vs, [], Fs)
             doi_ong(f['lai'][0], [that - h * .006 + (u * math.cos(a) + w * math.sin(a)) * .104 for a in (i / 31 * 2 * PI for i in range(34))], [.022] * 34)
             f['ban'].matrix_world = F if (that - co_chan).length < 1e-3 else T(*(that - co_chan)) @ F
 
@@ -394,7 +519,7 @@ DANG = {
     'coi-anh-ne': dict(goc=(0, 0, 0, -10), nga=(-8, 4), nen=1.08, hong=(0, 12, 0), nguc=(-10, -12, 8), co=(8, 0, 0), dau=(-14, 14, -20), xoe=.6, vuon=1.2,
                        tayP=(-.40, -.12, 1.62), tayT=(.10, -.30, 1.02), bantayP=.85, bantayT=.75, chanT=(.22, -.12, 0), chanP=(-.20, .05, 0),
                        mic=False, miT=.35, miP=.1, mayT=-.6, mayP=.7, mieng=(.9, 1., 0), ma=.3, van=_van(-.46, -.14, 1.72, (12, -22, 0))),
-    'te-soai': dict(goc=(.0, .0, -.62, 58), nga=(-80, 6), hong=(0, 10, 0), dau=(30, -14, 10), xoe=.8, vuon=1.15,
+    'te-soai': dict(goc=(-.10, .0, -.62, 58), nga=(-80, 6), hong=(0, 10, 0), dau=(30, -14, 10), xoe=.8, vuon=1.15,
                     tayT=(.55, -.05, 1.32), tayP=(-.50, -.20, .90), bantayT=0, bantayP=0, chanT=(.30, -.42, .42), chanP=(-.12, -.20, .12),
                     goT=30, goP=10, mic=False, miT=1, miP=.85, mayT=.8, mayP=.8, mieng=(.85, -.1, 0), duoi=(30, 0), van=_van(.75, -.35, .06, (0, 0, 40))),
     'vuong-day': dict(goc=(0, 0, .02, -30), nga=(20, -10), nen=1.12, hong=(-10, 14, 10), nguc=(12, -14, -12), co=(10, 0, 0), dau=(-24, 16, 8), xoe=.85, vuon=1.3,
@@ -415,11 +540,19 @@ def dung_khong(t):
                 mayT=.5, mayP=-.2, nhin=(-.4, 0), mieng=(.75, .7, 0), ma=.2)
 
 
+def _tre(ham, pha, cung=.22):
+    """Giá trị lò xo của một nhịp tuần hoàn tại pha (0..1): chạy trước 3 vòng cho ổn định."""
+    N = 16
+    ra = lo_xo([ham(2 * PI * i / N) for i in range(4 * N)], cung, .70)
+    return ra[3 * N + int(round(pha * N)) % N]
+
+
 def di_bo(pha):
     """Đi khệnh khạng, đầu gà thụt thò."""
     w = pha * 2 * PI
     d = dict(goc=(0, 0, .025 * abs(math.cos(w)) - .015, 0), hong=(0, 5 * math.sin(w), 8 * math.sin(w)), nguc=(-3, -4 * math.sin(w), -10 * math.sin(w)),
-             co=(9 * math.sin(2 * w), 0, 0), dau=(-9 * math.sin(2 * w), 0, 4 * math.sin(w)), duoi=(5 * math.sin(2 * w), -9 * math.sin(w)), mic=False)
+             co=(9 * math.sin(2 * w), 0, 0), dau=(-9 * math.sin(2 * w), 0, 4 * math.sin(w)), mic=False,
+             duoi=(_tre(lambda q: 6 * math.sin(2 * q), pha), _tre(lambda q: -10 * math.sin(q), pha)), mao=_tre(lambda q: 7 * math.sin(2 * q), pha, .4))
     for ten, b, p in (('T', 1, w), ('P', -1, w + PI)):
         nhac = max(0, math.cos(p))
         d['chan' + ten] = (b * .10, -.20 * math.sin(p), .13 * nhac)
