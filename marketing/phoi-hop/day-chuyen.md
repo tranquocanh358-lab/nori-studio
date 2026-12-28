@@ -7,7 +7,7 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 | Tập | Trạng thái | Đang ở tay | Bên kia làm gối đầu |
 |---|---|---|---|
 | 1 Cầu thang thạch | Đo 72 giờ | Raphael đọc số | |
-| 2 Tiệm giặt aura | Chờ duyệt | Chủ kênh | Raphael: soi khung hình, ghi kèo trước giờ đăng |
+| 2 Tiệm giặt aura | Hẹn giờ 12:00 28/12 | Metricool | Raphael: soi khung hình, ghi kèo trước giờ đăng |
 | GT Gom 10 giây cuối | Nét, 3 máy | Agent | Raphael: chữ đăng đã xong |
 | 3 Trà sữa nhảy | Nháp | Agent | Raphael: chữ đăng, 3 phim trà sữa cần tránh trùng ý |
 | 4 Đổ cả phố | Nét | Xưởng 2, máy riêng | Raphael: chưa cần làm gì |
@@ -15,9 +15,9 @@ Trạng thái: Ý → Viết → Nháp → Kiểm → Nét → Chờ duyệt →
 
 | Hàng bán | Trạng thái | Đang ở tay |
 |---|---|---|
-| Clip mẫu cho shop | Xong, chờ duyệt | Chủ kênh |
+| Clip mẫu cho shop | Hẹn giờ 12:00 30/12 | Metricool |
 | Gọi đúng tên (D1) | Xong, chờ duyệt mở bán | Chủ kênh |
-| Nền LED tất niên | Xong, chờ duyệt bán | Chủ kênh |
+| Nền LED tất niên | Hẹn giờ 12:00 29/12 | Metricool |
 
 ## Cửa kiểm
 1. **Nháp** (nửa cỡ): `kiem-het.sh`, rồi nhìn bảng ảnh. Chưa đạt thì không dựng nét.
@@ -40,12 +40,12 @@ Giờ đông theo Metricool cho tuần này: TikTok 10:00, 18:00, 12:00; Faceboo
 
 | Ngày | Giờ | Đăng gì | Điều kiện |
 |---|---|---|---|
-| 28/12 | 12:00 | Tập 2, ba kênh | Duyệt trước giờ |
-| 28/12 | 18:00 | Clip gọi tên 49k, Trang Facebook | Duyệt, ô nhắn tin mở được |
+| 28/12 | 12:00 | Tập 2, ba kênh | **Đã duyệt, đã hẹn giờ** |
+| 28/12 | 18:00 | Clip gọi tên 49k, Trang Facebook | **Đã duyệt, đã hẹn giờ** |
 | 29/12 | 10:00 | Tập 3, ba kênh | Bản nét đạt và duyệt |
-| 29/12 | 12:00 | Nền LED 490k, Trang Facebook | Duyệt, ô nhắn tin mở được |
+| 29/12 | 12:00 | Nền LED 490k, Trang Facebook | **Đã duyệt, đã hẹn giờ** |
 | 29/12 | 18:00 | Tập 4, ba kênh | Bản nét đạt và duyệt |
-| 30/12 | 12:00 | Gói clip cho shop, Trang Facebook | Duyệt |
+| 30/12 | 12:00 | Gói clip cho shop, Trang Facebook | **Đã duyệt, đã hẹn giờ** |
 | 31/12 | 10:00 | Tập giao thừa, ba kênh | Bản nét đạt và duyệt; lên sáng để có cả ngày chạy trước giao thừa |
 
 Tập nào chưa đạt thì lùi sang giờ đông kế tiếp, không đăng bản kém.

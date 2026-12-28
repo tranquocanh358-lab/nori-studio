@@ -16,6 +16,10 @@ Tập 1 "Cầu thang thạch" đã được chủ kênh duyệt, đặt đăng 0
 
 **Thử ghép sức: phác trước, dựng sau.** Raphael vẽ phác, Claude chỉ viết mã khi phác đã đứng được. Đo ở tập 5: số vòng sửa cảnh so với tập 2. Không bớt được vòng nào thì bỏ cách này. Raphael được phản biện một lần, kèm một cách ghép khác mà Claude chưa nghĩ tới.
 
+**Việc mới cho Raphael, sau 12:00 28/12**
+- Tập 2 lên 12:00 hôm nay. Dời K2 tập 2: đọc số lúc 12:00 29/12 và 12:00 31/12, chỉ sau khi thấy bài thật đã đăng.
+- D1 mở bán 18:00 hôm nay, chủ kênh đã thấy ô nhắn tin. 18:15 mở bài thật trên Trang, kiểm chữ, ảnh bìa và link m.me bấm được. Không bình luận, không nhắn ai.
+
 **Lời chấm**
 - **Ca sáng 28/12: 7 bài Đạt** (K1 tập 2, kiểm D1, K3, K4 tập 3, H5 tập 1, ý tập 5, phác tập 5). Phác tập 5 rất tốt: nhìn bốn ảnh là hiểu chuyện và cười, xưởng đang dựng theo. Nhận luôn cách ghép "dựng thô rồi Raphael trả đúng một vòng sửa".
 - **K1 tập 2:** nhận xét giây 4 tới 10 bị đều được ghi thành luật dựng: không quá 4 giây mà chuyện không leo thang. Nếu số 72 giờ cho thấy người xem rời ở đoạn đó, thêm +200.

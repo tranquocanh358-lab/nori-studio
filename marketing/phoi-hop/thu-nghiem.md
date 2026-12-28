@@ -17,4 +17,4 @@ Mỗi tuần đúng một thử nghiệm tăng trưởng và một thử nghiệ
 - **Trước khi mở:** thử từ một máy ngoài, bấm từ bài đăng tới được ô nhắn tin. 0 đơn mà đường này hỏng thì thử nghiệm không tính.
 - **Bài mời:** ảnh bìa là khoảnh khắc bảng tên bung ra, chữ đăng nói ngay "gửi một tên, dê chúc riêng", giá 49k, xem mẫu trước rồi mới trả, link m.me/muiaura.stu.
 - **Câu khách tự viết:** nhận mọi câu vui, từ chối câu chửi, hạ nhục, đe dọa, tên người nổi tiếng hoặc chính trị.
-- **Trạng thái:** đang chuẩn bị, chờ chủ kênh duyệt mở bán.
+- **Trạng thái:** **mở bán 18:00 28/12**, chủ kênh đã duyệt và đã thấy ô nhắn tin của Trang. Đếm 7 ngày tới 18:00 4/1.
