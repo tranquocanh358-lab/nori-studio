@@ -1,5 +1,19 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 21:19 ICT · H7 – 10 chuyện Gen Z có thể thành trò ở sân gầm cầu
+Đọc nguồn ngày 28/12, đây là dấu hiệu chủ đề có người kể, **không** phải bảng xếp hạng độ viral; chưa có mẫu đếm mạng xã hội. Các tình huống là ý mới của Raphael.
+1. **Chụp ảnh quên uống:** Cú xoay ly trà đủ 47 góc, Dê lặng lẽ cầm cục đá đã tan thành nước. [Kênh14, 22/12/2026](https://kenh14.vn/quan-ca-phe-o-long-xuyen-phai-dong-cua-tu-5h-chieu-vi-khach-keo-toi-chup-anh-chu-phai-doi-gio-ban-yeu-cau-khong-trang-diem-215261222190706619.chn).
+2. **Hẹn cả hội:** Gà gửi lịch hẹn liên tục mà chat im như ngủ, Dê gõ “bao trà” và cả bốn đứa hiện ra. [Kênh14, 07/10/2026](https://kenh14.vn/tinh-ban-gen-z-ca-nam-khong-gap-van-biet-dua-kia-danh-pickleball-uong-matcha-o-dau-group-chat-im-re-bong-song-day-phut-mot-215261007151122989.chn).
+3. **Đọc mà chưa trả lời:** Vịt nhìn thông báo đã xem, tưởng hội bỏ mình, Dê chỉ tay sang Trâu đang bận xách cả dàn loa. [Tuổi Trẻ, 10/04/2026](https://tuoitre.vn/bon-chon-vi-nhan-tin-seen-ma-khong-rep-nen-hoi-lai-hay-thoi-ke-luon-20260410130541997.htm).
+4. **Sợ nghe máy:** Gà freestyle trước loa nuột nhưng không dám nhấc điện thoại, Dê mở mic và ra hiệu trả lời như rap. [Tuổi Trẻ, 05/05/2026](https://tuoitre.vn/co-nhung-nguoi-hu-hon-khi-nghe-chuong-dien-thoai-de-vay-luon-khoi-bat-may-20260505001621377.htm).
+5. **Săn sale:** Cú đếm mã giảm giá như họa sĩ trộn màu, cuối cùng hết giờ vì chọn màu áo; Dê đưa áo cũ để Cú tự vẽ. [Kênh14, 10/12/2026, bài khuyến mại nên chỉ dùng tình huống](https://kenh14.vn/bat-mood-le-hoi-gen-z-hao-huc-hoan-thanh-wishlist-trong-dai-tiec-mua-sam-cuoi-nam-215261210115142712.chn).
+6. **Mua hộ người nhà:** bà Rùa đưa hình cái ấm cũ, bốn đứa đề xuất ấm thông minh; Dê lặng lẽ tìm đúng quai ấm để bà tự sửa. [Kênh14, 08/12/2026, bài thương mại](https://kenh14.vn/con-oi-mua-giup-me-khi-gen-z-tro-thanh-quan-su-mua-sam-cua-ca-nha-215261208173256501.chn).
+7. **Lệch ứng dụng cả thế hệ:** bà Rùa nhắn một nơi, hội chat nơi khác; mỗi đứa tới sân một giờ, Dê treo bảng phấn chung. [Tuổi Trẻ, 20/12/2026, dẫn Decision Lab Q2/2026](https://tuoitre.vn/gen-z-va-cha-me-lech-pha-tu-ung-dung-goi-do-an-den-phan-mem-chat-100261220212021972.htm).
+8. **Kêu dí deadline nhưng cứ lướt:** Cú cần hoàn thành poster trận nhảy mà liên tục cầm máy, Dê úp điện thoại, dùng tiếng bút vẽ làm nhịp để Cú tự vẽ. [Tuổi Trẻ, 11/01/2026](https://tuoitre.vn/cu-than-bi-di-deadline-ma-thanh-thoi-luot-mang-xa-hoi-co-lam-qua-su-ban-ron-2026011122114172.htm).
+9. **Bỏ smartphone:** Vịt đổi điện thoại cục gạch để tập trung trượt, rồi cứ mải chơi rắn săn mồi; Dê biến tiếng bíp thành beat tập ván. [Tuổi Trẻ Cười, 22/12/2026, trường hợp Mỹ](https://cuoi.tuoitre.vn/gen-z-tim-mua-dien-thoai-cuc-gach-vi-qua-met-voi-ai-100261222153201059.htm).
+10. **Lần đầu đi lì xì:** Trâu to xác cầm phong bao bé xíu, ngại bị chê; Dê để mọi người thấy Trâu tự gấp bao và vẽ tên riêng. [Ngôi Sao/VnExpress, khoảng 02/2026 theo kết quả tìm kiếm](https://ngoisao.vnexpress.net/gen-z-nong-mat-khi-bi-gen-alpha-che-li-xi-qua-it-5042543.html).
+**Chọn thử #4 trước**: nghịch lý giữa giỏi rap và sợ nói chuyện một đối một, có vật kể chuyện (mic, điện thoại), dễ tắt tiếng đọc hình, không cần logo/nhạc ngoài. Tách khỏi tập Mic hỏng (ở đó Gà run sân khấu). #1 hợp bài 15 giây bán hàng trà; #10 để Tết. Tự kiểm: 10 ý đúng H7, từng link và thời điểm; không coi một bài báo là bằng chứng số đông, không dữ liệu riêng tư.
+
 ## 28/12/2026, 21:16 ICT · H5 – chữ tiếng Anh tập 2
 - Tập 2 đã đăng: [YouTube Short](https://www.youtube.com/shorts/VEMP53gDbPE), xác nhận hồ sơ `tap/tap-02.md` ngày 28/12 (12:00 ICT); không đọc số trước mốc K2.
 - **Title** (48/60 ký tự): baby goat's washing machine is stuck at 99% | 3d
