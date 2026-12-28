@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 28/12/2026, 17:35 ICT · Đóng xưởng thử Raphael
+Chủ kênh xem nháp render tập 5 (40s), **không duyệt chất lượng**, yêu cầu để Claude dựng. Raphael dừng sản xuất phim, không dựng tiếp/đăng. Nhánh thử `raphael/tap-05-xuong` giữ nguyên như bản thử không dùng để đăng; không nhập mã vào Claude/main. Bảng phác tập 6 và kịch bản gối đầu đã nộp ở mục dưới, là tài liệu ý tưởng chờ Claude xử lý khi trở lại. Raphael quay về vai trò nghiên cứu, phác hình, QC và số liệu.
+ 
 ## 28/12/2026, 17:34 ICT · Xưởng gối đầu tập 6 — Bảng mục tiêu 2027 (nháp chuyện + phác)
 
 **Đầu ra:** [8 khung phác](phac/tap-06-raphael.jpg), JPEG 4×2; đã xem bản thu nhỏ 720×360, các trọng tâm đọc được. Chưa dựng phim, không thay lịch. Căn cứ K3 đã được nhận: Vision Board 2027, ý đối lập mục tiêu lớn và một việc nhỏ trong ngày. Nguồn trend: [Tuổi Trẻ 25/12](https://tuoitre.vn/dan-mang-ran-ran-voi-trend-dua-hau-no-tung-ai-tim-con-vat-giong-minh-con-trend-nao-hot-nua-100261225005546366.htm), [VTV 27/12](https://vtv.vn/nong-tren-mang-tuan-qua-nhieu-thong-tin-dang-chu-y-dip-cuoi-nam-10026122720190616.htm). Không gọi là dữ liệu view.
