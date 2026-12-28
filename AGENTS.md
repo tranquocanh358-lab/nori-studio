@@ -15,3 +15,6 @@
 - Không cài hook/proxy toàn cục, không tự sửa cấu hình quyền, không gửi secrets. Cài công cụ trong đúng môi trường Codex, thử một công cụ một lần, đo cùng tác vụ. Giảm ký tự log không đồng nghĩa giảm tương ứng quota.
 
 Nguồn: [Codex prompting guide](https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide), [RTK Codex hook](https://github.com/rtk-ai/rtk/tree/develop/hooks/codex).
+
+## Bàn giao kỹ thuật
+Khi Quốc Anh giao Codex tiếp tục dự án, mở `marketing/phoi-hop/codex-handoff.md` để làm C1; chỉ tối đa hai agent phụ độc lập ở lượt đầu, Lead tích hợp, không chạy phim đầy đủ hay đụng kênh. Dùng nguồn Claude mới nhất và một nhánh kỹ thuật riêng.
