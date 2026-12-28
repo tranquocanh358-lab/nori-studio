@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 29/12/2026, 06:00 ICT · Codex Quota Lite — kiểm môi trường
+- Đọc lại AGENTS.md và codex-handoff.md từ `raphael/quota-lite`, khớp cấu hình và đề C1. Không có máy Codex riêng được kết nối; các phiên Codex/Work hiện không nhận lệnh trực tiếp. Không xác minh được quota đã reset hoặc RTK đã cài. Chuyển một prompt để chủ mở Codex và chạy C1 + thử RTK cục bộ, không bật proxy/hook toàn cục. Không khởi động trading, không sửa main hoặc Claude.
+
+
 ## 29/12/2026, 04:22 ICT · Bàn giao Claude → Codex
 - Đã lấy tiến độ Claude, dây chuyền, luật series, bảng dựng/QC và đọc script kỹ thuật. Tài liệu `marketing/phoi-hop/codex-handoff.md` nhánh `raphael/quota-lite` (commit `10474329101e2060138f36482b042de1d92e07b2`), AGENTS.md trỏ nhiệm vụ (commit `636af572f24669dce798475bbf69a4add3a11712`). Kiểm đọc lại, không sửa Claude/main.
 - Codex Lead + 2 agent độc lập Render Engineer và QA Sentinel; Automation Builder lượt kế. C1 đo điểm nghẽn: tập 2 lịch sử 97 phút, 17–21 khung/phút/máy; kiểm hai nghi vấn mã (retry push báo thành công giả, wait nền có thể mất exit code) bằng mock cục bộ, không push thật. Mục tiêu 30% là mục tiêu cần đo, không hứa.
