@@ -1,5 +1,20 @@
 # Nhật ký Raphael
 
+## 28/12/2026 · M1 (đề đổi 16:05) – nhu cầu thuê trang đích công khai
+
+Kiểm 28/12, cửa sổ 21–28/12. Chỉ tìm nơi công khai mời báo giá. **0 bài Việt Nam xác minh đủ mọi tiêu chí**; có 2 bài quốc tế đang mở gần nghề nhưng chưa bảo đảm tổng ngân sách từ 1 triệu và không phải khách Việt, để riêng, không tính vào 10. Không suy thị trường bằng 0 từ mẫu này.
+
+| Bài đang mở ngoài VN (tham khảo, không tính đạt) | Ngày hiển thị lúc kiểm | Trích yêu cầu ngắn | Ngân sách | Chào giá | Cách trả lời, chi phí |
+|---|---|---|---|---:|---|
+| [Mobile-First Luxury Business Website](https://www.freelancer.com/projects/web-design/mobile-first-luxury-business-website) · India | 28/12, giao diện “Posted 1 minute ago”, còn 6 ngày | “Need a mobile-first, conversion-focused website and landing page for a local business, cafe, or boutique.” | $15–25/giờ, tổng giờ chưa ghi | 28 | Place bid, phải có tài khoản; phí/số dư bên dưới |
+| [Premium Minimalist Landing Page Design](https://www.vn.freelancer.com/projects/web-design/premium-minimalist-landing-page-design) · India | khoảng 25/12, giao diện “Posted 3 days ago”, còn 4 ngày | “Premium, minimalist, responsive landing page” | ₹1.500–12.500 (biên thấp không đạt 1 triệu VND) | 244 | Place bid, như trên |
+
+[Phí Freelancer](https://www.freelancer.com/feesandcharges), [quy định số dư](https://www.freelancer.com/support/employer/project/minimum-account-balance-requirement), [FAQ](https://www.freelancer.com/faq/question.php?id=45): lượt chào giá có hạn miễn phí, có điều kiện số dư tối thiểu, phí dự án nếu trúng; không tuyên bố vốn 0đ chắc chắn. Chưa đăng ký/đặt giá/nhắn ai.
+
+**Đã loại:** vLance [Portfolio 94222](https://www.vlance.vn/block/job_list_parttime/kynang_wordpress) 5–7 triệu, 23 chào giá, hết hạn; [Custom/Clone 94287 và bán hàng 93745](https://www.vlance.vn/block/job_list/cpath_cac-cong-viec-it-va-lap-trinh_chash_lap-trinh-web_kynang_code) 200–700k và 200–210k, đều hết hạn, 0 và 7 chào giá; các trang dự án [web bán hàng đơn giản](https://www.vlance.vn/viec-freelance/thiet-ke-web-landing-page), [form đặt hàng](https://www.vlance.vn/viec-freelance/can-xay-dung-landing-page-dien-form-mua-hang), [CTV code landing page](https://www.vlance.vn/viec-freelance/ctv-code-landing-page) đều hết hạn. Freelancer [IONOS](https://www.vn.freelancer.com/projects/web-development/publicar-landing-inmobiliaria-ionos) chi tiết ghi Cancelled, dù kết quả tìm kiếm cũ nói Open. Tasklance và Upwork: kết quả thu được không xác minh đủ khách Việt + bài mới + đúng nhu cầu; Facebook nhóm bị robots chặn ở web search; mở vLance trực tiếp gặp bước Cloudflare verify human, không giải hay đăng nhập. Đề cũ đã mở Ad Library nhưng dừng trước đọc/quét quảng cáo khi có đề mới, không có danh sách gửi tin.
+
+**Đề xuất:** không tốn tiền mở tài khoản/mua lượt chào cho nguồn chưa có việc hợp. Theo dõi kênh công khai có bài yêu cầu rõ; nhận việc quốc tế chỉ khi chủ duyệt và xác minh phí/tổng tiền, không nhắn quảng cáo lạnh. Tự kiểm: không tên cá nhân, ngân sách chào không phải tiền đã trả, nguồn ngày/trạng thái, không bịa đủ 10.
+
 ## 28/12/2026, 15:30–15:43 ICT · S1 báo cáo ba kênh
 
 Mở đúng 3 trang công khai và 6 URL do Claude giao bằng Chrome khách, **không đăng nhập/không tương tác** ngoài mở mục bình luận. Đây là ảnh chụp giữa ngày, KHÔNG phải mốc K2/kèo 24 giờ; không dùng chấm kèo. Các số là giao diện công khai, không phải dashboard. “Không thấy” = không có số trên giao diện hoặc trang bị giới hạn, tuyệt đối không hiểu là 0.
