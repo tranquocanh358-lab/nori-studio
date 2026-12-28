@@ -83,12 +83,12 @@ def chat_lieu():
     m['mui'],b,nt=vl('mui',mau='#dc7c78',nham=.34,sss=.3,ssss=.02,phu=.35,phun=.25);go_ghe(nt,b,nh_(nt,toa(nt),120,3),.25,.0015)
     m['mi_den'],b,nt=vl('mi_den',mau='#120a09',nham=.45)
     m['mat']=vl_mat(trong='#2c1409',sang='#8a4c1c',vien='#0c0504',ban=.60,con=.35)
-    m['sung'],b,nt=vl('sung',nham=.60,sss=.08,ssss=.02,sssr=(1,.6,.3));k=nut(nt,'ShaderNodeAttribute',attribute_name='khia').outputs['Fac'];u=nut(nt,'ShaderNodeAttribute',attribute_name='doc').outputs['Fac'];n=nh_(nt,toa(nt,(1,1,.35)),46,5);c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',k,.62),toan(nt,'MULTIPLY',n,.45)),[(.10,'#4a3018'),(.45,'#99691f'),(.95,'#d6a03c')]);c=nhan_mau(nt,c,dai_mau(nt,u,[(0.,'#d9c3a0'),(.5,'#fff4e0'),(1.,'#c99b62')]),.7);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',n,nh_(nt,toa(nt,(1.,1.,.22)),130,3)),.7,.004)
+    m['sung'],b,nt=vl('sung',nham=.60,sss=.08,ssss=.02,sssr=(1,.6,.3));k=nut(nt,'ShaderNodeAttribute',attribute_name='khia').outputs['Fac'];u=nut(nt,'ShaderNodeAttribute',attribute_name='doc').outputs['Fac'];n=nh_(nt,toa(nt,(1,1,.35)),46,5);c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',k,.62),toan(nt,'MULTIPLY',n,.45)),[(.10,'#4a3018'),(.45,'#8f5f1a'),(.95,'#c98f2e')]);c=nhan_mau(nt,c,dai_mau(nt,u,[(0.,'#d9c3a0'),(.5,'#fff4e0'),(1.,'#c99b62')]),.7);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',n,nh_(nt,toa(nt,(1.,1.,.22)),130,3)),.7,.004)
     m['mong'],b,nt=vl('mong',nham=.48);n=nh_(nt,toa(nt,(1,1,3)),30,5);nt.links.new(dai_mau(nt,n,[(.3,'#38231a'),(.7,'#6b4a36')]),b.inputs['Base Color']);go_ghe(nt,b,n,.35,.004)
     # áo nỉ đen: mũi đan nhỏ + xù
-    m['ao'],b,nt=vl('ao_ni',nham=1.,nhung=.22,nhungn=.6);v=toa(nt);n=nh_(nt,v,9,4);w=nut(nt,'ShaderNodeTexWave',{'Vector':nut(nt,'ShaderNodeMapping',{0:v,'Scale':(1,1,.25)}).outputs[0],'Scale':46.,'Distortion':1.2,'Detail':1.,'Detail Scale':3.},bands_direction='X').outputs[1];w2=nh_(nt,v,340,1);nt.links.new(nhan_mau(nt,'#1c1b1f',dai_mau(nt,n,[(.3,'#a8a4a4'),(.7,'#ffffff')]),.8),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',w,.0),w2),.8,.0022);b.inputs['Specular IOR Level'].default_value=.08
+    m['ao'],b,nt=vl('ao_ni',nham=1.,nhung=.10,nhungn=.6);v=toa(nt);n=nh_(nt,v,9,4);w=nut(nt,'ShaderNodeTexWave',{'Vector':nut(nt,'ShaderNodeMapping',{0:v,'Scale':(1,1,.25)}).outputs[0],'Scale':46.,'Distortion':1.2,'Detail':1.,'Detail Scale':3.},bands_direction='X').outputs[1];w2=nh_(nt,v,340,1);nt.links.new(nhan_mau(nt,'#1c1b1f',dai_mau(nt,n,[(.3,'#a8a4a4'),(.7,'#ffffff')]),.8),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',w,.0),w2),.8,.0022);b.inputs['Specular IOR Level'].default_value=.08
     m['bo'],b,nt=vl('bo_ao',mau='#19181c',nham=.92,nhung=.3);u=nut(nt,'ShaderNodeAttribute',attribute_name='vong').outputs['Fac'];go_ghe(nt,b,toan(nt,'SINE',u),.9,.006)
-    m['chu'],b,nt=vl('chu_theu',mau='#d98f0c',nham=.7,nhung=.0);w=nut(nt,'ShaderNodeTexWave',{'Vector':toa(nt),'Scale':150.,'Distortion':2.5,'Detail':2.},bands_direction='DIAGONAL').outputs[1];go_ghe(nt,b,toan(nt,'ADD',w,nh_(nt,toa(nt),160,2)),.8,.004)
+    m['chu'],b,nt=vl('chu_theu',mau='#d98f0c',nham=.7,nhung=.0);v=nut(nt,'ShaderNodeTexVoronoi',{'Vector':toa(nt),'Scale':46.},feature='DISTANCE_TO_EDGE').outputs[0];n=nh_(nt,toa(nt),11,6);k=nut(nt,'ShaderNodeMapRange',{0:toan(nt,'SUBTRACT',v,toan(nt,'MULTIPLY',toan(nt,'SUBTRACT',n,.52),.22)),1:.0,2:.022}).outputs[0];nt.links.new(nhan_mau(nt,'#2a2422',dai_mau(nt,n,[(.3,'#c98412'),(.7,'#e6a51f')]),k,'MIX'),b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',toan(nt,'MULTIPLY',k,2.),nh_(nt,toa(nt),200,2)),.5,.002)  # in lụa, hơi nứt
     m['quan'],b,nt=vl('quan_bo',nham=.88,nhung=.25);v=toa(nt);x=nh_(nt,toa(nt,(1,1,.12)),190,2);n=nh_(nt,v,5,5);n2=nh_(nt,v,170,2);cao=nut(nt,'ShaderNodeAttribute',attribute_name='nep').outputs['Fac'];c=dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',n,.55),toan(nt,'MULTIPLY',cao,.5)),[(.2,'#2b3a50'),(.5,'#47596f'),(.85,'#7d8fa2')]);c=nhan_mau(nt,c,dai_mau(nt,toan(nt,'ADD',toan(nt,'MULTIPLY',x,.6),toan(nt,'MULTIPLY',n2,.6)),[(.25,'#8f97a4'),(.8,'#ffffff')]),.75);nt.links.new(c,b.inputs['Base Color']);go_ghe(nt,b,toan(nt,'ADD',x,n2),.5,.003)
     m['lai'],b,nt=vl('lai_quan',nham=.9);v=toa(nt);n2=nh_(nt,v,150,2);nt.links.new(dai_mau(nt,n2,[(.3,'#7c8c9d'),(.7,'#aeb9c3')]),b.inputs['Base Color']);go_ghe(nt,b,n2,.6,.003)
     m['chi'],b,nt=vl('chi',mau='#c08a4e',nham=.8)
@@ -109,7 +109,7 @@ class BeDe(NhanVat):
         for q in(1,-1):p=tren_dau(q*.186,1.555);mat_.append(Mat(p+A(-q*.014,.092,0),.124,A(q*.30,-1,.02),ben=q,mo_tren=50,mo_duoi=-40,nham=-24))
         MAT_[:]=[M.E for M in mat_];d=s.dm=DauMieng(dau_sdf,T_,A(0,-.56,-.150),c=.190,ban_le=A(0,.02,1.42),cong=-.030,day_moi=.003);V=d.V0;n=d.nmat
         # rãnh mũi xuống miệng
-        self_r=lambda P:np.exp(-(P[:,0]/.0085)**2)*ss(1.345,1.365,P[:,2])*ss(1.435,1.41,P[:,2])*(P[:,1]<-.4)
+        self_r=lambda P:np.exp(-(P[:,0]/.0085)**2)*ss(1.318,1.332,P[:,2])*ss(1.435,1.41,P[:,2])*(P[:,1]<-.4)
         # hốc mắt: lùi da vào quanh cầu
         C=np.tile(KEM,(len(V),1))
         def mau(P):
@@ -125,7 +125,7 @@ class BeDe(NhanVat):
         def dai(P):
             x,y,z=P.T;f=.019+.050*ss(-.16,.08,y)+.012*ss(1.36,1.22,z)+.030*ss(1.70,1.84,z);f=f+.022*ss(.30,.42,np.abs(x))*ss(1.62,1.40,z)
             mg=np.linalg.norm((P-A(0,-.50,1.35))*A(1,.8,1.15),axis=1);f=f*(1-.95*self_r(P));f=mix(f,.013,ss(.22,.10,mg)*(y<-.2));f=f*ss(-.004,.005,mui_sdf(P))
-            for M in mat_:q=(P-M.E)@M.R;h=np.hypot(q[:,0],q[:,1])/M.r;b=mix(.74,.83,ss(-.3,.3,q[:,1]/M.r));f=f*np.where(q[:,2]>-.05,ss(b+.08,b+.48,h)*.60+.40*ss(b,b+.05,h),1)
+            for M in mat_:q=(P-M.E)@M.R;h=np.hypot(q[:,0],q[:,1])/M.r;b=mix(.74,.83,ss(-.3,.3,q[:,1]/M.r));f=f*np.where(q[:,2]>-.05,ss(b+.12,b+.48,h)*.60+.40*ss(b+.07,b+.13,h),1)
             return f
         # không mọc lông trên môi
         rm=np.r_[d.r*.5,np.zeros(len(L.V0)-n)]
@@ -167,7 +167,7 @@ class BeDe(NhanVat):
                 for _ in range(3):W=(lambda d:W-d)(np.stack([0*C[:,0],dd_:=.004-dau_sdf(C),0*C[:,0]],1));C=C-np.stack([0*dd_,dd_,0*dd_],1)
                 return W
             Y.bien=bien;s.gan(Y,'dau')
-            if muc:s.them_long(Y,dai=.030,day=300000,chai=lambda P,N,q=q:np.stack([0*P[:,0]+q*1.,0*P[:,0],.25+0*P[:,0]],1),mau=lambda P:np.tile(NAU,(len(P),1)),muc=muc,hat=9+q,lon=3000,chum=.5,nga=.92,bk=.0010,n=5)
+            if muc:s.them_long(Y,dai=.024,day=420000,chai=lambda P,N,q=q:np.stack([0*P[:,0]+q*1.,0*P[:,0],.25+0*P[:,0]],1),mau=lambda P:np.tile(NAU,(len(P),1)),muc=muc,hat=9+q,lon=3000,chum=.5,nga=.95,bk=.0007,n=5)
         # mũi
         V,F=luoi_sdf(mui_sdf,(-.1,-.6,1.35),(.1,-.44,1.51),.005);N=Luoi('mui',V,F,m['mui']);N.bien=lambda p,V=V:V+A(0,-.018*p['mieng'][2],.016*p['mieng'][0]+.006*p['cuoi']);s.gan(N,'dau')
         # răng trên, lưỡi
@@ -222,11 +222,11 @@ class BeDe(NhanVat):
             u=chuan(J['cotay'+e]-J['khuyu'+e]);dai_bo('bo_tay'+e,J['cotay'+e]-u*.020,u,.068,.068,.062,.016,'tay2'+e,m['bo'],30)
         s.non_(muc)
         # chữ GOAT thêu nổi, ôm theo ngực
-        ft=bpy.data.fonts.load(CHU);cu=bpy.data.curves.new('goat','FONT');cu.body='GOAT';cu.font=ft;cu.size=.150;cu.align_x='CENTER';cu.extrude=.006;cu.bevel_depth=.003;cu.bevel_resolution=2;o=bpy.data.objects.new('goat',cu);bpy.context.scene.collection.objects.link(o)
+        ft=bpy.data.fonts.load(CHU);cu=bpy.data.curves.new('goat','FONT');cu.body='GOAT';cu.font=ft;cu.size=.150;cu.align_x='CENTER';cu.extrude=.0022;cu.bevel_depth=.0014;cu.bevel_resolution=2;o=bpy.data.objects.new('goat',cu);bpy.context.scene.collection.objects.link(o)
         md=o.modifiers.new('r','REMESH');md.mode='VOXEL';md.voxel_size=.0032;bpy.context.view_layer.update();me=o.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh();me.calc_loop_triangles();P=np.zeros(len(me.vertices)*3);me.vertices.foreach_get('co',P);P=P.reshape(-1,3);T=np.zeros(len(me.loop_triangles)*3,'i4');me.loop_triangles.foreach_get('vertices',T);T=T.reshape(-1,3);bpy.data.objects.remove(o)
         from scipy.spatial import cKDTree
-        x=P[:,0];z=P[:,1]+.800;Vt=Va[(Va[:,1]<-.05)&(np.abs(Va[:,0])<.30)];k,i=cKDTree(Vt[:,[0,2]]).query(np.c_[x,z],k=6);w=1/(k+.004);w/=w.sum(1,keepdims=True);y=(Vt[:,1][i]*w).sum(1);V=np.stack([x,y-P[:,2]-.004,z],1);_,i=cKDTree(Va).query(V,k=5);s.gan(Luoi('chu',V,T,m['chu']),{b:w_[i].mean(1) for b,w_ in s.Wao.items()})
-        if muc==2:s.them_long(s.ao,dai=.0045,day=70000,chai=lambda P,N:np.tile(A(0,0,-1),(len(P),1)),mau=lambda P:np.tile(lin('#1c1a1f'),(len(P),1)),muc=1,hat=70,lon=200,chum=.0,nga=.7,xu=.5,bk=.0004,n=4)
+        P=P*A(.86,1.22,1);x=P[:,0];z=P[:,1]+.782;Vt=Va[(Va[:,1]<-.05)&(np.abs(Va[:,0])<.30)];k,i=cKDTree(Vt[:,[0,2]]).query(np.c_[x,z],k=6);w=1/(k+.004);w/=w.sum(1,keepdims=True);y=(Vt[:,1][i]*w).sum(1);V=np.stack([x,y-P[:,2]-.0035,z],1);_,i=cKDTree(Va).query(V,k=5);s.gan(Luoi('chu',V,T,m['chu']),{b:w_[i].mean(1) for b,w_ in s.Wao.items()})
+        if muc==2:s.them_long(s.ao,dai=.0050,day=190000,chai=lambda P,N:np.tile(A(0,0,-1),(len(P),1)),mau=lambda P:np.tile(lin('#2a272c'),(len(P),1)),muc=1,hat=70,lon=200,chum=.0,nga=.8,xu=.5,bk=.00042,n=4)
         # quần
         f=quan_sdf;V,F=luoi_sdf(f,(-.54,-.36,.04),(.54,.36,.74),.0115);N=huong_sdf(f,V);V=V+N*nep_quan(V)[:,None];N=phap(V,F);n_=-gu(V,F,N);W=trong_so(V,[('hong',(0,0,.60),(0,0,.68),.27),*[x for e,q in(('T',1),('P',-1)) for x in(('chan1'+e,J['hang'+e]+A(0,0,-.03),J['goi'+e],.17),('chan2'+e,J['goi'+e],J['mat'+e],.18))]],6);Q=s.gan(Luoi('quan',V,F,m['quan'],nep=.5+cl(n_*14,-.5,.5)),W);k=0
         # đường may: sườn ngoài (gờ + hai hàng chỉ), túi trước, đường trước giữa
