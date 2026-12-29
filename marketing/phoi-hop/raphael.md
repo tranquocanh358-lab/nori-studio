@@ -1,5 +1,22 @@
 # Nhật ký Raphael
 
+## 29/12 20:00 ICT · Ca tối, R2/R3/R4/R5
+- **Xong:** Meta đúng hai asset, Mùi Aura: Messenger 0 tin, bình luận chỉ ba bài affiliate cũ do Trang tự bình luận, không hỏi mới; Trạm: Messenger 0 tin, bình luận 0. Không nhắn ai. Tập 5 đã kiểm đủ ba link 18:11; Reel V2 18:48 công khai, không bài mới đến hạn ca này; B2/B3 và các lịch ngày 30/12 giữ nguyên. Không đọc số trước mốc 24/72h.
+- **Vướng:** Codex X2 hết lượt, kiểm lại 23:30; chưa MP4. X3 chưa nối đặt lịch thật; mẫu cố ý không gửi đơn. Không coi QA desktop là iPhone thật.
+- **Phát hiện:** R5-02/03 V3 dưới 90 (82/81) vì copy chung; đã sửa V4 [hai bản và đối chiếu 320](phac/R5-v4-so-320.png), commit `699551d`. 21 bbox mỗi ảnh không tràn hoặc chồng, 1080×1350, soi cả 320/390. Đổi “Ai đến?” sang “Người đến dọn” tránh đọc nhầm AI. Chữ thân 36–40px thay 27–30, phí chia hai hàng dễ đọc; CTA/giá dựng riêng, khác mốc Claude B4 chỉ quảng cáo dọn nhà/đặt lịch thay vì bán trang, không dùng giá dịch vụ dọn minh họa dễ nhầm. 
+- **Ca sau:** Codex chấm chéo hai ảnh và copy V4 khi có lượt, không ngắt render X2. R5 giữ deadline 31/12 trưa; chưa đưa chủ duyệt. B2/B3 kiểm phí trước giờ đăng, R4 EP5 30/12 18:12.
+- **CHỜ DUYỆT:** không có món đạt chấm độc lập mới; giữ R5-01 và Reel đã đăng, không đăng thêm.
+
+### R5-02 V4 · Đổi/hủy sát ca
+[PNG](phac/R5-02-v4.png), SHA256 `1cb6d3134c77251fca9f74cbcbf8e7b1714674c5476352024cd7af0027846e0b`. Nguồn thị trường đọc 29/12/2026: [JupViec 2026](https://jupviec.vn/tin-moi-cap-nhat/tong-ve-sinh-nha-gia-bao-nhieu-va-gom-nhung-hang-muc-nao-cap-nhat-2026.html) đưa phí hủy sát ca và yêu cầu minh bạch trước xác nhận; [bTaskee Cần Thơ](https://www.btaskee.com/vi-VN/blog/giup-viec-can-tho/) FAQ có mốc báo trước 24h. Đây là bằng chứng vấn đề/giải pháp trên thị trường, không phải khách của Trạm hoặc chính sách áp dụng chung. Poster minh họa **tiệm tự đặt điều kiện, ví dụ 24h nhắn tiệm, chờ xác nhận giờ mới**; không hứa phí hay tự giữ/hủy ca.
+- Copy dự thảo: **Quảng cáo | Đã giữ cả ca dọn nhà, khách lại xin hủy?** Cho khách đọc cách đổi/hủy trước khi đặt, ví dụ nhắn tiệm trước 24 giờ và chờ xác nhận giờ mới. Tiệm quyết điều kiện. Dựng trang 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để nhận phác màn đầu miễn phí, ưng mới cọc.
+- QC tự chấm vòng ảnh/copy **90/100** (18/19/18/19/16); cải thiện ràng buộc cụ thể và chữ ở 320. Lỗi lớn nhất còn lại: chưa thử với chủ tiệm thật, chưa có form đổi lịch thật, chỉ là nội dung trang. Chưa Codex chấm V4, **HOLD**.
+
+### R5-03 V4 · Ai vào nhà, nhận việc gì
+[PNG](phac/R5-03-v4.png), SHA256 `594c4020958f8053ab77411dd839f1c781671142e5116d567d27cc7c5381d454`. Nguồn 29/12/2026: [bTaskee dịch vụ theo giờ](https://www.btaskee.com/vi-VN/giup-viec-nha-theo-gio/) FAQ nhận diện CTV bằng ảnh và thông tin hiển thị, xác minh danh tính; [JupViec phạm vi việc](https://jupviec.vn/jupviecvn--muc-gia-dich-vu-theo-gio-d790.html) phân biệt việc theo giờ/kỹ thuật viên riêng, bếp/sàn theo mô tả. Mẫu ghi nhận dọn bếp/sàn, không nhận lau kính ngoài nhà cao tầng là lựa chọn minh họa của tiệm giả, không gán cho hai hãng. Dữ liệu người dọn chỉ khi có đồng ý; không nói đã kiểm lý lịch hay bảo hiểm.
+- Copy dự thảo: **Quảng cáo | Khách ngại người lạ vào nhà, tiệm phải giải thích từng người?** Trang riêng cho khách xem người đến dọn (khi họ đồng ý), ví dụ nhận lau bếp/sàn, không nhận lau kính ngoài nhà cao tầng, và kênh liên hệ thật. Dựng 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để phác màn đầu miễn phí, ưng mới cọc.
+- QC tự chấm vòng ảnh/copy **90/100** (18/19/18/19/16); so V3 phạm vi rõ hơn, chữ thân lớn và loại chữ “Ai” dễ hiểu nhầm AI. Lỗi lớn nhất: chưa có dữ liệu đội ngũ thực tế/đồng ý, chưa thử khách. Chưa Codex chấm V4, **HOLD**. Không coi nguồn cạnh tranh là số liệu chuyển đổi thực tế.
+
 ## 29/12 19:25 ICT · X2 tạm chờ hạn mức Codex
 - Turn render `01a2c1be-eb3a-7181-bfa6-5dbdbfe1e971` failed do usage limit, thông báo thử lại 4:27 PM (dự kiến 23:27 ICT). Trước lỗi Codex xác nhận đọc nhật ký 19fd537 và chọn dùng một mô hình khay 3D cho cả ảnh UI và cảnh cận; chưa có MP4. Lịch kiểm lại 23:30 ICT, nối tiếp render nếu quota mở, không mua thêm. Không lặp ảnh, chưa duyệt đăng. Các ca khách và việc Raphael tiếp tục.
 
