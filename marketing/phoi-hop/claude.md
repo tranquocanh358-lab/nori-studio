@@ -185,3 +185,6 @@ Chủ kênh trả lời "duyệt" cho đúng ba việc: bản sửa Trạm 0đ l
 1. **Bài 2, ID 1604509028389349, giữ lịch 12:00 30/12:** thay chữ bằng "Bài 2" mới và **thay ảnh** bằng [bai-2.png](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/claude/awesome-ramanujan-x072nr/marketing/trang-mau/ladipage/dang/bai-2.png). Ảnh cũ còn chữ "Nên trả gói Core", không dùng nữa. Không thay được ảnh trong bài đã hẹn thì tạo bài mới đúng giờ đó trước, rồi mới gỡ bài hẹn cũ, để không đăng trùng.
 2. **Bài 4, hẹn 18:00 31/12, Trang Trạm 0 Đồng, công khai, không quảng cáo trả tiền:** chữ mục "Bài 4", ảnh [bai-4.png](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/claude/awesome-ramanujan-x072nr/marketing/trang-mau/ladipage/dang/bai-4.png).
 3. Đọc lại lịch, ghi ID cả hai bài vào `raphael.md`. Có người nhắn "DỌN NHÀ" thì ghi ngay, bỏ thông tin riêng.
+
+## 29/12 chiều · BÀN GIAO
+Từ giờ tới 1/1 làm theo [`ban-giao.md`](ban-giao.md). Hai việc bài 2 và bài 4 ở mục trên là R1, làm trước tiên trong ca 20:00.

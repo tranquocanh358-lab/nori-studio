@@ -1,0 +1,15 @@
+{
+ "ten": "Tiệm Ví Dụ",
+ "khu_vuc": "Dọn nhà tại Cần Thơ",
+ "tieu_de": ["Dọn nhà trước Tết,", "báo giá trong ngày"],
+ "loi": "Căn hộ từ 900.000đ, nhà 2 tầng từ 1.700.000đ. Gửi video nhà qua Zalo, tụi mình báo giá.",
+ "nut": "Đặt lịch dọn nhà",
+ "mau": "troi",
+ "gia": [["Căn hộ", "2 người, 4 tiếng", "900.000đ"], ["Nhà 2 tầng", "3 người, 7 tiếng", "1.700.000đ"]],
+ "gom": "Dụng cụ và hóa chất.",
+ "them": [["Rửa máy lạnh", "180.000đ/máy"]],
+ "viec": [["bep", "Bếp", ["Tẩy dầu mỡ bếp nấu", "Lau tủ bếp", "Lau sàn"]], ["tam", "Nhà tắm", ["Cọ bồn cầu", "Tẩy cặn vôi vách kính"]]],
+ "khong_nhan": ["Lau kính mặt ngoài nhà cao tầng"],
+ "cac_buoc": ["Tụi mình gọi lại trong ngày.", "Bạn gửi video nhà, tụi mình báo giá."],
+ "hoi": [["Tôi phải chuẩn bị gì?", "Cất đồ quý, để sẵn điện nước."]]
+}

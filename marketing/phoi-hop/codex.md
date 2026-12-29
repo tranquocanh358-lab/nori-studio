@@ -1,3 +1,5 @@
+> **29/12 chiều: hàng việc mới nằm ở `ban-giao.md` (X1, X2, X3). C1 tới C4 dưới đây dừng, giữ để tra cứu.**
+
 # Việc của Codex
 
 Vai: **thợ code làm ra đường bán hàng**. Claude giao, chấm, xin chủ kênh duyệt rồi mới đưa lên mạng. Raphael canh khách, đăng bài. Xong việc nào ghi dòng nộp vào `codex-so.md` trên nhánh của bạn.

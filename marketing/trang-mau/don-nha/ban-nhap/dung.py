@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Dựng trang nháp dọn nhà cho một khách, chỉ cần Python có sẵn.
+python3 dung.py khach.json <thư mục ra>     ra index.html, ảnh, và man-dau.png nếu máy có Playwright.
+Không có Playwright: mở index.html trong trình duyệt, cỡ 390x844, rồi chụp màn hình.
+Chỉ ghi điều khách đã nói. Mục nào không có trong file khách thì trang tự bỏ mục đó, không điền thay."""
+import html,json,os,re,shutil,subprocess,sys
+G=os.path.dirname(os.path.abspath(__file__));GOC=os.path.dirname(G)
+MAU={'vang':('#F7C643','#2B1916','#CB1F34','#CFE6E5'),'xanh':('#BFE3D6','#10312A','#0E6B52','#F6EBCB'),'troi':('#BBDDF2','#10283A','#0F5C96','#FBE9C6'),'hong':('#F8C9C4','#3A1418','#B3233F','#E3ECDD'),'kem':('#F1E4C8','#2C2116','#A4401C','#D9E6E0')}
+e=lambda s:html.escape(str(s).strip(),quote=True)
+def loi(s):sys.exit('CHƯA DỰNG: '+s)
+def cat(s,lop):
+    m=re.search(r'\n<section class="%s".*?</section>\n'%lop,s,re.S);return s.replace(m.group(0),'\n')
+def thay(s,lop,moi):
+    m=re.search(r'<section class="%s".*?</section>'%lop,s,re.S);return s.replace(m.group(0),moi)
+def main(f,ra):
+    k=json.load(open(f,encoding='utf-8'))
+    for x in('ten','khu_vuc','tieu_de','loi'):
+        if not k.get(x):loi('thiếu "%s"'%x)
+    for x,n in(('ten',22),('khu_vuc',24),('loi',190)):
+        if len(k[x])>n:loi('"%s" dài %d chữ cái, tối đa %d'%(x,len(k[x]),n))
+    d=k['tieu_de'] if isinstance(k['tieu_de'],list) else [k['tieu_de']]
+    if len(d)>2 or max(map(len,d))>20:loi('"tieu_de" tối đa 2 dòng, mỗi dòng 20 chữ cái')
+    if k.get('mau','vang') not in MAU:loi('"mau" chọn một trong: '+', '.join(MAU))
+    r=os.path.abspath(ra)
+    kho=os.path.abspath(os.path.join(GOC,'../../..'))
+    if (r+os.sep).startswith(kho+os.sep) and '/rieng/' not in r+'/':loi('kho này công khai. Đặt thư mục ra ở ngoài kho, hoặc trong một thư mục tên "rieng"')
+    s=open(os.path.join(GOC,'index.html'),encoding='utf-8').read()
+    a,b,c,n=MAU[k.get('mau','vang')]
+    s=re.sub(r':root\{[^}]*\}',':root{--nghe:%s;--bac:%s;--men:#FFFFFF;--dam:%s;--chu:%s;--do:%s;--vach:%s;--ngoc:%s}'%(a,n,b,b,c,c,c),s,count=1)
+    s=s.replace('.nut:hover{background:#A9172B}','').replace('.khong{background:#A9182B','.khong{background:var(--dam)').replace('#CF6A76','rgba(255,255,255,.35)')
+    n=max(map(len,d));s=s.replace('</style>','%s</style>'%('.nut:hover{filter:brightness(.9)}.ten{flex-wrap:wrap;gap:2px 16px}.ten *{white-space:nowrap}.mo h1{--co:'+('%.2fvw'%(155/n) if n>15 else '9.7vw')+'}@media(min-width:1101px){.mo .hai img{border-radius:22px}}@media(max-width:640px){.mo .hai{padding-bottom:0}.mo h1{font-size:min(38px,var(--co))}}'),1)
+    ten,kv,nut=e(k['ten']),e(k['khu_vuc']),e(k.get('nut','Đặt lịch dọn nhà'))
+    s=re.sub(r'<title>.*?</title>','<title>%s, %s</title>'%(ten,kv),s);s=re.sub(r'(<meta name="description" content=")[^"]*',lambda m:m.group(1)+e(k['loi']),s)
+    s=thay(s,'mo','''<section class="mo"><div class="khung"><div class="ten"><b>%s</b><span>%s</span></div><div class="hai"><div><h1>%s</h1><p class="loi">%s</p><a class="nut" href="#dat-lich">%s</a></div><img src="nha.jpg" alt="Nhà ống hai tầng cắt lớp, thấy từng phòng" width="1520" height="1330"></div></div></section>'''%(ten,kv,' <br>'.join(map(e,d)),e(k['loi']),nut))
+    if k.get('gia'):
+        h=''.join('<div class="hang"><b>%s</b><span class="cong">%s</span><span class="so">%s</span></div>'%tuple(map(e,x)) for x in k['gia'])
+        t=''
+        if k.get('gom'):t+='<div><h3>Đã nằm trong giá</h3><p>%s</p></div>'%e(k['gom'])
+        if k.get('them'):t+='<div><h3>Tính thêm khi bạn đặt</h3><ul>%s</ul></div>'%''.join('<li><span>%s</span><b>%s</b></li>'%tuple(map(e,x)) for x in k['them'])
+        s=thay(s,'gia','<section class="gia"><div class="khung"><h2>Bảng giá</h2><div class="bang">%s</div>%s<a class="nut" href="#dat-lich">%s</a></div></section>'%(h,'<div class="them">%s</div>'%t if t else '',nut))
+    else:s=cat(s,'gia')
+    for x in('xo','ngay','hua'):s=cat(s,x)
+    if k.get('viec'):
+        P={'bep':('bep-sau.jpg','Góc bếp sạch sau khi dọn'),'tam':('nha-tam.jpg','Phòng tắm ốp gạch hồng'),'khach':('phong-khach.jpg','Phòng khách lát gạch bông'),'ngu':('phong-ngu.jpg','Phòng ngủ sàn gỗ')};o=''
+        for i,(ph,td,ds) in enumerate(k['viec']):
+            if ph not in P:loi('phòng "%s" phải là: %s'%(ph,', '.join(P)))
+            o+='<div class="khu a"><img class="o" src="%s" alt="%s" width="1300" height="1040"><div><h3>%s</h3><ul class="viec" style="--m:var(--do)">%s</ul></div></div>'%(P[ph][0],P[ph][1],e(td),''.join('<li><i></i>%s</li>'%e(v) for v in ds))
+        s=thay(s,'phong','<section class="phong"><div class="khung"><h2>Từng phòng được làm những gì</h2>%s<p class="minh">Hình trong trang là hình dựng để minh họa.</p></div></section>'%o)
+    else:s=cat(s,'phong')
+    s=thay(s,'khong','<section class="khong"><div class="khung"><div><h2>Những việc tụi mình không nhận</h2></div><ul>%s</ul></div></section>'%''.join('<li>%s</li>'%e(x) for x in k['khong_nhan'])) if k.get('khong_nhan') else cat(s,'khong')
+    b3=''.join('<li><span class="so">%d</span><span>%s</span></li>'%(i+1,e(x)) for i,x in enumerate(k.get('cac_buoc',[])))
+    loai=''.join('<option>%s</option>'%e(x[0]) for x in k.get('gia',[]))
+    chon='<label for="nha">Loại nhà</label><select id="nha" name="loai_nha" required><option value="" disabled selected>Chọn loại nhà</option>%s<option>Nhà khác</option></select>'%loai if loai else ''
+    s=thay(s,'dat','<section class="dat" id="dat-lich"><div class="khung"><div><h2>Để lại số, tụi mình gọi lại</h2>%s</div><div><form><label for="ten">Tên bạn</label><input id="ten" name="name" type="text" autocomplete="name" required><label for="sdt">Số điện thoại</label><input id="sdt" name="phone" type="tel" autocomplete="tel" required>%s<button class="nut" type="submit">%s</button></form><p class="luuy" id="nhap">Bản nháp, ô này chưa gửi đi đâu.</p></div></div></section>'%('<ol>%s</ol>'%b3 if b3 else '',chon,nut))
+    s=thay(s,'hoi','<section class="hoi"><div class="khung"><h2>Hỏi trước cho yên tâm</h2><div class="ds">%s</div></div></section>'%''.join('<details><summary>%s</summary><p>%s</p></details>'%tuple(map(e,x)) for x in k['hoi'])) if k.get('hoi') else cat(s,'hoi')
+    s=re.sub(r'<footer.*?</footer>','<footer class="chan"><div class="khung"><p>%s, %s. Bản nháp do Trạm 0 Đồng dựng.</p></div></footer><script>document.querySelector("form").addEventListener("submit",function(v){v.preventDefault();document.getElementById("nhap").textContent="Bản nháp: ô này chưa gửi đi đâu, chưa có đơn nào được ghi."})</script>'%(ten,kv),s,flags=re.S)
+    s=s.replace('<body>','<body><div style="background:var(--dam);color:#fff;font-weight:700;font-size:15px;padding:9px 20px">Bản nháp xem trước, chưa chạy thật</div>',1)
+    if 'Ba Xô' in s or 'Đà Nẵng' in s and 'Đà Nẵng' not in json.dumps(k,ensure_ascii=False):loi('còn sót chữ của trang mẫu')
+    os.makedirs(r,exist_ok=True)
+    for i in set(re.findall(r'src="([\w-]+\.jpg)"',s)):shutil.copy(os.path.join(GOC,i),r)
+    p=os.path.join(r,'index.html');open(p,'w',encoding='utf-8').write(s);print('XONG',p)
+    j="const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:390,height:844},deviceScaleFactor:3});await p.goto('file://'+process.argv[1]);await p.waitForTimeout(900);const t=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);if(t>0)console.log('TRÀN NGANG',t);await p.screenshot({path:process.argv[2]});await p.screenshot({path:process.argv[2].replace('man-dau','ca-trang'),fullPage:true});await b.close()})()"
+    try:
+        q=subprocess.run(['node','-e',j,p,os.path.join(r,'man-dau.png')],capture_output=True,text=True,timeout=60);print(q.stdout.strip() or ('ẢNH '+os.path.join(r,'man-dau.png') if q.returncode==0 else 'Không chụp được, mở index.html rồi chụp tay'))
+    except Exception:print('Không chụp được, mở index.html rồi chụp tay')
+if __name__=='__main__':
+    if len(sys.argv)!=3:sys.exit(__doc__)
+    main(*sys.argv[1:])
