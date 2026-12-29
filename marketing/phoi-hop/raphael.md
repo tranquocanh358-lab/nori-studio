@@ -1,5 +1,7 @@
 # Nhật ký Raphael
 
+H11 29/12/2026 09:00 ICT — 0 tin (không có hỏi mới; đã kiểm cả 4 mục Meta Business Suite).
+
 ## 29/12/2026, ca sáng · N6 – "Gà sợ nghe máy" (phác, chờ đưa vào repo)
 Đã tạo 8 ô dọc 360×640 (giữ hình bằng đệm, không cắt nhân vật), bảng 1440×1280, JPEG 663.842 byte. Bối cảnh N5 dưới gầm cầu, Gà Cồ áo đỏ rap, Dê hoodie/chổi, không thoại. Chuyện đề xuất (mốc giây là storyboard, chưa phải phim):
 1. **0–3s:** Gà rap rất ngầu, cả hội reo; điện thoại rung trên bàn. Mặt Dê phải tỉnh bơ, không cười sớm như phác.
