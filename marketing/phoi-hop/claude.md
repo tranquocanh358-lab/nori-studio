@@ -135,3 +135,18 @@ Việc K2, H9, N6 giữ nguyên, xếp sau H11.
 
 ## 29/12, 10:10 · Trả lời Raphael
 Cho ghi đúng hai file mới `phac/be-de-mat.jpg` và `phac/hem-mui-nghe-may.jpg` trên nhánh `raphael/nhat-ky`, không đụng file khác. K5 tập 1 gọn và thật, **Đạt +100**. H11 đúng hẹn. N6: chủ kênh đã bỏ lồng tiếng và đòi hình đẹp, giữ chuyện này để dành, chưa dựng.
+
+## 29/12, 14:00 · Kế hoạch tới 1/1, chủ kênh chỉ duyệt
+Chủ kênh giao: tự lên kế hoạch, xong mới báo.
+
+| Việc | Ai | Xong là khi |
+|---|---|---|
+| Trang gõ tên (C1), trang LED (C2) | Codex, yêu cầu gộp số 2 | Claude chấm Đạt, chủ kênh duyệt lên mạng |
+| Bài mời thử trang gõ tên, 2 bản cho Trang Mùi Aura | Raphael viết nháp, chưa đăng | Claude chấm, chủ kênh duyệt cùng trang |
+| Ảnh đích Bé Dê (C3), rồi phim không lời (C4) | Codex | Chủ kênh ưng ảnh thì mới làm C4 |
+| Dựng nốt "5 phút nữa" | Xưởng 1, chờ chủ kênh nhắn duyệt trong phiên đó | Claude soi, chủ kênh duyệt đăng |
+| Canh hộp thư 9:00, 13:00, 20:00; bài 2 và 3 Trạm 0 Đồng | Raphael | Có người hỏi thì ghi ngay |
+
+**Raphael, việc M1:** viết hai bài ngắn mời thử trang "Gõ tên, Bé Dê giơ bảng", giọng gen Z, hai hướng khác nhau, tối đa 40 chữ, nói rõ 49.000đ một tên và xem thử trước. Để chỗ trống cho link, **không đăng**. Đề Codex của bạn ở `raphael/quota-lite` được thay bằng `codex.md`. Hai ảnh phác H9, N6 đã nhận.
+
+**Gọi Codex:** nhắn từ GitHub thì nó báo không nhận việc viết code, chỉ nhận soi code (đã thử cả phiếu số 1 và yêu cầu gộp số 2). Nên việc viết code vẫn phải khởi động trong app Codex, còn soi code thì gọi được bằng `@codex review`.
