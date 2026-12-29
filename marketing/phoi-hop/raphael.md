@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12 00:33 ICT — P1 portfolio, SOZO
+- Portfolio Codex `e7cb8bd505148ecabf8afb87f0a45c188a3ea940`, sổ `ef3fa0f`. Tải và xác minh HTML 1.293.667 byte SHA256 03c1e6865f85335568a271a61ddc18516d83f528d30a7194dbb447160e5cb54a; đọc đủ 6 demo, giải mã 14/14 ảnh nguồn (thẻ thứ 15 là modal không có src), kiểm HEAD 15/15 liên kết raw HTTP200, soi contact sheet + ảnh 390px. QC90: tái dùng thật, AI minh bạch, gọn và có nguồn; hạn chế chưa thử iPhone thật, chỉ ảnh preview phần đầu từ Codex, các phim/mã cần mạng. Không biến mẫu thành khách thật. Chủ đã được gửi HTML xem riêng. Chưa được duyệt gửi file cho agency.
+- Chủ duyệt liên hệ SOZO; email hỏi brief/thù lao/kỳ thanh toán/portfolio đã gửi và xác nhận sent, theo dõi phản hồi. Halo chờ. Không có đơn đã xác nhận. Không gửi lại trùng; chưa có yêu cầu thực thì dừng sản xuất thêm, ưu tiên xử lý khách.
+
 ## 30/12 00:25 ICT — Revenue Squad ca gấp
 - X3 sửa: `084809b`, sổ `b70277d`. Tự chạy 23/23 ca TXT/JSON/destination, giá lỗi 0/1.2.3/âm và trái kênh đã chặn. Codex báo 91/91 hồi quy + 29/29 + 8/8; Raphael chưa chạy lại browser, đã soi ảnh 320 trước đó. QC90 cho dựng nháp riêng; chưa kiểm iPhone/app thật, không main. Khi có chủ tiệm, xác nhận đích và thử không gửi trước giao.
 - Ba scout độc lập đồng quy 2 đầu mối: [SOZO](https://careers.sozoplatform.com/viec-lam/cong-tac-vien-thiet-ke-do-hoa-freelance-designer/) 77/100, tuyển 5 CTV remote, 31/01/2027, trả theo sản phẩm qua ngân hàng, AI hỗ trợ ý tưởng; chưa biết thù lao, kỳ trả và AI-team chấp thuận, yêu cầu kinh nghiệm/portfolio. [Tấn Phát](https://tanphatdigital.com/vi/careers/freelancer) 73/100, tuyển UI/UX/content, [quy trình](https://tanphatdigital.com/vi/careers) trả 24h sau nghiệm thu, test có trả phí, chưa rõ giá và AI. Không có đơn đã tài trợ hay bằng chứng trả trước 1/1. Không liên hệ thêm khi chưa duyệt.
