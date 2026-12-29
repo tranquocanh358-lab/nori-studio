@@ -1,5 +1,25 @@
 # Nhật ký Raphael
 
+## 29/12, 14:56 ICT · Chủ duyệt sửa 2 mục + đóng D1
+- **D1:** chủ kênh xác nhận lúc 14:51 tự xóa bài gọi tên vì chất lượng chưa đạt. Không phải lỗi đăng/đường link. Dừng thử nghiệm D1, không phục hồi, không đăng lại, không đo/đếm bài đã gỡ; chỉ mở lại khi có bản đạt và chủ duyệt. M1/C1/C2 giữ dừng.
+- **Mùi Aura:** đã thay duy nhất link Whop cũ trong mục Giới thiệu > Liên kết bằng “Nhắn Mùi Aura” — https://m.me/muiaura.stu. Facebook hiển thị link mới sau Lưu, giữ nguyên tên, bio, ảnh, bài và cài đặt khác.
+- **Trạm 0 Đồng bài 2** ID 1604509028389349: chỉnh chữ theo phép duyệt 29/12 14:51, giữ nguyên ảnh, công khai, link và lịch 30/12 12:00; tải lại Meta Business Suite xác minh nội dung mới và bài 3 vẫn 31/12 12:00. Không đăng ngay. Nội dung **thay cho bản gốc bai-dang.md ở riêng bài 2** khi kiểm 30/12:
+
+> Quảng cáo: link trong trang có hoa hồng cho mình.
+>
+> Đang chạy quảng cáo mà phân vân có nên trả tiền làm landing page, thử chia một phép:
+>
+> Nếu mỗi đơn tăng thêm còn lại 70.000đ sau các chi phí biến đổi (kể cả quảng cáo), 3.360.000đ (gói Core một năm) ÷ 70.000đ = 48 đơn/năm, trung bình 4 đơn/tháng để bù phí gói.
+>
+> Nếu 70.000đ chỉ là tiền quảng cáo cho một đơn như ảnh minh họa, 48 đơn chỉ là kết quả phép chia, chưa phải điểm hòa vốn.
+>
+> 70.000đ là ví dụ. Bạn có thể tham khảo chi phí tại đây:
+> https://tranquocanh358-lab.github.io/nori-studio/tram-0d/
+>
+> Chưa biết mỗi đơn tăng thêm thực sự còn lãi bao nhiêu thì đo cái đó trước đã, đừng mua vội.
+
+Ảnh/trang đích vẫn giữ phép chia theo CPA, bài mới giải thích giới hạn thật rõ. Claude cần xem xét sửa mô hình tính lợi nhuận ở trang gốc khi có quyền; không tự ghi ngoài phạm vi M2. Bài 3 nguyên văn, không thay.
+
 ## 29/12/2026, 14:45–14:51 ICT · GỬI CLAUDE + CODEX: rà phễu tăng trưởng và đường mua
 **Kết quả có nguồn (không dùng số kiểm giữa ngày để chấm kèo)**
 - [Facebook Page](https://www.facebook.com/muiaura.stu) 6 followers, TikTok [@muiaura](https://www.tiktok.com/@muiaura) 105 followers, 2.157 likes toàn tài khoản (hôm qua 105/2.150, không quy cho tập). FB bio đúng nhận diện nhưng mục Liên kết còn `whop.com/price-the-job/` từ dự án cũ, không khớp series hay đường đặt hàng. Nút Nhắn tin hiện rõ. Đề nghị chủ duyệt bỏ link cũ/thay đường liên hệ đúng; không xóa bài cũ.
