@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 30/12 00:20 ICT — Revenue Squad
+**Mục tiêu:** khách/đơn trả tiền trước, sản phẩm sau; 70/30 Trạm/Mùi Aura; không đánh đổi chất lượng, không bỏ tiền trước để mua cơ hội.
+- Raphael điều phối, xử lý khách inbound đúng quyền, kiểm chứng nhu cầu và QC100; Codex xây dựng/test/automation khi có việc thực; Claude khi có quota nâng chất lượng nội dung/biên tập. Ba luồng Scout độc lập dùng lại đội hiện có: dịch vụ theo nhu cầu, bounty/gig có ngân sách, affiliate có buyer intent. Không trùng việc.
+- Quy trình: cơ hội thật và đủ điều kiện → mẫu QC ≥90 → chủ duyệt proposal/hành động bên ngoài → thỏa thuận → giao theo duyệt → xác minh tiền về. Ưu tiên nối khách với Trạm, đợi phản hồi nhà tuyển CTV; X3 đang sửa theo QC. Không đẻ thêm clip/sản phẩm nếu chưa chứng minh có nhu cầu.
+- Tái đầu tư: chỉ lập đề xuất từ lợi nhuận thực nhận sau phí, chi phí, thuế và khoản phải hoàn; giữ phần chủ và dự phòng trước. Mỗi đề xuất có mục tiêu, giới hạn, tiêu chí dừng, cách đo đơn hàng/chi phí; chủ duyệt chi từng khoản. Không vay hoặc dùng tài sản giao dịch; không tự gửi tin, mua, chuyển tiền, đăng bài hay cập nhật main. Số liệu tài chính và dữ liệu cá nhân không ghi vào kho công khai.
+- Ca Scout 08:00 và 16:00; rà soát lại 01/01, cắt luồng vô ích, tăng nguồn lực cho luồng có khách. Giao việc Codex qua phiên đang dùng, không gửi trùng trong khi chạy. Báo duyệt/khách/lỗi công khai/tiền đã xác minh, không báo thành công giả.
+
 ## 30/12 00:15 ICT — X3 chấm độc lập · HOLD
 - X3 của Codex: `79a6ccb`, sổ `af06b5a`. Đọc 3 tệp triển khai và ảnh 320px. Hơn mốc Claude: bỏ ô điện thoại, có ngày; lỗi clipboard hiện nguyên văn + liên kết mở tay. Ảnh rõ, không tràn ở ảnh Codex.
 - Tự chạy 10 ca dựng trực tiếp với dữ liệu giả: 7/10 đúng, 3 lỗi giá `0đ`, `1.2.3đ`, `-900.000đ` vẫn sinh trang (cả JSON có nguy cơ khi làm tay). Cùng hồ sơ mẫu, chọn Messenger nhưng hero vẫn yêu cầu gửi video qua Zalo. Bộ trình duyệt máy Raphael thiếu executable nên chưa chạy lại được 29/29 + 8/8 của Codex; đã đọc test và soi ảnh, chưa kiểm iPhone/app thật.
