@@ -1,0 +1,24 @@
+.dat{padding:56px 0;overflow-wrap:anywhere}
+.dat .khung>*{min-width:0}
+.dat .kenh{font-size:15px;font-weight:700;letter-spacing:.04em;color:var(--dam);margin-bottom:8px;text-transform:uppercase}
+.dat .tomtat{margin-top:12px}
+.dat .luuy{line-height:1.48;max-width:36em}
+.dat .luuy:empty{margin:0}
+.dat small{font:400 15px/1.3 "Be Vietnam Pro",sans-serif}
+.dat form{border-radius:20px;box-shadow:0 12px 32px #32170c12}
+.dat input,.dat select{min-width:0;max-width:100%;font-size:16px;height:50px;margin-bottom:14px}
+.dat input[type=date]{appearance:none}
+#ketqua{margin-top:16px}
+#tin{width:100%;resize:vertical;padding:12px;font:400 16px/1.45 "Be Vietnam Pro",sans-serif;border-radius:10px;color:var(--chu);border:2px solid #897973}
+#mo:not([hidden]){display:block;text-align:center;padding:14px 0;color:var(--do);font-weight:700}
+#tin:focus-visible,#mo:focus-visible{outline:3px solid var(--ngoc);outline-offset:2px}
+@media(max-width:640px){
+ .dat{padding:32px 0}
+ .dat .khung{gap:20px}
+ .dat h2{font-size:31px}
+ .dat ol{margin-top:12px}
+ .dat ol li{padding:5px 0;grid-template-columns:24px 1fr;font-size:15px}
+ .dat ol .so{font-size:21px}
+ .dat form{padding:20px 16px}
+ .dat button.nut{font-size:16px;padding:16px 8px}
+}

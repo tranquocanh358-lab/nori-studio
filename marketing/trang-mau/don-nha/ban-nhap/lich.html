@@ -1,0 +1,99 @@
+<section class="dat" id="dat-lich">
+ <div class="khung">
+  <div>
+   <p class="kenh">$badge</p>
+   <h2>Hỏi lịch dọn nhà</h2>
+   <p class="tomtat"><strong id="tiem">$ten</strong> · <span id="khu">$kv</span></p>
+   <p class="luuy">$guide</p>
+   $steps
+  </div>
+  <form autocomplete="off">
+   <label for="ten">Tên bạn</label>
+   <input id="ten" placeholder="Tên để tiệm xưng hô" maxlength="48" required>
+   $choose
+   <label for="ngay">Ngày muốn dọn <small>(nếu có)</small></label>
+   <input id="ngay" type="date">
+   <button class="nut" type="submit" disabled>$action</button>
+   <noscript>Bật JavaScript để soạn tin. Chưa gửi yêu cầu.</noscript>
+   <p id="nhap" role="status" class="luuy"></p>
+   <div id="ketqua" hidden>
+    <label for="tin">Tin nhắn của bạn</label>
+    <textarea id="tin" rows="6" readonly></textarea>
+    <a id="mo" href="$url" hidden rel="noopener noreferrer" target="_blank">Mở $channel ↗</a>
+   </div>
+  </form>
+ </div>
+</section>
+<script>
+(()=>{
+ const get=id=>document.getElementById(id)
+ const form=document.querySelector('#dat-lich form'),button=form.querySelector('button')
+ const ten=get('ten'),nha=get('nha'),ngay=get('ngay'),tin=get('tin'),mo=get('mo')
+ const status=get('nhap'),box=get('ketqua'),url=mo.getAttribute('href')
+ function today(){
+   const d=new Date()
+   return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)
+ }
+ let revision=0
+ function clear(){
+   revision++
+   ten.setCustomValidity('')
+   ngay.min=today()
+   tin.value=status.textContent=''
+   box.hidden=mo.hidden=true
+   button.disabled=false
+ }
+ clear()
+ form.addEventListener('input',clear)
+ window.addEventListener('pagehide',()=>{form.reset();clear()})
+ form.addEventListener('submit',async event=>{
+   event.preventDefault()
+   if(button.disabled)return
+   clear()
+   const version=revision
+   const name=ten.value.trim().replace(/\s+/g,' ')
+   if(!/^\p{L}[\p{L}\p{M} .’'-]*$$/u.test(name))
+     ten.setCustomValidity('Nhập tên bằng chữ, không điền số điện thoại.')
+   if(!form.reportValidity())return
+   const chosen=nha?.selectedOptions[0]
+   const text=[
+     'Chào '+get('tiem').textContent+', mình là '+name+'.',
+     'Mình muốn hỏi lịch dọn nhà.',
+     get('khu').textContent,
+     chosen && 'Loại nhà: '+chosen.textContent,
+     chosen?.dataset.price && 'Giá tham khảo: '+chosen.dataset.price,
+     ngay.value && 'Ngày muốn dọn: '+ngay.value.split('-').reverse().join('/'),
+     'Tiệm báo giúp mình giờ còn trống và giá cụ thể nhé.'
+   ].filter(Boolean).join('\n')
+   tin.value=text
+   box.hidden=false
+   tin.style.height="auto"
+   tin.style.height=Math.min(380,tin.scrollHeight+6)+"px"
+   if(!url){
+     status.textContent='Bản xem thử · Chưa nối kênh nhận tin. Chưa gửi hay giữ lịch.'
+     tin.focus()
+     return
+   }
+   button.disabled=true
+   let copied=false
+   try{
+     await Promise.race([navigator.clipboard.writeText(text),
+       new Promise((_,fail)=>setTimeout(fail,1800))])
+     copied=true
+   }catch{}
+   if(version!==revision)return
+   button.disabled=false
+   mo.hidden=false
+   status.textContent=copied?'Đã chép. Bạn dán và tự gửi trong $channel. Nếu chưa mở, dùng liên kết bên dưới.':
+     'Chưa chép được. Chọn và sao chép tin bên dưới, rồi mở $channel để dán và tự gửi.'
+   if(copied){
+     mo.focus()
+     try{window.open(url,'_blank','noopener,noreferrer')}catch{}
+   }else{
+     tin.focus()
+     tin.select()
+     tin.scrollTop=0
+   }
+ })
+})()
+</script>
