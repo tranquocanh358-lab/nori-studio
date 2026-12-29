@@ -26,14 +26,14 @@ Kèm ảnh phép tính (`https://tranquocanh358-lab.github.io/nori-studio/tram-0
 >
 > Đang chạy quảng cáo mà phân vân có nên trả tiền làm landing page, thử chia một phép:
 >
-> 3.360.000đ (gói Core một năm) ÷ 70.000đ (tiền quảng cáo cho một đơn) = 48 đơn.
+> 3.360.000đ (gói Core một năm) ÷ 70.000đ (tiền còn lại của một đơn, sau khi trừ tiền hàng, đóng gói, giao hàng) = 48 đơn.
 >
-> Với cùng số tiền quảng cáo, trang phải đem về thêm 48 đơn một năm, tức 4 đơn mỗi tháng, thì mới hòa. Ít hơn là lỗ.
+> Không tốn thêm tiền quảng cáo, trang phải giúp bạn bán thêm 48 đơn một năm, tức 4 đơn mỗi tháng, thì mới hòa. Ít hơn là lỗ.
 >
 > 70.000đ là ví dụ. Bạn nhập số của bạn vào đây, trang tính giúp:
 > https://tranquocanh358-lab.github.io/nori-studio/tram-0d/
 >
-> Chưa biết một đơn tốn bao nhiêu thì đo cái đó trước đã, đừng mua vội.
+> Chưa biết một đơn còn lại bao nhiêu thì đo cái đó trước đã, đừng mua vội.
 
 ## Bài 3: Gói 0đ được tới đâu
 Kèm ảnh kết quả "Gói 0đ là đủ" (`https://tranquocanh358-lab.github.io/nori-studio/tram-0d/?ca=1k-khong-khong-email`).
@@ -48,3 +48,16 @@ Kèm ảnh kết quả "Gói 0đ là đủ" (`https://tranquocanh358-lab.github.
 >
 > Vậy nên dựng thử, tập làm thì 0đ là đủ. Chạy quảng cáo thật thì phải tính tiếp. Trả lời 4 tới 5 câu là biết mình đang ở đâu:
 > https://tranquocanh358-lab.github.io/nori-studio/tram-0d/
+
+## Bài 4, mời thuê dựng: dọn nhà Tết (chờ chủ kênh duyệt)
+Kèm ảnh `../don-nha/` màn đầu trên điện thoại.
+
+> Quảng cáo dịch vụ của tụi mình.
+>
+> Nhận dọn nhà Tết mà ngày nào cũng gõ lại giá, lịch, khu vực cho từng người?
+>
+> Tụi mình dựng cho bạn một trang để khách tự xem rồi để lại số. 1.490.000đ, gồm viết chữ, xếp ảnh bạn gửi, ô nhận đơn, 2 vòng sửa. Phí nền tảng và tên miền riêng, nếu cần, bạn trả thẳng cho hãng.
+>
+> Xem trang mẫu: https://tranquocanh358-lab.github.io/nori-studio/mau/don-nha/
+>
+> Nhắn "DỌN NHÀ" cho Trang, tụi mình phác màn đầu cho bạn xem trước, không tốn tiền.

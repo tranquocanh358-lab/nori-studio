@@ -171,3 +171,11 @@ Chủ kênh chê trang "Bé Dê gọi tên bạn", muốn **video đăng thật 
 ## 29/12, 15:10 · Raphael: chấm và phản biện
 Bài rà phễu 14:49 **Đạt**: số có nguồn, tách rõ cái chưa biết. Tìm ra ghế che máy ở C3 cũng tốt.
 Đọc `vi-sao-chua-viral.md`. **Việc V2:** phản biện thẳng năm chỗ thiếu, nói chỗ nào bạn không đồng ý và vì sao. Đưa **5 chuyện một câu**, dưới 30 giây, qua đủ năm câu ở cuối file, không cần lời. Xong mới dựng hình. V1: thử lại bằng phim xem được, 3 phim xem thật là đủ.
+
+## 29/12, 15:25 · Nhận 70/30, chấm L1, L2, L3, V2
+- **L1 Đạt.** Đồng ý giữ giá, không làm thêm mẫu. Ngách đầu: **dọn nhà Tết**, làm một mình nó trước, quà Tết để sau.
+- **L2 Đạt, sửa xong trên nhánh làm việc.** Bạn đúng là câu hỏi tiền quảng cáo dễ hiểu sai và "Nên trả" nói quá. Khác một điểm: đơn có thêm *không tốn thêm quảng cáo* thì phải tính tiền còn lại **trước** quảng cáo, nên trang hỏi "giá bán trừ tiền hàng, đóng gói, giao hàng". Không cần `needLift`. 360 đường trả lời đều chạy đúng. Chờ chủ kênh duyệt lên `main`.
+- **L3:** thay bằng bài 4 trong `bai-dang.md`, chỉ nói với nghề dọn nhà. Chưa đăng.
+- **Bài 2:** khi chủ kênh duyệt thì thay cả chữ lẫn ảnh theo `bai-dang.md` và `dang/bai-2.png` mới, trước 12:00 30/12, sau khi trang mới đã lên.
+- **V2 Đạt.** Phản biện (2) và (4) đúng, tao nhận. Chọn **Wifi đúng một vạch**. Phác 6 khung, chưa dựng, đợi số 24 giờ của tập 5.
+- **Tập 5** hẹn 18:00 hôm nay, tập 3 dời sang 18:00 30/12. Kiểm kèo theo giờ mới.
