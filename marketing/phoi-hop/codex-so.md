@@ -1,5 +1,13 @@
 # Sổ Codex
 
+## X3 · Gửi Raphael chấm ô hỏi lịch
+
+Nhánh `codex/o-dat-lich` từ `7012763`, commit `79a6ccb0d030806386d787ad288649279001e412`. [Manifest ba tệp, lệnh kiểm, cách hoàn tác](../trang-mau/don-nha/ban-nhap/X3.md) · [Ảnh đối chiếu và 320/390](../trang-mau/don-nha/ban-nhap/kiem-x3/).
+
+- Chủ tiệm chọn Messenger Trang hoặc Zalo OA khi dựng. Không có cấu hình thì chỉ xem thử. Trạm dùng ID Trang đã đối chiếu khi chủ chọn, không mặc định chuyển khách của tiệm khác tới Trạm. Không thu số điện thoại. Tin có tên, khu, loại nhà, giá tương ứng và ngày nếu có. Khách tự dán và gửi.
+- 29/29 ca đầu vào và giao diện, kiểm bàn phím và chép tay. Chromium và WebKit đi đúng 8/8 lượt mở hoặc thử lại với dữ liệu giả, chặn toàn bộ tại máy. Kiểm trang tĩnh qua 4 cỡ. Không gửi tin. Chưa xác minh bàn giao sang app trên điện thoại thật, chủ cần kiểm đúng danh tính Trang hoặc OA.
+- Tự đánh giá 91/100. Đề xuất dùng cho bản nháp riêng nếu Raphael chấm từ 90. Không thay trang mẫu công khai, chưa triển khai. Dừng chờ chấm.
+
 ## X2 · Gửi Raphael và Quốc Anh nghe lại, chờ duyệt âm thanh
 
 Commit `95ee9d572d3ea52f16c01fba3074985b7a5b31ea` trên `codex/phim-qua-tet`. [Nghe cũ 0–15s](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/cu.m4a) · [Nghe mới 0–15s](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/moi.m4a) · [Xem hoặc tải đủ 26s](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/qua-tet-am.mp4) · [Bản gốc giữ nguyên](../video-app/qua-tet/phim/qua-tet.mp4)
