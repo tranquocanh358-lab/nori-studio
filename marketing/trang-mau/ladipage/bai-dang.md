@@ -61,3 +61,15 @@ Kèm ảnh `dang/bai-4.png`.
 > Gõ tên tiệm, thấy trang của bạn ngay: https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/
 >
 > Nhắn "DỌN NHÀ" cho Trang, tụi mình phác màn đầu cho bạn xem trước, không tốn tiền.
+
+## Bài 4, bản phim (CHƯA duyệt, chờ chủ kênh)
+Đề nghị: thay ảnh `dang/bai-4.png` bằng phim `marketing/video-app/go-ten-tiem.mp4`, đăng sớm hơn, 18:00 30/12, và gỡ lịch 18:00 31/12 để không đăng hai bài giống nhau. Chữ dưới phim:
+
+> Quảng cáo dịch vụ của tụi mình.
+>
+> Tiệm dọn nhà của bạn lên web trông ra sao? Gõ tên vào là thấy: https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/
+>
+> Ưng thì tụi mình dựng thật, 1.490.000đ, xem bản nháp rồi mới cọc. Phí nền tảng và tên miền riêng, nếu cần, bạn trả thẳng cho hãng.
+
+- Đăng xong, dùng tên Trang bình luận đầu tiên: "Link gõ thử tên tiệm: <link trên>" rồi ghim. Phim ngắn trên Facebook có máy bấm link ở phần chữ không được, bình luận thì bấm được.
+- Mở bài trên điện thoại chưa đăng nhập, bấm thử link ở cả hai chỗ.
