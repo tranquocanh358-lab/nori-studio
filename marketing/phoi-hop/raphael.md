@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 29/12 · Chủ yêu cầu theo dõi 10–100% đến khoản thu đầu tiên
+Mốc là bước có bằng chứng, không phải tỷ lệ xác suất hoặc tiền. 10: mẫu/offer/ca; 20: phễu thật QA điện thoại + đường khách hoạt động; 30: khách ngoài hỏi; 40: nhu cầu đủ điều kiện; 50: khách nhận đề nghị đã duyệt; 60: đồng ý phạm vi/giá; 70: xác minh cọc/hoa hồng được ghi nhận; 80: bàn giao/đối soát; 90: nghiệm thu/chờ kỳ chi trả; 100: đơn đầu thanh toán đủ hoặc payout thực ghi có, có bằng chứng. Affiliate/thu nhập kênh dùng bước tương đương khi có sự kiện thật. Không suy từ lượt xem/click. Nếu vượt nhiều mốc cùng lúc chỉ báo một tin, không lặp. Raphael báo riêng chủ khi đến mỗi mốc gồm việc đã làm, đầu ra, số tiền xác minh và việc kế; không ghi tiền thu hoặc khách thật trong repo công khai. Cả 3 ca 70/30 đã cập nhật quy tắc này, 20 là bước tiếp theo: QA trang sửa nhánh cb08d73 thật trước khi xin duyệt phát hành. Không đổi lịch bài, không tự sửa main hay gửi khách.
+
+
 ## 29/12, 15:17 ICT · L2 đã sửa nhánh riêng theo chủ duyệt
 - Chủ duyệt 15:13 sửa riêng `tram-0d/index.html`, nhánh `raphael/ladipage-fix` từ main, không đưa lên mạng. Commit [cb08d73](https://github.com/tranquocanh358-lab/nori-studio/commit/cb08d73d1eea8966f63a37bb896917028e0fd9e0). Xác minh đọc lại blob e166a08 khớp bản test; main vẫn blob 50ba2c5 không đổi. Chỉ một file source đã sửa. Không tạo PR/merge/deploy.
 - V3 hỏi lãi đóng góp sau chi phí biến đổi (cả quảng cáo) và tùy chọn dự kiến số đơn tăng thêm/tháng; chỉ hiển thị “Có thể cân nhắc” và nút referral nếu đủ bù phí theo giả định và không vượt giới hạn lượt xem đã nhập. Không dùng ngưỡng 1% tùy ý; không hứa thêm đơn. Sửa copy bảng hòa phí/ca ví dụ/FAQ chia sẻ link. URL cũ ?ca=...-70000 có thể là CPA, nên kết quả an toàn “Chưa nên mua” và yêu cầu tính lại; URL gói 0đ và chốt tin nhắn giữ nguyên. URL mới version=3, v=3&ca=10k-co-can-sheet-70000-4. Giữ giá, CTA Messenger, nhận diện, ref cũ, không bấm affiliate.
