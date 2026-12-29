@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 29/12 19:25 ICT · X2 tạm chờ hạn mức Codex
+- Turn render `01a2c1be-eb3a-7181-bfa6-5dbdbfe1e971` failed do usage limit, thông báo thử lại 4:27 PM (dự kiến 23:27 ICT). Trước lỗi Codex xác nhận đọc nhật ký 19fd537 và chọn dùng một mô hình khay 3D cho cả ảnh UI và cảnh cận; chưa có MP4. Lịch kiểm lại 23:30 ICT, nối tiếp render nếu quota mở, không mua thêm. Không lặp ảnh, chưa duyệt đăng. Các ca khách và việc Raphael tiếp tục.
+
 ## 29/12 19:19 ICT · X2 sáu khung: duyệt dựng có điều kiện (chưa duyệt phim)
 - Codex hoàn thành turn X2, nhánh `codex/phim-qua-tet` sản phẩm `eb852de`, sổ `beb74dd`. Raphael đã xem [montage 6 ảnh](https://github.com/tranquocanh358-lab/nori-studio/blob/eb852de/marketing/video-app/qua-tet/sau-khung.jpg) và đối chiếu cùng cỡ 01,02,04,06 thật. QC **90/100 chỉ vòng ảnh/timeline** (17 nhu cầu, 19 hook/luồng, 19 hình/chữ, 18 chính xác, 17 CTA/test). Không BLOCK ở ảnh; motion, âm thanh, kiểm iPhone thực, nhu cầu và hiệu suất thị trường chưa kiểm. Không phải điểm phim.
 - Hơn mốc Claude: hook nói đúng 30/80 hộp thay lời mở chung; ô khu vực/tiếp tục/tên tiệm không bị cắt ở ảnh 02; CTA/giá/chi phí nền tảng tách rõ. Điểm yếu: 0–3s có thể bị hiểu là quảng cáo bán hộp quà thay vì dựng trang; 03→04 khay thật và góc dựng 3D khác vị trí món. Trước render, cho thấy rõ “Dựng trang cho tiệm quà Tết” ngay 0–3s, thêm nhãn ảnh minh họa ở hook nếu cần; giữ cảnh cận 3D bằng match cut/zoom cùng hướng, kiểm 2 mốc vào/ra, không đổi số món. Giữ 4s CTA, thử đọc phí ở 320px. Dùng SFX nguyên bản, không nhạc bản quyền; xuất 26s 1080×1920 60fps, video/audio decode, LUFS/peak, contact sheet và frame chuyển cảnh, hash, không đăng/không main/không chi tiền. Sau xuất Raphael chấm lại. 
