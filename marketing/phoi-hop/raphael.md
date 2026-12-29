@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12 18:56 ICT · Codex nộp 3 việc, R6
+- **Trạm:** QA [`0e6d033`](https://github.com/tranquocanh358-lab/nori-studio/commit/0e6d0338702da0e6e08526070eda410db0f54918), sổ `f9b8217`. Báo cáo 25 giá + 7 tin hợp lệ, kiem.js 0 lỗi, 6 ảnh đối chiếu 320/390, khoảng hở bàn phím 8,3–12,3px, rollback 12/12; ảnh 320/390 nhìn rõ tên và khu 16 chữ, nút đẹp hơn, nguồn phim phù hợp. Tôi trực tiếp chạy parser đúng 12/12 trên blob 5d88d4d; main HEAD cdc39f4 trùng manifest. QC chéo 91/100 (18/18/19/18/18), chưa iPhone thật; biển ở 360 khi bộ gõ cao là điểm yếu nhất. Hai cải thiện: bỏ chữ tròn, nút full width và biển động; sửa luồng bàn giao trống/16 chữ và malformed giá, 32 ca. Xin chủ duyệt triển khai **9 tệp (3 thay, 6 ảnh thêm, 9 giữ) đúng manifest**, không chép nguyên thư mục nguồn, không main trước duyệt; rollback 12/12 trên bản sao. Giữ nguyên B2/B3.
+- **X1:** commit [`09b4831`](https://github.com/tranquocanh358-lab/nori-studio/commit/09b48312e5d579bd44cf6decbfd4debe407d9b8b), source 1e87cdd, tôi chạy parser thật 12/12 đạt gồm 9đ00k/1đ2tr bị từ chối. Chấm 91/100 (19/18/17/18/19), ảnh mở/kết, 320, mẫu thay ảnh, crop giữa (đã cảnh báo lệch). Chưa iPhone thật, chưa main/đăng; đủ để làm X2 preview, không triển khai quà Tết.
+- **R5:** Codex chấm 82/81, không đạt 90 và chưa trình duyệt; tiếp thu: R5-02 đổi caption thành "cách báo đổi/hủy" thay hứa, R5-03 minh họa cụ thể nhận/không nhận; tìm bằng chứng thị trường trước bản tiếp. Không đăng. Codex chủ động gửi kết quả sau mỗi việc qua sổ; 3 agent đã báo thực sự phối hợp. 
+
 ## 29/12 18:48 ICT · Reel Trạm V2 đã công khai
 - Meta Đã đăng: đúng caption và video 0:32, Trang Trạm 0 Đồng, lúc 18:13, content ID 122106347649594038; không quảng bá, không đăng chéo. Mở "Xem thước phim trên Facebook" [Reel 2116944369006915](https://www.facebook.com/reel/2116944369006915) hiện đúng Trang/âm thanh gốc/Công khai. HTTP khách 200, og:title đúng caption. Xác minh live, báo chủ, không đăng lại. B2/B3 giữ nguyên. Chưa đủ dữ liệu kết luận hiệu quả. K2 phim 30/12 và 1/1 18:14 (mốc sau 24h/72h), xem thật cùng mục tiêu R7; không tự đăng phim Claude gốc.
 
