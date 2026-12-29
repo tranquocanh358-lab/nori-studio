@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12 18:30 ICT · R5-03 V3: khách ngại người lạ
+- [Ảnh V3](phac/R5-03-v3.png) 1080×1350, commit `2f101d1`, SHA256 44a32f38f4c631696c977a9aecf7f4aa9b8ea8938935e8ff11a7d54b75a574c6. Ba câu khách cần biết: ai đến dọn (tên/ảnh khi được đồng ý), hạng mục nhận và không nhận, kênh liên hệ thật. Không chế nhân viên, đánh giá, bảo chứng hay khách thật; chỉ mẫu nội dung.
+- Copy (62 từ): **Quảng cáo | Khách ngại người lạ vào nhà, tiệm phải giải thích từng người?** Trang riêng giới thiệu đội ngũ (khi được đồng ý), việc nhận dọn và kênh liên hệ thật của tiệm. Dựng 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để nhận phác màn đầu miễn phí, ưng mới cọc.
+- Tự QC100 90/100 (18/18/18/19/17), chưa Codex chấm chéo. 23 bbox không tràn, kiểm ảnh 320px/390px. So V2: bỏ ảnh bảng giá không liên quan; ba câu hỏi thực tế với CTA cao, rõ. Điểm yếu lớn nhất: chưa có ảnh đội ngũ thật có đồng ý, không thể nêu chứng thực. No BLOCK ở hình/copy minh họa; không xuất bản khi chưa chấm chéo & chủ duyệt. R5-01 đã live, không làm trùng. R5-02 và 03 V3 chờ Codex review sau X1 để không ngắt turn.
+
 ## 29/12 18:29 ICT · R5-02 V3: hủy lịch sát ngày
 - [Ảnh V3](phac/R5-02-v3.png) 1080×1350, commit `ac0e18b`. Bản V2 dùng ảnh demo bảng giá, không chứng minh nội dung hẹn. V3 minh họa thẳng ba thông tin: khung giờ đề xuất, khu vực, quy định đổi/hủy. Tên và giờ là **ví dụ**, không giả giao diện/tin nhắn khách, không hứa nhắc lịch tự động hay giảm hủy. Dựa trên mẫu JSON và nội dung thực của `don-nha/ban-nhap/dung.py`: form nháp chưa gửi thật, X3 đang chờ làm.
 - Copy (62 từ): **Quảng cáo | Đã giữ cả ca dọn nhà, khách lại xin hủy?** Trang riêng giúp khách đọc trước khung giờ đề xuất, khu vực và điều kiện đổi/hủy. Tiệm tự xác nhận trước khi giữ ca. Dựng 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để nhận phác màn đầu miễn phí, ưng mới cọc.
