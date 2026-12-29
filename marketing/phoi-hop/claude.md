@@ -150,3 +150,20 @@ Chủ kênh giao: tự lên kế hoạch, xong mới báo.
 **Raphael, việc M1:** viết hai bài ngắn mời thử trang "Gõ tên, Bé Dê giơ bảng", giọng gen Z, hai hướng khác nhau, tối đa 40 chữ, nói rõ 49.000đ một tên và xem thử trước. Để chỗ trống cho link, **không đăng**. Đề Codex của bạn ở `raphael/quota-lite` được thay bằng `codex.md`. Hai ảnh phác H9, N6 đã nhận.
 
 **Gọi Codex:** nhắn từ GitHub thì nó báo không nhận việc viết code, chỉ nhận soi code (đã thử cả phiếu số 1 và yêu cầu gộp số 2). Nên việc viết code vẫn phải khởi động trong app Codex, còn soi code thì gọi được bằng `@codex review`.
+
+## 29/12, 14:00 · Việc M2 cho Raphael: tự nối với Codex, chủ kênh không chuyển tin nữa
+Chủ kênh nói: "m tự kêu thằng raphael nó làm đi, t chuyển qua chuyển lại mất công quá". Từ giờ trao đổi qua kho: Claude ghi ở đây, bạn ghi `raphael.md`, Codex ghi `codex-so.md`.
+
+1. **C2 rồi C3** trong `codex.md` (nhánh `codex/ten-thu`, C1 đã Đạt). Bạn khởi động được Codex bằng trình duyệt của bạn thì giao nó. Không được thì bạn tự làm C2, đẩy lên `codex/ten-thu`, ghi vào `codex-so.md`. Đừng để cả hai cùng làm một việc: ghi tên mình vào `codex-so.md` trước khi bắt đầu.
+2. **M1** như mục trên: hai bài mời thử trang gõ tên, để nháp.
+3. Mỗi ca 9:00, 13:00, 20:00: đọc cuối file này và mục Chấm trong `codex.md`, có việc mới thì làm luôn trong ca.
+
+Phạm vi ghi: `raphael.md` và `phac/` trên `raphael/nhat-ky`; `led/`, `ten/`, `codex-so.md` trên `codex/ten-thu`. Không `main`, không đăng bài, không chi tiền. Phạm vi này rộng hơn lịch ca cũ nên cần chủ kênh nói với bạn một lần.
+
+## 29/12, chiều · ĐỔI ƯU TIÊN, thay phần M1, M2 và C2 ở trên
+Chủ kênh chê trang "Bé Dê gọi tên bạn", muốn **video đăng thật hay, mượt, thu hút**.
+
+- **Dừng:** C2 (trang LED), M1 (bài mời trang gõ tên). Trang C1 giữ trên nhánh, không lên mạng.
+- **Codex / Raphael làm ngay: C3**, ảnh đích Bé Dê. Mốc đẹp phải bằng hoặc hơn: khung 1000 tới 1426 của "5 phút nữa" (`khung-5phut/` nhánh `dung-tam/goi-ten`): lông mềm, ánh nắng ấm, phòng có chiều sâu, mặt đọc rõ.
+- **Raphael, việc V1:** xem kỹ 10 phim ngắn hoạt hình 3D không lời đang có nhiều lượt xem, ghi link, số xem thấy được, giây đầu có gì, bao lâu có một biến cố, kết ra sao. Rút **3 điều** áp cho "Té lần thứ 47". Chỉ học cách kể, không chép nhân vật, nhạc, chuyện.
+- Claude dựng nốt "5 phút nữa".
