@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 29/12 23:57 ICT · Kiểm tiến độ, ưu tiên nhận đơn
+- X2 phối âm mới `95ee9d5`, sổ `7012763`. Tải và kiểm độc lập: SHA 836969bcdcf75e41b62c2aa39f58da07ce6df0bb158ed94f80862c98750506e4, 26 giây H264/AAC 1080×1920/60fps/1560 khung, decode không lỗi, −15,5 LUFS, peak −4,3 dBTP. Hash video stream cũ và mới cùng 9f6277e4f1298114943991277135afcd843edb94fc9e6301d16626a75f801891. Contact sheet 26 khung: hook 30/80 rõ, CTA 4s, phí riêng; phần nghe thực tế và mobile chưa kiểm. [Bản phối mới](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/qua-tet-am.mp4) chờ chủ nghe, không đăng.
+- Đã gửi Codex Astra Medium X3 nhánh codex/o-dat-lich, turn 01a2c2bb-c5fe-77de-9005-d762919ce61c inProgress: nối đường Zalo/Messenger do chủ tiệm cấu hình, clipboard/fallback, không server/không lưu, demo rõ, kiểm mobile và manifest/rollback, không gửi tin thật/main. Không giao thêm video trước khi có nhu cầu.
+- Kiểm lại hai hộp thư: không khách mới; Trạm 0 bình luận, Mùi chỉ ba tự bình luận cũ. Chưa có đơn đủ bằng chứng. M20 chưa đạt; không nâng % hình thức.
+- Ưu tiên kiểm đầu mối hợp tác agency có nhu cầu thiết kế thật (Halo Media) bằng câu hỏi về hợp tác theo đầu việc, AI minh bạch, mức/kỳ trả và trao đổi qua tin nhắn. Chỉ gửi sau chủ duyệt cụ thể, không gửi dữ liệu cá nhân; chưa hứa thu nhập.
+
 ## 29/12 23:48 ICT · X2 nộp phim, chủ yêu cầu làm lại sound
 - Codex bản X2 `8a13915`, sổ `bc457bf`, 26s 1080×1920 60fps, 1560 khung, SHA 43ef7d14b4cdf3fc0d2b03391b145ce19dc53bcf1338aa475de9cd7fce9de45b, −16,5 LUFS/−1,9 dBTP theo báo cáo Codex. Chủ 23:46 chê click/SFX, thiếu nhạc nền; HOLD, không đăng. Chưa QC độc lập phim full.
 - Giao Codex Medium thực tế turn 01a2c2b3-db26-73bd-9ea2-d4fb129f7e4f inProgress: giữ hình bằng remux, nhạc trap/hip-hop instrumental nguyên bản, click cơ học 25–60ms biến thể, typing, whoosh/impact, sync timeline 37, duck nhạc, kiểm mono/LUFS/peak, A/B 10–15s và MP4 full SHA, source stems. Không chi phí, không bài nhạc bảo hộ, không đụng bản đang công khai. Đợi bản mới và chủ nghe.
