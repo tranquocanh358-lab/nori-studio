@@ -15,4 +15,4 @@ window.DU_AN={dai:14.4,anh:'anh/don-nha/',may:'#2b2f33',cham:V,ghi:'',gio:'23:52
  man,cham_tay:[{t:1.7,x:200,y:600},{t:5.58,x:190,y:262},{t:5.98,x:190,y:370},{t:6.38,x:190,y:477},{t:6.85,x:190,y:558},{t:11.55,x:200,y:600}],
  manh:[0,1].map(i=>({a:'nhap'+i,w:4.5,t:9.9+i*.18,d:9,dung:1,cong:.05,tu:[0,-14,0],toi:[[-2.8,-6,-1.4],[2.8,-6,-1.4]][i],q0:[.6,0,0],q1:[-.05,[.3,-.3][i],[.1,-.1][i]]})),
  chu:[{t:1.1,den:4.05,y:225,mau:N,c:132,v:'Khách tự|xem giá'},{t:4.3,den:7.05,y:225,mau:N,c:132,v:'Tự chọn|tuần dọn'},{t:7.35,den:9.45,y:225,mau:N,c:132,v:'Sáng ra,|bạn gọi chốt'},
-  {t:9.9,y:215,mau:'#fff',c:112,v:'Trang riêng|cho tiệm bạn'},{t:10.4,y:478,mau:V,c:112,v:'1.490.000đ'},{t:10.8,y:626,mau:'#fff',c:52,k:'nho',v:'Xem thử màn đầu, không tốn tiền'},{t:11.2,y:702,mau:'#fff',c:52,k:'nho',v:'Nhắn Trang chữ “DỌN NHÀ”'}]};
+  {t:9.9,y:215,mau:'#fff',c:112,v:'Trang riêng|cho tiệm bạn'},{t:10.4,y:478,mau:V,c:112,v:'1.490.000đ'},{t:10.8,y:626,mau:'#fff',c:52,k:'nho',v:'Xem thử màn đầu, không tốn tiền'},{t:11.2,y:702,mau:'#fff',c:52,k:'nho',v:'Bấm link, gõ tên tiệm là thấy'}]};

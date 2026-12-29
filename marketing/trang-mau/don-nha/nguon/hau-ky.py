@@ -2,7 +2,7 @@
 import sys,os,numpy as np;from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from multiprocessing import Pool
 A,B,O=sys.argv[1:4];F=30;NP=255;OFF=246;W,H=1080,1920;os.makedirs(O,exist_ok=True)     # web khung 0 trùng phim khung 246 (8,2 giây)
-G=os.path.dirname(os.path.abspath(__file__));ph=lambda c:ImageFont.truetype(G+'/phong/pt.ttf',c)
+G=os.path.dirname(os.path.abspath(__file__));ph=lambda c:ImageFont.truetype(G+'/paytone-one.ttf',c)
 em=lambda x:(lambda k:k*k*(3-2*k))(max(0,min(1,x)));yy,xx=np.mgrid[0:H,0:W].astype('f4');VI=1-.30*np.clip((((xx-W/2)/(W*.75))**2+((yy-H/2)/(H*.72))**2),0,1.4)**1.5
 CHU=[(.0,3.05,'23:40 vẫn có|người hỏi giá',120),(4.0,7.6,'Để trang|trả lời giùm',120)]
 def chu(im,t):
