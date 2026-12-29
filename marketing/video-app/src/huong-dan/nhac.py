@@ -134,12 +134,21 @@ for i in range(4):
 for a,m in GIAI: dat(nhac,18+a,chuong(m,1.2,1),.15,.1,.45)
 for i,x in enumerate(b for b in J['BAM'] if b['v'] in('hong','xanh','troi')): dat(tieng,x['t']+.02,gio(.34,500+200*i,3400),.3,(-.4,.1,.4)[i],.3); dat(nhac,x['t']+.02,chuong((85,88,93)[i],1.2,1.2),.14,0,.6)
 dat(tieng,20.72,gio(.75,260,2600),.4,0,.3)
-# 26: dịu lại, 28 cú bấm cuối
+# 26: dịu lại. Bản gốc bấm ở 28, bản dài thêm một đoạn dẫn về Rê.
+ket=next(b['t'] for b in J['BAM'] if b['v']=='ket')
 datS(nhac,26,nen(HN[0][1],2.1,1300,.05),.15,.4); 
 for k in range(4): dat(day_,26+k*.5,kick(.5),.6); dat(nhac,26.25+k*.5,hat(.02),.08,.2); dat(nhac,26+k*.5,tram((50,50,45,45)[k],.4,420),.17)
 for i,m in enumerate((74,78,81,86)): dat(nhac,26.5+i*.375,chuong(m,1.4,.8),.13,-.3+.2*i,.5)
-datS(nhac,28,nen([50,62,66,69,74],2.6,1700,.01),.24,.6); dat(day_,28,kick(1),.8); dat(nhac,28,tram(38,1.6,300),.24)
-for i,m in enumerate((62,69,74,78,81,86)): dat(nhac,28+i*.045,chuong(m,2.2,.7),.13,-.5+.2*i,.7)
+if ket>28:
+    datS(nhac,28,nen(HN[1][1],ket-28+.1,1200,.12),.14,.45)
+    for i,m in enumerate(HN[1][1]):
+        if 28+i*.25 < ket-.25:
+            dat(nhac,28+i*.25,chuong(m,1.1,.65),.105,.3-.2*i,.5)
+    dat(nhac,28,tram(45,ket-28-.15,380),.15)
+# Chừa 45 ms cho tiếng chuột trước khi trống và chuông đáp lại.
+dap=ket+.045 if ket>28 else ket
+datS(nhac,dap,nen([50,62,66,69,74],2.6,1700,.01),.24,.6); dat(day_,dap,kick(1),.8); dat(nhac,dap,tram(38,1.6,300),.24)
+for i,m in enumerate((62,69,74,78,81,86)): dat(nhac,dap+i*.045,chuong(m,2.2,.7),.13,-.5+.2*i,.7)
 # ---- trộn ----
 t=T(1.9); ir=np.stack([loc(on(1.9),250,6500)*np.exp(-t/.42) for _ in range(2)],1); ir[:int(.012*R)]=0; ir/=np.sqrt((ir**2).sum(0))
 ve=np.stack([fftconvolve(vang[:,c],ir[:,c])[:len(vang)] for c in range(2)],1)
