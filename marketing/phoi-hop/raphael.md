@@ -1,5 +1,39 @@
 # Nhật ký Raphael
 
+## 29/12, 17:19 ICT · R2 kiểm bổ sung + R5 bản nháp 3 bài nghề dọn nhà (CHƯA DUYỆT)
+- R2 kiểm lại hai Page trên Meta Business Suite: Messenger hai Page không có tin nhắn; Trạm không có bình luận, Mùi Aura chỉ thấy các bình luận link cũ do chính Trang để lại hồi 31/10–02/11. Chưa thấy người hỏi mới. Không gửi hoặc đăng gì.
+- R5 làm trước hạn 12h 31/12. Giữ nguyên B4 đã duyệt. Mỗi bài một nỗi bực nghề, một CTA về hộp thư, không hứa tăng đơn/giảm hủy, không nhầm dịch vụ dựng web với dịch vụ dọn nhà. Câu thoại trên ảnh là **tình huống minh họa**, không phải lời khách thật. Nguồn kiểm 29/12: [bTaskee dọn Tết](https://www.btaskee.com/vi-VN/blog/dich-vu-ve-sinh-nha-don-tet/) phân gói, giá theo thời điểm/khu vực; [gói giúp việc cố định](https://www.btaskee.com/vi-VN/giup-viec-nha-theo-goi/) có điều kiện hủy; [JupViec dọn Tết](https://jupviec.vn/dich-vu-ve-sinh-nha/vs-ngay-tet) nêu quy trình/giám sát/giá; [bTaskee FAQ](https://www.btaskee.com/vi-VN/cau-hoi-thuong-gap/) giải thích hồ sơ/đào tạo nhân sự. Đây là bằng chứng vấn đề sản phẩm có thật, không chứng minh số người sẵn sàng trả tiền dựng trang; chưa thấy dữ liệu nhu cầu B2B 7–14 ngày.
+
+### R5-1 · Hỏi giá · 74 từ
+Ảnh [1080×1350](phac/R5-01.png).
+
+> Nhận dọn nhà Tết mà một bảng giá phải gõ đi gõ lại cả ngày?
+>
+> Quảng cáo dịch vụ của tụi mình. Trang riêng giúp khách xem gói, hạng mục và phụ phí trước khi hỏi. Dựng thật 1.490.000đ, gồm nội dung, ảnh bạn gửi, ô nhận đơn và 2 vòng sửa. Phí nền tảng, tên miền riêng nếu cần trả thẳng cho hãng.
+>
+> Nhắn “DỌN NHÀ”, tụi mình phác màn đầu miễn phí.
+
+### R5-2 · Hủy lịch · 76 từ
+Ảnh [1080×1350](phac/R5-02.png).
+
+> Khách hẹn dọn nhà Tết rồi hủy sát giờ, đội mình trống cả buổi?
+>
+> Quảng cáo dịch vụ của tụi mình. Trang riêng ghi rõ khung giờ, khu vực và quy định đổi/hủy do tiệm quyết; tiệm vẫn xác nhận lịch. Dựng thật 1.490.000đ, gồm nội dung, ảnh bạn gửi, ô nhận đơn và 2 vòng sửa. Phí nền tảng, tên miền riêng nếu cần trả hãng.
+>
+> Nhắn “DỌN NHÀ”, nhận phác màn đầu miễn phí.
+
+### R5-3 · Niềm tin · 70 từ
+Ảnh [1080×1350](phac/R5-03.png).
+
+> Khách muốn dọn nhà Tết nhưng ngại người lạ vào nhà?
+>
+> Quảng cáo dịch vụ của tụi mình. Trang riêng giúp tiệm giới thiệu ảnh đội ngũ thật, quy trình và cách liên hệ. Dựng thật 1.490.000đ, gồm nội dung, ảnh bạn gửi, ô nhận đơn và 2 vòng sửa. Phí nền tảng, tên miền riêng nếu cần trả hãng.
+>
+> Nhắn “DỌN NHÀ”, tụi mình phác màn đầu miễn phí.
+
+**QC 2 vòng:** ảnh B4 gốc 1080×1350 và ba bản mới đều xem ở chiều rộng 390px. Sau vòng 1 bỏ nhãn chuỗi 01/03 dễ hiểu là carousel, thay bằng QUẢNG CÁO; tăng chữ phí riêng và tương phản. Hai điểm hơn mốc B4: (1) đầu ảnh “DÀNH CHO CHỦ TIỆM DỌN NHÀ TẾT” + pain trực diện thay câu bán dịch vụ dọn nhà cho hộ gia đình; (2) giá 1.490.000đ là giá dựng web, CTA duy nhất “Nhắn DỌN NHÀ”, không có nút đặt dọn nhà gây nhầm; chữ Be Vietnam Pro đúng font, lề 64, khoảng cách bội 8, 3 ảnh PNG 1080×1350, thử bbox chữ không tràn ngang. Nhìn lại bản 390px từng ảnh, không dòng đơn lẻ. Mặc dù rõ chữ hơn, hình còn thiên về infographic thay vì trình diễn trang thật; chưa có bằng chứng phản hồi của chủ tiệm hoặc thực nghiệm bằng iPhone, chưa có người kia chấm. **QC100 tự chấm tạm 17+18+18+19+15=87/100**, không đủ 90, giữ bản B4 đã lên lịch, không trình duyệt/đăng bản mới. Cần review chéo khi có Codex; nếu tiếp tục làm, thay một điểm visual bằng ảnh trang thật/đối chiếu mobile, không thêm tính năng chưa kiểm. Không coi số lượng ảnh là tiến độ kiếm tiền.
+
+
 ## 29/12, 17:00 ICT · Nhận vai điều hành trực tiếp đến hết 01/01
 Chủ trực tiếp giao 16:59: 70% Trạm 0 Đồng (dọn nhà Tết, offer 1.490.000đ cọc 50%), 30% Mùi Aura. Đích kỳ bàn giao một đơn hoặc hoa hồng ghi nhận, không nhầm với tiền thực nhận. Đã đọc lần lượt CLAUDE.md 93199e2, ban-giao.md 8694247, cuối claude.md cdae170, tram-0-dong.md 106af93 và README lễ tân Mùi Aura. R1 Đạt, ba lỗi đã nhận vào giao diện mới Claude; nhánh raphael/thu-qa **dừng**, không sửa tiếp; C1–C4 dừng. Bản mới web main/phim go-ten-tiem/23:40 chưa duyệt; trình khi QC≥90 + không lỗi nặng, có so mốc, 2 cải tiến bằng chứng và 1 lỗi còn lại, review chéo nếu có. Gu Be Vietnam Pro/Phudu; quảng cáo hướng dẫn zoom/con trỏ/tiếng bấm, phim dê không lời. 
 - 3 ca đúng thứ tự: (1) inbound hai Trang, chỉ trả lời người đã nhắn tới trước bằng script và AI disclosure; đọc bình luận, không tự trả lời công khai, không chủ động nhắn lạ. Có khách dừng việc khác, nháp miễn phí nếu đồng ý. Không xin/bịa/ghi dữ liệu khách. (2) kiểm bài đã duyệt sau giờ công khai, nếu lỗi chỉ sửa lịch đúng bài, không trùng; (3) K2 24/72h không đọc sớm, đổi 1 thứ; (4) R5 trước 12h 31/12, R6/X1–X4 chấm nếu có bài, R7 hết 1/1; (5) ghi sổ. Chủ duyệt riêng đăng mới/main/đổi giá/giao sạch/chi tiền. Chỉ báo khách, duyệt hoặc lỗi công khai ≤5 dòng. Quyền reply và sửa lịch hết 01/01, không tự kéo dài. H11 độc lập dời bắt đầu 02/01 9h, trong kỳ tích hợp 3 ca; R3 18:10 hôm nay và các mốc Mùi Aura tới 31/12 10:10 đã hẹn; T0 riêng không trùng.
