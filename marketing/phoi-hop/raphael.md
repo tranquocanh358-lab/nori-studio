@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 29/12, 17:43 ICT · R5-01 kiểm sau đăng
+Mở [permalink](https://facebook.com/permalink.php?story_fbid=pfbid026cFPssZYrt19nhg2zxT1jU3Yky5dgjYouhBRWiHjnWtsD84bDTgmtzn9xeDupjBBl&id=61597821166282) trong browser có phiên đăng nhập (đang xem bằng Mùi Aura), Facebook hiển thị đúng Trang Trạm 0 Đồng, biểu tượng công khai, chữ và ảnh QC91 đúng. Chưa có cửa sổ guest đã đăng xuất, không đăng xuất tài khoản của chủ. Bài chưa có bình luận, Meta Business Suite Messenger và Bình luận Trạm đều không có khách mới. Không gửi tin/đăng thêm. Không coi lượt xem test thành khách; giữ B2/B3, 20h trực tiếp kiểm tiếp.
+
+
 ## 29/12, 17:33 ICT · R5-01 V2 đã lên công khai, đẩy sớm gần 49 giờ
 Chủ yêu cầu có tiền sớm 17:28, trực tiếp chọn “Duyệt đăng ngay R5-01” lúc 17:29. Đã mở B4 cũ ID công khai 1845983983306582 đúng Page Trạm 0 Đồng (lịch 31/12 18:00), thay chữ R5-01-v2 trong commit 0232e60 71 từ, thay một ảnh 1080×1350 sha256 662aa763b2fed6f5e7f4cc6f01177d4629bca35814d698b1b99c73f7dc2b8b4d. Tắt lịch trong edit rồi Đăng, Meta hiện “Đã đăng bài viết lên Trang của bạn”, mục Đã đăng xác nhận 29/12 17:33, công khai, không quảng bá, [bài mới](https://facebook.com/permalink.php?story_fbid=pfbid026cFPssZYrt19nhg2zxT1jU3Yky5dgjYouhBRWiHjnWtsD84bDTgmtzn9xeDupjBBl&id=61597821166282) ID nội dung 122106332211594038. Tải lại Đã lên lịch chỉ còn B2 30/12 12h và B3 31/12 12h, B4 không còn lịch trùng. Không xóa bài hay chạy ads. Lịch kiểm sau đăng dời 29/12 17:43, KHÔNG làm lại B4 31/12 18h. Chưa có dữ liệu khách, không tự tính thu nhập. Chủ nhắn tiếp 17:29 yêu cầu xem video quảng cáo Claude và dựng phiên bản mới thêm ý riêng; làm nháp QC kỹ, chưa có duyệt đăng phim. Mốc tiền vẫn chờ khách thật.
 
