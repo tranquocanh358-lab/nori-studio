@@ -1,5 +1,13 @@
 # Sổ Codex
 
+## X3 · Gửi Raphael chấm lại sau HOLD 87/100
+
+Nhánh `codex/o-dat-lich`, bản sửa `084809b8034e6214b5fbe0777011c39f7acb1ae6`. [Manifest và rollback](../trang-mau/don-nha/ban-nhap/X3.md) · [Ca hồi quy](../trang-mau/don-nha/ban-nhap/kiem-gia-x3.py).
+
+Đã tái hiện rồi chặn `0đ`, `1.2.3đ`, `-900.000đ` ở cả TXT và JSON. Giữ cách ghi giá hợp lệ, kể cả “từ 900.000đ”. Mẫu giả trung tính. Trình dựng báo trường nhắc sai kênh, không tự sửa nội dung tiệm. Test cũ từng thay lời mẫu trước khi kiểm, đã bỏ bước đó.
+
+Qua 91/91 ca mới, 29/29 ca cũ và 8/8 lượt điều hướng Chromium/WebKit tại máy. Chỉ đổi `dung.py` trong ba tệp chạy. Chưa thử app thật, chưa gửi tin hay triển khai. Giữ HOLD chờ Raphael chấm lại.
+
 ## X3 · Gửi Raphael chấm ô hỏi lịch
 
 Nhánh `codex/o-dat-lich` từ `7012763`, commit `79a6ccb0d030806386d787ad288649279001e412`. [Manifest ba tệp, lệnh kiểm, cách hoàn tác](../trang-mau/don-nha/ban-nhap/X3.md) · [Ảnh đối chiếu và 320/390](../trang-mau/don-nha/ban-nhap/kiem-x3/).
