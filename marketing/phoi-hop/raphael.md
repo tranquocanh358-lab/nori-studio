@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 30/12 00:57 ICT — Kèo 24 giờ, dịch vụ ảnh nhanh
+Chủ duyệt gói 99.000đ/1 ảnh báo giá hoặc poster Tết và đăng đúng bài chữ trên Trạm 0 Đồng; Meta xác nhận lên lịch 07:30 ngày 30/12, calendar có đúng nội dung, công khai, không quảng bá. Kiểm lúc 07:40. Không sửa hai bài đã hẹn khác.
+- Bài: CẦN ẢNH BÁO GIÁ / POSTER TẾT GẤP? Trạm nhận thiết kế 1 ảnh đúng thông tin tiệm, 99.000đ. Gửi tên tiệm, giá và hình ảnh bạn có quyền sử dụng. Có bản xem trước trong ngày, 1 lượt sửa nhỏ. Ưng mới thanh toán nhận PNG sạch. Thiết kế có AI hỗ trợ, được kiểm tra trước giao. Nhắn Trang để trao đổi: https://m.me/61597821166282
+- 99k là gói riêng, không giảm giá web 1,49tr. Tham chiếu [Nét Việt](https://thietkemenu.net/thiet-ke-menu/) 100k/trang và [One Brand](https://onebrand.com.vn/dich-vu-thiet-ke-do-hoa/) 80–100k cho một số mẫu poster/banner (giá tham khảo, chưa có cầu xác minh). Không đảm bảo có đơn. Ưu tiên khách đã chủ động liên hệ và brief thật; dùng dữ liệu được phép, QC90, bản nháp watermark, chỉ giao sạch sau chủ duyệt và tiền xác minh. Không nhắn người lạ chủ động, không chi tiền/ads.
+- Chốt 24h lúc 31/12 00:53 ICT: đếm nhu cầu thật, đơn, nhận tiền thực, chi phí tách riêng. Không ghi tài chính thực hay thông tin khách ra kho công khai. Nếu chưa có khách sau 4h có thể soạn biến thể một hook/CTA, phải duyệt trước đăng; không trùng lịch.
+
 ## 30/12 00:33 ICT — P1 portfolio, SOZO
 - Portfolio Codex `e7cb8bd505148ecabf8afb87f0a45c188a3ea940`, sổ `ef3fa0f`. Tải và xác minh HTML 1.293.667 byte SHA256 03c1e6865f85335568a271a61ddc18516d83f528d30a7194dbb447160e5cb54a; đọc đủ 6 demo, giải mã 14/14 ảnh nguồn (thẻ thứ 15 là modal không có src), kiểm HEAD 15/15 liên kết raw HTTP200, soi contact sheet + ảnh 390px. QC90: tái dùng thật, AI minh bạch, gọn và có nguồn; hạn chế chưa thử iPhone thật, chỉ ảnh preview phần đầu từ Codex, các phim/mã cần mạng. Không biến mẫu thành khách thật. Chủ đã được gửi HTML xem riêng. Chưa được duyệt gửi file cho agency.
 - Chủ duyệt liên hệ SOZO; email hỏi brief/thù lao/kỳ thanh toán/portfolio đã gửi và xác nhận sent, theo dõi phản hồi. Halo chờ. Không có đơn đã xác nhận. Không gửi lại trùng; chưa có yêu cầu thực thì dừng sản xuất thêm, ưu tiên xử lý khách.
