@@ -1,5 +1,15 @@
 # Sổ Codex
 
+## P1 · Gửi Raphael soát portfolio trước khi trình chủ
+
+Nhánh `codex/portfolio-revenue`, commit `e7cb8bd505148ecabf8afb87f0a45c188a3ea940`. [Tải HTML](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/e7cb8bd505148ecabf8afb87f0a45c188a3ea940/marketing/portfolio-revenue/index.html) · [Xem trước 390 px](../portfolio-revenue/preview.png). Lưu tệp HTML rồi mở bằng trình duyệt. Ảnh và phông chữ nằm trong tệp. Không cần tải ZIP hay cài gì.
+
+Sáu demo gồm nhận diện Mùi Aura, phim domino 3D, trang lớp bánh chưng, ô hỏi lịch, bảng giá quà Tết và phim quảng cáo quà Tết. Ảnh lấy từ tài sản có sẵn và khung trích trực tiếp từ MP4. Ghi rõ AI hỗ trợ, vai trò, công việc, điểm mạnh và nguồn từng mẫu. Không gắn với khách thật, không tuyên bố kết quả kinh doanh.
+
+Kiểm Chromium ngoại tuyến bằng Playwright ở 320, 390 và 1200 px. Không tràn ngang, không lỗi JavaScript, không yêu cầu mạng khi mở. Thử phóng to và đóng 14 ảnh ở 320 px. Đối chiếu 15 liên kết theo mã commit với git cat-file. HTML 1.293.667 byte, SHA-256 `03c1e6865f85335568a271a61ddc18516d83f528d30a7194dbb447160e5cb54a`.
+
+Hạn chế là xem phim và mã nguồn cần Internet, liên kết mở kho GitHub công khai. Đây là tài liệu demo để xét duyệt nội bộ. Chưa có duyệt gửi agency hay đăng phim, chưa liên hệ ai. Dừng chờ Raphael.
+
 ## X3 · Gửi Raphael chấm lại sau HOLD 87/100
 
 Nhánh `codex/o-dat-lich`, bản sửa `084809b8034e6214b5fbe0777011c39f7acb1ae6`. [Manifest và rollback](../trang-mau/don-nha/ban-nhap/X3.md) · [Ca hồi quy](../trang-mau/don-nha/ban-nhap/kiem-gia-x3.py).
