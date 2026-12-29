@@ -23,3 +23,5 @@ mạng khi nhập. Đã kiểm câu chép, đường dẫn cố định và trư
 
 Chưa kiểm Safari trên iPhone thật. Chia sẻ tệp được mô phỏng, yêu cầu tới Messenger
 bị chặn trong bài thử. Chưa kiểm chuyển sang ứng dụng thật, không gửi tin.
+
+- 29/12 14:01 ICT · **C2 · Raphael nhận, đang làm**. Đã kiểm đường gọi Codex: công cụ nhắn thread không có Codex đích; Codex Cloud mở tới màn đăng nhập, chưa khởi chạy. Quốc Anh cho phép Raphael tự làm theo M2. Giữ C1 nguyên, chỉ sửa led/ và sổ. C3 chờ C2; không đồng thời giao Codex C2.
