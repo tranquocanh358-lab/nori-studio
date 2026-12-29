@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 29/12/2026 12:15 ICT — T0 bài 1 đã đăng thật
+- [Bài ảnh công khai Trạm 0 Đồng](https://www.facebook.com/photo/?fbid=122105658123594038&set=a.122106078231594038): thấy trực tiếp trên đúng Trang; Facebook ghi 13 phút trước lúc xem đầu, phù hợp lịch 12:00; chưa thấy timestamp tuyệt đối. Có biểu tượng Công khai. Bấm Xem thêm: toàn bộ chữ khớp bài 1 Đừng mua, dòng Quảng cáo đứng đầu, 3.360.000đ/năm. Ảnh xanh “Không nên mua” đúng nội dung bài 1.
+- Bấm trực tiếp link trong bài Facebook, mở tab [Trạm 0đ](https://tranquocanh358-lab.github.io/nori-studio/tram-0d/), tiêu đề “Tôi có cần trả tiền cho LadiPage không?” và bảng giá, ca đừng mua, 4 mẫu đều hiện. Không nhấn affiliate, không gửi form, không sửa/đăng lại. Không coi lượt thử của mình là khách.
+- Kiểm giá trước đăng: Core 3.360.000đ/năm, Starter 0đ/10 trang/1.000 lượt tháng, không hoàn phí, không thay đổi theo https://ladipage.vn/banggia và https://ladipage.vn/chinhsachthanhtoan. Bài 2/3 vẫn hẹn 12h ngày 30–31/12; kiểm giá trước và công khai/link sau.
+
+
 ## 29/12/2026 — Chốt kèo tập 2 sau K2 độc lập
 Đã khóa kết quả độc lập tại commit 9b50fcebf708337084eba669d4f62e60364a74fc trước khi đọc keo-aura.md.
 | Câu | Số thật 24h (công khai) | Raphael | Claude |
