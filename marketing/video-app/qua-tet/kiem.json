@@ -1,0 +1,558 @@
+{
+  "ui": {
+    "hits": [
+      {
+        "target": "ten",
+        "frame": 180,
+        "x": 252,
+        "y": 234,
+        "r": {
+          "x": 24,
+          "y": 209,
+          "width": 342,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          633.4959023923069,
+          780.7514277330426
+        ]
+      },
+      {
+        "target": "b1",
+        "frame": 278,
+        "x": 306,
+        "y": 301,
+        "r": {
+          "x": 24,
+          "y": 273,
+          "width": 342,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          726.850018560364,
+          789.9578341981188
+        ]
+      },
+      {
+        "target": "b2",
+        "frame": 409,
+        "x": 298,
+        "y": 301,
+        "r": {
+          "x": 88,
+          "y": 273,
+          "width": 278,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          703.4653694520197,
+          752.9069555823759
+        ]
+      },
+      {
+        "target": "g2",
+        "frame": 520,
+        "x": 304,
+        "y": 238,
+        "r": {
+          "x": 199,
+          "y": 209,
+          "width": 167,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          757.491790899768,
+          730.5088856294478
+        ]
+      },
+      {
+        "target": "doi",
+        "frame": 672,
+        "x": 344,
+        "y": 741,
+        "r": {
+          "x": 236.8125,
+          "y": 708.796875,
+          "width": 121.1875,
+          "height": 40
+        },
+        "inside": true,
+        "screen": [
+          745.9456975902275,
+          1505.8631530449986
+        ]
+      },
+      {
+        "target": "b3",
+        "frame": 900,
+        "x": 301,
+        "y": 300,
+        "r": {
+          "x": 88,
+          "y": 273,
+          "width": 278,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          714.696388678242,
+          757.7618089636918
+        ]
+      },
+      {
+        "target": "hong",
+        "frame": 938,
+        "x": 338,
+        "y": 250,
+        "r": {
+          "x": 286.5,
+          "y": 209,
+          "width": 79.5,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          825.1711374526845,
+          771.3096864574248
+        ]
+      },
+      {
+        "target": "vang",
+        "frame": 982,
+        "x": 81,
+        "y": 252,
+        "r": {
+          "x": 24,
+          "y": 209,
+          "width": 79.5,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          264.33904564429594,
+          798.379013761731
+        ]
+      },
+      {
+        "target": "b4",
+        "frame": 1035,
+        "x": 326,
+        "y": 303,
+        "r": {
+          "x": 88,
+          "y": 273,
+          "width": 278,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          761.2725936581465,
+          776.9008577191345
+        ]
+      }
+    ],
+    "errors": [],
+    "info": {
+      "title": "Gánh Chạp",
+      "desc": "Quận 7\n30–49 hộp · 520.000đ/hộp\n50–99 hộp · 490.000đ/hộp",
+      "price": [
+        "520.000đ",
+        "490.000đ"
+      ],
+      "mau": "vang"
+    },
+    "imageBox": [
+      24,
+      334.796875,
+      342,
+      307.796875
+    ]
+  },
+  "frames": [
+    {
+      "id": "01-0078",
+      "boxes": [
+        [
+          "meta",
+          86,
+          274,
+          730,
+          48
+        ],
+        [
+          "H1",
+          86,
+          358,
+          730,
+          202
+        ],
+        [
+          "ask",
+          86,
+          576,
+          730,
+          137
+        ]
+      ]
+    },
+    {
+      "id": "02-0394",
+      "boxes": [
+        [
+          "plate",
+          118,
+          165,
+          807,
+          1594
+        ],
+        [
+          "cursor",
+          708,
+          696,
+          83,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "03-0685",
+      "boxes": [
+        [
+          "plate",
+          127,
+          132,
+          764,
+          1494
+        ],
+        [
+          "cursor",
+          740,
+          1500,
+          83,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "04-0810",
+      "boxes": [
+        [
+          "text",
+          89,
+          259,
+          579,
+          237
+        ]
+      ]
+    },
+    {
+      "id": "05-1158",
+      "boxes": [
+        [
+          "plate",
+          130,
+          338,
+          773,
+          1347
+        ],
+        [
+          "result",
+          145,
+          212,
+          445,
+          79
+        ],
+        [
+          "cursor",
+          799,
+          1158,
+          83,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "06-1440",
+      "boxes": [
+        [
+          "meta",
+          80,
+          715,
+          844,
+          48
+        ],
+        [
+          "price",
+          80,
+          769,
+          844,
+          180
+        ],
+        [
+          "free",
+          80,
+          973,
+          844,
+          68
+        ],
+        [
+          "coc",
+          80,
+          1056,
+          844,
+          58
+        ],
+        [
+          "cta",
+          119,
+          1146,
+          766,
+          142
+        ],
+        [
+          "fee",
+          80,
+          1329,
+          844,
+          113
+        ],
+        [
+          "cursor",
+          783,
+          1178,
+          83,
+          96
+        ]
+      ]
+    }
+  ],
+  "sha256": {
+    "01-0078.png": "dc9cd701a8391bca056e39923780b5087183f7000702b13f72f7aeffcdd567f5",
+    "02-0394.png": "2cd8e01a8722905412dd7fd3a8e5e766bbc3d1805574e4072291bf823ac43a65",
+    "03-0685.png": "2924ce19e981139b3235090b4f5463dfde018b9318f688c526fb62f3750a6a06",
+    "04-0810.png": "ea7506fa9dfd934f7ad2c75ca3e97ba41467c56b9edfb558e412fd69d6d580ba",
+    "05-1158.png": "930de07852e57288f391155644395af47db5b0dbeeb03a5b65dbd9854a68a6cb",
+    "06-1440.png": "ea55d849b222240e7d0ac206a123546baffff498b39498b086e8625a993d8d88"
+  },
+  "crop_error": 4.815113056990899,
+  "fps": 60,
+  "samplesPerFrame": 800,
+  "cues": [
+    {
+      "frame": 180,
+      "type": "click",
+      "target": "ten"
+    },
+    {
+      "frame": 191,
+      "type": "key",
+      "target": "ten",
+      "key": "G"
+    },
+    {
+      "frame": 198,
+      "type": "key",
+      "target": "ten",
+      "key": "á"
+    },
+    {
+      "frame": 204,
+      "type": "key",
+      "target": "ten",
+      "key": "n"
+    },
+    {
+      "frame": 212,
+      "type": "key",
+      "target": "ten",
+      "key": "h"
+    },
+    {
+      "frame": 222,
+      "type": "key",
+      "target": "ten",
+      "key": " "
+    },
+    {
+      "frame": 228,
+      "type": "key",
+      "target": "ten",
+      "key": "C"
+    },
+    {
+      "frame": 236,
+      "type": "key",
+      "target": "ten",
+      "key": "h"
+    },
+    {
+      "frame": 242,
+      "type": "key",
+      "target": "ten",
+      "key": "ạ"
+    },
+    {
+      "frame": 249,
+      "type": "key",
+      "target": "ten",
+      "key": "p"
+    },
+    {
+      "frame": 278,
+      "type": "click",
+      "target": "b1"
+    },
+    {
+      "frame": 311,
+      "type": "key",
+      "target": "khu",
+      "key": "Q"
+    },
+    {
+      "frame": 318,
+      "type": "key",
+      "target": "khu",
+      "key": "u"
+    },
+    {
+      "frame": 327,
+      "type": "key",
+      "target": "khu",
+      "key": "ậ"
+    },
+    {
+      "frame": 334,
+      "type": "key",
+      "target": "khu",
+      "key": "n"
+    },
+    {
+      "frame": 344,
+      "type": "key",
+      "target": "khu",
+      "key": " "
+    },
+    {
+      "frame": 351,
+      "type": "key",
+      "target": "khu",
+      "key": "7"
+    },
+    {
+      "frame": 409,
+      "type": "click",
+      "target": "b2"
+    },
+    {
+      "frame": 436,
+      "type": "key",
+      "target": "g1",
+      "key": "5"
+    },
+    {
+      "frame": 443,
+      "type": "key",
+      "target": "g1",
+      "key": "2"
+    },
+    {
+      "frame": 450,
+      "type": "key",
+      "target": "g1",
+      "key": "0"
+    },
+    {
+      "frame": 457,
+      "type": "key",
+      "target": "g1",
+      "key": "0"
+    },
+    {
+      "frame": 464,
+      "type": "key",
+      "target": "g1",
+      "key": "0"
+    },
+    {
+      "frame": 471,
+      "type": "key",
+      "target": "g1",
+      "key": "0"
+    },
+    {
+      "frame": 520,
+      "type": "click",
+      "target": "g2"
+    },
+    {
+      "frame": 536,
+      "type": "key",
+      "target": "g2",
+      "key": "4"
+    },
+    {
+      "frame": 543,
+      "type": "key",
+      "target": "g2",
+      "key": "9"
+    },
+    {
+      "frame": 550,
+      "type": "key",
+      "target": "g2",
+      "key": "0"
+    },
+    {
+      "frame": 557,
+      "type": "key",
+      "target": "g2",
+      "key": "0"
+    },
+    {
+      "frame": 564,
+      "type": "key",
+      "target": "g2",
+      "key": "0"
+    },
+    {
+      "frame": 571,
+      "type": "key",
+      "target": "g2",
+      "key": "0"
+    },
+    {
+      "frame": 672,
+      "type": "click",
+      "target": "doi"
+    },
+    {
+      "frame": 900,
+      "type": "click",
+      "target": "b3"
+    },
+    {
+      "frame": 938,
+      "type": "click",
+      "target": "hong"
+    },
+    {
+      "frame": 982,
+      "type": "click",
+      "target": "vang"
+    },
+    {
+      "frame": 1035,
+      "type": "click",
+      "target": "b4"
+    },
+    {
+      "frame": 1440,
+      "type": "click",
+      "target": "ket"
+    }
+  ]
+}

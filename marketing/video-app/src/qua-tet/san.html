@@ -1,0 +1,92 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<style>
+@font-face{font-family:Be;src:url(/font/be400.woff2);font-weight:400}
+@font-face{font-family:Be;src:url(/font/be600.woff2);font-weight:600}
+@font-face{font-family:Be;src:url(/font/be700.woff2);font-weight:700}
+@font-face{font-family:Phudu;src:url(/font/phudu700.woff2);font-weight:700}
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;color:#fff6de;font:600 48px/1.25 Be;--gold:#ffda74;background:#370514}
+#screen{position:relative;isolation:isolate;width:1080px;height:1920px;overflow:hidden}
+.layer{position:absolute;inset:0}
+#art{background:radial-gradient(ellipse 85% 52% at 24% 58%,#dc5835 0%,#af1c29 37%,#660820 73%,#320519 114%)}
+[data-i="2"] #art{background:radial-gradient(ellipse 90% 70% at 0% 50%,#ed903a,#bd3525 42%,#670d1b 79%,#3c0017)}
+[data-i="3"] #art{background:linear-gradient(123deg,#ffdfa2,#ee7925 46%,#a12116 73%,#620314)}
+[data-i="5"] #art{background:radial-gradient(ellipse at 8% 28%,#fff2b3,#ffb448 50%,#cf4119 85%,#8e161e)}
+[data-i="6"] #art{background:radial-gradient(ellipse 90% 47% at 45% 19%,#f9952e 0%,#b32e1c 52%,#790922 75%,#41051c 120%)}
+#plate{position:absolute;transform-origin:top left;width:390px;height:808px;border-radius:22px;box-shadow:inset 0 0 0 2px #ffffff5e,0 2px 0 1px #ffb76e,0 6px 0 1px #8c3516,0 40px 48px -8px #33001685;overflow:hidden;background:#591229}
+#plate img{width:390px;position:absolute;left:0;top:0}
+#plate header{position:absolute;left:0;top:0;right:0;height:48px;background:#24071362;display:flex;justify-content:center;align-items:center;color:#ffe6b1;font-size:15px;font-weight:600}
+#plate:after{content:'';position:absolute;inset:0;border:1.4px solid #ffdf995e;border-radius:22px;pointer-events:none}
+#plate header:before{content:'';position:absolute;left:17px;width:6px;height:6px;border-radius:50%;color:inherit;background:currentColor;box-shadow:10px 0,20px 0;opacity:.7}
+[data-i="5"] #plate header{background:#fff4c5;color:#682026}
+[data-i="5"] #plate{height:700px}
+#cursor{position:absolute;filter:drop-shadow(2px 6px 5px #24021292)}
+#headline{position:absolute;left:86px;top:274px}
+.meta{font:700 39px/48px Phudu;letter-spacing:2px;color:var(--gold)}
+#headline h1{margin:36px 0 0;font:700 88px/1.15 Be;letter-spacing:-4.2px;color:#fff5de;text-shadow:0 6px 22px #4800166b}
+#headline em{font-style:normal;color:var(--gold)}
+#headline .ask{font:700 122px/1.12 Phudu;letter-spacing:-1px;margin-top:16px;color:var(--gold)}
+#pack{position:absolute;transform-origin:center;filter:drop-shadow(6px 32px 30px #2d0009a8)}
+#pack img{width:100%;clip-path:polygon(14.8% 18.45%,15.65% 17.95%,65.8% 17.76%,65.6% 53%,71% 53.66%,67.15% 93.8%,12.3% 87.1%,10.9% 76.6%,17.7% 59.1%,16.15% 59.1%)}
+#pack.tray img{clip-path:polygon(21.4% 48.6%,71% 53.66%,67.15% 93.8%,12.3% 87.1%,10.9% 76.6%)}
+#pack.tray{top:-520px;left:-39px;width:1380px;transform:rotate(-8deg)}
+#pack.open{top:545px;left:-84px;width:1430px;transform:rotate(-5deg)}
+#offer{position:absolute;left:80px;top:715px;width:844px;text-align:center}
+#offer .price{font:700 154px/1.16 Phudu;color:#ffdd7b;letter-spacing:-3px;margin:6px 0 24px;text-shadow:0 4px 0 #7b1419}
+#offer .price span{font:700 104px Be}
+#offer .free{font:700 57px/1.2 Be;letter-spacing:-2px}
+#offer .coc{margin:15px 0 32px;font-size:46px}
+#offer .cta{border-radius:30px;background:linear-gradient(#ffe496,#ffbc35);width:766px;line-height:142px;color:#551126;box-shadow:0 7px 0 #c9651b,0 18px 26px #3802107a;margin:auto;font:700 67px/142px Be;letter-spacing:-2px}
+#offer .fee{font:600 39px/1.45 Be;margin-top:41px;letter-spacing:-.8px}
+#macro{background:linear-gradient(180deg,#270314d4,transparent 36%),url(/cache/khay.png) center/cover}
+#macro .text{position:absolute;left:89px;top:259px}
+#macro b{display:block;font:700 94px/1.15 Be;letter-spacing:-4px;margin-top:15px}
+#macro .note{font-size:40px;color:#ffe9bc;margin-top:16px}
+#result{position:absolute;top:212px;color:#680e24;left:145px;font:700 66px/1.2 Be;letter-spacing:-2px}
+#grain{pointer-events:none;opacity:.05;mix-blend-mode:overlay}
+[hidden]{display:none!important}
+</style>
+<div id="screen">
+ <div id="art" class="layer"></div><canvas class="layer" id="deco" width="1080" height="1920"></canvas>
+ <div id="pack" hidden><img src="/hop-mo.jpg"></div>
+ <div id="headline" hidden><div class="meta">QUẢNG CÁO　/　TIỆM QUÀ TẾT</div>
+  <h1>Khách hỏi <em>30 hộp,</em><br>rồi <em>80 hộp…</em></h1><div class="ask">Lại gõ giá?</div></div>
+ <div id="plate" hidden><img><header>Tên, khu vực và giá là ví dụ</header></div>
+ <div class="layer" id="macro" hidden><div class="text"><div class="meta">ẢNH MINH HỌA　/　HỘP QUÀ TẾT</div><b>Đổi ảnh hộp</b><div class="note">Ảnh tự cắt vừa khung.</div></div></div>
+ <div id="result" hidden>Trang xem thử</div>
+ <div id="offer" hidden><div class="meta">TRẠM 0 ĐỒNG　/　DỰNG TRANG QUÀ TẾT</div>
+ <div class="price">1.490.000<span>đ</span></div><div class="free">Phác màn đầu miễn phí</div>
+ <div class="coc">Ưng mới cọc　•　2 vòng sửa</div><div class="cta">Nhắn QUÀ TẾT</div>
+ <div class="fee">Phí nền tảng và tên miền (nếu cần)<br>bạn trả trực tiếp cho hãng.</div></div>
+ <svg id="cursor" width="83" height="96" viewBox="-6 -6 83 96" hidden><path d="M0 0L7 72 24 56 37 82 51 75 38 50 62 48Z" fill="#270e1a" stroke="#fff" stroke-linejoin="round" stroke-width="5"/></svg>
+ <canvas id="grain" class="layer" width="540" height="960" style="width:1080px;height:1920px"></canvas>
+</div>
+<script src="/trang-tri.js"></script>
+<script>
+const el=id=>document.getElementById(id)
+async function view({i,M,cursor,frame}){
+ el('screen').dataset.i=i
+ const show=(id)=>{const node=el(id);node.removeAttribute('hidden');return node}
+ if(i===1||i===6){
+   show('pack').className=i===1?'open':'tray'
+   show(i===1?'headline':'offer')
+ }
+ if(i===4)show('macro')
+ else paint(i,frame)
+ if(i===5){show('result');el('plate').querySelector('header').textContent='Màu vàng　/　Dữ liệu ví dụ'}
+ if([2,3,5].includes(i)){
+   const card=show('plate')
+   const img=card.querySelector('img')
+   img.src='/cache/'+({2:'area',3:'photo',5:'result'}[i])+'.png'
+   card.style.transform='matrix3d('+M.join(',')+')'
+ }
+ if([2,3,5,6].includes(i)){
+   const hand=show('cursor')
+   hand.style.left=cursor[0]-6+'px';hand.style.top=cursor[1]-6+'px'
+ }
+ await Promise.all([...document.images].filter(e=>e.src).map(e=>e.decode()))
+ await document.fonts.ready
+ const rect=e=>{let {x,y,width,height}=e.getBoundingClientRect();return [x,y,width,height].map(Math.round)}
+ return [...document.querySelectorAll('#headline>*,#offer>*,#plate,#macro .text,#cursor,#result')].filter(e=>e.getBoundingClientRect().width).map(e=>[e.className.baseVal||e.id||e.className||e.tagName,...rect(e)])
+}
+</script></html>
