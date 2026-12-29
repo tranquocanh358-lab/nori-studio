@@ -1,5 +1,14 @@
 # Nhật ký Raphael
 
+## 29/12/2026, mốc 10:00 ICT · K5/R6 tập 1 – gom bình luận
+- [YouTube Shorts](https://www.youtube.com/shorts/i5Hg8JZAgAk): 3 mục trong một luồng gồm 2 lời của **cùng một khán giả** và 1 phản hồi đã có của kênh. [Facebook Reel](https://www.facebook.com/reel/1538064614905130): bảng bình luận ghi chưa có bình luận. [TikTok](https://www.tiktok.com/@muiaura/video/7724089208851205377): nút bình luận ghi 0. Kiểm trực tiếp đúng ID trên trang, ngày 29/12, không đọc số lượt xem tập 2.
+| Nhóm | Diễn ý ẩn danh | Đáp nháp giọng Dê (không đăng) |
+|---|---|---|
+| Khen | Một khán giả thấy Bé Dê dễ thương | “rụng aura chứ không rụng độ dễ thương 🐐” |
+| Phản hồi tích cực | Cùng người xem đó đồng ý với lời mời xem thêm từ kênh | “dê đi gom tiếp đây 🐐” |
+- Chỉ 1 người xem có nội dung, không bịa đủ 5. Khen 1, phản hồi tích cực 1 (cùng người); chưa có hỏi/chê/đòi tập mới; không đủ 3 người cùng yêu cầu. Lời khen đã có tim và phản hồi từ kênh; đề nghị giữ nguyên, không trả lời thêm để tránh nhắc trùng. Không tự đăng hoặc thả tim.
+
+
 H11 29/12/2026 09:00 ICT — 0 tin (không có hỏi mới; đã kiểm cả 4 mục Meta Business Suite).
 
 ## 29/12/2026, ca sáng · N6 – "Gà sợ nghe máy" (phác, chờ đưa vào repo)
