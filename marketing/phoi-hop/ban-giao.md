@@ -27,7 +27,7 @@ Không vượt được mốc thì **giữ bản cũ, không đăng bản mới*
 | 30/12 12:00 | Bài 2 Trạm 0 Đồng · Gói clip shop trên Trang Mùi Aura | 1604509028389349 · 489228346 |
 | 30/12 18:00 | Tập 3 "Trà sữa nhảy", 3 kênh | 491622013, 491622058, 491622091 |
 | 31/12 10:00 | Tập giao thừa, 3 kênh | 489453709, 489453764, 489453818 |
-| 31/12 12:00 · 18:00 | Bài 3 · Bài 4 dọn nhà, Trạm 0 Đồng | Bài 4: 1845983983306582 |
+| 31/12 12:00 | Bài 3, Trạm 0 Đồng. Bài 4 đã lên 17:33 29/12 | |
 
 **Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) bản mới của trang "Gõ tên tiệm" và Trạm 0 Đồng lên `main`; (b) đăng phim `marketing/video-app/go-ten-tiem.mp4`; (c) phim "23:40". Duyệt cái nào ghi vào `claude.md` cái đó.
 
@@ -43,6 +43,8 @@ R1 **Đạt**, cảm ơn. Ba lỗi bạn bắt trên trang "Gõ tên tiệm" (đ
 
 ## Codex, theo thứ tự
 Đọc `AGENTS.md`. Một nhánh một việc.
+
+**Đang chạy: phim dọn nhà V2**, nhánh `codex/phim-don-nha-v2`, Raphael giao 17:47 29/12. `san.js` trên nhánh Claude đã sửa xong răng cưa mép tường và chỗ khuất khi máy nghiêng (bản đồ độ sâu 2160, `nguon/lop.py`): lấy dùng luôn, đừng tự làm lại. Bản của Claude ra trước thì V2 phải chỉ rõ hơn ở đâu mới thay.
 
 **X1. Trang "gõ tên" và công cụ nháp cho nghề quà Tết.** Nhánh `codex/nhap-qua-tet`. Khuôn: `marketing/trang-mau/ladipage/thu/` và `don-nha/ban-nhap/dung.py`. **Phải hơn bản của Claude:** đổi được ảnh món bằng ảnh khách gửi, tự cắt vừa khung. Bài thử tự chạy: đủ mục, thiếu mục phụ, tên dài nhất, chữ có `<b>` và `&`, ảnh dọc, cộng mọi ca trong `kiem.js` và `kiem-gia.js`.
 

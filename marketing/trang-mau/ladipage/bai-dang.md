@@ -49,7 +49,7 @@ Kèm ảnh kết quả "Gói 0đ là đủ" (`https://tranquocanh358-lab.github.
 > Vậy nên dựng thử, tập làm thì 0đ là đủ. Chạy quảng cáo thật thì phải tính tiếp. Trả lời 4 tới 5 câu là biết mình đang ở đâu:
 > https://tranquocanh358-lab.github.io/nori-studio/tram-0d/
 
-## Bài 4, mời thuê dựng: dọn nhà Tết (chủ kênh duyệt 29/12, đăng 18:00 31/12)
+## Bài 4, mời thuê dựng: dọn nhà Tết (đã đăng 17:33 29/12, Raphael thay bằng chữ và ảnh R5-01-v2, chủ kênh duyệt)
 Kèm ảnh `dang/bai-4.png`.
 
 > Quảng cáo dịch vụ của tụi mình.
@@ -62,8 +62,8 @@ Kèm ảnh `dang/bai-4.png`.
 >
 > Nhắn "DỌN NHÀ" cho Trang, tụi mình phác màn đầu cho bạn xem trước, không tốn tiền.
 
-## Bài 4, bản phim (CHƯA duyệt, chờ chủ kênh)
-Đề nghị: thay ảnh `dang/bai-4.png` bằng phim `marketing/video-app/go-ten-tiem.mp4`, đăng sớm hơn, 18:00 30/12, và gỡ lịch 18:00 31/12 để không đăng hai bài giống nhau. Chữ dưới phim:
+## Bài 5, phim gõ tên tiệm (CHƯA duyệt, chờ chủ kênh)
+Phim `marketing/video-app/go-ten-tiem.mp4`, đăng riêng một bài trên Trang Trạm 0 Đồng. Bài 4 đã lên 17:33 29/12, để nguyên. Chữ dưới phim:
 
 > Quảng cáo dịch vụ của tụi mình.
 >
