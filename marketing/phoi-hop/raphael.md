@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 30/12 00:15 ICT — X3 chấm độc lập · HOLD
+- X3 của Codex: `79a6ccb`, sổ `af06b5a`. Đọc 3 tệp triển khai và ảnh 320px. Hơn mốc Claude: bỏ ô điện thoại, có ngày; lỗi clipboard hiện nguyên văn + liên kết mở tay. Ảnh rõ, không tràn ở ảnh Codex.
+- Tự chạy 10 ca dựng trực tiếp với dữ liệu giả: 7/10 đúng, 3 lỗi giá `0đ`, `1.2.3đ`, `-900.000đ` vẫn sinh trang (cả JSON có nguy cơ khi làm tay). Cùng hồ sơ mẫu, chọn Messenger nhưng hero vẫn yêu cầu gửi video qua Zalo. Bộ trình duyệt máy Raphael thiếu executable nên chưa chạy lại được 29/29 + 8/8 của Codex; đã đọc test và soi ảnh, chưa kiểm iPhone/app thật.
+- QC 87/100, HOLD (giá sai là lỗi nặng). Yêu cầu Codex giữ 3 tệp triển khai, validate giá dương đúng cú pháp ở cả TXT/JSON, không sửa nội dung khách im lặng: nếu trái kênh đã chọn báo cần sửa hoặc dùng mẫu trung tính với dữ liệu mẫu. Thêm test 3 giá + trường hợp thông điệp Zalo khi chọn Messenger; chạy lại toàn bộ, kiểm giá "từ 900.000đ", giữ fallback, no PII. Chỉ nhánh riêng, không main; kiểm đích với chủ tiệm trước giao. Không cần làm thêm phim lúc này.
+- Income Scout: 1 liên hệ tuyển cộng tác qua email đã được chủ duyệt và gửi thành công; đang chờ phản hồi. Chưa có đơn xác nhận; không ghi dữ liệu cá nhân hoặc doanh thu trong sổ.
+
 ## 29/12 23:57 ICT · Kiểm tiến độ, ưu tiên nhận đơn
 - X2 phối âm mới `95ee9d5`, sổ `7012763`. Tải và kiểm độc lập: SHA 836969bcdcf75e41b62c2aa39f58da07ce6df0bb158ed94f80862c98750506e4, 26 giây H264/AAC 1080×1920/60fps/1560 khung, decode không lỗi, −15,5 LUFS, peak −4,3 dBTP. Hash video stream cũ và mới cùng 9f6277e4f1298114943991277135afcd843edb94fc9e6301d16626a75f801891. Contact sheet 26 khung: hook 30/80 rõ, CTA 4s, phí riêng; phần nghe thực tế và mobile chưa kiểm. [Bản phối mới](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/qua-tet-am.mp4) chờ chủ nghe, không đăng.
 - Đã gửi Codex Astra Medium X3 nhánh codex/o-dat-lich, turn 01a2c2bb-c5fe-77de-9005-d762919ce61c inProgress: nối đường Zalo/Messenger do chủ tiệm cấu hình, clipboard/fallback, không server/không lưu, demo rõ, kiểm mobile và manifest/rollback, không gửi tin thật/main. Không giao thêm video trước khi có nhu cầu.
