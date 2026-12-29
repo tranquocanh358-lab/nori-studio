@@ -4,11 +4,17 @@ const fs=require('node:fs'), path=require('node:path'), crypto=require('node:cry
 const {plan,at}=require('./canh.js')
 const root=path.resolve(__dirname,'../../../trang-mau/qua-tet')
 const cache=path.resolve(process.argv[2])
+const full=process.argv[3]==='--phim'
 const hash=crypto.createHash('sha256')
 for(const f of [__filename,__dirname+'/canh.js',root+'/thu/index.html',root+'/thu/hop.webp',root+'/sau-mon.jpg',
  ...fs.readdirSync(root+'/thu/font').map(f=>root+'/thu/font/'+f)])hash.update(fs.readFileSync(f))
+if(full)hash.update(fs.readFileSync(cache+'/tren.png'))
 const key=hash.digest('hex'), stamp=cache+'/ui-key'
 const shots={249:'name',351:'area',571:'price',672:'photo',938:'pink',982:'color',1035:'result'}
+if(full){
+ for(const e of plan.events)if(e.target!=='ket')shots[e.frame]='ui'+e.frame
+ shots[0]='ui0'
+}
 fs.mkdirSync(cache,{recursive:true})
 if(fs.existsSync(stamp)&&fs.readFileSync(stamp,'utf8')===key&&Object.values(shots).every(k=>fs.existsSync(cache+'/'+k+'.png'))) process.exit(0)
 ;(async()=>{
@@ -19,6 +25,7 @@ if(fs.existsSync(stamp)&&fs.readFileSync(stamp,'utf8')===key&&Object.values(shot
  page.on('pageerror',e=>errors.push(e.message))
  await page.route('**/*',r=>{
    const u=new URL(r.request().url()),p=path.resolve(root,'.'+u.pathname)
+   if(full&&u.href==='https://x2.test/tren.png')return r.fulfill({path:cache+'/tren.png'})
    if(u.origin!=='https://x2.test'||r.request().method()!=='GET'||!p.startsWith(root+'/')||!fs.existsSync(p)){
      errors.push(u.pathname);return r.abort()
    }
@@ -29,15 +36,20 @@ if(fs.existsSync(stamp)&&fs.readFileSync(stamp,'utf8')===key&&Object.values(shot
  await page.addStyleTag({content:'.chot{display:none!important}*{animation:none!important;transition:none!important;caret-color:transparent!important}'})
  await page.evaluate('document.fonts.ready')
  // Tạo ảnh thử dọc tại máy từ hình sáu món của kho. Chừa giấy ở hai đầu cho khung 10:9.
- const portrait=await page.evaluate(async()=>{
-   const im=new Image();im.src='/sau-mon.jpg';await im.decode()
+ const portrait=await page.evaluate(async full=>{
+   const im=new Image();im.src=full?'/tren.png':'/sau-mon.jpg';await im.decode()
    const c=document.createElement('canvas');c.width=1600;c.height=2000
    const x=c.getContext('2d')
-   x.drawImage(im,0,0,1600,1,0,0,1600,410)
-   x.drawImage(im,0,410)
-   x.drawImage(im,0,1179,1600,1,0,1590,1600,410)
+   if(full){
+     x.drawImage(im,80,160,1600,1440,0,280,1600,1440)
+   }else{
+     x.drawImage(im,0,0,1600,1,0,0,1600,410)
+     x.drawImage(im,0,410)
+     x.drawImage(im,0,1179,1600,1,0,1590,1600,410)
+   }
    return c.toDataURL('image/png').split(',')[1]
- })
+ },full)
+ if(full)await page.screenshot({path:cache+'/ui0.png'})
  const map={b1:'form:visible .nut',b2:'form:visible .nut',b3:'form:visible .nut',b4:'#xem',doi:'label[for=anh-file]',hong:'[value=hong]',vang:'[value=vang]'}
  for(const e of plan.events){
    if(e.target==='ket')continue
@@ -63,7 +75,8 @@ if(fs.existsSync(stamp)&&fs.readFileSync(stamp,'utf8')===key&&Object.values(shot
    }
    if(shots[e.frame]){
      await page.evaluate(async()=>{await document.fonts.ready;await document.querySelector('.nha img').decode()})
-     await page.screenshot({path:cache+'/'+shots[e.frame]+'.png',animations:'disabled'})
+     await page.screenshot({path:cache+'/'+shots[e.frame]+'.png',animations:'disabled',fullPage:full&&e.frame===1035})
+     if(full&&e.frame===672)console.log('Khay',await page.locator('.nha img').boundingBox())
    }
  }
  const info=await page.evaluate(()=>({title:$('v-ten').textContent,desc:$('v-loi').textContent,price:[$('v-g1').textContent,$('v-g2').textContent],mau}))

@@ -1,0 +1,131 @@
+{
+    "sha256": "43ef7d14b4cdf3fc0d2b03391b145ce19dc53bcf1338aa475de9cd7fce9de45b",
+    "duration": "26.000000",
+    "size": "22665685",
+    "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "60/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "26.000000",
+        "nb_frames": "1560",
+        "decoded_frames": 1560,
+        "pts_60fps": true,
+        "changed_pairs_mafd_gt_0": 1559,
+        "largest_mafd_pct": [
+            [
+                1320,
+                16.178
+            ],
+            [
+                878,
+                10.981
+            ],
+            [
+                879,
+                10.883
+            ],
+            [
+                880,
+                10.825
+            ],
+            [
+                877,
+                10.762
+            ],
+            [
+                881,
+                10.467
+            ],
+            [
+                174,
+                10.388
+            ],
+            [
+                173,
+                10.348
+            ],
+            [
+                876,
+                10.303
+            ],
+            [
+                172,
+                10.237
+            ],
+            [
+                175,
+                10.109
+            ],
+            [
+                171,
+                10.023
+            ]
+        ],
+        "jumps_mafd_ge_10_pct": [
+            171,
+            172,
+            173,
+            174,
+            175,
+            876,
+            877,
+            878,
+            879,
+            880,
+            881,
+            1320
+        ],
+        "holds_mafd_le_0_01_pct_min_30_frames": []
+    },
+    "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "26.000000",
+        "nb_frames": "1220",
+        "decoded_samples_per_channel": 1248256,
+        "integrated_lufs": -16.5,
+        "sample_peak_dbfs": -1.9,
+        "true_peak_dbtp": -1.9
+    },
+    "sheet": "moi-giay.jpg",
+    "sheet_seconds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+    ],
+    "card": "the-320.png",
+    "card_frame": 1440
+}

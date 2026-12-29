@@ -1,0 +1,671 @@
+{
+  "sha256": "43ef7d14b4cdf3fc0d2b03391b145ce19dc53bcf1338aa475de9cd7fce9de45b",
+  "ui": {
+    "hits": [
+      {
+        "target": "ten",
+        "frame": 180,
+        "x": 252,
+        "y": 234,
+        "r": {
+          "x": 24,
+          "y": 209,
+          "width": 342,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          633.4959023923069,
+          780.7514277330426
+        ]
+      },
+      {
+        "target": "b1",
+        "frame": 278,
+        "x": 306,
+        "y": 301,
+        "r": {
+          "x": 24,
+          "y": 273,
+          "width": 342,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          726.850018560364,
+          789.9578341981188
+        ]
+      },
+      {
+        "target": "b2",
+        "frame": 409,
+        "x": 298,
+        "y": 301,
+        "r": {
+          "x": 88,
+          "y": 273,
+          "width": 278,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          703.4653694520197,
+          752.9069555823759
+        ]
+      },
+      {
+        "target": "g2",
+        "frame": 520,
+        "x": 304,
+        "y": 238,
+        "r": {
+          "x": 199,
+          "y": 209,
+          "width": 167,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          757.491790899768,
+          730.5088856294478
+        ]
+      },
+      {
+        "target": "doi",
+        "frame": 672,
+        "x": 344,
+        "y": 741,
+        "r": {
+          "x": 236.8125,
+          "y": 708.796875,
+          "width": 121.1875,
+          "height": 40
+        },
+        "inside": true,
+        "screen": [
+          745.9456975902275,
+          1505.8631530449986
+        ]
+      },
+      {
+        "target": "b3",
+        "frame": 900,
+        "x": 301,
+        "y": 300,
+        "r": {
+          "x": 88,
+          "y": 273,
+          "width": 278,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          714.696388678242,
+          757.7618089636918
+        ]
+      },
+      {
+        "target": "hong",
+        "frame": 938,
+        "x": 338,
+        "y": 250,
+        "r": {
+          "x": 286.5,
+          "y": 209,
+          "width": 79.5,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          825.1711374526845,
+          771.3096864574248
+        ]
+      },
+      {
+        "target": "vang",
+        "frame": 982,
+        "x": 81,
+        "y": 252,
+        "r": {
+          "x": 24,
+          "y": 209,
+          "width": 79.5,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          264.33904564429594,
+          798.379013761731
+        ]
+      },
+      {
+        "target": "b4",
+        "frame": 1035,
+        "x": 326,
+        "y": 303,
+        "r": {
+          "x": 88,
+          "y": 273,
+          "width": 278,
+          "height": 56
+        },
+        "inside": true,
+        "screen": [
+          761.2725936581465,
+          776.9008577191345
+        ]
+      }
+    ],
+    "errors": [],
+    "info": {
+      "title": "Gánh Chạp",
+      "desc": "Quận 7\n30–49 hộp · 520.000đ/hộp\n50–99 hộp · 490.000đ/hộp",
+      "price": [
+        "520.000đ",
+        "490.000đ"
+      ],
+      "mau": "vang"
+    },
+    "imageBox": [
+      24,
+      334.796875,
+      342,
+      307.796875
+    ]
+  },
+  "crop_mae": 3.714,
+  "cues": [
+    {
+      "frame": 180,
+      "type": "click",
+      "target": "ten",
+      "delay_samples": 0,
+      "correlation": 0.9835
+    },
+    {
+      "frame": 191,
+      "type": "key",
+      "target": "ten",
+      "key": "G",
+      "delay_samples": 0,
+      "correlation": 0.9924
+    },
+    {
+      "frame": 198,
+      "type": "key",
+      "target": "ten",
+      "key": "á",
+      "delay_samples": 0,
+      "correlation": 0.9925
+    },
+    {
+      "frame": 204,
+      "type": "key",
+      "target": "ten",
+      "key": "n",
+      "delay_samples": 0,
+      "correlation": 0.9716
+    },
+    {
+      "frame": 212,
+      "type": "key",
+      "target": "ten",
+      "key": "h",
+      "delay_samples": 0,
+      "correlation": 0.9965
+    },
+    {
+      "frame": 222,
+      "type": "key",
+      "target": "ten",
+      "key": " ",
+      "delay_samples": 0,
+      "correlation": 0.983
+    },
+    {
+      "frame": 228,
+      "type": "key",
+      "target": "ten",
+      "key": "C",
+      "delay_samples": 0,
+      "correlation": 0.9961
+    },
+    {
+      "frame": 236,
+      "type": "key",
+      "target": "ten",
+      "key": "h",
+      "delay_samples": 0,
+      "correlation": 0.9553
+    },
+    {
+      "frame": 242,
+      "type": "key",
+      "target": "ten",
+      "key": "ạ",
+      "delay_samples": 0,
+      "correlation": 0.9961
+    },
+    {
+      "frame": 249,
+      "type": "key",
+      "target": "ten",
+      "key": "p",
+      "delay_samples": 0,
+      "correlation": 0.9766
+    },
+    {
+      "frame": 278,
+      "type": "click",
+      "target": "b1",
+      "delay_samples": 0,
+      "correlation": 0.9923
+    },
+    {
+      "frame": 311,
+      "type": "key",
+      "target": "khu",
+      "key": "Q",
+      "delay_samples": 0,
+      "correlation": 0.997
+    },
+    {
+      "frame": 318,
+      "type": "key",
+      "target": "khu",
+      "key": "u",
+      "delay_samples": 0,
+      "correlation": 0.9911
+    },
+    {
+      "frame": 327,
+      "type": "key",
+      "target": "khu",
+      "key": "ậ",
+      "delay_samples": 0,
+      "correlation": 0.9833
+    },
+    {
+      "frame": 334,
+      "type": "key",
+      "target": "khu",
+      "key": "n",
+      "delay_samples": 0,
+      "correlation": 0.9888
+    },
+    {
+      "frame": 344,
+      "type": "key",
+      "target": "khu",
+      "key": " ",
+      "delay_samples": 0,
+      "correlation": 0.9949
+    },
+    {
+      "frame": 351,
+      "type": "key",
+      "target": "khu",
+      "key": "7",
+      "delay_samples": 0,
+      "correlation": 0.9961
+    },
+    {
+      "frame": 409,
+      "type": "click",
+      "target": "b2",
+      "delay_samples": 0,
+      "correlation": 0.9953
+    },
+    {
+      "frame": 436,
+      "type": "key",
+      "target": "g1",
+      "key": "5",
+      "delay_samples": 0,
+      "correlation": 0.9951
+    },
+    {
+      "frame": 443,
+      "type": "key",
+      "target": "g1",
+      "key": "2",
+      "delay_samples": 0,
+      "correlation": 0.9963
+    },
+    {
+      "frame": 450,
+      "type": "key",
+      "target": "g1",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.9812
+    },
+    {
+      "frame": 457,
+      "type": "key",
+      "target": "g1",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.981
+    },
+    {
+      "frame": 464,
+      "type": "key",
+      "target": "g1",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.9886
+    },
+    {
+      "frame": 471,
+      "type": "key",
+      "target": "g1",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.9973
+    },
+    {
+      "frame": 520,
+      "type": "click",
+      "target": "g2",
+      "delay_samples": 0,
+      "correlation": 0.9932
+    },
+    {
+      "frame": 536,
+      "type": "key",
+      "target": "g2",
+      "key": "4",
+      "delay_samples": 0,
+      "correlation": 0.9947
+    },
+    {
+      "frame": 543,
+      "type": "key",
+      "target": "g2",
+      "key": "9",
+      "delay_samples": 0,
+      "correlation": 0.9928
+    },
+    {
+      "frame": 550,
+      "type": "key",
+      "target": "g2",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.997
+    },
+    {
+      "frame": 557,
+      "type": "key",
+      "target": "g2",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.9956
+    },
+    {
+      "frame": 564,
+      "type": "key",
+      "target": "g2",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.9967
+    },
+    {
+      "frame": 571,
+      "type": "key",
+      "target": "g2",
+      "key": "0",
+      "delay_samples": 0,
+      "correlation": 0.9954
+    },
+    {
+      "frame": 672,
+      "type": "click",
+      "target": "doi",
+      "delay_samples": 0,
+      "correlation": 0.989
+    },
+    {
+      "frame": 900,
+      "type": "click",
+      "target": "b3",
+      "delay_samples": 0,
+      "correlation": 0.9955
+    },
+    {
+      "frame": 938,
+      "type": "click",
+      "target": "hong",
+      "delay_samples": 0,
+      "correlation": 0.9951
+    },
+    {
+      "frame": 982,
+      "type": "click",
+      "target": "vang",
+      "delay_samples": 0,
+      "correlation": 0.9144
+    },
+    {
+      "frame": 1035,
+      "type": "click",
+      "target": "b4",
+      "delay_samples": 0,
+      "correlation": 0.9706
+    },
+    {
+      "frame": 1440,
+      "type": "click",
+      "target": "ket",
+      "delay_samples": 0,
+      "correlation": 0.9974
+    }
+  ],
+  "card": {
+    "before": [
+      74.29,
+      74.3
+    ],
+    "first": 1320,
+    "last": 1559,
+    "frames": 240,
+    "max_mae": 1.99
+  },
+  "entry": [
+    710,
+    724,
+    728,
+    732,
+    736,
+    740,
+    743,
+    750,
+    770,
+    785,
+    800,
+    810
+  ],
+  "exit": [
+    825,
+    845,
+    852,
+    863,
+    868,
+    872,
+    876,
+    880,
+    881,
+    890,
+    899,
+    900
+  ],
+  "steps": [
+    0,
+    156,
+    180,
+    249,
+    278,
+    351,
+    409,
+    471,
+    520,
+    571,
+    672,
+    686,
+    938,
+    958,
+    982,
+    1001,
+    1035,
+    1158,
+    1235,
+    1319,
+    1320,
+    1439,
+    1440,
+    1559
+  ],
+  "scale_and_inliers": {
+    "728": [
+      1.02535,
+      160
+    ],
+    "729": [
+      1.02597,
+      160
+    ],
+    "730": [
+      1.02658,
+      160
+    ],
+    "731": [
+      1.02696,
+      160
+    ],
+    "732": [
+      1.02728,
+      160
+    ],
+    "733": [
+      1.02755,
+      160
+    ],
+    "734": [
+      1.02772,
+      160
+    ],
+    "735": [
+      1.02779,
+      160
+    ],
+    "736": [
+      1.02779,
+      160
+    ],
+    "737": [
+      1.02772,
+      160
+    ],
+    "738": [
+      1.02782,
+      160
+    ],
+    "739": [
+      1.02823,
+      160
+    ],
+    "740": [
+      1.02853,
+      160
+    ],
+    "741": [
+      1.02852,
+      160
+    ],
+    "742": [
+      1.02827,
+      160
+    ],
+    "743": [
+      1.02774,
+      154
+    ],
+    "863": [
+      0.97885,
+      160
+    ],
+    "864": [
+      0.97752,
+      160
+    ],
+    "865": [
+      0.97583,
+      155
+    ],
+    "866": [
+      0.9748,
+      160
+    ],
+    "867": [
+      0.97356,
+      160
+    ],
+    "868": [
+      0.97242,
+      160
+    ],
+    "869": [
+      0.9716,
+      160
+    ],
+    "870": [
+      0.97088,
+      160
+    ],
+    "871": [
+      0.97057,
+      160
+    ],
+    "872": [
+      0.97037,
+      160
+    ],
+    "873": [
+      0.97065,
+      160
+    ],
+    "874": [
+      0.97096,
+      160
+    ],
+    "875": [
+      0.97125,
+      160
+    ],
+    "876": [
+      0.97155,
+      160
+    ],
+    "877": [
+      0.97165,
+      160
+    ],
+    "878": [
+      0.97187,
+      160
+    ],
+    "879": [
+      0.97212,
+      160
+    ],
+    "880": [
+      0.97232,
+      160
+    ],
+    "881": [
+      0.97284,
+      160
+    ]
+  }
+}

@@ -239,9 +239,50 @@ for f,look,offset,focus,power in path:
     sun.data.keyframe_insert('energy',frame=f)
 s.frame_set(810)
 assert (cam.location-target-Vector((21,-30,34))).length < .001
+if '--luoi' in sys.argv:
+    import numpy as np
+    graph=bpy.context.evaluated_depsgraph_get()
+    points,triangles=[],[]
+    start=0
+    for ob in s.objects:
+        if ob.type not in ('MESH','FONT'): continue
+        ev=ob.evaluated_get(graph)
+        mesh=ev.to_mesh()
+        mesh.calc_loop_triangles()
+        xyz=np.empty(3*len(mesh.vertices),np.float32)
+        mesh.vertices.foreach_get('co',xyz)
+        M=np.array(ev.matrix_world)
+        points.append(xyz.reshape(-1,3)@M[:3,:3].T+M[:3,3])
+        ids=np.empty(3*len(mesh.loop_triangles),np.int32)
+        mesh.loop_triangles.foreach_get('vertices',ids)
+        triangles.append(ids.reshape(-1,3)+start)
+        start+=len(mesh.vertices)
+        ev.to_mesh_clear()
+    np.savez(out,xyz=np.vstack(points).astype('f'),tri=np.vstack(triangles))
+    sys.exit(0)
 if '--check' in sys.argv:
     print('Khung 810',list(cam.location),cam.data.dof.focus_distance,sun.data.energy)
     sys.exit(0)
+# Góc thẳng để chọn trong X1 và góc trung gian để giữ màu ở mặt khuất.
+if '--tren' in sys.argv:
+    cam.data.type='ORTHO'
+    cam.data.ortho_scale=44
+    cam.location=Vector((0,-6,98))
+    cam.rotation_euler=(0,0,0)
+    cam.data.dof.use_dof=False
+    sun.data.energy=5700
+    s.render.resolution_x=s.render.resolution_y=1760
+elif '--giua' in sys.argv:
+    cam.location=Vector((10,-20,54))
+    aim(cam,(-1,-5,1))
+    cam.data.lens=46
+    cam.data.dof.use_dof=False
+    sun.data.energy=7200
+    s.render.resolution_x=s.render.resolution_y=1920
+if '--tren' in sys.argv or '--giua' in sys.argv:
+    cam.animation_data_clear()
+    cam.data.dof.id_data.animation_data_clear()
+    sun.data.animation_data_clear()
 # Bản Cycles ở đây thiếu OpenImageDenoise. Khử điểm nhiễu trên từng kênh
 # rồi lọc vùng đồng màu để giữ đường gân mứt và nét chữ trên nắp trà.
 with tempfile.TemporaryDirectory() as tmp:
