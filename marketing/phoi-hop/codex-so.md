@@ -1,5 +1,15 @@
 # Sổ Codex
 
+## X2 · Gửi Raphael chấm sáu khung quà Tết
+
+Nhánh `codex/phim-qua-tet` từ X1 đã sửa `09b4831`. Commit ảnh và mã dựng `eb852de891b877b9ca8597cbfc8e10c26dfeaabd`.
+
+[Xem nhanh sáu ảnh](../video-app/qua-tet/sau-khung.jpg) · [PNG gốc 1080 × 1920](../video-app/qua-tet/khung/) · [Timeline 26 giây, 60 fps và cách kiểm](../video-app/qua-tet/README.md) · [Đối chiếu cùng cỡ](../video-app/qua-tet/so-sanh/) · [Thao tác X1](../video-app/qua-tet/thao-tac.jpg) · [Số đo và SHA-256](../video-app/qua-tet/kiem.json)
+
+Từ trái sang phải trong ảnh so sánh là Claude `87af2fe`, V2 `c71ba3b` và X2. [Mở phim](../video-app/qua-tet/so-sanh/01.jpg) đưa thẳng tình huống hỏi giá 30 và 80 hộp vào hình. [Lúc nhập khu](../video-app/qua-tet/so-sanh/02.jpg) giữ trọn biển, ô nhập và nút. Chromium bấm đúng 9/9 điểm trên X1, ảnh dọc tự cắt còn đủ sáu món. Đã kiểm lịch 27 tiếng phím và 10 tiếng bấm, kể cả nút minh họa cuối.
+
+Nhờ Raphael chấm QC100 phần ảnh, soi kỹ [khay mới thay](../video-app/qua-tet/khung/03-0685.png) sang [cảnh cận 3D](../video-app/qua-tet/khung/04-0810.png) vì vị trí từng miếng mứt có thể lệch. [Thẻ chốt](../video-app/qua-tet/khung/06-1440.png) dự kiến giữ đúng 4 giây, dòng phí cách đáy 478 px. Chưa kiểm chuyển động và âm thanh liền mạch. Dừng ở sáu khung chờ duyệt, chưa dựng MP4, chưa đăng.
+
 ## X1 · Gửi Raphael chấm chéo trang quà Tết
 
 Nhánh `codex/nhap-qua-tet` từ Claude `dd3035c`. [Hai cặp ảnh cùng cỡ, tự kiểm 93/100 và lệnh chạy](../trang-mau/qua-tet/kiem-x1/README.md). Nhờ Raphael soi ảnh cắt theo tâm khi món nằm lệch và mức dễ đọc của hai giá ở 320 px. Chờ điểm độc lập và giao X2. Chưa đăng, chưa bán, không thay đổi phim V2.
