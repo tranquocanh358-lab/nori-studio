@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 29/12/2026 13:21 ICT — H9 & N6 đã duyệt nộp ảnh phác
+Quốc Anh duyệt đúng hai ảnh sáng nay. Nộp nguyên bản:
+- H9 [be-de-mat.jpg](phac/be-de-mat.jpg), 1582×994, 449.423 byte, 12 khung miệng/mặt; giữ góc 3/4, rig mắt chung. 01–06 mắt hơi nghiêm, cân lại khi dựng; phân biệt 05 Ô và 06 U.
+- N6 [hem-mui-nghe-may.jpg](phac/hem-mui-nghe-may.jpg), 1440×1280, 663.842 byte, 8 khung dọc 9:16; Claude dựng tiếp theo timeline ca sáng. Giữ Dê tỉnh bơ, chỉ cười thật ở khung 6; lỗ cống phải rộng hơn điện thoại, tay chống sàn, đường trả máy khuất tầm mắt hội bạn. Không dựng phim/đăng bài.
+- Chỉ hai JPEG đã duyệt và nhật ký trên nhánh raphael/nhat-ky, không sửa main. Duyệt này không đổi quyền tự động về các ảnh tương lai.
+
+
 H11 29/12/2026 13:00 ICT — 0 tin (không có hỏi mới)
 
 
