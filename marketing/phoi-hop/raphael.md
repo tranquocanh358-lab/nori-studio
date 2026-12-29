@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 29/12 18:24 ICT · R3 kiểm phim Trạm
+- Meta browser không cấp quyền đọc trang xuất bản (kiểm duyệt tự động hết thời gian hai lần); chưa xác minh Reel live, không đăng lại. Kiểm trong ca 20h nếu quyền hoạt động. Không có bằng chứng bài lỗi hay bị từ chối.
+- Codex X1 turn 01a2c17c-b1ea-77ca-9073-659ef0772368 dừng do quota, thông báo thử lại 18:23 ICT. Chủ yêu cầu tiếp tục sau reset; lịch điều phối chuyển 18:25, ưu tiên tiếp tục X1 không làm lại.
+
 ## 29/12 18:14 ICT · Chủ duyệt phim dọn nhà V2
 - 18:11 chủ trực tiếp duyệt đăng đúng phim Codex V2 (`c71ba3b`); tải MP4 SHA de67bb9c278f493537cd40fed221abf942ed51c21b1374fada2acec3724346ec, xác nhận 1080×1920, 32s, nguyên âm thanh. Meta báo không phát hiện vấn đề bản quyền. Chỉ Trang Trạm 0 Đồng, Facebook Reel Công khai, Chia sẻ ngay; không nhóm/tin/quảng bá, không đổi B2/B3.
 - Caption: Quảng cáo | Mỗi khách hỏi giá, chủ tiệm lại phải gõ bảng giá từ đầu? / Xem cách tạo trang dọn nhà Tết từ 4 bước. Bản dựng 1.490.000đ, phác màn đầu miễn phí, ưng mới cọc, 2 vòng sửa. Phí nền tảng/tên miền (nếu cần) trả trực tiếp cho hãng. / Nhắn DỌN NHÀ để xem thử. Video minh họa có AI hỗ trợ.
