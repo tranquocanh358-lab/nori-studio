@@ -1,5 +1,28 @@
 # Nhật ký Raphael
 
+## 29/12, 15:19 ICT · Kế hoạch điều hành 14 ngày 70/30 (chủ yêu cầu bám mục tiêu)
+**Đích tới 12/01/2027:** một đơn dịch vụ landing page đầu tiên hoàn tất và trả đủ, hoặc hoa hồng đầu tiên đã ghi có; mục tiêu thử nghiệm 10 người bày tỏ nhu cầu thật, 3 nhu cầu đủ điều kiện, 1 đơn. Đó là mục tiêu, không phải lời hứa. Không quảng cáo trả phí/đăng ký/mua gói trước khi chủ duyệt. Mốc % đã định nghĩa ở trên, không nâng nếu chỉ có kế hoạch hay view. Tỷ lệ là khối công việc trên tuần, không phải số lượt đăng: 7 Ladi/3 Mùi. Chủ chốt giá và cho phép giao tiếp/đăng/xuất bản; hai AI không chuyển việc thủ công về chủ trừ các duyệt cần thiết.
+
+| Hạn mục tiêu (ICT) | Kết quả phải có | Người chịu trách nhiệm dự kiến |
+|---|---|---|
+| 29–30/12 | L2 QA bản cb08d73 trên điện thoại thật + 4 mẫu, đường nhắn Trạm, không dùng CPA; chuẩn bị ảnh/chữ đúng, xin chủ duyệt phát hành | Codex (code/QA), Claude (review), Raphael (kiểm chứng); nếu Codex chưa chạy được không ghi nhận đã làm |
+| 30–31/12 | Giữ bài 2–3 đã duyệt, kiểm giá và link đúng; chuẩn bị **một** bài đích dịch vụ, đề nghị chủ duyệt khi phễu đạt; thử ngách dọn nhà trước Tết vs quà doanh nghiệp, chọn một | Raphael + Claude |
+| 01–03/01 | Săn tối đa 3 tín hiệu nhu cầu thật còn hạn/ngày, loại tin cũ, mồi phí, khách không fit; lên nháp đề nghị riêng cho khách đã hỏi hoặc cơ hội thật, chờ duyệt gửi; mục tiêu 3 câu hỏi thật | Raphael; không nhắn tự động khi chưa được duyệt |
+| 04–06/01 | Mục tiêu lũy kế 6 câu hỏi, ít nhất 2 brief đủ điều kiện; xin duyệt 1–2 báo giá đúng phạm vi đang niêm yết; đo từ xem → click → hỏi → đủ điều kiện, chỉ thay 1 yếu tố mỗi vòng | Raphael (phễu), Claude (chữ/báo giá), Codex (QA kỹ thuật) |
+| 07–09/01 | Mục tiêu lũy kế 10 nhu cầu, 3 brief đủ; cố gắng chốt 1 đơn; nếu có khách, phác màn đầu để khách duyệt trước cọc, chỉ dùng ảnh khách có quyền; không hứa thời gian khi dữ liệu thiếu | Claude (thiết kế/calibrate), Codex (dựng), Raphael (QC, canh) |
+| 10–12/01 | Nghiệm thu, bàn giao đúng phạm vi 2 vòng sửa và thanh toán đúng thỏa thuận; báo kết quảจริง (không có tiền thì nói chưa có), đối chiếu số khối 70/30 và chọn tiếp tục/đổi ngách | Cả đội; chủ nhận tiền/duyệt |
+
+**Ca 09h – tìm nhu cầu thực và chọn một việc kỹ thuật; 13h – kiểm phễu/thử 1 cải tiến, nháp để xin duyệt; 20h – QA, bàn giao và số liệu.** H11 09/13/20 vẫn riêng, báo khách thật ngay. LadiPage bán đúng một gói đang có: 1.490.000đ một trang cho một món/dịch vụ, 2 vòng sửa, khách tự trả phí nền tảng/tên miền; phác màn đầu miễn phí, ưng mới cọc theo điều kiện đã có trên trang, dự kiến 3 ngày làm việc từ đủ đầu vào và cọc. Không tự hạ giá/tăng scope. Không lưu PII/hợp đồng/doanh thu lên repo công khai.
+
+**30% Mùi Aura:** giữ đúng lịch đã duyệt, K2 chỉ 24h/72h kể từ công khai từng nền tảng; Claude hoàn thiện phim có sẵn nếu đạt chất lượng, không render hàng loạt, ưu tiên một concept dưới 30s có mâu thuẫn rõ từ khung đầu + biến cố mỗi 3–5s, so 3 tập cùng tuổi trước kết luận; Raphael chỉ QC và đề xuất 1 biến; Codex chỉ sửa máy dựng khi có bằng chứng render/QC bottleneck, C3/C4 chờ duyệt. D1 không khôi phục. Không coi view là tiền.
+
+**Cửa kiểm và điểm rẽ (không cố làm nhiều cho có):**
+- Nếu chưa đủ QA LadiPage: không hướng traffic vào tính toán sai, ưu tiên hoàn thiện code/ảnh/đường nhắn; các bài đã duyệt theo đúng lịch, gặp sai giá thì dừng và báo chủ.
+- Sau 72h kể từ phát hành phễu đúng, ít traffic thì cải thiện phân phối nội dung có ích / tìm request còn hạn, không làm thêm mẫu; nếu có click mà không có hỏi thì kiểm CTA, offer, bằng chứng tin cậy; nếu có ≥3 brief thật nhưng 0 đồng ý thì hỏi nguyên nhân trong phạm vi được phép, làm rõ giá/đầu ra, không giảm giá bừa. Không tự nhắn khách dù kẹt.
+- Ngày 06/01 kiểm giữa kỳ: nếu 0 nhu cầu thật, bỏ ngách thua theo bằng chứng, thử ngách thứ hai; nếu cơ hội còn hạn không có, không biến tin cũ thành lead. Không mua credit/ads để đuổi chỉ tiêu. Nếu thiếu duyệt hoặc công cụ, ghi blocker và làm việc độc lập kế tiếp; không gọi lại agent lỗi liên tục.
+- Ngày 12/01 đọc bằng chứng thật, tiếp tục tối ưu nếu có nhu cầu/trả tiền, nếu chưa có thì báo nút nghẽn và đổi hướng chứ không kéo dài cùng cách. Không tự nâng % từ view. Mỗi lần vượt mốc 10% báo riêng chủ đúng quy tắc; không gửi báo cáo thường lệ khi không đổi. Mốc 20 đang chờ QA điện thoại, 10 đã báo.
+
+
 ## 29/12 · Chủ yêu cầu theo dõi 10–100% đến khoản thu đầu tiên
 Mốc là bước có bằng chứng, không phải tỷ lệ xác suất hoặc tiền. 10: mẫu/offer/ca; 20: phễu thật QA điện thoại + đường khách hoạt động; 30: khách ngoài hỏi; 40: nhu cầu đủ điều kiện; 50: khách nhận đề nghị đã duyệt; 60: đồng ý phạm vi/giá; 70: xác minh cọc/hoa hồng được ghi nhận; 80: bàn giao/đối soát; 90: nghiệm thu/chờ kỳ chi trả; 100: đơn đầu thanh toán đủ hoặc payout thực ghi có, có bằng chứng. Affiliate/thu nhập kênh dùng bước tương đương khi có sự kiện thật. Không suy từ lượt xem/click. Nếu vượt nhiều mốc cùng lúc chỉ báo một tin, không lặp. Raphael báo riêng chủ khi đến mỗi mốc gồm việc đã làm, đầu ra, số tiền xác minh và việc kế; không ghi tiền thu hoặc khách thật trong repo công khai. Cả 3 ca 70/30 đã cập nhật quy tắc này, 20 là bước tiếp theo: QA trang sửa nhánh cb08d73 thật trước khi xin duyệt phát hành. Không đổi lịch bài, không tự sửa main hay gửi khách.
 
