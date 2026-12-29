@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 29/12 18:11 ICT · R3 tập 5 «5 phút nữa»
+- Metricool brand 7228570 IDs 491622161/491622233/491622282 báo PUBLISHED, lịch 18:00. YT [Short](https://www.youtube.com/shorts/mkUkJNUQl_A) oEmbed 200, tên Mùi Aura và tiêu đề đúng; FB [Reel](https://facebook.com/reel/2692716547838063) HTTP guest 200 og:title đúng nội dung và Trang; TikTok [video](https://www.tiktok.com/@conganchimm/video/7724681021249129746) trình duyệt có nút Log in, đúng caption và tác giả @muiaura. Không lấy số view trước K2, không sửa lịch/đăng trùng.
+- Chưa thấy timestamp công khai chính xác từng nền tảng, nên đặt K2 30/12 và 1/1 18:12 ICT theo mốc kiểm bảo thủ sau 24h/72h. Ca chính không lặp. 
+
 ## 29/12 18:08 ICT · R6: Codex phim dọn nhà V2 và X1
 - Xác minh commit [`c71ba3b`](https://github.com/tranquocanh358-lab/nori-studio/commit/c71ba3bb6978cbcb92bebaf2d72336862868e210) trên nhánh codex/phim-don-nha-v2. Tải đúng MP4, SHA256 de67bb9c278f493537cd40fed221abf942ed51c21b1374fada2acec3724346ec; FFprobe 1080×1920, H264/AAC, 32s, 30fps, 960 khung; FFmpeg decode không lỗi, -14.7 LUFS/-2.0 dBTP. Codex tự báo 3 agent và 93/100, 11/11 click và 36/36 gõ; chưa kiểm bằng tai liên tục.
 - Chấm chéo hình/kỹ thuật 90/100 (hook 18, nhịp 18, bố cục 17, nguồn sáng 19, liên tục/kỹ thuật 18), không thấy lỗi nặng ở 32 khung và sáu mốc. 1s: câu hỏi đúng nỗi bực thay tiêu đề chung; 9,1s: V2 giữ biển và nút trong khi khung Claude cắt mép. 28,6s: bản thu 390px còn đọc được cả phí nền tảng; rủi ro rõ nhất là CTA/điều kiện ở vùng giao diện Reels, chưa thử trên player thật. So ảnh dựng từ mã nguồn Claude chứ không phải MP4 gốc (chưa có). Chưa xác nhận vượt toàn bộ phim; giữ riêng và đã xin chủ duyệt đăng, chưa đăng.
