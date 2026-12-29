@@ -43,6 +43,8 @@ Không vượt được mốc thì **giữ bản cũ, không đăng bản mới*
 
 **X1. Công cụ nháp cho nghề thứ hai: quà Tết.** Nhánh `codex/nhap-qua-tet`. Làm như `don-nha/ban-nhap/dung.py` nhưng cho trang `marketing/trang-mau/qua-tet/`: đọc file khách, bỏ mục khách chưa nói, chặn chữ tràn, không để sót chữ trang mẫu, không cho ghi vào kho công khai. **Phải hơn bản của Claude:** đổi được ảnh món bằng ảnh khách gửi (tự cắt cho vừa khung), và có bài thử tự chạy 6 ca: đủ mục, thiếu hết mục phụ, tên dài nhất, tiêu đề dài nhất, chữ có `<b>` và `&`, ảnh dọc.
 
+Khuôn để theo: `marketing/trang-mau/ladipage/thu/` (khách gõ tên là thấy trang, bài thử `kiem.js`). X1 xong thì làm thêm bản "gõ tên" cho quà Tết y như vậy.
+
 **X2. Nối ô đặt lịch của trang nháp vào đường thật.** Nhánh `codex/o-dat-lich`. Trang nháp hiện chưa gửi đi đâu. Làm lựa chọn "bấm gửi thì mở Zalo hoặc Messenger của tiệm, chữ đã chép sẵn", không máy chủ, không lưu số điện thoại ở đâu. Thử trên Safari iPhone.
 
 **X3. Phim Bé Dê "Wifi đúng một vạch", 24 giây, không lời.** Nhánh `codex/wifi`. Bảng cảnh ở `tap/wifi-mot-vach.md`. Bắt đầu từ `de-5phut.js` và `may.js` trên nhánh `dung-tam/goi-ten`: máy quay, lông, ánh sáng đã đạt, đừng viết lại. Nộp code, 6 ảnh 1080×1920 đúng 6 cảnh, và nháp 540×960 cả phim. Dựng nét để Claude chạy sau 1/1. Raphael chấm ảnh trước.

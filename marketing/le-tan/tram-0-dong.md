@@ -11,6 +11,9 @@ Chỉ trả lời **người nhắn tới trước**. Chủ kênh phải cho ph�
 4. **Gửi `man-dau.png`:** "Màn đầu của tiệm bạn đây. Bạn muốn đổi chỗ nào trước?" Khách ưng thì nói giá, gồm gì, không gồm gì, rồi báo chủ kênh: "Có khách ưng bản nháp, nhờ mày nhận cọc 745.000đ."
 
 ## Dựng bản nháp
+**Khách dán tin bắt đầu bằng "Dựng trang này cho mình nha"** (từ trang gõ tên tiệm): lưu nguyên tin thành `tin.txt` ngoài kho, chạy `python3 marketing/trang-mau/don-nha/ban-nhap/dung.py tin.txt <thư mục ngoài kho>`. Bỏ qua tin 1 và 2, hỏi luôn: "Bản đây rồi. Bạn muốn thêm ảnh hay việc nào khác?"
+
+Khách nhắn kiểu khác:
 `python3 marketing/trang-mau/don-nha/ban-nhap/dung.py khach.json <thư mục ngoài kho>`. Mẫu dữ liệu: `khach-mau.json` cạnh đó. Bốn dòng bắt buộc: `ten`, `khu_vuc`, `tieu_de`, `loi`. Mục khác khách chưa nói thì **xóa khỏi file**, trang tự bỏ mục đó. Màu: `vang`, `xanh`, `troi`, `hong`, `kem`, chọn màu gần logo của họ nhất. Tự nhìn ảnh trước khi gửi.
 
 ## Khách hỏi khó

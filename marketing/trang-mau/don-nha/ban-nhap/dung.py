@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Dựng trang nháp dọn nhà cho một khách, chỉ cần Python có sẵn.
-python3 dung.py khach.json <thư mục ra>     ra index.html, ảnh, và man-dau.png nếu máy có Playwright.
+python3 dung.py khach.json <thư mục ra>     (hoặc tin.txt: dán nguyên tin nhắn khách gửi từ trang "Gõ tên tiệm") ra index.html, ảnh, và man-dau.png nếu máy có Playwright.
 Không có Playwright: mở index.html trong trình duyệt, cỡ 390x844, rồi chụp màn hình.
 Chỉ ghi điều khách đã nói. Mục nào không có trong file khách thì trang tự bỏ mục đó, không điền thay."""
 import html,json,os,re,shutil,subprocess,sys
@@ -12,8 +12,18 @@ def cat(s,lop):
     m=re.search(r'\n<section class="%s".*?</section>\n'%lop,s,re.S);return s.replace(m.group(0),'\n')
 def thay(s,lop,moi):
     m=re.search(r'<section class="%s".*?</section>'%lop,s,re.S);return s.replace(m.group(0),moi)
+def doc_tin(s):
+    # tin khách chép từ trang tram-0d/thu/: mỗi dòng "Nhãn: nội dung"
+    d={a.strip().lower():b.strip() for a,b in (x.split(':',1) for x in s.splitlines() if ':' in x)}
+    if not d.get('tên') or not d.get('khu'):loi('tin thiếu dòng "Tên:" hoặc "Khu:", hỏi lại khách')
+    g=[(n,d[t]) for n,t in(('Căn hộ','căn hộ từ'),('Nhà 2 tầng','nhà 2 tầng từ')) if d.get(t)]
+    k={'ten':d['tên'],'khu_vuc':'Dọn nhà tại '+d['khu'],'tieu_de':['Nhà sạch đón Tết,','giá rõ từ đầu'],'mau':{'vàng':'vang','lá':'xanh','trời':'troi','hồng':'hong'}.get(d.get('màu','').lower(),'vang')}
+    t=', '.join('%s từ %s'%(n if i==0 else n[0].lower()+n[1:],v) for i,(n,v) in enumerate(g))
+    k['loi']=(t+'. ' if t else '')+'Chọn ngày, tụi mình gọi lại chốt giờ.'
+    if g:k['gia']=[[n,'','từ '+v] for n,v in g]
+    return k
 def main(f,ra):
-    k=json.load(open(f,encoding='utf-8'))
+    k=doc_tin(open(f,encoding='utf-8').read()) if f.endswith('.txt') else json.load(open(f,encoding='utf-8'))
     for x in('ten','khu_vuc','tieu_de','loi'):
         if not k.get(x):loi('thiếu "%s"'%x)
     for x,n in(('ten',22),('khu_vuc',24),('loi',190)):
@@ -31,7 +41,7 @@ def main(f,ra):
     n=max(map(len,d));s=s.replace('</style>','%s</style>'%('.nut:hover{filter:brightness(.9)}.ten{flex-wrap:wrap;gap:2px 16px}.ten *{white-space:nowrap}.mo h1{--co:'+('%.2fvw'%(155/n) if n>15 else '9.7vw')+'}@media(min-width:1101px){.mo .hai img{border-radius:22px}}@media(max-width:640px){.mo .hai{padding-bottom:0}.mo h1{font-size:min(38px,var(--co))}}'),1)
     ten,kv,nut=e(k['ten']),e(k['khu_vuc']),e(k.get('nut','Đặt lịch dọn nhà'))
     s=re.sub(r'<title>.*?</title>','<title>%s, %s</title>'%(ten,kv),s);s=re.sub(r'(<meta name="description" content=")[^"]*',lambda m:m.group(1)+e(k['loi']),s)
-    s=thay(s,'mo','''<section class="mo"><div class="khung"><div class="ten"><b>%s</b><span>%s</span></div><div class="hai"><div><h1>%s</h1><p class="loi">%s</p><a class="nut" href="#dat-lich">%s</a></div><img src="nha.jpg" alt="Nhà ống hai tầng cắt lớp, thấy từng phòng" width="1520" height="1330"></div></div></section>'''%(ten,kv,' <br>'.join(map(e,d)),e(k['loi']),nut))
+    s=thay(s,'mo','''<section class="mo"><div class="khung"><div class="ten"><b>%s</b><span>%s</span></div><div class="hai"><div><h1>%s</h1><p class="loi">%s</p><a class="nut" href="#dat-lich">%s</a></div><img src="%s" alt="Nhà ống hai tầng cắt lớp, thấy từng phòng" width="1520" height="1330"></div></div></section>'''%(ten,kv,' <br>'.join(map(e,d)),e(k['loi']),nut,'nha.jpg' if k.get('mau','vang')=='vang' else 'nha.webp'))
     if k.get('gia'):
         h=''.join('<div class="hang"><b>%s</b><span class="cong">%s</span><span class="so">%s</span></div>'%tuple(map(e,x)) for x in k['gia'])
         t=''
@@ -57,7 +67,7 @@ def main(f,ra):
     s=s.replace('<body>','<body><div style="background:var(--dam);color:#fff;font-weight:700;font-size:15px;padding:9px 20px">Bản nháp xem trước, chưa chạy thật</div>',1)
     if 'Ba Xô' in s or 'Đà Nẵng' in s and 'Đà Nẵng' not in json.dumps(k,ensure_ascii=False):loi('còn sót chữ của trang mẫu')
     os.makedirs(r,exist_ok=True)
-    for i in set(re.findall(r'src="([\w-]+\.jpg)"',s)):shutil.copy(os.path.join(GOC,i),r)
+    for i in set(re.findall(r'src="([\w-]+\.(?:jpg|webp))"',s)):shutil.copy(os.path.join(GOC,i) if i!='nha.webp' else os.path.join(GOC,'../ladipage/thu/nha.webp'),r)
     p=os.path.join(r,'index.html');open(p,'w',encoding='utf-8').write(s);print('XONG',p)
     j="const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:390,height:844},deviceScaleFactor:3});await p.goto('file://'+process.argv[1]);await p.waitForTimeout(900);const t=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);if(t>0)console.log('TRÀN NGANG',t);await p.screenshot({path:process.argv[2]});await p.screenshot({path:process.argv[2].replace('man-dau','ca-trang'),fullPage:true});await b.close()})()"
     try:
