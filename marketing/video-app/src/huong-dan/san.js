@@ -1,5 +1,5 @@
 // Sân khấu: seek(t) dựng lại đúng khung hình ở giây t. Trang trong cửa sổ là trang thật, chỉ căn nhà và biển hiệu được nhấc ra làm lớp riêng cho nổi khối.
-const PT=4,W=1080,H=1920,$=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,k)=>a+(b-a)*k;
+const PT=4,SS=2,W=1080,H=1920,$=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,k)=>a+(b-a)*k;
 const io=k=>(k=cl(k))<.5?16*k**5:1-Math.pow(-2*k+2,5)/2,em=k=>(k=cl(k),k*k*(3-2*k)),ra=k=>1-Math.pow(1-cl(k),4),vuot=k=>(k=cl(k),1+2.2*Math.pow(k-1,3)+1.2*Math.pow(k-1,2));
 // ma trận 4x4 theo cột, giống matrix3d của CSS
 const I=[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1],nh=(...L)=>L.reduce((a,b)=>{const r=Array(16).fill(0);for(let c=0;c<4;c++)for(let d=0;d<4;d++)for(let k=0;k<4;k++)r[c*4+d]+=a[k*4+d]*b[c*4+k];return r});
@@ -23,13 +23,21 @@ function gan(te){for(const a of d.getAnimations())if(!a.TE){a.TE=te+1e-6;a.pause
 async function anh(u){const r=await fetch(u);return createImageBitmap(await r.blob(),{premultiplyAlpha:'premultiply'})}
 const VS=`#version 300 es
 in vec2 p;uniform mat4 M;uniform vec4 R;uniform float Z;out vec2 uv,q;void main(){uv=p;q=R.xy+p*R.zw;vec4 s=M*vec4(q,Z,1.);gl_Position=vec4(s.x/540.-s.w,s.w-s.y/960.,0.,s.w);}`;
+// Tia đi từ gần tới xa. Gặp mặt vật thì lấy màu ở đó. Chui ra sau một vật thì coi mặt vừa bay qua là kéo dài tiếp phía sau, lấy hình soi gương qua mép, nên chỗ khuất lộ ra vẫn có hình.
 const FS=`#version 300 es
-precision highp float;in vec2 uv,q;out vec4 o;uniform sampler2D A,B,S;uniform vec2 k,C;uniform float song,nhay,ngay,clipY,hmin,hmax,vien;uniform vec3 L;
-void main(){if(q.y>clipY)discard;vec2 p=uv;float n=72.,h=hmax,dh=(hmax-hmin)/n,pre=0.,ph=hmax;bool trung=false;
- for(float i=0.;i<=n;i++){h=hmax-dh*i;vec2 c=uv+h*k;float z=texture(S,c).x;if(z>=h){float lo=h,hi=ph;for(int j=0;j<7;j++){float g=.5*(lo+hi);if(texture(S,uv+g*k).x>=g)lo=g;else hi=g;}p=uv+lo*k;trung=true;break;}ph=h;}
- if(!trung)p=uv+h*k;if(p.x<0.||p.y<0.||p.x>1.||p.y>1.)discard;
- vec4 a=texture(A,p),b=texture(B,p);float d;if(ngay>.5)d=distance(gl_FragCoord.xy,C)/900.;else d=distance(texture(S,p).yzw,L)/6.;
- float m=smoothstep(0.,.22,song-d)*nhay,e=exp(-pow((song-d-.05)/.09,2.))*vien;vec4 c=mix(a,b,m);c.rgb+=b.rgb*e*1.1+vec3(1.,.8,.45)*e*.16*b.a;o=c;}`;
+precision highp float;precision highp sampler2D;in vec2 uv,q;out vec4 o;uniform sampler2D A,B,S,H;uniform vec2 k,C;uniform float song,nhay,ngay,clipY,hmin,hmax,vien;uniform vec3 L;
+vec2 kt;float th(vec2 c){return texelFetch(H,ivec2(clamp(c,0.,.99999)*kt),0).x;}
+float mi(vec2 c){vec2 g=clamp(c,0.,.99999)*kt-.5;ivec2 i=ivec2(max(floor(g),0.)),m=ivec2(kt)-1;vec2 f=g-floor(g);float a=texelFetch(H,i,0).x,b=texelFetch(H,min(i+ivec2(1,0),m),0).x,c0=texelFetch(H,min(i+ivec2(0,1),m),0).x,d=texelFetch(H,min(i+1,m),0).x;
+ float lo=min(min(a,b),min(c0,d)),hi=max(max(a,b),max(c0,d));return hi-lo<.12?mix(mix(a,b,f.x),mix(c0,d,f.x),f.y):th(c);}
+void main(){if(q.y>clipY)discard;kt=vec2(textureSize(H,0));vec2 p=vec2(-1.);float n=100.,dh=(hmax-hmin)/n,ph=hmax,zA=hmin;bool sau=false;vec2 cE=uv,lui=k/max(length(k*kt),1e-6);
+ for(float i=0.;i<n;i++){float h=hmax-dh*i;vec2 c=uv+h*k;float z=th(c);
+  if(z>=h){if(!sau){float lo=h,hi=ph;for(int j=0;j<8;j++){float g=.5*(lo+hi);if(mi(uv+g*k)>=g)lo=g;else hi=g;}vec2 e=uv+lo*k;if(mi(e)-lo<.16){p=e;break;}sau=true;cE=uv+hi*k+lui*2.5;zA=min(mi(cE),h);}
+   if(h<=zA){vec2 g=2.*cE-c;p=abs(mi(g)-zA)<.5?g:cE;break;}}
+  else sau=false;
+  ph=h;}
+ if(p.x<0.||p.y<0.||p.x>1.||p.y>1.)discard;
+ vec4 a=textureLod(A,p,muc),b=textureLod(B,p,muc);float d;if(ngay>.5)d=distance(gl_FragCoord.xy,C)/(900.*SS.);else d=distance(texture(S,p).yzw,L)/6.;
+ float m=smoothstep(0.,.22,song-d)*nhay,e=exp(-pow((song-d-.05)/.09,2.))*vien;vec4 c=mix(a,b,m);c.rgb+=b.rgb*e*1.1+vec3(1.,.8,.45)*e*.16*b.a;o=c;}`.replace('SS.',SS+'.').replace('uniform vec3 L;','uniform vec3 L;uniform float muc;');
 function tex(src,mm){const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);for(const s of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,s,gl.CLAMP_TO_EDGE);return x}
 window.ready=(async()=>{
  const f=$('trang');await new Promise(r=>{f.onload=r;f.src='/trang/thu/index.html'});w=f.contentWindow;d=w.document;$('cua').style.zoom=PT;await d.fonts.ready;await document.fonts.ready;
@@ -38,13 +46,15 @@ window.ready=(async()=>{
  for(const c of['vA','vB']){const e=d.createElement('div');e.className=c;d.querySelector('.canh').append(e)}
  js("matchMedia=()=>({matches:false})");GO=d.createElement('canvas').getContext('2d');GO.font='600 18px "Be Vietnam Pro"';GO.letterSpacing='-0.187px';
  // căn nhà: 6 ảnh ánh sáng và bản đồ độ sâu
- gl=$('nha').getContext('webgl2',{premultipliedAlpha:true,antialias:true,preserveDrawingBuffer:true});gl.getExtension('OES_texture_float_linear');gl.getExtension('EXT_color_buffer_float');
+ $('nha').width=W*SS;$('nha').height=H*SS;gl=$('nha').getContext('webgl2',{premultipliedAlpha:true,antialias:false,preserveDrawingBuffer:true});gl.getExtension('OES_texture_float_linear');gl.getExtension('EXT_color_buffer_float');
  const pr=gl.createProgram();for(const[k,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const x=gl.createShader(k);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(x));gl.attachShader(pr,x)}gl.linkProgram(pr);gl.useProgram(pr);
  const vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([0,0,1,0,0,1,1,1]),gl.STATIC_DRAW);const l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
- for(const u of['M','R','Z','A','B','S','k','C','song','nhay','ngay','clipY','hmin','hmax','vien','L'])U[u]=gl.getUniformLocation(pr,u);
+ for(const u of['M','R','Z','A','B','S','k','C','song','nhay','ngay','clipY','hmin','hmax','vien','L','H','muc'])U[u]=gl.getUniformLocation(pr,u);
  gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);for(let i=0;i<6;i++)TX.push(tex(await anh(`/nha/${i}.png`)));gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
  const sj=await(await fetch('/nha/sau.json')).json(),sb=new Float32Array(await(await fetch('/nha/sau.bin')).arrayBuffer());SAUZ=sj;P3={a:sb,w:sj.w,h:sj.h};const x=gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA32F,sj.w,sj.h,0,gl.RGBA,gl.FLOAT,sb);for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
- gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.uniform1i(U.A,0);gl.uniform1i(U.B,1);gl.uniform1i(U.S,2);hB=GOC.map(([u,v])=>lay(u,v)[0]);
+ gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.uniform1i(U.A,0);gl.uniform1i(U.B,1);gl.uniform1i(U.S,2);gl.uniform1i(U.H,3);
+ {const z=new Uint16Array(await(await fetch('/nha/cao.bin')).arrayBuffer());gl.activeTexture(gl.TEXTURE3);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,gl.R16F,sj.W,sj.H,0,gl.RED,gl.HALF_FLOAT,z);for(const m of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,m,gl.NEAREST)}
+ hB=GOC.map(([u,v])=>lay(u,v)[0]);
  // chữ trên biển: từng chữ một ô riêng để đáp xuống đúng chỗ
  const B=$('bien').firstChild;for(const c of PHIM.filter(p=>p.o=='ten')){const i=document.createElement('i');i.textContent=c.c;B.append(i);c.e=i}B.style.fontSize='150px';let r=B.offsetWidth;fsT=r>900?150*900/r:150;B.style.fontSize=fsT+'px';const bw=B.offsetWidth;B.style.left=(1000-bw)/2+'px';
  for(const c of PHIM.filter(p=>p.o=='ten')){c.X=(1000-bw)/2+c.e.offsetLeft+c.e.offsetWidth/2;c.e.style.opacity=0;if(c.c==' ')continue;const e=document.createElement('div');e.className='bay';e.textContent=c.c;e.style.cssText='position:absolute;left:0;top:0;transform-origin:0 0';$('lop').append(e);c.b=e;c.w=e.offsetWidth}
@@ -69,8 +79,8 @@ window.seek=t=>{
  let di=0;while(di+1<DEN.length&&t>=DEN[di+1].t)di++;const D=DEN[di],u=t-D.t;let song=u<0?0:D.k=='ngay'?ra(u/.8)*2.6:u*3.1,nhay=1,vien=D.k?0:Math.exp(-u*1.7);
  if(D.k=='bien'){song=u<0?0:9;nhay=u<0?0:u<.06?.8:u<.13?.1:u<.2?1:u<.31?.16:u<.36?.9:u<.42?.45:1}
  if(D.k==undefined&&u>0)nhay=u<.05?.75:u<.1?.25:1;
- gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.uniformMatrix4fv(U.M,false,M);gl.uniform4f(U.R,nr.left,nr.top,nr.width,nr.height);gl.uniform1f(U.Z,noi);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,TX[D.a]);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,TX[D.b]);
- gl.uniform2f(U.k,k[0]*kh,k[1]*kh*(nr.width/nr.height));gl.uniform1f(U.hmin,SAUZ.min);gl.uniform1f(U.hmax,SAUZ.max);gl.uniform1f(U.song,song);gl.uniform1f(U.nhay,nhay);gl.uniform1f(U.vien,vien);gl.uniform1f(U.ngay,D.k=='ngay'?1:0);const pL=lay(D.u,Math.max(0,D.v));gl.uniform3f(U.L,pL[1],pL[2],pL[3]);const cq=chieu(M,62,146);gl.uniform2f(U.C,cq[0],H-cq[1]);
+ gl.viewport(0,0,W*SS,H*SS);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.uniformMatrix4fv(U.M,false,M);gl.uniform4f(U.R,nr.left,nr.top,nr.width,nr.height);gl.uniform1f(U.Z,noi);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,TX[D.a]);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,TX[D.b]);
+ gl.uniform2f(U.k,k[0]*kh,k[1]*kh*(nr.width/nr.height));gl.uniform1f(U.hmin,SAUZ.min);gl.uniform1f(U.hmax,SAUZ.max);gl.uniform1f(U.song,song);gl.uniform1f(U.nhay,nhay);gl.uniform1f(U.vien,vien);gl.uniform1f(U.ngay,D.k=='ngay'?1:0);const pL=lay(D.u,Math.max(0,D.v));gl.uniform3f(U.L,pL[1],pL[2],pL[3]);const cq=chieu(M,62,146);gl.uniform2f(U.C,cq[0]*SS,(H-cq[1])*SS);gl.uniform1f(U.muc,Math.max(0,Math.log2(2160/(nr.width*m.s*SS))));
  const cb=d.querySelector('.chot'),ck=b==4?cb.getBoundingClientRect().top:1e5;gl.uniform1f(U.clipY,ck);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
  // biển hiệu: bốn góc xê dịch theo độ sâu y như căn nhà
  const G=GOC.map(([u,v],i)=>[nr.left+(u-hB[i]*k[0]*kh)*nr.width,nr.top+(v-hB[i]*k[1]*kh*nr.width/nr.height)*nr.height]),MB=nh(M,T(0,0,noi),be(G,1000,280));

@@ -1,4 +1,4 @@
-# Căn nhà có biển hiệu cho trang "Gõ tên tiệm": 6 trạng thái đèn, nền trong suốt. python web.py <mẫu> <rộng px> <thư mục ra> <0,1,2,3,4,5>
+# Căn nhà có biển hiệu cho trang "Gõ tên tiệm": 6 trạng thái đèn, nền trong suốt. python web.py <mẫu> <rộng px> <thư mục ra> <0,1,2,3,4,5>  Căn nhà "Gõ tên tiệm": ONG=57 SX=-.02 SY=.0 TL=1.1 python sau.py 1 2160 ra 0
 import sys,json; AW=sys.argv[:]; sys.argv=['phim.py',AW[1],'100','0']
 mm=open('phim.py',encoding='utf-8').read(); mm=mm[:mm.index('import time\nfor f_ in range(-1')]; exec(compile(mm,'phim.py','exec'))
 from bpy_extras.object_utils import world_to_camera_view as chieu

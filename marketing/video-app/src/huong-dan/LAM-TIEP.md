@@ -12,4 +12,6 @@ Bẫy đã dính:
 - Ô nhập được chọn sẽ tự cuộn màn hình: luôn dùng `preventScroll`.
 - Con trỏ không được đứng đè lên chữ đang gõ hay con số cần đọc.
 - Phóng to thì tiêu đề không được mất chữ ở mép. Trang rộng 390: phóng trên 2,9 lần là bắt đầu cắt.
-- Lan can, chậu cây bị gợn khi nghiêng: phải lấp lỗ trong bản đồ độ sâu trước.
+- Mép tường răng cưa, trần bị kéo sọc khi máy nghiêng: bản đồ độ sâu phải nét bằng ảnh (`sau.py` ở cỡ 2160 rồi `lop.py`), không làm mờ, không nội suy qua mép. Chỗ khuất lộ ra thì lấp bằng mặt vừa bay qua, soi gương qua mép (đã có trong `san.js`).
+- **Soi góc nghiêng bằng ảnh nhà cỡ thật trước khi dựng đủ.** Ảnh thử cỡ nhỏ giấu hết răng cưa.
+- Đang gõ dở một con số thì chỗ khác trên trang không được nhảy theo.

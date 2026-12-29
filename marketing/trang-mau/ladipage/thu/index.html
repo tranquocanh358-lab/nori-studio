@@ -85,6 +85,7 @@ button,input{font:inherit;letter-spacing:inherit;color:inherit}
 @keyframes len{from{transform:translateY(105%)}}
 .chot>*{max-width:560px;margin-inline:auto}
 .chot p{font-size:16px;line-height:24px}
+#tin{display:block;width:100%;height:112px;margin-top:12px;border:0;border-radius:var(--g);background:#fff;color:#12182a;padding:12px 16px;font:400 16px/22px "Be Vietnam Pro",sans-serif;resize:none}
 .hang{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin-top:12px}.hang .phu{background:rgba(255,255,255,.14);color:#fff;font-size:16px}.hang .phu:hover{background:rgba(255,255,255,.22)}
 
 @media(min-width:900px){
@@ -119,14 +120,22 @@ button,input{font:inherit;letter-spacing:inherit;color:inherit}
  <p>Trang giúp khách xem giá và đặt lịch mà khỏi hỏi lại. Tụi mình không hứa thêm bao nhiêu khách.</p>
  <p>Những gì bạn gõ nằm lại trong máy bạn, không gửi đi đâu cho tới khi bạn tự nhắn. <a href="../">Muốn tự làm miễn phí thì xem ở đây</a>.</p></footer>
 </div>
-<div class="chot" hidden><p id="bao" role="status"></p><div class="hang"><button type="button" class="nut" id="nhan">Nhờ dựng thật</button><button type="button" class="nut phu" id="luu">Lưu ảnh</button><button type="button" class="nut phu" id="sua">Sửa</button></div></div>
+<div class="chot" hidden><p id="bao" role="status"></p><textarea id="tin" readonly hidden rows="6" aria-label="Nội dung để gửi"></textarea><div class="hang"><button type="button" class="nut" id="nhan">Nhờ dựng thật</button><button type="button" class="nut phu" id="luu">Lưu ảnh</button><button type="button" class="nut phu" id="sua">Sửa</button></div></div>
 
 <script>
 const $=i=>document.getElementById(i),q=s=>document.querySelector(s),F=[...document.querySelectorAll('form')],A=[...document.querySelectorAll('.nha img')],K=document.body.classList;
 const MAU={vang:['Vàng','#F7C643','#2B1916','#CB1F34'],xanh:['Lá','#BFE3D6','#10312A','#0E6B52'],troi:['Trời','#BBDDF2','#10283A','#0F5C96'],hong:['Hồng','#F8C9C4','#3A1418','#B3233F']};
 const GOC=[[.34279,.05389],[.91964,.09337],[.91468,.21967],[.34544,.20605]];          // bốn góc tấm biển trong ảnh, do web.py tính ra
 let b=0,mau='',den=0;
-const so=i=>+$(i).value.replace(/\D/g,''),tien=n=>n.toLocaleString('vi-VN').replace(/,/g,'.')+'đ',sach=s=>s.replace(/\s+/g,' ').trim(),chu=(i,s)=>{const e=$(i);if(e.textContent!==s)e.textContent=s};
+// đọc giá kiểu người Việt gõ: 1200000, 1.200.000, 1,2 triệu, 1tr2, 900k. Không hiểu thì trả NaN để hỏi lại, không tự đoán
+function doc(s){s=s.toLowerCase().normalize('NFC').replace(/\s|đ|vnđ|vnd|đồng/g,'');if(!s)return 0;let m;
+ if(/^\d+$/.test(s)||/^\d{1,3}([.,]\d{3})+$/.test(s))return +s.replace(/\D/g,'');
+ if(m=/^(\d+)[.,](\d{1,3})(tr|triệu|trieu|củ)$/.exec(s))return Math.round(+(m[1]+'.'+m[2])*1e6);
+ if(m=/^(\d+)(tr|triệu|trieu|củ)(\d{0,3})$/.exec(s))return m[1]*1e6+(m[3]?Math.round(+('0.'+m[3])*1e6):0);
+ if(m=/^(\d+)(k|nghìn|ngàn|nghin|ngan)$/.exec(s))return m[1]*1e3;return NaN}
+const dung=i=>{const n=so(i);return la(n)?0:n};
+const la=n=>n!==n||n&&(n<50000||n>99999999);
+const so=i=>doc($(i).value),tien=n=>n.toLocaleString('vi-VN').replace(/,/g,'.')+'đ',sach=s=>s.replace(/\s+/g,' ').trim(),chu=(i,s)=>{const e=$(i);if(e.textContent!==s)e.textContent=s};
 
 // bẻ tấm chữ 1000x280 vào đúng bốn góc biển
 function be(){const n=q('.nha'),W=n.offsetWidth,H=n.offsetHeight,[p0,p1,p2,p3]=GOC.map(([x,y])=>[x*W,y*H]),w=1000,h=280;
@@ -139,8 +148,8 @@ async function doi(i){if(i===den)return;const cu=den;den=i;await tai(i);if(den!=
  setTimeout(()=>{if(den===i)A.forEach((a,j)=>j!==i&&a.classList.remove('ra'))},i===5||cu===5?1150:520)}
 function sang(){doi(mau&&b>=3?5:b===0?+!!sach($('ten').value):b===1?2:b===2?3:4);K.toggle('ngay',!!mau&&b>=3)}
 function ve(){
- const t=sach($('ten').value),k=sach($('khu').value),a=so('g1'),c=so('g2'),M=MAU[mau||'vang'],R=document.documentElement.style;
- const re=Math.min(...[a,c].filter(x=>x>=5e4)),dong=[k&&'Dọn nhà tại '+k,b>1&&re<1e9&&'từ '+tien(re)].filter(Boolean).join(', ');
+ const t=sach($('ten').value),k=sach($('khu').value),a=dung('g1'),c=dung('g2'),M=MAU[mau||'vang'],R=document.documentElement.style;
+ const go=document.activeElement===$('g2')&&a,re=Math.min(...[a,go?0:c].filter(x=>x>=5e4)),dong=[k&&'Dọn nhà tại '+k,b>1&&re<1e9&&'từ '+tien(re)].filter(Boolean).join(', ');
  K.toggle('co-ten',!!t||b>0);chu('b-ten',t||'Tên tiệm bạn');chu('b-khu',dong&&dong[0].toUpperCase()+dong.slice(1));q('.bien').classList.toggle('mot',!dong);vua();
  chu('v-ten',t);const g=[a&&['căn hộ từ ',a],c&&['nhà 2 tầng từ ',c]].filter(Boolean),l=$('v-loi');l.textContent='';
  l.append(k?'Dọn nhà tại '+k:'Nhận dọn nhà trọn gói');g.forEach(([x,n],i)=>{l.append(i?' ':'. ');const s=document.createElement('span');s.className='gia-lon';s.append(i?x:x[0].toUpperCase()+x.slice(1));const m=document.createElement('b');m.textContent=tien(n);s.append(m,i<g.length-1?',':'.');l.append(s)});if(!g.length)l.append('.');
@@ -148,25 +157,31 @@ function ve(){
  R.setProperty('--nen',M[1]);R.setProperty('--dam',M[2]);R.setProperty('--do',M[3]);q('meta[name=theme-color]').content=mau&&b>=3?M[1]:'#0d1633';
  document.querySelectorAll('.mau button').forEach(x=>x.setAttribute('aria-pressed',x.value===mau));$('xem').disabled=!mau;sang()}
 function toi(n){const n0=q('.nha').getBoundingClientRect(),x=n===4;b=n;F.forEach((f,i)=>f.hidden=i!==b);q('.hoi').hidden=x;q('.dau').hidden=q('.tiep').hidden=q('.chot').hidden=!x;K.toggle('xong',x);window.scrollTo(0,0);ve();be();
- if(x){$('bao').textContent='1.490.000đ, ưng bản nháp mới cọc.';document.activeElement.blur();
+ if(x){kep=false;$('tin').hidden=true;$('nhan').textContent='Nhờ dựng thật';$('bao').textContent='1.490.000đ, ưng bản nháp mới cọc.';document.activeElement.blur();
   const e=q('.nha'),n1=e.getBoundingClientRect(),k=n0.width/n1.width;if(!matchMedia('(prefers-reduced-motion:reduce)').matches)e.animate([{transformOrigin:'0 0',transform:`translate(${n0.left-n1.left}px,${n0.top-n1.top}px) scale(${k})`},{transformOrigin:'0 0',transform:'none'}],{duration:900,easing:'cubic-bezier(.6,0,.15,1)'})}
  else{const e=F[b].querySelector('input');if(e)e.focus({preventScroll:true})}
  for(let i=0;i<=Math.min(5,b+3);i++)tai(i);phim()}
 for(const k in MAU){const x=document.createElement('button');x.type='button';x.value=k;x.textContent=MAU[k][0];x.style.background=MAU[k][1];x.onclick=()=>{mau=k;ve()};q('.mau').append(x)}
 F.forEach((f,i)=>f.onsubmit=v=>{v.preventDefault();
  if(i===0&&!sach($('ten').value))return $('ten').focus();
- if(i===2){const l=$('loigia');if([so('g1'),so('g2')].some(n=>n&&(n<50000||n>99999999))){l.textContent='Gõ đủ số 0 nha, ví dụ 1.200.000.';return}}
+ if(i===2){const l=$('loigia');const x=['g1','g2'].find(i=>la(so(i)));if(x){l.textContent='Gõ lại giá này nha, ví dụ 1.200.000.';$(x).focus();return}['g1','g2'].forEach(gon)}
  if(i===3&&!mau)return;toi(i+1)});
 document.querySelectorAll('.lui').forEach(x=>x.onclick=()=>toi(b-1));$('sua').onclick=()=>{mau='';toi(0)};
 ['ten','khu'].forEach(i=>$(i).oninput=ve);
-['g1','g2'].forEach(i=>$(i).oninput=()=>{const n=so(i);$(i).value=n?tien(Math.min(n,999999999)).slice(0,-1):'';$('loigia').textContent='';ve()});
-function tin(){const a=so('g1'),c=so('g2');return ['Dựng trang này cho mình nha','Tên: '+sach($('ten').value),sach($('khu').value)&&'Khu: '+sach($('khu').value),a&&'Căn hộ từ: '+tien(a),c&&'Nhà 2 tầng từ: '+tien(c),'Màu: '+MAU[mau||'vang'][0]].filter(Boolean).join('\n')}
-$('nhan').onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(tin());ok=true}catch(e){const t=document.createElement('textarea');t.value=tin();document.body.append(t);t.select();try{ok=document.execCommand('copy')}catch(e){}t.remove()}
- $('bao').textContent=ok?'Đã chép. Vào chat, dán rồi bấm gửi.':'Vào chat, nhắn tên tiệm và giá nha.';setTimeout(()=>location.href='https://m.me/61597821166282',ok?1300:1700)};
+function gon(i){const n=so(i);if(n===n)$(i).value=n?tien(n).slice(0,-1):''}
+['g1','g2'].forEach(i=>{$(i).oninput=()=>{const e=$(i);if(/^[\d.]*$/.test(e.value)){const n=+e.value.replace(/\D/g,'').slice(0,9);e.value=n?tien(n).slice(0,-1):''}$('loigia').textContent='';ve()};$(i).onblur=()=>{gon(i);if(la(so(i)))$('loigia').textContent='Gõ lại giá này nha, ví dụ 1.200.000.';ve()}});
+function tin(){const a=dung('g1'),c=dung('g2');return ['Dựng trang này cho mình nha','Tên: '+sach($('ten').value),sach($('khu').value)&&'Khu: '+sach($('khu').value),a&&'Căn hộ từ: '+tien(a),c&&'Nhà 2 tầng từ: '+tien(c),'Màu: '+MAU[mau||'vang'][0]].filter(Boolean).join('\n')}
+const CHAT='https://m.me/61597821166282';
+let kep=false;
+$('nhan').onclick=async()=>{if(kep)return location.href=CHAT;let ok=false;const t=$('tin');try{await navigator.clipboard.writeText(tin());ok=true}catch(e){t.value=tin();t.hidden=false;t.select();try{ok=document.execCommand('copy')}catch(e){}t.hidden=ok}
+ if(ok){$('bao').textContent='Đã chép. Vào chat, dán rồi bấm gửi.';setTimeout(()=>location.href=CHAT,1300);return}
+ // máy không cho chép: để nguyên nội dung trên màn hình, không tự chuyển trang
+ $('bao').textContent='Máy chưa cho chép. Giữ vào khung này, chép lại rồi mở chat.';$('nhan').textContent='Mở chat';kep=true};
+document.querySelectorAll('.dat').forEach(e=>e.onclick=()=>{$('bao').textContent='Nút này để khách của bạn đặt lịch, bản thật mới chạy.'});
 async function anh(){await document.fonts.ready;await tai(5);const c=document.createElement('canvas'),W=c.width=1080;c.height=1920;const x=c.getContext('2d'),[,n,d,r]=MAU[mau||'vang'],V='"Be Vietnam Pro"',P='Phudu',ten=sach($('ten').value),dong=$('b-khu').textContent,L=72;
  x.fillStyle=n;x.fillRect(0,0,W,1920);const vua=(s,f,w,z,m)=>{do x.font=`${w} ${z--}px ${f}`;while(x.measureText(s).width>m)},cach=v=>{if('letterSpacing' in x)x.letterSpacing=v+'px'};
  x.fillStyle=r;vua(ten,P,700,76,936);x.fillText(ten,L,168);x.fillStyle=d;cach(-4);x.font=`700 104px ${V}`;x.fillText('Nhà sạch đón Tết,',L,328);x.fillText('giá rõ từ đầu',L,446);cach(-.5);
- let y=560;for(const [s,v] of [['Căn hộ, từ',so('g1')],['Nhà 2 tầng, từ',so('g2')]])if(v){x.fillStyle=d;x.fillRect(L,y-62,936,2);x.font=`400 44px ${V}`;x.textAlign='left';x.fillText(s,L,y);x.font=`700 48px ${V}`;x.textAlign='right';x.fillStyle=r;x.fillText(tien(v),W-L,y);x.textAlign='left';y+=92}
+ let y=560;for(const [s,v] of [['Căn hộ, từ',dung('g1')],['Nhà 2 tầng, từ',dung('g2')]])if(v){x.fillStyle=d;x.fillRect(L,y-62,936,2);x.font=`400 44px ${V}`;x.textAlign='left';x.fillText(s,L,y);x.font=`700 48px ${V}`;x.textAlign='right';x.fillStyle=r;x.fillText(tien(v),W-L,y);x.textAlign='left';y+=92}
  const T=700;x.drawImage(A[5],0,T,1080,1188);const [p0,p1,,p3]=GOC.map(([u,v])=>[u*1080,T+v*1188]);x.save();x.setTransform((p1[0]-p0[0])/1000,(p1[1]-p0[1])/1000,(p3[0]-p0[0])/280,(p3[1]-p0[1])/280,p0[0],p0[1]);cach(0);x.textAlign='center';x.textBaseline='middle';x.fillStyle=r;vua(ten,P,700,150,900);x.fillText(ten,500,dong?100:140);x.fillStyle='#2a2320';vua(dong,P,600,60,880);x.fillText(dong,500,214);x.restore();
  x.fillStyle=d;x.font=`400 30px ${V}`;x.fillText('Bản xem thử, Trạm 0 Đồng',L,1864);return new Promise(z=>c.toBlob(z,'image/png'))}
 $('luu').onclick=async()=>{const f=new File([await anh()],'trang-tiem.png',{type:'image/png'});try{if(matchMedia('(pointer:coarse)').matches&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}}catch(e){if(e.name==='AbortError')return}
