@@ -6,10 +6,12 @@
 - **Hai cải tiến trực tiếp:** 1) Trong 3s đầu, ảnh chỉ đúng chủ tiệm/nỗi bực hỏi giá, khác B4 quảng bá dọn nhà cho người tiêu dùng; 2) Có sản phẩm thật được gõ tên/giá và xuất file, giá web, phí riêng và CTA nhận phác miễn phí phân rõ; một CTA duy nhất nhắn DỌN NHÀ thay nút dọn nhà mơ hồ. So hai ảnh cùng kích cỡ trước/sau. Lỗi còn lại: ghi chú nhỏ trên 320px và chưa có phản hồi thật chủ tiệm; giá/ảnh ví dụ không phải bằng chứng bán được hàng.
 - **R5-01-v2 tự chấm 91/100** (17 thị trường, 19 hook, 19 hình, 19 chính xác, 17 CTA/đầu ra). Căn cứ điểm tăng: bản demo xuất ảnh đúng dữ liệu, đã chạy đường thử; đọc rõ trên kích thước 320/390 và sửa disclosure. Chưa Codex chấm, chưa có iPhone/Safari hoặc lượt khách. Không cam kết 100 điểm/đơn. Có thể trình chủ xem ứng viên này (không coi đã duyệt đăng). R5-02 88/100 và R5-03 88/100: tạo được 2 HTML mẫu bằng `don-nha/ban-nhap/dung.py` blob db794c6 với dữ liệu giả; 14/14 kiểm chuỗi xác nhận nội dung/lời cảnh báo form demo. Nhưng Chromium local thiếu binary nên không chụp được hai màn dành riêng cho hẹn/FAQ; không giả dùng ảnh giá hiện tại là ảnh các màn này. Giữ bản nháp, không đăng hay trình duyệt tới khi kiểm thêm. Codex chỉ thấy nhánh codex/ten-thu, chưa thấy X1; chưa ai chấm cả 3.
 
-### Chữ R5-01-v2 đề xuất (1 từ), KHÔNG TỰ ĐĂNG
+### Chữ R5-01-v2 đề xuất (71 từ), KHÔNG TỰ ĐĂNG
 > Quảng cáo dịch vụ • Chủ tiệm dọn nhà Tết phải gõ lại bảng giá cả ngày?
-Tụi mình dựng trang riêng để khách xem giá, hạng mục và phụ phí trước khi hỏi. 1.490.000đ, gồm nội dung, ảnh bạn gửi, ô nhận đơn và 2 vòng sửa. Phí nền tảng, tên miền riêng nếu cần trả hãng.
-Nhắn “DỌN NHÀ” để nhận phác màn đầu miễn phí, ưng mới cọc.
+>
+> Tụi mình dựng trang riêng để khách xem giá, hạng mục và phụ phí trước khi hỏi. 1.490.000đ, gồm nội dung, ảnh bạn gửi, ô nhận đơn và 2 vòng sửa. Phí nền tảng, tên miền riêng nếu cần trả hãng.
+>
+> Nhắn “DỌN NHÀ” để nhận phác màn đầu miễn phí, ưng mới cọc.
 
 Giữ nguyên B2/B3/B4 đã duyệt. Nếu chủ chọn thay B4 bằng chữ + ảnh R5-01-v2, phải xin duyệt đúng bài/giờ, không đăng trùng; chưa có lời duyệt. Không đổi giá, main, không chi tiền.
 
