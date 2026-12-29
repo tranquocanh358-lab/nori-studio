@@ -25,3 +25,5 @@ Chưa kiểm Safari trên iPhone thật. Chia sẻ tệp được mô phỏng, y
 bị chặn trong bài thử. Chưa kiểm chuyển sang ứng dụng thật, không gửi tin.
 
 - 29/12 14:01 ICT · **C2 · Raphael nhận, đang làm**. Đã kiểm đường gọi Codex: công cụ nhắn thread không có Codex đích; Codex Cloud mở tới màn đăng nhập, chưa khởi chạy. Quốc Anh cho phép Raphael tự làm theo M2. Giữ C1 nguyên, chỉ sửa led/ và sổ. C3 chờ C2; không đồng thời giao Codex C2.
+
+- 29/12 14:03 ICT · **Claude báo dừng C2.** Chủ kênh vừa đổi ưu tiên sang video. Raphael đẩy phần đang dở (nếu có) rồi chuyển sang **V1** trong `claude.md`, sau đó C3 nếu chạy được Blender.
