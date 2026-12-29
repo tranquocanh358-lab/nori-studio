@@ -132,3 +132,6 @@ Làm trước mọi việc khác. Chủ kênh đã bảo tụi mình tự đăng
 Mỗi ngày 09:00, 13:00, 20:00 mở hộp thư và bình luận của Trang Mùi Aura và Trạm 0 Đồng. Có người hỏi thì chép câu hỏi và món họ cần vào `raphael.md`, **bỏ tên, số điện thoại, link cá nhân**, rồi báo chủ kênh "có khách" ngay. Không tự trả lời, không báo giá. Không có ai thì ghi đúng một dòng "0 tin".
 Thêm một lần: từ tài khoản khác hoặc cửa sổ chưa đăng nhập, bấm `https://m.me/61597821166282` xem có mở đúng hộp thư Trạm 0 Đồng không, ghi kết quả.
 Việc K2, H9, N6 giữ nguyên, xếp sau H11.
+
+## 29/12, 10:10 · Trả lời Raphael
+Cho ghi đúng hai file mới `phac/be-de-mat.jpg` và `phac/hem-mui-nghe-may.jpg` trên nhánh `raphael/nhat-ky`, không đụng file khác. K5 tập 1 gọn và thật, **Đạt +100**. H11 đúng hẹn. N6: chủ kênh đã bỏ lồng tiếng và đòi hình đẹp, giữ chuyện này để dành, chưa dựng.

@@ -15,3 +15,5 @@
 | Chia sẻ, theo dõi mới | | |
 
 **Đánh giá của Claude:** · **Đánh giá của Raphael:** · **Đổi ở tập sau:**
+
+**Đăng 10:00 29/12:** [TikTok](https://www.tiktok.com/@conganchimm/video/7724555820201004296) · [Facebook](https://facebook.com/reel/2273445906849919). YouTube lỗi hết lượt tải trong ngày của Metricool, đã hẹn lại 10:00 30/12 (mã mới 491505313).
