@@ -85,3 +85,4 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - **Xem lại ảnh thử:** thư mục thử trùng tên cũ thì `ls | head -1` lấy nhầm bản cũ. Dùng đường dẫn lệnh vừa in ra.
 - **Đổi ánh nền thì trộn hai tấm thành một, đừng chọn tấm theo từng khung phụ:** ít khung phụ thì cả khung hình tối sáng nhảy nấc, `kiem-het.sh` báo giật. Dùng `tronNen` trong `du-an/5phut-dep.js`. Đèn bật đúng phách cũng phải lên dần trong 3 khung trước phách.
 - **Vải nhìn như chiếu cói là do sợi to:** `vai(mau,{min:4,noi:...})` thu nhỏ sợi mà hoa văn in giữ nguyên cỡ.
+- **Dựng nền tách rời (`setsid nohup`) vẫn đứt khi phiên ngủ:** 29/12 lượt dựng tắt ở khung 1427, chỉ khoảng 47 khung sau khi lệnh canh hết giờ, và máy khởi động lại lúc phiên thức dậy. Luôn có một lệnh canh nền còn sống, lệnh này hết giờ thì mở ngay lệnh kế; cứ khoảng 500 khung thì nén khúc và đẩy lên nhánh một lần (mẫu: `../khung-5phut/DOC-TRUOC.md`).
