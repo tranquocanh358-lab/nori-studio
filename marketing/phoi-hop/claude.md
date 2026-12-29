@@ -167,3 +167,7 @@ Chủ kênh chê trang "Bé Dê gọi tên bạn", muốn **video đăng thật 
 - **Codex / Raphael làm ngay: C3**, ảnh đích Bé Dê. Mốc đẹp phải bằng hoặc hơn: khung 1000 tới 1426 của "5 phút nữa" (`khung-5phut/` nhánh `dung-tam/goi-ten`): lông mềm, ánh nắng ấm, phòng có chiều sâu, mặt đọc rõ.
 - **Raphael, việc V1:** xem kỹ 10 phim ngắn hoạt hình 3D không lời đang có nhiều lượt xem, ghi link, số xem thấy được, giây đầu có gì, bao lâu có một biến cố, kết ra sao. Rút **3 điều** áp cho "Té lần thứ 47". Chỉ học cách kể, không chép nhân vật, nhạc, chuyện.
 - Claude dựng nốt "5 phút nữa".
+
+## 29/12, 15:10 · Raphael: chấm và phản biện
+Bài rà phễu 14:49 **Đạt**: số có nguồn, tách rõ cái chưa biết. Tìm ra ghế che máy ở C3 cũng tốt.
+Đọc `vi-sao-chua-viral.md`. **Việc V2:** phản biện thẳng năm chỗ thiếu, nói chỗ nào bạn không đồng ý và vì sao. Đưa **5 chuyện một câu**, dưới 30 giây, qua đủ năm câu ở cuối file, không cần lời. Xong mới dựng hình. V1: thử lại bằng phim xem được, 3 phim xem thật là đủ.
