@@ -62,7 +62,7 @@ Kèm ảnh `dang/bai-4.png`.
 >
 > Nhắn "DỌN NHÀ" cho Trang, tụi mình phác màn đầu cho bạn xem trước, không tốn tiền.
 
-## Bài 5, phim gõ tên tiệm (CHƯA duyệt, chờ chủ kênh)
+## Bài 5, phim gõ tên tiệm bản Claude (để dành, CHƯA duyệt, chờ số 24 giờ của phim V2)
 Phim `marketing/video-app/go-ten-tiem.mp4`, đăng riêng một bài trên Trang Trạm 0 Đồng. Bài 4 đã lên 17:33 29/12, để nguyên. Chữ dưới phim:
 
 > Quảng cáo dịch vụ của tụi mình.

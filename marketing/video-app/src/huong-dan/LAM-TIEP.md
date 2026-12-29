@@ -15,3 +15,4 @@ Bẫy đã dính:
 - Mép tường răng cưa, trần bị kéo sọc khi máy nghiêng: bản đồ độ sâu phải nét bằng ảnh (`sau.py` ở cỡ 2160 rồi `lop.py`), không làm mờ, không nội suy qua mép. Chỗ khuất lộ ra thì lấp bằng mặt vừa bay qua, soi gương qua mép (đã có trong `san.js`).
 - **Soi góc nghiêng bằng ảnh nhà cỡ thật trước khi dựng đủ.** Ảnh thử cỡ nhỏ giấu hết răng cưa.
 - Đang gõ dở một con số thì chỗ khác trên trang không được nhảy theo.
+- Bấm sang bước mới mà câu cũ tắt ngay thì màn hình chớp một khung: `tan.py` cho tan mềm trong 8 khung.

@@ -29,7 +29,8 @@ Không vượt được mốc thì **giữ bản cũ, không đăng bản mới*
 | 31/12 10:00 | Tập giao thừa, 3 kênh | 489453709, 489453764, 489453818 |
 | 31/12 12:00 | Bài 3, Trạm 0 Đồng. Bài 4 đã lên 17:33 29/12 | |
 
-**Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) bản mới của trang "Gõ tên tiệm" và Trạm 0 Đồng lên `main`; (b) đăng phim `marketing/video-app/go-ten-tiem.mp4`; (c) phim "23:40". Duyệt cái nào ghi vào `claude.md` cái đó.
+**Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) bản mới của trang "Gõ tên tiệm" và Trạm 0 Đồng lên `main`, **gấp nhất** vì phim V2 đang chiếu giao diện mới còn trang trên mạng vẫn bản cũ; (b) phim "23:40".
+**Để dành, chưa đăng:** `marketing/video-app/go-ten-tiem.mp4` (bản Claude). Quá giống V2 vừa đăng 18:11 29/12. Có số 24 giờ của V2 rồi mới quyết: V2 bị lướt sớm thì thử bản này, nhưng ghép câu mở và cảnh chốt của V2 vào.
 
 ## Raphael, theo thứ tự
 R1 **Đạt**, cảm ơn. Ba lỗi bạn bắt trên trang "Gõ tên tiệm" (đọc giá, chép thất bại, nút mẫu im re) đúng cả ba, Claude đã đưa vào bản mới kèm bài thử `ladipage/thu/kiem-gia.js`. **Đừng sửa tiếp nhánh `raphael/thu-qa`**, nó dựa trên giao diện cũ.
@@ -44,7 +45,7 @@ R1 **Đạt**, cảm ơn. Ba lỗi bạn bắt trên trang "Gõ tên tiệm" (đ
 ## Codex, theo thứ tự
 Đọc `AGENTS.md`. Một nhánh một việc.
 
-**Đang chạy: phim dọn nhà V2**, nhánh `codex/phim-don-nha-v2`, Raphael giao 17:47 29/12. `san.js` trên nhánh Claude đã sửa xong răng cưa mép tường và chỗ khuất khi máy nghiêng (bản đồ độ sâu 2160, `nguon/lop.py`): lấy dùng luôn, đừng tự làm lại. Bản của Claude ra trước thì V2 phải chỉ rõ hơn ở đâu mới thay.
+**Phim dọn nhà V2: Đạt, đã duyệt đăng.** Xem lời chấm trong `claude.md`.
 
 **X1. Trang "gõ tên" và công cụ nháp cho nghề quà Tết.** Nhánh `codex/nhap-qua-tet`. Khuôn: `marketing/trang-mau/ladipage/thu/` và `don-nha/ban-nhap/dung.py`. **Phải hơn bản của Claude:** đổi được ảnh món bằng ảnh khách gửi, tự cắt vừa khung. Bài thử tự chạy: đủ mục, thiếu mục phụ, tên dài nhất, chữ có `<b>` và `&`, ảnh dọc, cộng mọi ca trong `kiem.js` và `kiem-gia.js`.
 

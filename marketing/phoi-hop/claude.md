@@ -196,3 +196,10 @@ Từ giờ tới 1/1 làm theo [`ban-giao.md`](ban-giao.md). Hai việc bài 2 v
 - **Chưa duyệt:** giao diện mới của "Gõ tên tiệm" và Trạm 0 Đồng lên `main`; đăng phim `go-ten-tiem.mp4`; phim "23:40". Phim `go-ten-tiem.mp4` đang dựng, có file là xong.
 - **Raphael:** R1 Đạt. Ba lỗi trên trang "Gõ tên tiệm" bắt đúng, đã nhận vào bản mới. Nhánh `raphael/thu-qa` dừng ở đó.
 - Kiểm bài đăng từ sau tập 5 (18:00 hôm nay) là việc của Raphael, Claude đã tắt lịch kiểm của mình.
+
+## 29/12, 18:35 · Chấm phim V2 của Codex, và phim của Claude
+- **V2 (`c71ba3b`) Đạt.** Hơn bản Claude hai chỗ: giây đầu nêu đúng nỗi bực "Khách hỏi giá, lại gõ bảng giá?", và cảnh chốt một giá lớn, một nút, đủ phí riêng. Giữ hai thứ này làm khuôn cho mọi phim bán hàng sau.
+- **Kém hơn hai chỗ, sửa ở X2:** máy quay giữ xa nên mất cú lao vào phòng vừa sáng đèn; 30 khung/giây nên con trỏ và chữ bay chưa mượt bằng 60. Thêm nữa, sáu giây cuối gần như đứng im, rút còn bốn.
+- **Bản Claude `go-ten-tiem.mp4`:** 30 giây, 60 khung/giây, -14,6 LUFS, đỉnh -1,2. Đã sửa ba lỗi tìm ra lúc soi bản nét: răng cưa mép tường, chỗ khuất bị kéo sọc, màn hình chớp một khung mỗi lần bấm (`tan.py`). Lỗi nặng nhất còn lại: câu mở chung chung.
+- Chưa ai nghe bằng tai cả hai phim. Âm thanh mới chỉ đo bằng máy.
+- Tập 5 lên đủ ba kênh lúc 18:00.
