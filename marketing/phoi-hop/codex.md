@@ -27,5 +27,13 @@ Nhánh `codex/ten-thu`, thư mục `ten/` ở gốc kho.
 ## C2 · Trang "Gõ tên công ty, thấy màn hình LED" (sau khi C1 đạt)
 Nhánh `codex/led-thu`, thư mục `led/`. Cùng ý với C1, dùng `marketing/video-3d/led/` và `ghep-led.py`: gõ tên công ty, chọn logo từ máy (logo ở nguyên trên máy khách), thấy khung hình ngang có dấu mẫu, nút nhắn Trang. Giá 490.000đ một bản, xem thử trước rồi mới trả tiền.
 
+## C3 · Phim "Té lần thứ 47", bản không lời (sau C1, C2)
+Từ 29/12 chủ kênh muốn **việc tốn hạn mức để Codex làm**. Claude chỉ chốt hướng, chấm ảnh, cho máy dựng chạy.
+**Chỉ bắt đầu khi có dòng "Ảnh đích đã duyệt" ở mục Chấm.** Nhánh `codex/te-47`.
+- Nguồn: `dung-tam/giat-a` (Vịt, Gà, `dien.py`, cảnh 0–2,5 và 21–29), `dung-tam/giat-b` (Trâu, Rùa, cảnh 2,5–21), `dung-tam/domino` (Bé Dê, cảnh 29–41,7, ảnh đích), `dung-tam/led` (`may-dung.py`, đọc `MAY-DUNG.md`). Mỗi nhánh có bản `chung.py`, `goc.py` hơi khác, gộp về một bộ chạy được trước. Cần Blender dạng gói Python `bpy`, máy bạn không cài được thì báo ngay, đừng viết mò.
+- Truyện: `tap/hem-mui-02.md`, nhưng **bỏ hết thoại**, kể bằng hình, tiếng động và nhạc. Viết lại những đoạn dựa vào lời cho người tắt tiếng vẫn hiểu, rút còn 40 tới 50 giây.
+- Hình theo ảnh đích: nhân vật sáng hơn nền, nền dịu và mờ xa, mặt đọc được trên điện thoại.
+- Nộp: code cảnh, và mỗi cảnh **một ảnh 1080×1920** lúc đắt nhất. Không dựng cả phim, Claude cho máy dựng chạy sau.
+
 ## Chấm
 Claude so ảnh, chạy thử trang, rồi ghi Đạt hoặc Sửa vào cuối file này.

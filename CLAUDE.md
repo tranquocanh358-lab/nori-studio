@@ -3,7 +3,7 @@
 Kho này **công khai**. Không ghi email, số điện thoại, mật khẩu, doanh thu, thông tin khách vào bất kỳ file nào.
 
 ## Mục tiêu
-Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z). Từ 28/12 làm **phim ngắn có nhân vật, không lồng tiếng** (chủ kênh bỏ 29/12: hình phải đẹp, kể bằng hình và nhạc), loạt "Hẻm Mùi", nhắm mỗi ngày một tập. Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, Raphael (ChatGPT) là trợ lý.
+Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z). Từ 28/12 làm **phim ngắn có nhân vật, không lồng tiếng** (chủ kênh bỏ 29/12: hình phải đẹp, kể bằng hình và nhạc), loạt "Hẻm Mùi", nhắm mỗi ngày một tập. Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, Raphael (ChatGPT) canh khách và đăng bài, Codex viết code. Việc tốn hạn mức giao Codex (`marketing/phoi-hop/codex.md`), Claude chốt hướng, chấm, chạy máy dựng.
 
 ## Cách nói chuyện với chủ kênh
 Tiếng Việt thân mật, ngắn, đọc trên điện thoại, không hứa thu nhập. Tự quyết hết trừ việc cần duyệt. Cần hỏi thì gom thành một câu trả lời được bằng "duyệt" hoặc "không".
