@@ -188,3 +188,5 @@ Chủ kênh trả lời "duyệt" cho đúng ba việc: bản sửa Trạm 0đ l
 
 ## 29/12 chiều · BÀN GIAO
 Từ giờ tới 1/1 làm theo [`ban-giao.md`](ban-giao.md). Hai việc bài 2 và bài 4 ở mục trên là R1, làm trước tiên trong ca 20:00.
+
+**Thêm, chủ kênh duyệt 29/12 chiều:** trang ["Gõ tên tiệm"](https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/) lên mạng, và **bài 4 đổi link** từ trang mẫu sang trang này. Lấy chữ bài 4 bản mới nhất trong `bai-dang.md`, ảnh giữ nguyên. Đã hẹn bài 4 rồi thì sửa lại link. Khách nhắn tin mở đầu "Dựng trang này cho mình nha" là từ trang này: làm theo `marketing/le-tan/tram-0-dong.md`.

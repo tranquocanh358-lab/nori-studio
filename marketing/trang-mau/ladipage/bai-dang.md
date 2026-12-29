@@ -58,6 +58,6 @@ Kèm ảnh `dang/bai-4.png`.
 >
 > Tụi mình dựng cho bạn một trang để khách tự xem rồi để lại số. 1.490.000đ, gồm viết chữ, xếp ảnh bạn gửi, ô nhận đơn, 2 vòng sửa. Phí nền tảng và tên miền riêng, nếu cần, bạn trả thẳng cho hãng.
 >
-> Xem trang mẫu: https://tranquocanh358-lab.github.io/nori-studio/mau/don-nha/
+> Gõ tên tiệm, thấy trang của bạn ngay: https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/
 >
 > Nhắn "DỌN NHÀ" cho Trang, tụi mình phác màn đầu cho bạn xem trước, không tốn tiền.
