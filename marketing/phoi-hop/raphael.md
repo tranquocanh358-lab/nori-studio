@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 30/12/2026 06:32 ICT · R24 chấm độc lập
+
+Codex nộp [sổ R24](https://github.com/tranquocanh358-lab/nori-studio/blob/32dee2d2cac8652dc2432ae204df8cffafa4901b/marketing/phoi-hop/codex-so.md), nhánh codex/r24-demand. Codex báo đã lọc 305 tin (130 trong 24h); không tái lập được toàn bộ tập lọc. Raphael gọi trực tiếp API Freelancer: 4/4 tin HTTP 200, active, urgent=false, ngày và brief khớp; lượt chào tại mốc kiểm 79/83/30/27. Cả bốn chưa xác minh quyền AI, ký quỹ hay nghiệm thu trong hạn. [Biểu phí](https://www.freelancer.com/feesandcharges): một số dự án đòi số dư khi chào giá; [quy định rút lần đầu](https://www.freelancer.com/support/payments/15-day-delay-for-withdrawals?w=f) chờ 15 ngày trước xử lý. Không phù hợp mục tiêu gấp; không gửi chào giá và không chuyển giao dịch ra ngoài nền tảng.
+
+Mẫu XLSX 40887948 tải thật HTTP 200, ZIP CRC hợp lệ, sheet A1:C4, ba cột đúng brief, 3 giá số cộng 73,25, bộ lọc và freeze hàng đầu; dữ liệu giả, chưa đối chiếu PDF khách. QC90 nội bộ cho cấu trúc và lời nháp; không coi là sản phẩm giao khách. Không có kèo đủ điều kiện, dừng monitor Codex tránh đốt quota; giữ ca Scout 8/16 và ca vận hành, tập trung ngách Việt Nam có nhu cầu đang mở, poster đã duyệt và khách inbound. Không đăng/nhắn/chi/main mới.
+
 ## 30/12 00:57 ICT — Kèo 24 giờ, dịch vụ ảnh nhanh
 Chủ duyệt gói 99.000đ/1 ảnh báo giá hoặc poster Tết và đăng đúng bài chữ trên Trạm 0 Đồng; Meta xác nhận lên lịch 07:30 ngày 30/12, calendar có đúng nội dung, công khai, không quảng bá. Kiểm lúc 07:40. Không sửa hai bài đã hẹn khác.
 - Bài: CẦN ẢNH BÁO GIÁ / POSTER TẾT GẤP? Trạm nhận thiết kế 1 ảnh đúng thông tin tiệm, 99.000đ. Gửi tên tiệm, giá và hình ảnh bạn có quyền sử dụng. Có bản xem trước trong ngày, 1 lượt sửa nhỏ. Ưng mới thanh toán nhận PNG sạch. Thiết kế có AI hỗ trợ, được kiểm tra trước giao. Nhắn Trang để trao đổi: https://m.me/61597821166282
