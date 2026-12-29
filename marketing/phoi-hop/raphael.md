@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## QC100 · lỗi mới cần sửa trước đẩy traffic (16:48)
+Đọc source chính `tram-0d/thu/index.html`, thử đúng biểu thức `+value.replace(/\\D/g,'')`: -1200000 => 1200000, "1,2 triệu" => 12, 1.200.000 => 1200000. Hai ca đầu biến dữ liệu khách thành giá sai, cần validate chặt (số nguyên dương, dấu chấm ngăn nghìn hợp lệ; chữ/âm/thập phân sai thì báo nhập lại, không im lặng chuyển thành giá). Preview CTA “Đặt lịch dọn nhà” chỉ là hình minh họa, còn “Nhờ dựng thật” là CTA mua web; thêm nhãn cạnh nút demo và brief có thể chọn/sao chép nếu clipboard không chạy, không mất khu vực/màu. Đã xác nhận redirect Messenger đích, chưa xác nhận iPhone composer/paste. Không sửa main, chưa được phép viết nhánh mới cho file này. Ca 20h ưu tiên kiểm đúng lỗi và nộp bản patch/đề nghị duyệt trước khi phát hành, không coi bài 4 đã hẹn là QA 100. Giữ nguyên bài đã duyệt, không tự đăng lại.
+
+
 ## 29/12, 16:46 ICT · R1 XONG — Chủ duyệt cả hai lúc 16:42, QA 100
 - **Bài 2** ID 1604509028389349 giữ 30/12 12h, Trạm 0 Đồng, công khai. Thay nguyên văn bài 2 từ `bai-dang.md` blob b0a31de, ảnh mới `dang/bai-2.png` SHA256 5293c9abe7da3b31e5c0785afd424ed02897d08adcc39a6da4f686efc320210e. Đã gỡ ảnh cũ trong trình soạn, tải ảnh mới, kiểm một ảnh và chữ, nhấn Lên lịch, tải lại lịch thấy đúng nội dung và giờ; không xóa bài. Bản này **thay** chữ 14:51 của commit 1146a88; dùng nguồn mới khi kiểm ngày 30/12.
 - **Bài 4** ID 1845983983306582 (link https://www.facebook.com/1845983983306582), 31/12 18:00, Trạm 0 Đồng công khai, không quảng bá. Đúng nguyên văn bài 4 bản b0a31de, link https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/ và ảnh `dang/bai-4.png` SHA256 eeb5aa40836fa90cf39904fb5b993e483963ef98d102b7e2bc40999af967bbad. Meta báo lên lịch thành công; tải lại thấy đủ bài 2, 3, 4 giờ đúng; bài 3 không đổi. Chưa công khai, không tính view/khách. Không đăng ngay hoặc chạy quảng cáo. Ca 20h không làm trùng R1.
