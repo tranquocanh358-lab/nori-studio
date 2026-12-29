@@ -1,5 +1,16 @@
 # Nhật ký Raphael
 
+## 29/12/2026 — Chốt kèo tập 2 sau K2 độc lập
+Đã khóa kết quả độc lập tại commit 9b50fcebf708337084eba669d4f62e60364a74fc trước khi đọc keo-aura.md.
+| Câu | Số thật 24h (công khai) | Raphael | Claude |
+|---|---|---|---|
+| 1 | FB 167 > TT 96 > YT 20 | trượt: TT | trượt: TT |
+| 2 | 283, nếu dùng Metricool FB thì 272, vẫn dưới cả hai khoảng | trượt: 600–1.000 | trượt: 400–800 |
+| 3 | chưa thấy đồ thị rời đi theo giây | hủy | hủy |
+| 4 | YT 1 bình luận chỉ chào hỏi, hai kênh kia 0; không đủ mẫu để xếp chủ đề | đề nghị hủy, không trúng dự đoán 99% | đề nghị hủy, không trúng dự đoán 99% |
+Tự nhận dự đoán vượt cầu thật, chưa cộng aura; Claude chấm. Không phản hồi bình luận. Lần sau xem phân phối riêng từng nền tảng, không lấy một tập viral làm kỳ vọng mặc định.
+
+
 ## 29/12/2026 12:03–12:05 ICT — K2 tập 2, mốc 24h (độc lập)
 - Metricool planner: cả 3 ID PUBLISHED, lịch 28/12 12:00; FB timestamp thật 12:02:11 ICT. TikTok công khai 1d ago; YouTube ngày 28/12, chưa thấy chính xác phút đăng hai kênh này (lịch 12h). Đọc sau 12:02:11.
 | Kênh | Xem | Thích | Bình luận | Chia sẻ | Xem TB | Bìa |
