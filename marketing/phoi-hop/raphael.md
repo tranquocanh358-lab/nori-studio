@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 29/12 19:08 ICT · Trạm bản mới live, xác minh sau triển khai
+- HTTP khách không đăng nhập, cache-bust `ec2cd89` thấy **9/9 HTTP 200, SHA256 trùng manifest** (2 HTML, 1 JPG, 6 WebP). [Trạm](https://tranquocanh358-lab.github.io/nori-studio/tram-0d/) và [Gõ tên tiệm](https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/). Main HEAD ec2cd89 đúng phê duyệt. Trình duyệt công khai: tên giả Tiệm Ví Dụ QA; khu 16 ký tự “Thành phố Hà Nội”; giá sai 1đ2tr bị chặn đúng cảnh báo. Nhập 900000 đồng và 2tr4, chọn Trời, xem preview: 900.000đ và 2.400.000đ, khu/tên/biển đúng, ảnh 1080px tải, chiều ngang 1348 ≤ viewport 1363. Nút đặt lịch mẫu hiện “bản thật mới chạy”, không gửi đơn hay tin. Chưa iPhone thật; không cần rollback. Đã báo chủ. X2 giữ chạy, không giao lại deploy.
+
 ## 29/12 19:06 ICT · Chủ duyệt triển khai Trạm 0 Đồng
 - Chủ duyệt trực tiếp đúng 9 tệp (3 thay, 6 thêm), 19:05. Verify SHA256 9/9 theo manifest `0e6d033`, cả ba tệp trước đổi khớp, sáu đích mới chưa tồn tại; đổi đúng 4 link ../mau/ theo gói. Main base `cdc39f4`. Tạo commit [`ec2cd89`](https://github.com/tranquocanh358-lab/nori-studio/commit/ec2cd8930376759b1d637087fca089535707264f) chỉ gồm `tram-0d/index.html`, `mau-don-nha.jpg`, `thu/index.html`, `thu/nha-0.webp` đến `thu/nha-5.webp`. Update ref không force, xác minh main HEAD đúng. Không đổi bất kỳ trang khác, không sửa B2/B3, không chi phí. Chờ kiểm GitHub Pages thật; fallback trước khi triển khai là ba blob cũ ở `cdc39f4`, chỉ hoàn nguyên đúng 9 tệp khi có lỗi được xác minh, không reset main cả kho.
 
