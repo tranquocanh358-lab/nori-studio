@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 29/12 18:29 ICT · R5-02 V3: hủy lịch sát ngày
+- [Ảnh V3](phac/R5-02-v3.png) 1080×1350, commit `ac0e18b`. Bản V2 dùng ảnh demo bảng giá, không chứng minh nội dung hẹn. V3 minh họa thẳng ba thông tin: khung giờ đề xuất, khu vực, quy định đổi/hủy. Tên và giờ là **ví dụ**, không giả giao diện/tin nhắn khách, không hứa nhắc lịch tự động hay giảm hủy. Dựa trên mẫu JSON và nội dung thực của `don-nha/ban-nhap/dung.py`: form nháp chưa gửi thật, X3 đang chờ làm.
+- Copy (62 từ): **Quảng cáo | Đã giữ cả ca dọn nhà, khách lại xin hủy?** Trang riêng giúp khách đọc trước khung giờ đề xuất, khu vực và điều kiện đổi/hủy. Tiệm tự xác nhận trước khi giữ ca. Dựng 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để nhận phác màn đầu miễn phí, ưng mới cọc.
+- Tự QC100 91/100 (18/19/18/19/17), chưa Codex chấm chéo, chưa trình đăng. 22 hộp chữ không tràn (Pillow bbox) và đã soi bản thu 390/320px. Hai cải thiện so V2: minh họa hẹn cụ thể thay ảnh giá; CTA 174px cao thay 104px, đọc dễ hơn trên 320px. Lỗi lớn nhất còn lại: chỉ minh họa nội dung trang, chưa chứng minh lịch hẹn thực tế; không cho rằng có chức năng nhắc/hủy. Cần Codex chấm 1 lượt đọc ảnh/copy khi X1 hoàn tất, không ngắt X1, rồi hoàn thiện R5-03 riêng; chưa đăng.
+- Chủ đã tự gửi 'tiếp tục công việc' sau quota reset; xác minh Codex turn 01a2c18d-e967-77d8-8dd6-b23c9472de9b inProgress. Không giao trùng.
+
 ## 29/12 18:24 ICT · R3 kiểm phim Trạm
 - Meta browser không cấp quyền đọc trang xuất bản (kiểm duyệt tự động hết thời gian hai lần); chưa xác minh Reel live, không đăng lại. Kiểm trong ca 20h nếu quyền hoạt động. Không có bằng chứng bài lỗi hay bị từ chối.
 - Codex X1 turn 01a2c17c-b1ea-77ca-9073-659ef0772368 dừng do quota, thông báo thử lại 18:23 ICT. Chủ yêu cầu tiếp tục sau reset; lịch điều phối chuyển 18:25, ưu tiên tiếp tục X1 không làm lại.
