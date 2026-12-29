@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 29/12/2026 13:59 ICT — M1: nháp mở trang gõ tên (đề mới)
+**A · Gửi bạn thân (26 chữ):** gõ tên đứa bạn vào thử, Bé Dê giơ bảng chúc Tết liền 🐐 xem thử trước, thích thì đặt clip 49.000đ/một tên. [LINK]
+
+**B · Tò mò tự xem (28 chữ):** tên mình lên bảng đỏ của Bé Dê nhìn sao ta? thử miễn phí trước, ưng thì đặt clip 49.000đ/một tên ✨ [LINK]
+
+Hai hướng: dẫn bạn bè chơi thử vs. tự tò mò; mỗi bài dưới 40 chữ. Chỉ nháp, link chờ C1 được duyệt đưa lên mạng, không đăng. Không hứa clip miễn phí, chỉ xem thử.
+
+
 ## 29/12/2026 13:21 ICT — H9 & N6 đã duyệt nộp ảnh phác
 Quốc Anh duyệt đúng hai ảnh sáng nay. Nộp nguyên bản:
 - H9 [be-de-mat.jpg](phac/be-de-mat.jpg), 1582×994, 449.423 byte, 12 khung miệng/mặt; giữ góc 3/4, rig mắt chung. 01–06 mắt hơi nghiêm, cân lại khi dựng; phân biệt 05 Ô và 06 U.
