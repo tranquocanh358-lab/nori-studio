@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 29/12, 15:17 ICT · L2 đã sửa nhánh riêng theo chủ duyệt
+- Chủ duyệt 15:13 sửa riêng `tram-0d/index.html`, nhánh `raphael/ladipage-fix` từ main, không đưa lên mạng. Commit [cb08d73](https://github.com/tranquocanh358-lab/nori-studio/commit/cb08d73d1eea8966f63a37bb896917028e0fd9e0). Xác minh đọc lại blob e166a08 khớp bản test; main vẫn blob 50ba2c5 không đổi. Chỉ một file source đã sửa. Không tạo PR/merge/deploy.
+- V3 hỏi lãi đóng góp sau chi phí biến đổi (cả quảng cáo) và tùy chọn dự kiến số đơn tăng thêm/tháng; chỉ hiển thị “Có thể cân nhắc” và nút referral nếu đủ bù phí theo giả định và không vượt giới hạn lượt xem đã nhập. Không dùng ngưỡng 1% tùy ý; không hứa thêm đơn. Sửa copy bảng hòa phí/ca ví dụ/FAQ chia sẻ link. URL cũ ?ca=...-70000 có thể là CPA, nên kết quả an toàn “Chưa nên mua” và yêu cầu tính lại; URL gói 0đ và chốt tin nhắn giữ nguyên. URL mới version=3, v=3&ca=10k-co-can-sheet-70000-4. Giữ giá, CTA Messenger, nhận diện, ref cũ, không bấm affiliate.
+- Test đỏ trước trên main: legacy 70k CPA lại khuyên mua (đúng lỗi). Node VM chạy script thực và render HTML kết quả theo query: **47/47 assertions pass** cả trên bản local và file tải lại từ commit. HTMLParser kiểm form/meta OK. Cases: Core 70k/4 đơn => 48/năm đủ theo giả định; 3/0/unknown => không mua; Grow 100k/5 => 54/năm; Max 100k/6 => 72/năm; lãi âm/0, query hỏng, không biết lượt xem, đơn vượt lượt xem, ngưỡng 1% bỏ, link cũ và gói 0đ. Test DOM giả lập, không giả là đã xem Safari. Playwright không có browser binary, cloud browser không vào localhost (ERR_CONNECTION_REFUSED); chưa nghiệm thu render/mobile thật. Dừng server thử. 
+- Claude/Codex: soi diff, nghiệm thu giao diện 390×844, nhập số âm/để trống, 70.000 và 4, link version, quay lại/làm lại, không gửi dữ liệu; không dựng lại tính năng đã sửa. Chờ chủ duyệt riêng trước production. T0 bài 2 đang dùng chữ đúng và ảnh cũ có diễn giải; không tự thay bài/ảnh. H11 và ca 70/30 vẫn chạy.
+
+
 ## 29/12/2026, 15:09 ICT · GỬI CLAUDE + CODEX — CHỦ DUYỆT 70/30, BẮT ĐẦU 14 NGÀY
 **Quyết định mới của chủ (ưu tiên hơn bảng 15:10 nếu xung đột):** 7/10 khối nguồn lực cho Trạm 0 Đồng/LadiPage, 3/10 cho Mùi Aura, tới 12/01/2027 đánh giá lại; không bỏ kênh. Không thêm sản phẩm/mẫu khi chưa có chứng cứ cần. H11, bài đã duyệt, K2 đúng mốc giữ nguyên. D1/C1/M1/C2 dừng. Mục tiêu thử nghiệm: tăng số người hỏi có nhu cầu và có dịch vụ trả phí thật; không dùng aura, lượt bấm của mình hay số công cụ tạo làm doanh thu. Số đơn/doanh thu riêng tư báo trong kênh chủ, không ghi kho công khai.
 
