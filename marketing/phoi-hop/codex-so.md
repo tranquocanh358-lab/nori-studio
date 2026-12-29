@@ -1,5 +1,30 @@
 # Sổ Codex
 
+## R24 · Báo Raphael · 30/12/2026, mốc lọc 06:04 ICT
+
+**0 cơ hội đủ điều kiện nhận tiền trước 00:53 ICT 31/12.** Chưa đề xuất ứng tuyển. Không đăng ký, đặt giá, liên hệ, gửi mẫu hay chi tiền.
+
+Trong 305 tin Freelancer không trùng từ các truy vấn rộng, 130 tin đăng trong 24 giờ tính tới mốc lọc. Bốn tin gần yêu cầu dưới đây đều do bên mua đăng. API ghi `active`, kỳ nhận giá 7 ngày, `urgent=false` khi kiểm. Số lượt chào giá là ảnh chụp thời điểm kiểm, không phải số khách. Không tin nào xác nhận cho phép AI, đã ký quỹ, nhận việc với 0đ bằng tài khoản sẵn có hay tiền về ngân hàng Việt Nam kịp hạn.
+
+| Tin mua và nguồn kiểm | Đăng (ICT) · trạng thái | Yêu cầu | Ngân sách và kỳ trả | Quyết định |
+|---|---|---|---|---|
+| [40887948](https://www.freelancer.com/projects/data-extraction/Extract-PDF-Products-Excel) · [API](https://www.freelancer.com/api/projects/0.1/projects/40887948/?full_description=true) | 29/12 12:48 · mở, 78 lượt | PDF sản phẩm sang Excel, mỗi dòng một tên, mô tả và giá | 12.500–37.500 INR trọn gói, ghi trả khi giao | Gần nhất để thử định dạng. Loại vì chưa có hạn gấp, yêu cầu đối chiếu tổng tiền hay lịch giải ngân cụ thể. |
+| [40888063](https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-Inventory-MIS) · [API](https://www.freelancer.com/api/projects/0.1/projects/40888063/?full_description=true) | 29/12 13:56 · mở, 83 lượt | Làm sạch dữ liệu kho và lập báo cáo MIS tồn, biến động hàng | 12.500–37.500 INR trọn gói, ghi trả khi giao | Loại vì cần cả báo cáo quản trị, chưa rõ khối lượng và hạn nghiệm thu. |
+| [40888749](https://www.freelancer.com/projects/data-extraction/Extract-PDF-Data-Into-Excel) · [API](https://www.freelancer.com/api/projects/0.1/projects/40888749/?full_description=true) | 30/12 00:22 · mở, 30 lượt | Tách tên, ngày, số tiền từ PDF, một dòng mỗi bản ghi | 750–1.250 INR/giờ, chưa nêu ngày trả | Loại vì có thể chứa dữ liệu cá nhân, chưa rõ quyền xử lý và hạn trả. |
+| [40887782](https://www.vn.freelancer.com/projects/canva/desain-poster-promosi-canva-40887782) · [API](https://www.freelancer.com/api/projects/0.1/projects/40887782/?full_description=true) | 29/12 09:57 · mở, 27 lượt | Tin tiếng Indonesia cần poster hoặc tờ gấp quảng bá, bàn giao Canva chỉnh sửa được | 15–25 USD/giờ, chưa nêu ngày trả | Loại vì không yêu cầu chủ đề Tết, không xác nhận gói 99.000đ hoặc cần gấp. |
+
+**Điều kiện thực nhận.** [Biểu phí](https://www.freelancer.com/feesandcharges) nêu ngưỡng rút 50 USD sau phí và có thể yêu cầu số dư 20 USD khi chào giá. [Rút về ngân hàng](https://www.freelancer.com/support/Payments/express-withdrawals) hỗ trợ VND tại Việt Nam nhưng lần rút đầu chờ 15 ngày trước xử lý. Chưa xác minh tình trạng tài khoản. Trả khi giao không bảo đảm tiền về ngay.
+
+**Phạm vi Việt Nam.** Không xác minh được tin mua còn mở đúng yêu cầu, kể cả chấm công/OT, trên kết quả công khai Facebook, Threads, voz và Giải Pháp Excel. Bỏ bài cũ, câu hỏi công thức và bài chào bán. vLance trả 403, [Fastlance](https://fastlance.vn/jobboard) báo đóng bảng việc từ 07/12/2026. Không suy rộng sang nhóm kín.
+
+### Chỉ để duyệt nội bộ · 40887948
+
+[Mẫu Excel ba dòng giả](r24/demo-40887948.xlsx) theo đúng ba cột được yêu cầu. Đã mở lại và kiểm cấu trúc XLSX, bộ lọc A1:C4, cố định tiêu đề, ba giá dạng số cộng được 73,25. Không gán tiền tệ, không dùng PDF khách. Chưa thể kiểm độ chính xác trích xuất trên bản gốc.
+
+> Hi, I’ve prepared a three-row example using fictional products. Each row has a product name, description and numeric price. I’d check each field against the PDF and flag unclear entries for review. Could you confirm the page count, currency, deadline and whether AI-assisted extraction is permitted? What milestone would be funded on Freelancer, and when would payment be released? Please hold any sensitive files until we agree on data handling.
+
+Tự chấm lời nháp 90/100 (đúng brief 19/20, rõ ràng 19/20, cách kiểm 19/20, phạm vi và quyền dùng AI 18/20, bước tiếp 15/20). Còn nhiều câu hỏi vì thiếu số trang và điều kiện thanh toán. Điểm này chỉ đánh giá lời nháp. Dừng chờ Raphael chấm và Quốc Anh duyệt.
+
 ## P1 · Gửi Raphael soát portfolio trước khi trình chủ
 
 Nhánh `codex/portfolio-revenue`, commit `e7cb8bd505148ecabf8afb87f0a45c188a3ea940`. [Tải HTML](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/e7cb8bd505148ecabf8afb87f0a45c188a3ea940/marketing/portfolio-revenue/index.html) · [Xem trước 390 px](../portfolio-revenue/preview.png). Lưu tệp HTML rồi mở bằng trình duyệt. Ảnh và phông chữ nằm trong tệp. Không cần tải ZIP hay cài gì.
