@@ -83,6 +83,28 @@ h1{font-size:clamp(44px,4.7vw,72px);margin:34px 0 18px;letter-spacing:-.025em}.c
 .canh{position:absolute;right:0;bottom:0;width:62vw;margin:0}.canh .noi{display:block;right:100%;bottom:0;width:61.765%;max-width:none}
 form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:.01s!important;scroll-behavior:auto!important}}
+
+/* Tụi mình dựng */
+.thue{background:linear-gradient(#090f28,#1a2a60 78%,#121d47);color:#fff;overflow:clip;padding-top:52px}
+.lo{padding:0 20px;position:relative;z-index:2}.lo p{margin-top:12px;max-width:34em}
+.gia1{font-size:20px}.gia1 b{font-size:clamp(40px,11.5vw,64px);font-weight:900;color:var(--vang);letter-spacing:-.03em;line-height:1.05;display:block}
+#fthu{margin-top:24px}#fthu label{font-weight:700;font-size:19px}.o1{display:flex;gap:10px;margin-top:9px}
+.o1 input{flex:1;min-width:0;height:60px;border:0;border-radius:4px;padding:6px 16px 2px;background:#fff;color:var(--muc);font-size:20px;font-weight:600}.o1 input::placeholder{color:#656d7c;font-weight:400}.o1 .nut{height:60px;padding:9px 18px 5px;white-space:nowrap}
+.lo .bo{font-size:16px;color:#cfd8f3}
+.ngoi{position:relative;width:min(100%,600px);aspect-ratio:1/1.1;margin:14px auto 0}.ngoi img{width:100%}
+.ngoi::before{content:"";position:absolute;left:10%;top:-12%;width:104%;height:52%;background:radial-gradient(closest-side,rgba(255,226,160,.34),rgba(255,226,160,0))}.ngoi img{position:relative}
+.bh{position:absolute;left:0;top:0;width:1000px;height:280px;transform-origin:0 0;display:flex;align-items:center;justify-content:center;white-space:nowrap;color:#c4192d;overflow:hidden}.bh b{font-size:150px;font-weight:900;line-height:1;padding-top:20px;letter-spacing:-.02em}
+/* Thanh kéo */
+.keo{margin-top:26px;max-width:560px}.keo label{display:block;font-size:18px}.keo output{display:block;font-weight:900;font-size:clamp(40px,11vw,60px);letter-spacing:-.03em;line-height:1.1;margin:8px 0 4px;font-variant-numeric:tabular-nums}
+.keo input{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;cursor:pointer;margin:0}
+.keo input::-webkit-slider-runnable-track{height:10px;background:var(--nhua);border-radius:5px}.keo input::-moz-range-track{height:10px;background:var(--nhua);border-radius:5px}
+.keo input::-webkit-slider-thumb{-webkit-appearance:none;width:40px;height:40px;margin-top:-15px;border-radius:50%;background:var(--vang);border:5px solid var(--nhua)}.keo input::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:var(--vang);border:5px solid var(--nhua)}
+.hai2{display:flex;justify-content:space-between;font-size:16px;color:#4a5365}
+.kq3{margin-top:26px;background:var(--vang);padding:20px 20px 16px;max-width:560px;border-radius:4px}.kq3 p:first-child{display:flex;align-items:center;gap:14px;font-size:20px;font-weight:700;line-height:1.25}.kq3 #n1{font-size:76px;font-weight:900;line-height:.9;letter-spacing:-.04em;padding-top:12px;font-variant-numeric:tabular-nums}.nh{display:flex;gap:26px;border-top:2px solid var(--muc);margin-top:12px;padding-top:10px}
+.bo2{font-size:16px;margin-top:18px;max-width:42em;color:#3d4657}
+.goi4{list-style:none;padding:0;margin:26px 0 0;border-top:3px solid var(--muc)}.goi4 li{padding:15px 0 12px;border-bottom:1px solid #c3c9d3}.goi4 b{font-size:25px;font-weight:900;display:block}.goi4 small{font-size:16px;font-weight:600;color:#4a5365;margin-left:6px}
+.so4{margin-top:16px;border-top:1px solid #c3c9d3}.so4 table{margin:0 0 10px}
+@media(min-width:900px){.thue{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:30px;padding:40px max(20px,calc(50vw - 600px)) 0}.lo{padding:0 0 40px}.goi4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;border:0}.goi4 li{border:0;border-top:3px solid var(--muc)}}
 </style>
 </head>
 <body>
@@ -110,11 +132,26 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
 <section class="phieu" id="phieu" hidden aria-live="polite"><div class="w" id="phep"></div></section>
 
 <main>
-<section class="k" id="hoa"><div class="w">
+<section class="thue" id="thue"><div class="lo">
+ <h2>Không muốn tự làm thì tụi mình dựng</h2>
+ <p class="gia1"><b>1.490.000đ</b> một trang</p>
+ <p>Có viết chữ bán hàng, sắp ảnh bạn gửi, một ô nhận đơn và 2 vòng sửa. Xem bản nháp miễn phí, ưng rồi mới cọc 50%.</p>
+ <form id="fthu" action="thu/"><label for="tiem">Bạn nhận dọn nhà? Gõ tên tiệm xem</label><div class="o1"><input id="tiem" maxlength="22" autocomplete="organization" placeholder="Tên tiệm bạn" enterkeyhint="go"><button class="nut">Xem trang</button></div></form>
+ <p>Nghề khác thì <a href="https://m.me/61597821166282" target="_blank" rel="noopener">nhắn món bạn bán</a>.</p>
+ <p class="bo">Phí LadiPage và tên miền bạn trả thẳng cho hãng. Bản đầy đủ trong 3 ngày làm việc, tính từ lúc đủ ảnh, thông tin và tiền cọc.</p>
+</div><div class="ngoi" id="ngoi"><img src="thu/nha-4.webp" width="1080" height="1188" loading="lazy" alt="Căn nhà cắt lớp sáng đèn lúc đêm, trên nóc có biển hiệu"><div class="bh" id="bh" aria-hidden="true"><b>Tên tiệm bạn</b></div></div></section>
+
+<section class="k mau"><div class="w">
+ <h2>Một trang bán hàng có thể trông ra sao</h2>
+ <p>Bốn trang mẫu Nori Studio tự viết, tự dựng hình. Doanh nghiệp trong trang không có thật.</p>
+ <ul><li><a href="../banh-chung/"><img src="mau-banh-chung.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Buổi học gói bánh chưng"><b>Buổi học gói bánh chưng</b><span>Bán chỗ, có số lượng, có ngày</span></a></li><li><a href="../gia-von/"><img src="mau-gia-von.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Khóa học tính giá vốn"><b>Khóa học tính giá vốn</b><span>Bán khóa online trả một lần</span></a></li><li><a href="../don-nha/"><img src="mau-don-nha.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Dọn nhà đón Tết"><b>Dọn nhà đón Tết</b><span>Dịch vụ đặt lịch, giá theo nhà</span></a></li><li><a href="../qua-tet/"><img src="mau-qua-tet.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Hộp quà Tết công ty"><b>Hộp quà Tết công ty</b><span>Đơn lớn, cần báo giá</span></a></li></ul>
+</div></section>
+
+<section class="k hoa2" id="hoa"><div class="w">
  <h2>Bao nhiêu đơn thì hòa tiền gói?</h2>
- <p>Lấy giá gói một năm chia cho tiền còn lại của một đơn, sau khi trừ tiền hàng, đóng gói, giao hàng. Nhờ có trang mà bán thêm được từng ấy đơn, không tốn thêm tiền quảng cáo, thì gói mới hòa.</p>
- <table class="hoa"><thead><tr><th scope="col">Mỗi đơn còn lại</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">30.000đ</th><td><b>112</b> <small>10/tháng</small></td><td><b>180</b> <small>15/tháng</small></td><td><b>240</b> <small>20/tháng</small></td></tr><tr><th scope="row">50.000đ</th><td><b>68</b> <small>6/tháng</small></td><td><b>108</b> <small>9/tháng</small></td><td><b>144</b> <small>12/tháng</small></td></tr><tr><th scope="row">70.000đ</th><td><b>48</b> <small>4/tháng</small></td><td><b>78</b> <small>7/tháng</small></td><td><b>103</b> <small>9/tháng</small></td></tr><tr><th scope="row">100.000đ</th><td><b>34</b> <small>3/tháng</small></td><td><b>54</b> <small>5/tháng</small></td><td><b>72</b> <small>6/tháng</small></td></tr><tr><th scope="row">150.000đ</th><td><b>23</b> <small>2/tháng</small></td><td><b>36</b> <small>3/tháng</small></td><td><b>48</b> <small>4/tháng</small></td></tr><tr><th scope="row">200.000đ</th><td><b>17</b> <small>2/tháng</small></td><td><b>27</b> <small>3/tháng</small></td><td><b>36</b> <small>3/tháng</small></td></tr></tbody></table>
- <p style="margin-top:16px;max-width:38em">Số lớn là đơn thêm mỗi năm, đã làm tròn lên. Đây là phép chia, không phải lời hứa: không trang nào tự đem đơn về.</p>
+ <div class="keo"><label for="mdon">Bán một đơn, trừ tiền hàng, đóng gói, giao hàng, bạn còn lại</label><output id="mdon1" for="mdon">50.000đ</output><input id="mdon" type="range" min="0" max="8" step="1" value="1"><div class="hai2"><span>30.000đ</span><span>500.000đ</span></div></div>
+ <div class="kq3" aria-live="polite"><p><b id="n1"></b><span>đơn thêm mỗi tháng thì hòa gói Core</span></p><p class="nh"><span>Grow cần <b id="n2"></b></span><span>Max cần <b id="n3"></b></span></p></div>
+ <p class="bo2">Lấy giá một năm chia cho tiền còn lại mỗi đơn, chia 12 tháng, làm tròn lên. Phải là đơn trang đem thêm mà không tốn thêm quảng cáo. Đây là phép chia, không phải lời hứa.</p>
 </div></section>
 
 <section class="k dung" id="dung"><div class="w">
@@ -128,25 +165,12 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
 </div></section>
 
 <section class="k" id="gia"><div class="w">
- <h2>Gói 0đ khác gói trả tiền ở đâu</h2>
- <p>Đọc từ <a href="https://ladipage.vn/banggia" rel="noopener" target="_blank">bảng giá của hãng</a> ngày 28/12/2026. Giá có thể đổi, xem lại trước khi trả tiền.</p>
- <table class="gia"><thead><tr><th scope="col">Khác nhau</th><th scope="col">Gói 0đ (Starter)</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">Giá một năm</th><td>0đ</td><td>3.360.000đ</td><td>5.400.000đ</td><td>7.200.000đ</td></tr><tr><th scope="row">Lượt xem mỗi tháng</th><td>1.000</td><td>100.000</td><td>500.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Ổ khóa https cho tên miền riêng</th><td>Không</td><td>Có</td><td>Có</td><td>Có</td></tr><tr><th scope="row">Đơn đổ về</th><td>Email</td><td>Email, Google Sheet, Telegram...</td><td>Như Core</td><td>Như Core</td></tr><tr><th scope="row">Số trang</th><td>10</td><td>100</td><td>1.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Số người cùng làm</th><td>1</td><td>1</td><td>3</td><td>5</td></tr></tbody></table>
+ <h2>Gói nào cho ai</h2>
+ <ul class="goi4"><li><b>0đ</b><span>Dựng thử, dưới 1.000 lượt xem mỗi tháng, đơn về email là đủ.</span></li><li><b>Core <small>3.360.000đ một năm</small></b><span>Chạy quảng cáo, cần ổ khóa https, hoặc cần đơn vào Google Sheet.</span></li><li><b>Grow <small>5.400.000đ một năm</small></b><span>Trên 100.000 lượt xem mỗi tháng.</span></li><li><b>Max <small>7.200.000đ một năm</small></b><span>Trên 500.000 lượt xem mỗi tháng.</span></li></ul>
+ <p class="bo2">Đọc từ <a href="https://ladipage.vn/banggia" rel="noopener" target="_blank">bảng giá của hãng</a> ngày 28/12/2026. Giá có thể đổi, xem lại trước khi trả tiền.</p>
+ <details class="so4"><summary>Xem bảng so từng dòng</summary><table class="gia"><thead><tr><th scope="col">Khác nhau</th><th scope="col">Gói 0đ (Starter)</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">Giá một năm</th><td>0đ</td><td>3.360.000đ</td><td>5.400.000đ</td><td>7.200.000đ</td></tr><tr><th scope="row">Lượt xem mỗi tháng</th><td>1.000</td><td>100.000</td><td>500.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Ổ khóa https cho tên miền riêng</th><td>Không</td><td>Có</td><td>Có</td><td>Có</td></tr><tr><th scope="row">Đơn đổ về</th><td>Email</td><td>Email, Google Sheet, Telegram...</td><td>Như Core</td><td>Như Core</td></tr><tr><th scope="row">Số trang</th><td>10</td><td>100</td><td>1.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Số người cùng làm</th><td>1</td><td>1</td><td>3</td><td>5</td></tr></tbody></table>
  <p class="gop" style="margin-top:16px"><b>Grow, 5.400.000đ:</b> như Core, thêm tới 500.000 lượt xem, 1.000 trang, 3 người.<br><b>Max, 7.200.000đ:</b> không giới hạn lượt xem và số trang, 5 người.</p>
- <p style="margin-top:20px;max-width:42em"><b>Cách trạm chọn gói:</b> chỉ dựng thử, dưới 1.000 lượt, đơn về email thì gói 0đ. Chạy quảng cáo, cần https hoặc cần đơn vào Google Sheet thì Core. Trên 100.000 lượt mỗi tháng thì Grow, trên 500.000 thì Max. Sau đó mới xét ba ca đừng mua.</p>
-</div></section>
-
-<section class="k mau" style="padding-top:0"><div class="w">
- <h2>Một trang bán hàng có thể trông ra sao</h2>
- <p>Bốn trang mẫu Nori Studio tự viết, tự dựng hình. Doanh nghiệp trong trang không có thật.</p>
- <ul><li><a href="../banh-chung/"><img src="mau-banh-chung.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Buổi học gói bánh chưng"><b>Buổi học gói bánh chưng</b><span>Bán chỗ, có số lượng, có ngày</span></a></li><li><a href="../gia-von/"><img src="mau-gia-von.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Khóa học tính giá vốn"><b>Khóa học tính giá vốn</b><span>Bán khóa online trả một lần</span></a></li><li><a href="../don-nha/"><img src="mau-don-nha.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Dọn nhà đón Tết"><b>Dọn nhà đón Tết</b><span>Dịch vụ đặt lịch, giá theo nhà</span></a></li><li><a href="../qua-tet/"><img src="mau-qua-tet.jpg" width="520" height="933" alt="Màn đầu điện thoại của trang mẫu Hộp quà Tết công ty"><b>Hộp quà Tết công ty</b><span>Đơn lớn, cần báo giá</span></a></li></ul>
-</div></section>
-
-<section class="k thue" id="thue"><div class="w">
- <h2>Không muốn tự làm thì tụi mình dựng</h2>
- <p>1.490.000đ một trang cho một món hoặc một dịch vụ. Có viết chữ bán hàng, sắp ảnh bạn gửi, một ô nhận đơn và 2 vòng sửa. Phí LadiPage và tên miền bạn trả thẳng cho hãng.</p>
- <p>Xem phác màn đầu miễn phí, ưng rồi mới cọc 50%. Bản đầy đủ trong 3 ngày làm việc tính từ lúc đủ ảnh, thông tin và tiền cọc.</p>
- <p style="margin-top:26px"><a class="nut" href="https://m.me/61597821166282" target="_blank" rel="noopener">Nhắn món bạn bán</a></p>
- <p style="margin-top:16px">Bạn nhận dọn nhà? <a href="thu/">Gõ tên tiệm, thấy trang của bạn liền</a>.</p>
+</details>
 </div></section>
 
 <section class="k hoi"><div class="w">
@@ -228,5 +252,16 @@ $('chay').onclick=function(e){e.preventDefault();A=[];hoi()};
 var c=(/[?&]ca=([\w-]+)/.exec(location.search)||[])[1];
 if(c){c=c.split('-');var ok=c.length>3&&c.length<6&&CAU.every(function(q,i){return q[2].some(function(o){return o[0]==c[i]})})&&(c[4]===undefined||/^\d{1,9}$/.test(c[4]));if(ok&&(c.length==5||som(c))){A=c;ra(0)}}
 })();
+</script>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},L=[3e4,5e4,7e4,1e5,15e4,2e5,3e5,4e5,5e5],d=function(n){return n.toString().replace(/\B(?=(\d{3})+$)/g,'.')+'đ'};
+function tinh(){var x=L[+$('mdon').value],f=function(g){return Math.ceil(Math.ceil(g/x)/12)};$('mdon1').textContent=d(x);$('mdon').setAttribute('aria-valuetext',d(x));$('n1').textContent=f(3360000);$('n2').textContent=f(5400000);$('n3').textContent=f(7200000)}
+$('mdon').oninput=tinh;tinh();
+var G=[[.34279,.05389],[.91964,.09337],[.91468,.21967],[.34544,.20605]];
+function be(){var n=$('ngoi'),W=n.offsetWidth,H=n.offsetHeight,p=G.map(function(a){return[a[0]*W,a[1]*H]}),a=p[0],b=p[1],c=p[2],e=p[3],w=1000,h=280,sx=a[0]-b[0]+c[0]-e[0],sy=a[1]-b[1]+c[1]-e[1],a1=b[0]-c[0],a2=e[0]-c[0],b1=b[1]-c[1],b2=e[1]-c[1],D=a1*b2-a2*b1,g=(sx*b2-a2*sy)/D,k=(a1*sy-sx*b1)/D;
+$('bh').style.transform='matrix3d('+[(b[0]-a[0]+g*b[0])/w,(b[1]-a[1]+g*b[1])/w,0,g/w,(e[0]-a[0]+k*e[0])/h,(e[1]-a[1]+k*e[1])/h,0,k/h,0,0,1,0,a[0],a[1],0,1].join()+')'}
+var t=$('tiem'),o=$('bh').firstChild;function ve(){o.textContent=t.value.replace(/\s+/g,' ').trim()||'Tên tiệm bạn';o.style.fontSize='150px';var r=o.offsetWidth;if(r>920)o.style.fontSize=150*920/r+'px'}
+t.oninput=ve;$('fthu').onsubmit=function(e){e.preventDefault();var v=t.value.replace(/\s+/g,' ').trim();location.href='thu/'+(v?'#ten='+encodeURIComponent(v):'')};
+addEventListener('resize',be);be();ve();if(document.fonts)document.fonts.ready.then(ve)})();
 </script>
 </body></html>
