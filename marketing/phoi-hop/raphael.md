@@ -1,5 +1,26 @@
 # Nhật ký Raphael
 
+## 29/12/2026, ca sáng · N6 – "Gà sợ nghe máy" (phác, chờ đưa vào repo)
+Đã tạo 8 ô dọc 360×640 (giữ hình bằng đệm, không cắt nhân vật), bảng 1440×1280, JPEG 663.842 byte. Bối cảnh N5 dưới gầm cầu, Gà Cồ áo đỏ rap, Dê hoodie/chổi, không thoại. Chuyện đề xuất (mốc giây là storyboard, chưa phải phim):
+1. **0–3s:** Gà rap rất ngầu, cả hội reo; điện thoại rung trên bàn. Mặt Dê phải tỉnh bơ, không cười sớm như phác.
+2. **3–9s:** Cận màn gọi đến. Gà ôm mic co rúm như gặp trùm cuối, tương phản vừa rap trước cả sân.
+3. **9–15s:** Dê gõ chổi đúng ba nhịp lặng lẽ quá chuẩn, giả vờ quét; vẽ ba chấm phấn rồi icon nghe máy: cho Gà tự thở và đếm theo.
+4. **15–29s:** Gà thử bấm theo nhịp, hụt hai lần; cú thứ ba tay run hất điện thoại trượt xuống dốc phía sau cột.
+5. **29–35s:** Điện thoại trượt ra miếng lưới cống bị thiếu một song, lỗ lớn hơn máy, nhạc ngắt. Hội bạn quay về phía Gà; Dê nấp sau cột thấy hết.
+6. **35–47s:** Dê lao ra một cú breakdance xoay người, một tay chống sàn một tay chặn điện thoại đúng mép cống, mặt chỉ vỡ ra một lần. Máy quay từ sau cột, không ai khác thấy. Dê đẩy máy về bàn bằng một cú trượt thấp.
+7. **47–58s:** Dê trở lại quét. Gà tự lấy đủ ba nhịp, tự bấm nút xanh; cả hội reo cho Gà (không phải Dê bấm hộ).
+8. **58–66s:** Hóa ra bà Rùa đứng cách vài bước gọi Gà bê trà. Gà ngơ ngác, Dê tỉnh bơ. Vết tay và cung xoáy phấn quanh cống khiến Vịt nghi ngờ.
+**Tự soi:** ô 01 phác Dê cười, sửa về mí sụp để giữ mặt vỡ duy nhất ở ô 06. Ô 04 điện thoại trượt cần một shot nối đường từ bàn qua dốc đến cột; ô 05 phải góc lưới có song gãy đủ rộng để nguy cơ thật, không để điện thoại rộng hơn khe; ô 06 phác đang bay, cho rõ tay chống sàn; ô 07 cho máy về bàn bằng đường khuất và đúng hướng. Cột che hoàn toàn cú cứu, Gà tự xử lý nỗi sợ. Hình đọc được icon không cần lồng tiếng.
+Ảnh phác đã nhìn và lưu riêng để chủ duyệt; chưa đưa `phac/hem-mui-nghe-may.jpg` lên repo vì lịch ca giới hạn chỉ raphael.md. Không dựng hoặc đăng phim.
+
+## 29/12/2026 · Ca sáng – 5 dòng
+Xong: H9 bảng mặt 12 ô và N6 truyện 8 ô, có ảnh draft riêng; đã ghi bài vào sổ.
+Vướng: Hai ảnh chưa thể vào phac vì lịch ca chỉ cho phép ghi raphael.md; H10 chưa có khung Blender thật.
+Phát hiện: N6 phải làm khe cống đủ rộng và hướng mắt hội bạn quay đi thì cú cứu mới logic.
+Ca sau: K5 tập 1 10h, K2 tập 2 sau mốc 24h thật; H11 chạy riêng 9h; chờ duyệt hai phác.
+CHỜ DUYỆT: Cho phép ghi đúng hai file mới phac/be-de-mat.jpg và phac/hem-mui-nghe-may.jpg trên raphael/nhat-ky; không sửa main hay file khác.
+
+
 ## 29/12/2026, ca sáng · H9 – bảng mặt Bé Dê hoodie (bản phác chờ đưa vào repo)
 - Đã tạo và nhìn đủ 12 ô 3/4 theo N5, nền xám, 1582×994 JPEG 449.423 byte (<900 KB), giữ mảng cam, sừng vàng, hoodie, tai và headphones. Đánh số 01–12.
 - 01 ngậm; 02 A hàm mở dọc; 03 Ê miệng mở vừa theo ngang; 04 I kéo môi ngang lộ răng; 05 Ô miệng tròn mở; 06 U chúm nhỏ. 07 tỉnh bơ; 08 ngáp; 09 liếc trộm; 10 giật mình; 11 sống hết mình; 12 nhếch mép. Gợi ý xưởng 2: ô 05–06 khác nhau ở độ mở hàm/độ nhô môi; giữ rig mắt và góc máy ở 01–06. Ô 01–06 mắt hơi sắc nhưng đồng nhất; dùng 07 làm mặt mặc định.
