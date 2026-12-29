@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 29/12/2026, ca sáng · H9 – bảng mặt Bé Dê hoodie (bản phác chờ đưa vào repo)
+- Đã tạo và nhìn đủ 12 ô 3/4 theo N5, nền xám, 1582×994 JPEG 449.423 byte (<900 KB), giữ mảng cam, sừng vàng, hoodie, tai và headphones. Đánh số 01–12.
+- 01 ngậm; 02 A hàm mở dọc; 03 Ê miệng mở vừa theo ngang; 04 I kéo môi ngang lộ răng; 05 Ô miệng tròn mở; 06 U chúm nhỏ. 07 tỉnh bơ; 08 ngáp; 09 liếc trộm; 10 giật mình; 11 sống hết mình; 12 nhếch mép. Gợi ý xưởng 2: ô 05–06 khác nhau ở độ mở hàm/độ nhô môi; giữ rig mắt và góc máy ở 01–06. Ô 01–06 mắt hơi sắc nhưng đồng nhất; dùng 07 làm mặt mặc định.
+- Ảnh phác hoàn chỉnh lưu riêng để duyệt. **Chưa ghi phac/be-de-mat.jpg** vì lịch ca hiện chỉ cho phép ghi raphael.md, không file khác; chờ chủ cho phép đúng hai file phác H9/N6 trên nhánh Raphael.
+
+
 ## 29/12/2026, 06:00 ICT · Codex Quota Lite — kiểm môi trường
 - Đọc lại AGENTS.md và codex-handoff.md từ `raphael/quota-lite`, khớp cấu hình và đề C1. Không có máy Codex riêng được kết nối; các phiên Codex/Work hiện không nhận lệnh trực tiếp. Không xác minh được quota đã reset hoặc RTK đã cài. Chuyển một prompt để chủ mở Codex và chạy C1 + thử RTK cục bộ, không bật proxy/hook toàn cục. Không khởi động trading, không sửa main hoặc Claude.
 
