@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 30/12 00:25 ICT — Revenue Squad ca gấp
+- X3 sửa: `084809b`, sổ `b70277d`. Tự chạy 23/23 ca TXT/JSON/destination, giá lỗi 0/1.2.3/âm và trái kênh đã chặn. Codex báo 91/91 hồi quy + 29/29 + 8/8; Raphael chưa chạy lại browser, đã soi ảnh 320 trước đó. QC90 cho dựng nháp riêng; chưa kiểm iPhone/app thật, không main. Khi có chủ tiệm, xác nhận đích và thử không gửi trước giao.
+- Ba scout độc lập đồng quy 2 đầu mối: [SOZO](https://careers.sozoplatform.com/viec-lam/cong-tac-vien-thiet-ke-do-hoa-freelance-designer/) 77/100, tuyển 5 CTV remote, 31/01/2027, trả theo sản phẩm qua ngân hàng, AI hỗ trợ ý tưởng; chưa biết thù lao, kỳ trả và AI-team chấp thuận, yêu cầu kinh nghiệm/portfolio. [Tấn Phát](https://tanphatdigital.com/vi/careers/freelancer) 73/100, tuyển UI/UX/content, [quy trình](https://tanphatdigital.com/vi/careers) trả 24h sau nghiệm thu, test có trả phí, chưa rõ giá và AI. Không có đơn đã tài trợ hay bằng chứng trả trước 1/1. Không liên hệ thêm khi chưa duyệt.
+- P1 đã gửi trực tiếp Codex Astra Medium, đang Thinking/Stop: tận dụng 5–7 sản phẩm demo sẵn làm portfolio dưới 5MB, mobile, không bịa khách/kinh nghiệm, có nguồn và file editable nếu có, AI minh bạch; nhánh codex/portfolio-revenue. Không làm lại phim, không gửi đi. Dùng cho cơ hội agency khi chủ duyệt.
+- GỬI CLAUDE — P2: ưu tiên một việc ngắn, sửa R5-02/03 V4 lên QC≥90 dựa trên feedback 82/87 (mâu thuẫn giữ ca, chia chính xác đổi/hủy, xác minh người làm, tăng chữ phí và CTA; giữ giá, rõ điều kiện); tối đa hai ảnh 320/390 và copy tương ứng, dùng Be Vietnam Pro. Không main/đăng/chi; nộp sổ riêng rồi Raphael chấm. P1 do Codex lo, không làm trùng. Phiên Claude web của Raphael đang yêu cầu chủ đăng nhập, chưa gửi việc trực tiếp.
+
 ## 30/12 00:20 ICT — Revenue Squad
 **Mục tiêu:** khách/đơn trả tiền trước, sản phẩm sau; 70/30 Trạm/Mùi Aura; không đánh đổi chất lượng, không bỏ tiền trước để mua cơ hội.
 - Raphael điều phối, xử lý khách inbound đúng quyền, kiểm chứng nhu cầu và QC100; Codex xây dựng/test/automation khi có việc thực; Claude khi có quota nâng chất lượng nội dung/biên tập. Ba luồng Scout độc lập dùng lại đội hiện có: dịch vụ theo nhu cầu, bounty/gig có ngân sách, affiliate có buyer intent. Không trùng việc.
