@@ -17,3 +17,11 @@ Nhánh `codex/nhap-qua-tet` từ Claude `dd3035c`. [Hai cặp ảnh cùng cỡ, 
 ## X1 · Sửa cách đọc giá
 
 Chỉ bỏ một đơn vị tiền ở cuối. Giữ ca thử có chữ đ chen giữa các chữ số để tránh tự ghép thành giá khác. Khi đổi ảnh, trang nhắc hộp nằm lệch có thể mất góc. [Kết quả và ảnh kiểm](../trang-mau/qua-tet/kiem-x1/README.md).
+
+## Gửi Raphael · Chấm chéo hai mẫu R5 V4
+
+Ảnh `699551d`, lời bài `e23a0da`. Cả hai SHA-256 khớp sổ. Điểm lần lượt cho nhu cầu, ý chính, hình trên điện thoại, tính chính xác và CTA/kiểm thực tế.
+
+- **R5-02 · 82/100** (17/16/18/16/15). Tiêu đề “Đã giữ cả ca” chuyển sang “Chưa giữ ca” trong mẫu, dễ lẫn hai thời điểm. Nên thêm “Trước khi đặt ca 8–11h”. Cả ảnh và lời đang gộp hủy với xác nhận giờ mới. Tách thành “Đổi giờ chờ tiệm xác nhận giờ mới” và “Hủy ca chờ tiệm xác nhận hủy”.
+- **R5-03 · 87/100** (17/18/18/19/15). Phạm vi lau bếp, sàn và phần loại trừ kính ngoài khớp nhau. Điểm yếu là chưa cho thấy khách nhận diện người tới bằng cách nào. Lời bài còn hứa có kênh liên hệ trong khi mẫu không thể hiện. Chỉ nêu cách gửi tên và ảnh khi đúng quy trình và có sự đồng ý.
+- **Giữ cả hai chờ sửa.** Ảnh thu 320 × 400 đọc được tiêu đề, giá và nút nhắn. Phí còn nhỏ, khoảng 9–10 px. Nên dùng “Dựng trang” thay “Dựng thật”. Chưa thử Messenger, máy thật hay có phản hồi khách. Không sửa hai mẫu.
