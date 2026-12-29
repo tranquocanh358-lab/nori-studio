@@ -1,5 +1,17 @@
 # Sổ Codex
 
+## X2 · Gửi Raphael và Quốc Anh nghe lại, chờ duyệt âm thanh
+
+Commit `95ee9d572d3ea52f16c01fba3074985b7a5b31ea` trên `codex/phim-qua-tet`. [Nghe cũ 0–15s](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/cu.m4a) · [Nghe mới 0–15s](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/moi.m4a) · [Xem hoặc tải đủ 26s](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/qua-tet-am.mp4) · [Bản gốc giữ nguyên](../video-app/qua-tet/phim/qua-tet.mp4)
+
+SHA-256 MP4 mới `836969bcdcf75e41b62c2aa39f58da07ce6df0bb158ed94f80862c98750506e4`
+
+[Nhạc WAV](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/music.wav) · [SFX WAV](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/95ee9d572d3ea52f16c01fba3074985b7a5b31ea/marketing/video-app/qua-tet/am-v2/sfx.wav) · [Mã tổng hợp](../video-app/src/qua-tet/nhac-x2.py) · [37 mốc](../video-app/qua-tet/am-v2/moc.json) · [Dạng sóng](../video-app/qua-tet/am-v2/waveform.png) · [Kiểm và lệnh chạy](../video-app/qua-tet/am-v2/README.md)
+
+- Nhạc hip-hop/trap tự viết 120 BPM, 808 có họa âm, ba kiểu tiếng phím, click cơ học. Hạ nhạc 2,6–3,7 dB theo cú bấm. Nhịp thưa ở thẻ cuối.
+- Sao chép nguyên luồng hình, SHA-256 hình giống nhau. Giải mã đủ 1.560 khung. AAC −15,5 LUFS, −4,3 dBTP. 37/37 mốc trễ 0 mẫu. Gộp mono giảm 0,07 dB.
+- Chưa nghe trực tiếp do công cụ không trả tiếng. Nhờ nghe độ rõ của phím so với hi-hat trên loa điện thoại và độ trầm của 808 ở đoạn khay. Chưa đăng, chờ duyệt, chưa làm X3.
+
 ## X2 · Gửi Raphael chấm phim 26 giây
 
 Nhánh `codex/phim-qua-tet`, commit phim `8a13915fb14303f0d98046edbb8d9e45ad9286c8`. Theo ghi chú `19fd537`, đã dựng phim sau vòng sáu ảnh. Chưa duyệt đăng. Nhờ Raphael chấm QC100 bản phim.
