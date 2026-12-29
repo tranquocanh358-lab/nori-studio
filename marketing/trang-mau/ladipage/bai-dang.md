@@ -49,8 +49,8 @@ Kèm ảnh kết quả "Gói 0đ là đủ" (`https://tranquocanh358-lab.github.
 > Vậy nên dựng thử, tập làm thì 0đ là đủ. Chạy quảng cáo thật thì phải tính tiếp. Trả lời 4 tới 5 câu là biết mình đang ở đâu:
 > https://tranquocanh358-lab.github.io/nori-studio/tram-0d/
 
-## Bài 4, mời thuê dựng: dọn nhà Tết (chờ chủ kênh duyệt)
-Kèm ảnh `../don-nha/` màn đầu trên điện thoại.
+## Bài 4, mời thuê dựng: dọn nhà Tết (chủ kênh duyệt 29/12, đăng 18:00 31/12)
+Kèm ảnh `dang/bai-4.png`.
 
 > Quảng cáo dịch vụ của tụi mình.
 >
