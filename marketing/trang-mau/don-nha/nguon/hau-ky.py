@@ -2,7 +2,10 @@
 import sys,os,numpy as np;from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from multiprocessing import Pool
 A,B,O=sys.argv[1:4];F=30;NP=255;OFF=246;W,H=1080,1920;os.makedirs(O,exist_ok=True)     # web khung 0 trùng phim khung 246 (8,2 giây)
-G=os.path.dirname(os.path.abspath(__file__));ph=lambda c:ImageFont.truetype(G+'/paytone-one.ttf',c)
+G=os.path.dirname(os.path.abspath(__file__));ph=lambda c,w='Bold':ImageFont.truetype(G+f'/be-vietnam-pro-{w.lower()}.ttf',c)
+def ve(d,x,y,s,f,m,g=-.045):
+    # vẽ từng chữ để siết khoảng cách như trên trang
+    for i,k in enumerate(s):d.text((x+f.getlength(s[:i+1])-f.getlength(k)+i*g*f.size,y),k,font=f,fill=m)
 em=lambda x:(lambda k:k*k*(3-2*k))(max(0,min(1,x)));yy,xx=np.mgrid[0:H,0:W].astype('f4');VI=1-.30*np.clip((((xx-W/2)/(W*.75))**2+((yy-H/2)/(H*.72))**2),0,1.4)**1.5
 CHU=[(.0,3.05,'23:40 vẫn có|người hỏi giá',120),(4.0,7.6,'Để trang|trả lời giùm',120)]
 def chu(im,t):
@@ -11,11 +14,18 @@ def chu(im,t):
         if k<=0:continue
         l=Image.new('RGBA',(W,H),(0,0,0,0));d=ImageDraw.Draw(l);y=225+(1-em((t-a+(.4 if a==0 else 0))/.5))*24
         bo=Image.new('RGBA',(W,H),(0,0,0,0));e=ImageDraw.Draw(bo)
-        for r in s.split('|'):e.text((70,y),r,font=ph(c),fill=(0,0,0,150));d.text((70,y),r,font=ph(c),fill=(255,255,255,255));y+=c*1.12
+        for r in s.split('|'):ve(e,70,y,r,ph(c),(0,0,0,150));ve(d,70,y,r,ph(c),(255,255,255,255));y+=c*1.14
         l=Image.alpha_composite(bo.filter(ImageFilter.GaussianBlur(16)),l);l.putalpha(l.getchannel('A').point(lambda v:int(v*k)));im=Image.alpha_composite(im.convert('RGBA'),l).convert('RGB')
-    d=ImageDraw.Draw(im);tr=t<9.0 or t>OFF/F+9.9;d.text((70,150),'Quảng cáo. Tiệm và tin nhắn trong clip là ví dụ',font=ph(30),fill=(255,255,255) if t<7.2 or t>OFF/F+9.9 else (43,25,22));return im
+    # nhãn quảng cáo nhường chỗ lúc màn hình điện thoại lướt qua
+    k=1-min(em((t-8.2)/.15),em((9.15-t)/.2))
+    if k>0:
+        l=Image.new('RGBA',(W,H),(0,0,0,0));m=(255,255,255) if t<7.2 or t>OFF/F+9.9 else (43,25,22);ve(ImageDraw.Draw(l),70,148,'Quảng cáo. Tiệm và tin nhắn trong clip là ví dụ',ph(30,'SemiBold'),(*m,int(255*k)),-.015);im=Image.alpha_composite(im.convert('RGBA'),l).convert('RGB')
+    return im
 def phim(i):
     a=np.asarray(Image.open(f'{A}/{min(i,NP-1):04d}.png').convert('RGB').resize((W,H),Image.LANCZOS)).astype('f4')/255;n=em((i/F-6)/2)
+    # chữ trang đổi nên căn nhà trên trang cao hơn 8 điểm: nhích phim lên từ từ cho hai hình trùng khít lúc hoà vào nhau
+    v=8.3*em((i-OFF+45)/45.)
+    if v>.01:q,e=int(v),v-int(v);z=np.pad(a,((0,q+1),(0,0),(0,0)),'edge');a=(z[q:q+H]*(1-e)+z[q+1:q+1+H]*e)
     s=Image.fromarray((np.clip(a-.62,0,1)*255/.38).astype('u1')).resize((W//4,H//4),Image.BILINEAR);q=sum(np.asarray(s.filter(ImageFilter.GaussianBlur(r)).resize((W,H),Image.BILINEAR)).astype('f4')/255*w for r,w in((5,.16),(18,.16)))
     a=1-(1-a)*(1-q*(1-.75*n))
     # nền giấy kéo về đúng vàng của trang khi trời sáng, đồ trong nhà giữ nguyên

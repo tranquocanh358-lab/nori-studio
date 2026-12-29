@@ -63,6 +63,7 @@ button,input{font:inherit;letter-spacing:inherit;color:inherit}
 
 /* bàn phím đang mở: thu gọn ô hỏi, nhích căn nhà để tấm biển nằm ngay trên bàn phím */
 .go .cau{font-size:26px}.go .goi:empty,.go .goi:not(.loi-gia){display:none}
+@media(max-height:600px){.go .hoi{padding-top:calc(8px + env(safe-area-inset-top))}.go .cau{font-size:17px;min-height:0}.go .cau br{display:none}.go .o{margin-top:8px}.go .nuts button{height:48px}.go .lui{flex-basis:48px}}
 
 /* bước cuối: chính cảnh này thành màn đầu trang của khách */
 .dau{padding:calc(var(--le) + env(safe-area-inset-top)) var(--le) 0;position:relative;z-index:3}
@@ -99,9 +100,9 @@ button,input{font:inherit;letter-spacing:inherit;color:inherit}
 
 <div class="canh">
  <div class="hoi">
-  <form><p class="cau">Tiệm dọn nhà<br>của bạn tên gì?</p><div class="o"><label><span>Tên tiệm</span><input id="ten" maxlength="22" autocomplete="organization" placeholder="Nhà Sạch" enterkeyhint="next"></label></div><div class="nuts"><button class="nut">Bật đèn</button></div><p class="goi">Bốn câu, xong là thấy trang của bạn.</p></form>
-  <form hidden><p class="cau">Bạn nhận dọn<br>ở khu nào?</p><div class="o"><label><span>Khu vực</span><input id="khu" maxlength="16" placeholder="Quận 7" enterkeyhint="next"></label></div><div class="nuts"><button type="button" class="lui" aria-label="Quay lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nut">Bật đèn</button></div><p class="goi"></p></form>
-  <form hidden><p class="cau">Giá thấp nhất<br>bạn nhận?</p><div class="o"><label><span>Căn hộ từ</span><input id="g1" inputmode="numeric" placeholder="1.200.000"></label><label><span>Nhà 2 tầng từ</span><input id="g2" inputmode="numeric" placeholder="2.400.000"></label></div><div class="nuts"><button type="button" class="lui" aria-label="Quay lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nut">Bật đèn</button></div><p class="goi loi-gia" id="loigia" role="alert"></p></form>
+  <form><p class="cau">Tiệm dọn nhà <br>của bạn tên gì?</p><div class="o"><label><span>Tên tiệm</span><input id="ten" maxlength="22" autocomplete="organization" placeholder="Nhà Sạch" enterkeyhint="next"></label></div><div class="nuts"><button class="nut">Bật đèn</button></div><p class="goi">Bốn câu, xong là thấy trang của bạn.</p></form>
+  <form hidden><p class="cau">Bạn nhận dọn <br>ở khu nào?</p><div class="o"><label><span>Khu vực</span><input id="khu" maxlength="16" placeholder="Quận 7" enterkeyhint="next"></label></div><div class="nuts"><button type="button" class="lui" aria-label="Quay lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nut">Bật đèn</button></div><p class="goi"></p></form>
+  <form hidden><p class="cau">Giá thấp nhất <br>bạn nhận?</p><div class="o"><label><span>Căn hộ từ</span><input id="g1" inputmode="numeric" placeholder="1.200.000"></label><label><span>Nhà 2 tầng từ</span><input id="g2" inputmode="numeric" placeholder="2.400.000"></label></div><div class="nuts"><button type="button" class="lui" aria-label="Quay lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nut">Bật đèn</button></div><p class="goi loi-gia" id="loigia" role="alert"></p></form>
   <form hidden><p class="cau">Chọn màu,<br>trời sẽ sáng</p><div class="o mau"></div><div class="nuts"><button type="button" class="lui" aria-label="Quay lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nut" id="xem" disabled>Xem trang của bạn</button></div><p class="goi"></p></form>
  </div>
  <div class="dau" hidden><span class="logo" id="v-ten"></span><h1>Nhà sạch đón Tết,<br>giá rõ từ đầu</h1><p class="loi" id="v-loi"></p><span class="dat">Đặt lịch dọn nhà</span></div>
@@ -128,7 +129,7 @@ const MAU={vang:['Vàng','#F7C643','#2B1916','#CB1F34'],xanh:['Lá','#BFE3D6','#
 const GOC=[[.34279,.05389],[.91964,.09337],[.91468,.21967],[.34544,.20605]];          // bốn góc tấm biển trong ảnh, do web.py tính ra
 let b=0,mau='',den=0;
 // đọc giá kiểu người Việt gõ: 1200000, 1.200.000, 1,2 triệu, 1tr2, 900k. Không hiểu thì trả NaN để hỏi lại, không tự đoán
-function doc(s){s=s.toLowerCase().normalize('NFC').replace(/\s|đ|vnđ|vnd|đồng/g,'');if(!s)return 0;let m;
+function doc(s){s=s.toLowerCase().normalize('NFC').replace(/\s/g,'');if(!s)return 0;s=s.replace(/(đồng|vnđ|vnd|đ)$/,'');let m;
  if(/^\d+$/.test(s)||/^\d{1,3}([.,]\d{3})+$/.test(s))return +s.replace(/\D/g,'');
  if(m=/^(\d+)[.,](\d{1,3})(tr|triệu|trieu|củ)$/.exec(s))return Math.round(+(m[1]+'.'+m[2])*1e6);
  if(m=/^(\d+)(tr|triệu|trieu|củ)(\d{0,3})$/.exec(s))return m[1]*1e6+(m[3]?Math.round(+('0.'+m[3])*1e6):0);
