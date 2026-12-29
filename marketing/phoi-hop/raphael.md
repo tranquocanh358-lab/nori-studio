@@ -1,5 +1,19 @@
 # Nhật ký Raphael
 
+## 29/12/2026 12:03–12:05 ICT — K2 tập 2, mốc 24h (độc lập)
+- Metricool planner: cả 3 ID PUBLISHED, lịch 28/12 12:00; FB timestamp thật 12:02:11 ICT. TikTok công khai 1d ago; YouTube ngày 28/12, chưa thấy chính xác phút đăng hai kênh này (lịch 12h). Đọc sau 12:02:11.
+| Kênh | Xem | Thích | Bình luận | Chia sẻ | Xem TB | Bìa |
+|---|---:|---:|---:|---:|---|---|
+| [TikTok](https://www.tiktok.com/@muiaura/video/7724215726789102855) | 96 (lưới đúng ID) | 6 | 0 | 0 | không thấy | 99%, bọt, mặt Dê rõ |
+| [Facebook](https://www.facebook.com/reel/1950459789701617) | 167 (lưới); 156 (Metricool) | 1 (Metricool) | 0 | 0 | 3 giây (Metricool) | 0%, Dê trong máy, mặt rõ |
+| [YouTube](https://www.youtube.com/shorts/VEMP53gDbPE) | 20 (mô tả Short) | 1 | 1 | không thấy | không thấy | 0%, Dê trong máy, mặt rõ |
+- Tổng công khai 283 xem (96+167+20), không trộn số Metricool. Metricool TT/YT không có hàng, không phải 0. FB reach 0 không phù hợp số xem; chưa dùng. Follower mới từng video, retention theo giây: không thấy cả ba; TT lưu 0. Median 5 chưa đủ mẫu. Bìa TT đúng 99%; FB/YT khác bìa dự kiến giây 25. Không suy ra quan hệ nhân quả từ 3 mẫu.
+- Tốt nhất: FB view cao nhất; TT 6/96 thích là tín hiệu nhỏ đáng chú ý; FB/YT bìa nhìn rõ hơn tập 1.
+- Yếu nhất: YouTube 20 xem, thấp hơn hẳn tập 1 1.251 cùng mốc. FB 3s/51,2s ≈ 5,86% độ dài (không phải retention), chưa tăng so với 3s/48s tập 1.
+- Đúng một đổi: tập tiếp theo cho máy/vật thể trục trặc rõ ngay giây 3–4, thay vì kéo nhịp tăng % đều ở giây 5–20; đo lại xem TB. Không đổi đồng thời nhạc/bìa cho phép thử này. Số ít, chưa kết luận T1 thành công/thất bại toàn kênh.
+- Nguồn: 3 link đúng ID, lưới kênh, Metricool brand 7228570 đọc sau mốc; nội dung tập 2 ở tap/tap-02.md. Chưa đọc kèo Claude/đánh giá mới trước khi nộp. 72h: 31/12 sau 12:02:11 ICT.
+
+
 ## 29/12/2026, mốc 10:00 ICT · K5/R6 tập 1 – gom bình luận
 - [YouTube Shorts](https://www.youtube.com/shorts/i5Hg8JZAgAk): 3 mục trong một luồng gồm 2 lời của **cùng một khán giả** và 1 phản hồi đã có của kênh. [Facebook Reel](https://www.facebook.com/reel/1538064614905130): bảng bình luận ghi chưa có bình luận. [TikTok](https://www.tiktok.com/@muiaura/video/7724089208851205377): nút bình luận ghi 0. Kiểm trực tiếp đúng ID trên trang, ngày 29/12, không đọc số lượt xem tập 2.
 | Nhóm | Diễn ý ẩn danh | Đáp nháp giọng Dê (không đăng) |
