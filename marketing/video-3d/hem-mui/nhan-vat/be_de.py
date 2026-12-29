@@ -192,7 +192,7 @@ class BeDe(NhanVat):
         for q,e in((1,'T'),(-1,'P')):
             V,F,tr,D=tai_luoi(q);C=mix(np.tile(KEM,(len(V),1)),mix(lin('#d98682'),lin('#efb9ac'),u_(V,D)[:,None]),tr[:,None]);E=Luoi('tai'+e,V,F,m['da'],mau=C);goc,ngon=D[0],D[-1];s.keo['tai'+e]=('dau',goc,ngon,LoXo(2.3,.30));u=cl(((V-goc)@(ngon-goc))/((ngon-goc)@(ngon-goc)))
             def bien(p,V=V,goc=goc,ngon=ngon,e=e,q=q,u=u):
-                W=uon(V,goc,ngon,s.lx.get('tai'+e,np.zeros(3)),u=u)+A(-.030*q,-.175,-.03)*(min(1,p['non'])*(1-.35*u))[:,None];k=p['tai'];return goc+np.einsum('nij,nj->ni',quay(A(0,-1,0),-q*k*.8*(.45+.55*u)),W-goc) if k else W
+                W=uon(V,goc,ngon,s.lx.get('tai'+e,np.zeros(3)),u=u)+A(-.030*q,-.175,-.03)*(min(1,p['non'])*(1-.35*u))[:,None];k=p['tai']+p.get('tai'+e,0.);return goc+np.einsum('nij,nj->ni',quay(A(0,-1,0),-q*k*.8*(.45+.55*u)),W-goc) if k else W
             E.bien=bien;s.gan(E,'dau')
             if muc:
                 from scipy.spatial import cKDTree;kd=cKDTree(V)

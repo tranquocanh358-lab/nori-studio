@@ -57,10 +57,13 @@ class Choi:
     def dat(s,goc4,vi,R=np.eye(3)):M=np.asarray(goc4)@ma(np.asarray(R,float),A(0,0,0),np.asarray(vi,float));K=np.diag([CO,CO,CO,1.])@M;s.o.matrix_world=Matrix(K.tolist())
 def dat_vat(o,p,x,n):
     n=chuan(np.asarray(n,float));x=chuan(np.asarray(x,float)-(np.asarray(x,float)@n)*n);M=np.eye(4);M[:3,0]=x;M[:3,1]=np.cross(n,x);M[:3,2]=n;M[:3,3]=p;o.matrix_world=Matrix(M.tolist())
-def may(vi,nhin,mm,nghieng=0.,net=None,f=2.8):
+def may(vi,nhin,mm,nghieng=0.,net=None,f=2.8,len_=None):
     S=bpy.context.scene
     if S.camera is None:c=bpy.data.cameras.new('may');o=bpy.data.objects.new('may',c);S.collection.objects.link(o);S.camera=o
-    o=S.camera;c=o.data;v=Vector([float(x) for x in vi]);q=(Vector([float(x) for x in nhin])-v).to_track_quat('-Z','Y');o.rotation_mode='QUATERNION';o.rotation_quaternion=q@Matrix.Rotation(nghieng,4,'Z').to_quaternion();o.location=v;c.lens=mm;c.dof.use_dof=net is not None
+    o=S.camera;c=o.data;v=Vector([float(x) for x in vi]);q=(Vector([float(x) for x in nhin])-v).to_track_quat('-Z','Y');o.rotation_mode='QUATERNION';o.rotation_quaternion=q@Matrix.Rotation(nghieng,4,'Z').to_quaternion();o.location=v;c.lens=mm
+    if len_ is not None:                                    # chọn hướng 'lên' của khung hình, vd pháp tuyến mặt cột
+        z=chuan(np.asarray(vi,float)-np.asarray(nhin,float));x=chuan(np.cross(np.asarray(len_,float),z));o.rotation_quaternion=Matrix(np.stack([x,np.cross(z,x),z],1).tolist()).to_quaternion()
+    c.dof.use_dof=net is not None
     if net is not None:c.dof.focus_distance=float(np.linalg.norm(np.asarray(net,float)-np.asarray(vi,float)));c.dof.aperture_fstop=f
 def tre(f,t,lag=.12,t0=-1e9):
     """máy đuổi theo hơi trễ: trung bình có trọng số của f trong quá khứ"""
