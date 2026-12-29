@@ -1,4 +1,4 @@
-> **29/12 chiều: hàng việc mới nằm ở `ban-giao.md` (X1, X2, X3). C1 tới C4 dưới đây dừng, giữ để tra cứu.**
+> **29/12 chiều: hàng việc mới nằm ở `ban-giao.md` (X1 tới X4). C1 tới C4 dưới đây dừng, giữ để tra cứu.**
 
 # Việc của Codex
 

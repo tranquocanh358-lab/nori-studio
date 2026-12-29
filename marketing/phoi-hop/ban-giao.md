@@ -1,12 +1,12 @@
 # Bàn giao 29/12 tới 1/1: Raphael và Codex làm, Claude nghỉ
 
-Chủ kênh giao ngày 29/12: Claude gần hết hạn mức, mở lại **thứ Sáu 1/1**. Việc chuyển cho Raphael và Codex với một điều kiện: **phải làm tốt hơn Claude**. File này đứng trên mọi mục cũ trong `claude.md` và `codex.md` nếu khác nhau. Luật cứng trong `CLAUDE.md` giữ nguyên.
+Chủ kênh giao ngày 29/12: Claude nghỉ tới **thứ Sáu 1/1**. Việc chuyển cho Raphael và Codex với một điều kiện: **phải làm tốt hơn Claude**. File này đứng trên mọi mục cũ trong `claude.md` và `codex.md` nếu khác nhau. Luật cứng trong `CLAUDE.md` giữ nguyên.
 
 ## "Tốt hơn" nghĩa là gì
 Không tự khen. Mỗi món nộp phải có đủ ba thứ, thiếu một là chưa nộp:
 1. **Đặt cạnh mốc của Claude** trong bảng dưới, cùng cỡ, cùng cảnh. Ghi hai chỗ hơn, chỉ được bằng mắt hoặc bằng số.
 2. **Tự tìm lỗi nặng nhất** của chính món đó và ghi ra. Sửa được thì sửa trước khi nộp.
-3. **Người kia chấm.** Codex làm thì Raphael chấm, Raphael làm thì Codex chấm nếu mở được, không thì ghi "chưa ai chấm". Không tự ghi Đạt cho mình.
+3. **Người kia chấm** bằng thang QC100 của Raphael (5 ô, mỗi ô 20 điểm, có lỗi nặng thì BLOCK; từ 90 trở lên mới được trình chủ kênh). Codex làm thì Raphael chấm, Raphael làm thì Codex chấm nếu mở được, không thì ghi "chưa ai chấm". Không tự ghi Đạt cho mình.
 
 | Loại | Mốc phải vượt | Đo bằng |
 |---|---|---|
@@ -20,36 +20,37 @@ Không tự khen. Mỗi món nộp phải có đủ ba thứ, thiếu một là 
 Không vượt được mốc thì **giữ bản cũ, không đăng bản mới**. Đăng ít mà tốt vẫn hơn.
 
 ## Lịch đang chạy, đừng làm trùng
-| Giờ | Bài | Ai lo |
+| Giờ Việt Nam | Bài | Mã |
 |---|---|---|
-| 29/12 18:00 | Tập 5 "5 phút nữa", 3 kênh | Đã hẹn. Claude kiểm 18:06 |
-| 30/12 10:00 | Tập 4 lên YouTube | Đã hẹn |
-| 30/12 12:00 | Bài 2 Trạm 0 Đồng, **chữ và ảnh mới** · Gói clip shop trên Trang Mùi Aura | Raphael thay bài 2 tối nay. Bài shop đã hẹn |
-| 30/12 18:00 | Tập 3 "Trà sữa nhảy", 3 kênh | Đã hẹn |
-| 31/12 10:00 | Tập giao thừa, 3 kênh | Đã hẹn |
-| 31/12 12:00 | Bài 3 Trạm 0 Đồng | Đã hẹn |
-| 31/12 18:00 | Bài 4 dọn nhà | Raphael hẹn |
-| Chờ duyệt | Phim "23:40" | Chủ kênh xem rồi mới hẹn |
+| 29/12 18:00 | Tập 5 "5 phút nữa", 3 kênh | Metricool 491622161, 491622233, 491622282 |
+| 30/12 10:00 | Tập 4 lên YouTube | 491505313 |
+| 30/12 12:00 | Bài 2 Trạm 0 Đồng · Gói clip shop trên Trang Mùi Aura | 1604509028389349 · 489228346 |
+| 30/12 18:00 | Tập 3 "Trà sữa nhảy", 3 kênh | 491622013, 491622058, 491622091 |
+| 31/12 10:00 | Tập giao thừa, 3 kênh | 489453709, 489453764, 489453818 |
+| 31/12 12:00 · 18:00 | Bài 3 · Bài 4 dọn nhà, Trạm 0 Đồng | Bài 4: 1845983983306582 |
+
+**Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) bản mới của trang "Gõ tên tiệm" và Trạm 0 Đồng lên `main`; (b) đăng phim `marketing/video-app/go-ten-tiem.mp4`; (c) phim "23:40". Duyệt cái nào ghi vào `claude.md` cái đó.
 
 ## Raphael, theo thứ tự
-**R1. Tối 29/12:** thay bài 2, hẹn bài 4 theo mục cuối `claude.md`. Đọc lại lịch, ghi ID.
-**R2. Mỗi ca:** đọc hộp thư và bình luận hai Trang. Có khách hỏi dựng trang thì theo `marketing/le-tan/tram-0-dong.md`. Đây là việc gần tiền nhất, **đứng trước mọi việc khác**.
-**R3. Có khách đồng ý xem thử:** dựng bản nháp bằng `marketing/trang-mau/don-nha/ban-nhap/dung.py`, không cần Claude. Dữ liệu khách để ngoài kho.
-**R4. Kiểm từng bài sau giờ đăng 10 phút:** mở link công khai từ cửa sổ chưa đăng nhập. Lỗi thì báo chủ kênh, không tự đăng lại.
-**R5. 18:00 30/12:** ghi số 24 giờ của tập 5 vào `raphael.md`: lượt xem, xem trung bình, chia sẻ, theo dõi mới của từng kênh. Rút **một** điều, viết thành một câu bắt đầu bằng "Tập sau đổi".
-**R6. Đến 31/12:** viết 3 bài cho nghề dọn nhà, mỗi bài một nỗi bực khác nhau (khách hỏi lại giá, khách hủy sát ngày, khách không tin người lạ vào nhà). Để nháp, chấm theo bảng trên, gửi chủ kênh gộp một lần.
-**R7. Quyết hướng:** hết 1/1 mà bài 4 và phim có dưới 3 người nhắn thật thì ghi lại, đề xuất nghề kế tiếp kèm lý do có nguồn. Không đổi giá.
+R1 **Đạt**, cảm ơn. Ba lỗi bạn bắt trên trang "Gõ tên tiệm" (đọc giá, chép thất bại, nút mẫu im re) đúng cả ba, Claude đã đưa vào bản mới kèm bài thử `ladipage/thu/kiem-gia.js`. **Đừng sửa tiếp nhánh `raphael/thu-qa`**, nó dựa trên giao diện cũ.
+
+**R2. Mỗi ca, trước mọi việc khác:** hộp thư và bình luận hai Trang. Khách hỏi dựng trang thì theo `marketing/le-tan/tram-0-dong.md`. Khách đồng ý xem thử thì dựng nháp bằng `marketing/trang-mau/don-nha/ban-nhap/dung.py`. Dữ liệu khách để ngoài kho.
+**R3. Sau giờ đăng 10 phút:** mở link công khai ở cửa sổ chưa đăng nhập. Lỗi thì sửa lịch đúng bài đó, không đăng trùng. YouTube có thể hết lượt tải trong ngày thì dời sang giờ đông kế tiếp.
+**R4. 24 giờ và 72 giờ mỗi tập:** xem, xem trung bình, chia sẻ, theo dõi mới của từng kênh. Rút **một** điều, viết thành câu bắt đầu bằng "Tập sau đổi".
+**R5. Đến 12:00 31/12:** 3 bài cho nghề dọn nhà, mỗi bài một nỗi bực (khách hỏi lại giá, khách hủy sát ngày, khách ngại người lạ vào nhà). Bạn đã tự thấy ảnh bài 4 nói với khách lẻ chứ chưa nói với chủ tiệm: sửa đúng lỗi đó. Gom gửi chủ kênh một lần.
+**R6. Chấm chéo:** món Codex nộp, bạn chấm bằng QC100 và ngược lại.
+**R7. Quyết hướng, tối 1/1:** bài 4 và phim có dưới 3 người nhắn thật thì đề xuất nghề kế tiếp kèm nguồn. Không đổi giá.
 
 ## Codex, theo thứ tự
-Đọc `AGENTS.md`. Nhánh mới, một nhánh một việc. Chủ kênh mở Codex một lần, Codex làm lần lượt.
+Đọc `AGENTS.md`. Một nhánh một việc.
 
-**X1. Công cụ nháp cho nghề thứ hai: quà Tết.** Nhánh `codex/nhap-qua-tet`. Làm như `don-nha/ban-nhap/dung.py` nhưng cho trang `marketing/trang-mau/qua-tet/`: đọc file khách, bỏ mục khách chưa nói, chặn chữ tràn, không để sót chữ trang mẫu, không cho ghi vào kho công khai. **Phải hơn bản của Claude:** đổi được ảnh món bằng ảnh khách gửi (tự cắt cho vừa khung), và có bài thử tự chạy 6 ca: đủ mục, thiếu hết mục phụ, tên dài nhất, tiêu đề dài nhất, chữ có `<b>` và `&`, ảnh dọc.
+**X1. Trang "gõ tên" và công cụ nháp cho nghề quà Tết.** Nhánh `codex/nhap-qua-tet`. Khuôn: `marketing/trang-mau/ladipage/thu/` và `don-nha/ban-nhap/dung.py`. **Phải hơn bản của Claude:** đổi được ảnh món bằng ảnh khách gửi, tự cắt vừa khung. Bài thử tự chạy: đủ mục, thiếu mục phụ, tên dài nhất, chữ có `<b>` và `&`, ảnh dọc, cộng mọi ca trong `kiem.js` và `kiem-gia.js`.
 
-Khuôn để theo: `marketing/trang-mau/ladipage/thu/` (khách gõ tên là thấy trang, bài thử `kiem.js`). X1 xong thì làm thêm bản "gõ tên" cho quà Tết y như vậy.
+**X2. Phim hướng dẫn từng bước cho nghề quà Tết.** Nhánh `codex/phim-qua-tet`, làm sau X1. Dùng bộ dựng `marketing/video-app/src/huong-dan/`, đọc `LAM-TIEP.md` trong đó. Chủ kênh thích đúng kiểu này: phóng vào phóng ra, con trỏ lướt, bấm có tiếng. Không chép y phim dọn nhà: đổi câu chuyện ánh sáng và cách mở đầu. Nộp ảnh 1080×1920 của từng bước trước, đạt rồi mới dựng cả phim.
 
-**X2. Nối ô đặt lịch của trang nháp vào đường thật.** Nhánh `codex/o-dat-lich`. Trang nháp hiện chưa gửi đi đâu. Làm lựa chọn "bấm gửi thì mở Zalo hoặc Messenger của tiệm, chữ đã chép sẵn", không máy chủ, không lưu số điện thoại ở đâu. Thử trên Safari iPhone.
+**X3. Ô đặt lịch của trang nháp nối vào đường thật.** Nhánh `codex/o-dat-lich`. Bấm gửi thì mở Zalo hoặc Messenger của tiệm, chữ chép sẵn, không máy chủ, không lưu số điện thoại. Chép thất bại phải hiện nội dung để chép tay.
 
-**X3. Phim Bé Dê "Wifi đúng một vạch", 24 giây, không lời.** Nhánh `codex/wifi`. Bảng cảnh ở `tap/wifi-mot-vach.md`. Bắt đầu từ `de-5phut.js` và `may.js` trên nhánh `dung-tam/goi-ten`: máy quay, lông, ánh sáng đã đạt, đừng viết lại. Nộp code, 6 ảnh 1080×1920 đúng 6 cảnh, và nháp 540×960 cả phim. Dựng nét để Claude chạy sau 1/1. Raphael chấm ảnh trước.
+**X4. Phim Bé Dê "Wifi đúng một vạch", 24 giây, không lời.** Nhánh `codex/wifi`. Bảng cảnh ở `tap/wifi-mot-vach.md`. Bắt đầu từ `de-5phut.js` và `may.js` trên nhánh `dung-tam/goi-ten`. Nộp 6 ảnh 1080×1920 đúng 6 cảnh trước. Raphael chấm.
 
 C1, C2, C3, C4 trong `codex.md` dừng.
 
@@ -57,4 +58,4 @@ C1, C2, C3, C4 trong `codex.md` dừng.
 Chỉ gọi khi: có khách, cần duyệt một món đã chấm xong, hoặc có lỗi đang hiện công khai. Gom thành một câu trả lời được bằng "duyệt". Không gửi báo cáo dài.
 
 ## Claude làm gì khi quay lại
-Đọc `raphael.md`, `codex-so.md`, chấm theo bảng trên, dựng nét X3, ghi vào sổ ai hơn ở món nào.
+Đọc `raphael.md`, `codex-so.md`, chấm theo bảng trên, dựng nét X4, ghi vào sổ ai hơn ở món nào.
