@@ -7,8 +7,6 @@ const {chromium} = require('playwright');
 process.chdir(__dirname);
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'x3-'));
 const sample = require('./khach-mau.json');
-sample.loi = 'Căn hộ từ 900.000đ, nhà 2 tầng từ 1.700.000đ. Hỏi tiệm để chốt giờ và giá.';
-sample.cac_buoc = ['Bạn gửi video nhà qua tin nhắn.', 'Tiệm báo giá và xác nhận giờ dọn.'];
 const pageID = '1'.repeat(14), oa = '2'.repeat(20), user = 'Tiem.ViDu';
 const phone = '09' + '0'.repeat(8);
 let passed = 0;

@@ -3,7 +3,7 @@
 python3 dung.py khach.json <thư mục ra>     (hoặc tin.txt: dán nguyên tin nhắn khách gửi từ trang "Gõ tên tiệm") ra index.html, ảnh, và man-dau.png nếu máy có Playwright.
 Không có Playwright: mở index.html trong trình duyệt, cỡ 390x844, rồi chụp màn hình.
 Chỉ ghi điều khách đã nói. Mục nào không có trong file khách thì trang tự bỏ mục đó, không điền thay."""
-import argparse
+import argparse,unicodedata
 from pathlib import Path
 from string import Template
 import html,json,os,re,shutil,subprocess,sys
@@ -15,15 +15,48 @@ def cat(s,lop):
     m=re.search(r'\n<section class="%s".*?</section>\n'%lop,s,re.S);return s.replace(m.group(0),'\n')
 def thay(s,lop,moi):
     m=re.search(r'<section class="%s".*?</section>'%lop,s,re.S);return s.replace(m.group(0),moi)
+# Chỉ kiểm trên bản chuẩn hóa. Khi dựng, giữ đúng cách ghi giá của tiệm.
+GIA=re.compile(
+    r'(?:từ[ \t]+)?(?:'
+    r'[0-9]+|[0-9]{1,3}([., ])[0-9]{3}(?:\1[0-9]{3})*|'
+    r'[0-9]+[ \t]*(?:k|nghìn|ngàn|nghin|ngan)|'
+    r'[0-9]+[.,][0-9]{1,3}[ \t]*(?:tr|triệu|trieu|củ)|'
+    r'[0-9]+[ \t]*(?:tr|triệu|trieu|củ)[0-9]{0,3}'
+    r')(?:[ \t]*(?:đ|đồng|vnđ|vnd|₫))?',re.I)
+
+def kiem_gia(value,label):
+    amount,sep,unit=unicodedata.normalize('NFC',value.strip()).partition('/')
+    if (not GIA.fullmatch(amount.rstrip()) or not re.search('[1-9]',amount)
+            or (sep and not re.fullmatch(r'[^\W\d_][\w .²³-]*',unit.strip()))):
+        loi(f'{label} cần giá dương, ví dụ 900.000đ hoặc từ 900.000đ')
+
+def kiem_kenh(k,channel):
+    patterns={'Zalo':r'\bzalo\b','Messenger':r'\b(?:messenger|m\.me)\b'}
+    def check(text,field):
+        if isinstance(text,list):
+            for item in text:check(item,field)
+        elif isinstance(text,str):
+            for name,pattern in patterns.items():
+                if name!=channel and re.search(pattern,text,re.I):
+                    mode=channel or 'bản xem thử chưa nối kênh'
+                    loi(f'"{field}" nhắc {name} nhưng đang dùng {mode}. Hãy kiểm lại nội dung hoặc chọn đúng kênh.')
+    for field in ('loi','tieu_de','nut','cac_buoc','hoi','gom','them','gia','khong_nhan','viec'):
+        check(k.get(field),field)
+
 def doc_tin(s):
     # tin khách chép từ trang tram-0d/thu/: mỗi dòng "Nhãn: nội dung"
     d={a.strip().lower():b.strip() for a,b in (x.split(':',1) for x in s.splitlines() if ':' in x)}
     if not d.get('tên'):loi('tin thiếu dòng "Tên:", hỏi lại khách')
-    g=[(n,d[t]) for n,t in(('Căn hộ','căn hộ từ'),('Nhà 2 tầng','nhà 2 tầng từ')) if d.get(t)]
+    g=[]
+    for n,t in (('Căn hộ','căn hộ từ'),('Nhà 2 tầng','nhà 2 tầng từ')):
+        if t in d:
+            v=d[t]
+            kiem_gia(v,t)
+            g.append((n,v if re.match(r'từ\s',v,re.I) else 'từ '+v))
     k={'ten':d['tên'],'khu_vuc':('Dọn nhà tại '+d['khu']) if d.get('khu') else 'Khu vực: hỏi tiệm','tieu_de':['Nhà sạch đón Tết,','giá rõ từ đầu'],'mau':{'vàng':'vang','lá':'xanh','trời':'troi','hồng':'hong'}.get(d.get('màu','').lower(),'vang')}
-    t=', '.join('%s từ %s'%(n if i==0 else n[0].lower()+n[1:],v) for i,(n,v) in enumerate(g))
+    t=', '.join('%s %s'%(n if i==0 else n[0].lower()+n[1:],v) for i,(n,v) in enumerate(g))
     k['loi']=(t+'. ' if t else '')+'Chọn ngày để hỏi tiệm còn lịch và xác nhận giá.'
-    if g:k['gia']=[[n,'','từ '+v] for n,v in g]
+    if g:k['gia']=[[n,'',v] for n,v in g]
     return k
 def destination(messenger, zalo):
     if messenger is not None:
@@ -49,12 +82,14 @@ def main(f,ra,messenger=None,zalo=None):
         loi('hãy bỏ số liên hệ khỏi nội dung, chỉ cấu hình ID Trang hoặc OA')
     for key in ('ten','khu_vuc','loi'):
         if not isinstance(k[key],str) or not k[key].strip():loi('thiếu '+key)
-    if not isinstance(k.get('gia',[]),list):loi('bảng giá không hợp lệ')
-    for row in k.get('gia',[]):
-        if not isinstance(row,list) or len(row)!=3 or not all(isinstance(x,str) for x in row) or not row[0].strip() or not row[2].strip():
-            loi('thiếu loại nhà hoặc giá')
-        if re.search(r'\d\s*(?:đ|đồng|vnd|vnđ)\s*\d',row[2],re.I):
-            loi('đơn vị tiền nằm giữa các chữ số')
+    for field,size in (('gia',3),('them',2)):
+        rows=k.get(field,[])
+        if not isinstance(rows,list):loi('bảng giá không hợp lệ')
+        for i,row in enumerate(rows,1):
+            if not isinstance(row,list) or len(row)!=size or not all(isinstance(x,str) for x in row) or not row[0].strip():
+                loi('thiếu tên mục hoặc giá')
+            kiem_gia(row[-1],f'{field} dòng {i}')
+    kiem_kenh(k,channel)
     d=k['tieu_de'] if isinstance(k['tieu_de'],list) else [k['tieu_de']]
     if len(d)>2 or not all(isinstance(x,str) and x.strip() for x in d) or max(map(len,d))>20:loi('"tieu_de" tối đa 2 dòng, mỗi dòng 20 chữ cái')
     if k.get('mau','vang') not in MAU:loi('"mau" chọn một trong: '+', '.join(MAU))
