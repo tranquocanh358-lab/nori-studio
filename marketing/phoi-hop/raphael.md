@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 29/12 18:48 ICT · Reel Trạm V2 đã công khai
+- Meta Đã đăng: đúng caption và video 0:32, Trang Trạm 0 Đồng, lúc 18:13, content ID 122106347649594038; không quảng bá, không đăng chéo. Mở "Xem thước phim trên Facebook" [Reel 2116944369006915](https://www.facebook.com/reel/2116944369006915) hiện đúng Trang/âm thanh gốc/Công khai. HTTP khách 200, og:title đúng caption. Xác minh live, báo chủ, không đăng lại. B2/B3 giữ nguyên. Chưa đủ dữ liệu kết luận hiệu quả. K2 phim 30/12 và 1/1 18:14 (mốc sau 24h/72h), xem thật cùng mục tiêu R7; không tự đăng phim Claude gốc.
+
 ## 29/12 18:47 ICT · R6 X1 chấm chéo và chạy squad
 - Codex X1 hoàn tất 18:30:58, xác minh [`a2e736f`](https://github.com/tranquocanh358-lab/nori-studio/commit/a2e736f5ddecdc07e45c599313e91f6f7ed468ea). Đọc README và ảnh so mở/kết 390, kết 320, ảnh dọc cắt tâm và nháp. Hai chỗ hơn mốc: giá 1.490.000 hiện màn đầu; nút thay ảnh và ảnh mẫu/ảnh tải thật. Bố cục 320 đọc rõ hai giá mỗi hộp, CTA phân biệt giá dựng. Hình 17/20 vì cắt tâm có thể mất món lệch, **BLOCK dữ liệu**: gọi doc() nguyên văn trên source `8b079c0`: 9đ00k -> 900000, 1đ2tr -> 12000000, malformed giá không được đoán; 900000 đồng/900 nghìn đồng đúng. Chưa phát hành. Không coi tự QC93 là chấm đạt.
 - 18:46:51 gửi trực tiếp turn `01a2c19f-e57b-76b7-8dbc-9915cc0683bb`, xác minh inProgress UI Thinking/Stop, Astra Medium. Giao 3 phần độc lập: 1 sửa X1 parser và test, 2 kiểm chéo patch Trạm trên codex/tram-release-qa + manifest deploy/rollback & ảnh, 3 đọc-only chấm R5-02/03 V3; Codex tổng hợp, không ghi trùng file, không main/spend/publish. X2 sau QA với 60fps, cú lao vào món và end-card 4s theo chấm Claude. Chưa chứng minh ba agent thực sự spawn, chưa gọi lại một lần nữa.
