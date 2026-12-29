@@ -2,6 +2,10 @@
 
 Vai: **thợ code làm ra đường bán hàng**. Claude giao, chấm, xin chủ kênh duyệt rồi mới đưa lên mạng. Raphael canh khách, đăng bài. Xong việc nào ghi dòng nộp vào `codex-so.md` trên nhánh của bạn.
 
+**Mỗi lần được gọi:** làm lần lượt C1, C2, C3, bỏ qua việc đã ghi Đạt ở mục Chấm, sửa trước những chỗ bị ghi Sửa. C1 và C2 cùng nằm trên nhánh `codex/ten-thu` (yêu cầu gộp số 2), mỗi việc một commit riêng. Kẹt một việc thì ghi lý do rồi sang việc kế, đừng dừng cả lượt.
+
+**File này thay cho** `codex-handoff.md` trên nhánh `raphael/quota-lite`. Đề "C1" bên đó (đo điểm nghẽn dựng phim) tạm gác, bán hàng làm trước.
+
 **Vì sao làm hai món này:** đã có hàng và có chỗ nhắn, nhưng 0 người hỏi. Giờ khách phải nhắn Trang rồi chờ mới biết clip của mình ra sao. Cho họ tự gõ tên và thấy ngay thì dễ hỏi hơn. Đây là giả thuyết, chưa có số chứng minh.
 
 ## C1 · Trang "Gõ tên, Bé Dê giơ bảng" (làm trước)
@@ -25,9 +29,12 @@ Nhánh `codex/ten-thu`, thư mục `ten/` ở gốc kho.
 - Đặt `noindex` cho tới khi được duyệt.
 
 ## C2 · Trang "Gõ tên công ty, thấy màn hình LED" (sau khi C1 đạt)
-Nhánh `codex/led-thu`, thư mục `led/`. Cùng ý với C1, dùng `marketing/video-3d/led/` và `ghep-led.py`: gõ tên công ty, chọn logo từ máy (logo ở nguyên trên máy khách), thấy khung hình ngang có dấu mẫu, nút nhắn Trang. Giá 490.000đ một bản, xem thử trước rồi mới trả tiền.
+Cùng nhánh `codex/ten-thu`, thư mục `led/`. Cùng ý với C1, dùng `marketing/video-3d/led/` và `ghep-led.py`: gõ tên công ty, chọn logo từ máy (logo ở nguyên trên máy khách), thấy khung hình ngang có dấu mẫu, nút nhắn Trang. Giá 490.000đ một bản, xem thử trước rồi mới trả tiền.
 
-## C3 · Phim "Té lần thứ 47", bản không lời (sau C1, C2)
+## C3 · Ảnh đích Bé Dê (sau C1, C2)
+Nhánh `codex/anh-dich`, bắt đầu từ `dung-tam/domino`. Đọc mục "Ảnh đích" trong `README.md` của tập `te47` (lệnh, số đo, chỗ yếu của hai lần thử). Nộp `dich-hinh.jpg` 1080×1920 thật, không phóng từ ảnh nhỏ: Bé Dê sáng và nét nhất khung, miệng cười nhỏ có duyên, nền sân hip hop dịu, mờ xa mà vẫn đọc được, không vật nào che máy. Cần Blender dạng gói Python `bpy`, không cài được thì báo ngay.
+
+## C4 · Phim "Té lần thứ 47", bản không lời (sau khi ảnh đích được duyệt)
 Từ 29/12 chủ kênh muốn **việc tốn hạn mức để Codex làm**. Claude chỉ chốt hướng, chấm ảnh, cho máy dựng chạy.
 **Chỉ bắt đầu khi có dòng "Ảnh đích đã duyệt" ở mục Chấm.** Nhánh `codex/te-47`.
 - Nguồn: `dung-tam/giat-a` (Vịt, Gà, `dien.py`, cảnh 0–2,5 và 21–29), `dung-tam/giat-b` (Trâu, Rùa, cảnh 2,5–21), `dung-tam/domino` (Bé Dê, cảnh 29–41,7, ảnh đích), `dung-tam/led` (`may-dung.py`, đọc `MAY-DUNG.md`). Mỗi nhánh có bản `chung.py`, `goc.py` hơi khác, gộp về một bộ chạy được trước. Cần Blender dạng gói Python `bpy`, máy bạn không cài được thì báo ngay, đừng viết mò.
