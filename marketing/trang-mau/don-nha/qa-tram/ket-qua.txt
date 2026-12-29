@@ -1,0 +1,21 @@
+kiem.js
+390 bàn phím mở, biển còn cách phím/ô hỏi 12/27
+320 bàn phím mở, biển còn cách phím/ô hỏi 12/8
+360 bàn phím mở, biển còn cách phím/ô hỏi 8/7
+430 bàn phím mở, biển còn cách phím/ô hỏi 34/175
+390 bàn phím mở, biển còn cách phím/ô hỏi 12/27
+320 bàn phím mở, biển còn cách phím/ô hỏi 12/8
+360 bàn phím mở, biển còn cách phím/ô hỏi 8/7
+430 bàn phím mở, biển còn cách phím/ô hỏi 34/175
+0 lỗi
+kiem-gia.js
+25 ca đọc giá, 0 lỗi
+0 lỗi giá và chép
+kiem-tin.js
+OK thuong khu 6 chữ, 320/390
+OK trong-khu khu 0 chữ, 320/390
+OK khu-14 khu 14 chữ, 320/390
+OK khu-16 khu 16 chữ, 320/390
+OK trong-gia khu 6 chữ, 320/390
+OK ky-tu khu 6 chữ, 320/390
+OK chu-dai khu 16 chữ, 320/390

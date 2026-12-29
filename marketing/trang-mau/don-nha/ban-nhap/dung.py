@@ -15,9 +15,9 @@ def thay(s,lop,moi):
 def doc_tin(s):
     # tin khách chép từ trang tram-0d/thu/: mỗi dòng "Nhãn: nội dung"
     d={a.strip().lower():b.strip() for a,b in (x.split(':',1) for x in s.splitlines() if ':' in x)}
-    if not d.get('tên') or not d.get('khu'):loi('tin thiếu dòng "Tên:" hoặc "Khu:", hỏi lại khách')
+    if not d.get('tên'):loi('tin thiếu dòng "Tên:", hỏi lại khách')
     g=[(n,d[t]) for n,t in(('Căn hộ','căn hộ từ'),('Nhà 2 tầng','nhà 2 tầng từ')) if d.get(t)]
-    k={'ten':d['tên'],'khu_vuc':'Dọn nhà tại '+d['khu'],'tieu_de':['Nhà sạch đón Tết,','giá rõ từ đầu'],'mau':{'vàng':'vang','lá':'xanh','trời':'troi','hồng':'hong'}.get(d.get('màu','').lower(),'vang')}
+    k={'ten':d['tên'],'khu_vuc':('Dọn nhà tại '+d['khu']) if d.get('khu') else 'Khu vực: hỏi tiệm','tieu_de':['Nhà sạch đón Tết,','giá rõ từ đầu'],'mau':{'vàng':'vang','lá':'xanh','trời':'troi','hồng':'hong'}.get(d.get('màu','').lower(),'vang')}
     t=', '.join('%s từ %s'%(n if i==0 else n[0].lower()+n[1:],v) for i,(n,v) in enumerate(g))
     k['loi']=(t+'. ' if t else '')+'Chọn ngày, tụi mình gọi lại chốt giờ.'
     if g:k['gia']=[[n,'','từ '+v] for n,v in g]
@@ -26,7 +26,7 @@ def main(f,ra):
     k=doc_tin(open(f,encoding='utf-8').read()) if f.endswith('.txt') else json.load(open(f,encoding='utf-8'))
     for x in('ten','khu_vuc','tieu_de','loi'):
         if not k.get(x):loi('thiếu "%s"'%x)
-    for x,n in(('ten',22),('khu_vuc',24),('loi',190)):
+    for x,n in(('ten',22),('khu_vuc',28),('loi',190)):
         if len(k[x])>n:loi('"%s" dài %d chữ cái, tối đa %d'%(x,len(k[x]),n))
     d=k['tieu_de'] if isinstance(k['tieu_de'],list) else [k['tieu_de']]
     if len(d)>2 or max(map(len,d))>20:loi('"tieu_de" tối đa 2 dòng, mỗi dòng 20 chữ cái')
@@ -38,7 +38,7 @@ def main(f,ra):
     a,b,c,n=MAU[k.get('mau','vang')]
     s=re.sub(r':root\{[^}]*\}',':root{--nghe:%s;--bac:%s;--men:#FFFFFF;--dam:%s;--chu:%s;--do:%s;--vach:%s;--ngoc:%s}'%(a,n,b,b,c,c,c),s,count=1)
     s=s.replace('.nut:hover{background:#A9172B}','').replace('.khong{background:#A9182B','.khong{background:var(--dam)').replace('#CF6A76','rgba(255,255,255,.35)')
-    n=max(map(len,d));s=s.replace('</style>','%s</style>'%('.nut:hover{filter:brightness(.9)}.ten{flex-wrap:wrap;gap:2px 16px}.ten *{white-space:nowrap}.mo h1{--co:'+('%.2fvw'%(155/n) if n>15 else '9.7vw')+'}@media(min-width:1101px){.mo .hai img{border-radius:22px}}@media(max-width:640px){.mo .hai{padding-bottom:0}.mo h1{font-size:min(38px,var(--co))}}'),1)
+    n=max(map(len,d));s=s.replace('</style>','%s</style>'%('.nut:hover{filter:brightness(.9)}.ten{flex-wrap:wrap;gap:2px 16px}.chan{overflow-wrap:anywhere}.ten *{white-space:normal;overflow-wrap:anywhere;max-width:100%}.mo h1{--co:'+('%.2fvw'%(155/n) if n>15 else '9.7vw')+'}@media(min-width:1101px){.mo .hai img{border-radius:22px}}@media(max-width:640px){.mo .hai{padding-bottom:0}.mo h1{font-size:min(38px,var(--co))}}'),1)
     ten,kv,nut=e(k['ten']),e(k['khu_vuc']),e(k.get('nut','Đặt lịch dọn nhà'))
     s=re.sub(r'<title>.*?</title>','<title>%s, %s</title>'%(ten,kv),s);s=re.sub(r'(<meta name="description" content=")[^"]*',lambda m:m.group(1)+e(k['loi']),s)
     s=thay(s,'mo','''<section class="mo"><div class="khung"><div class="ten"><b>%s</b><span>%s</span></div><div class="hai"><div><h1>%s</h1><p class="loi">%s</p><a class="nut" href="#dat-lich">%s</a></div><img src="%s" alt="Nhà ống hai tầng cắt lớp, thấy từng phòng" width="1520" height="1330"></div></div></section>'''%(ten,kv,' <br>'.join(map(e,d)),e(k['loi']),nut,'nha.jpg' if k.get('mau','vang')=='vang' else 'nha.webp'))
