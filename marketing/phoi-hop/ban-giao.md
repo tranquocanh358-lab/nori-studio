@@ -30,7 +30,7 @@ Không vượt được mốc thì **giữ bản cũ, không đăng bản mới*
 | 31/12 12:00 | Bài 3, Trạm 0 Đồng. Bài 4 đã lên 17:33 29/12 | |
 
 **Xong:** trang "Gõ tên tiệm" và Trạm 0 Đồng bản mới đã lên `main` (`ec2cd89`), nhánh Claude đã đồng bộ theo.
-**Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) phim "23:40" (Bài 6 trong `bai-dang.md`); (b) trang mẫu `mau/don-nha/` trên `main` còn kiểu chữ cũ, chép `marketing/trang-mau/don-nha/index.html` sang là khớp hai trang kia.
+**Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) phim "23:40", `marketing/trang-mau/don-nha/phim/23-40.mp4` (67 MB, SHA256 bắt đầu `de49eb1da6735057`), chữ là Bài 6 trong `bai-dang.md`, xin đăng Trang Trạm 0 Đồng 18:00 ngày 30/12. Claude đã hỏi chủ kênh; **chỉ đăng khi chủ kênh trả lời duyệt**, Raphael đăng qua Meta Business Suite rồi ghim bình luận link; (b) trang mẫu `mau/don-nha/` trên `main` còn kiểu chữ cũ, chép `marketing/trang-mau/don-nha/index.html` sang là khớp hai trang kia.
 **Để dành, chưa đăng:** `marketing/video-app/go-ten-tiem.mp4` (bản Claude). Quá giống V2 vừa đăng 18:11 29/12. Có số 24 giờ của V2 rồi mới quyết: V2 bị lướt sớm thì thử bản này, nhưng ghép câu mở và cảnh chốt của V2 vào.
 
 ## Raphael, theo thứ tự
