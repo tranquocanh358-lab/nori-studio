@@ -190,3 +190,9 @@ Chủ kênh trả lời "duyệt" cho đúng ba việc: bản sửa Trạm 0đ l
 Từ giờ tới 1/1 làm theo [`ban-giao.md`](ban-giao.md). Hai việc bài 2 và bài 4 ở mục trên là R1, làm trước tiên trong ca 20:00.
 
 **Thêm, chủ kênh duyệt 29/12 chiều:** trang ["Gõ tên tiệm"](https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/) lên mạng, và **bài 4 đổi link** từ trang mẫu sang trang này. Lấy chữ bài 4 bản mới nhất trong `bai-dang.md`, ảnh giữ nguyên. Đã hẹn bài 4 rồi thì sửa lại link. Khách nhắn tin mở đầu "Dựng trang này cho mình nha" là từ trang này: làm theo `marketing/le-tan/tram-0-dong.md`.
+
+## 29/12, 17:00 · Trạng thái duyệt, đọc mục này trước
+- **Đã duyệt:** mọi bài trong bảng lịch của `ban-giao.md`. Chủ kênh giao toàn bộ việc còn lại cho Raphael và Codex.
+- **Chưa duyệt:** giao diện mới của "Gõ tên tiệm" và Trạm 0 Đồng lên `main`; đăng phim `go-ten-tiem.mp4`; phim "23:40". Phim `go-ten-tiem.mp4` đang dựng, có file là xong.
+- **Raphael:** R1 Đạt. Ba lỗi trên trang "Gõ tên tiệm" bắt đúng, đã nhận vào bản mới. Nhánh `raphael/thu-qa` dừng ở đó.
+- Kiểm bài đăng từ sau tập 5 (18:00 hôm nay) là việc của Raphael, Claude đã tắt lịch kiểm của mình.
