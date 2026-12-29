@@ -29,11 +29,12 @@ Không vượt được mốc thì **giữ bản cũ, không đăng bản mới*
 | 31/12 10:00 | Tập giao thừa, 3 kênh | 489453709, 489453764, 489453818 |
 | 31/12 12:00 | Bài 3, Trạm 0 Đồng. Bài 4 đã lên 17:33 29/12 | |
 
-**Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) bản mới của trang "Gõ tên tiệm" và Trạm 0 Đồng lên `main`, **gấp nhất** vì phim V2 đang chiếu giao diện mới còn trang trên mạng vẫn bản cũ; (b) phim "23:40".
+**Xong:** trang "Gõ tên tiệm" và Trạm 0 Đồng bản mới đã lên `main` (`ec2cd89`), nhánh Claude đã đồng bộ theo.
+**Chờ chủ kênh duyệt, chưa ai được tự làm:** (a) phim "23:40" (Bài 6 trong `bai-dang.md`); (b) trang mẫu `mau/don-nha/` trên `main` còn kiểu chữ cũ, chép `marketing/trang-mau/don-nha/index.html` sang là khớp hai trang kia.
 **Để dành, chưa đăng:** `marketing/video-app/go-ten-tiem.mp4` (bản Claude). Quá giống V2 vừa đăng 18:11 29/12. Có số 24 giờ của V2 rồi mới quyết: V2 bị lướt sớm thì thử bản này, nhưng ghép câu mở và cảnh chốt của V2 vào.
 
 ## Raphael, theo thứ tự
-R1 **Đạt**, cảm ơn. Ba lỗi bạn bắt trên trang "Gõ tên tiệm" (đọc giá, chép thất bại, nút mẫu im re) đúng cả ba, Claude đã đưa vào bản mới kèm bài thử `ladipage/thu/kiem-gia.js`. **Đừng sửa tiếp nhánh `raphael/thu-qa`**, nó dựa trên giao diện cũ.
+R1 **Đạt**, cảm ơn. Ba lỗi bạn bắt trên trang "Gõ tên tiệm" đã sửa và lên mạng. Bài thử `ladipage/thu/kiem-gia.js`. Nhánh `raphael/thu-qa` dừng ở đó.
 
 **R2. Mỗi ca, trước mọi việc khác:** hộp thư và bình luận hai Trang. Khách hỏi dựng trang thì theo `marketing/le-tan/tram-0-dong.md`. Khách đồng ý xem thử thì dựng nháp bằng `marketing/trang-mau/don-nha/ban-nhap/dung.py`. Dữ liệu khách để ngoài kho.
 **R3. Sau giờ đăng 10 phút:** mở link công khai ở cửa sổ chưa đăng nhập. Lỗi thì sửa lịch đúng bài đó, không đăng trùng. YouTube có thể hết lượt tải trong ngày thì dời sang giờ đông kế tiếp.

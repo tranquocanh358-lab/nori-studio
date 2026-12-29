@@ -73,3 +73,17 @@ Phim `marketing/video-app/go-ten-tiem.mp4`, đăng riêng một bài trên Trang
 
 - Đăng xong, dùng tên Trang bình luận đầu tiên: "Link gõ thử tên tiệm: <link trên>" rồi ghim. Phim ngắn trên Facebook có máy bấm link ở phần chữ không được, bình luận thì bấm được.
 - Mở bài trên điện thoại chưa đăng nhập, bấm thử link ở cả hai chỗ.
+
+## Bài 6, phim "23:40" (CHƯA duyệt)
+Phim `marketing/trang-mau/don-nha/phim/23-40.mp4`, 22,6 giây, Trang Trạm 0 Đồng. Chuyện khác hẳn phim V2 (khuya vẫn phải trả lời tin nhắn), nên đăng cách V2 ít nhất một ngày là được. Chữ:
+
+> Quảng cáo dịch vụ của tụi mình.
+>
+> 23:40, khách vẫn nhắn hỏi giá dọn nhà. Bạn dậy trả lời, hay để trang trả lời giùm?
+>
+> Trang riêng cho tiệm dọn nhà: khách tự xem giá, tự chọn tuần, sáng ra bạn gọi chốt. 1.490.000đ, xem bản nháp rồi mới cọc. Phí nền tảng và tên miền riêng, nếu cần, bạn trả thẳng cho hãng.
+>
+> Gõ tên tiệm là thấy trang của bạn: https://tranquocanh358-lab.github.io/nori-studio/tram-0d/thu/
+
+Bình luận đầu tiên bằng tên Trang: "Link gõ thử tên tiệm: <link trên>", rồi ghim.
+

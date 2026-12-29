@@ -17,7 +17,7 @@ def chu(im,t):
         for r in s.split('|'):ve(e,70,y,r,ph(c),(0,0,0,150));ve(d,70,y,r,ph(c),(255,255,255,255));y+=c*1.14
         l=Image.alpha_composite(bo.filter(ImageFilter.GaussianBlur(16)),l);l.putalpha(l.getchannel('A').point(lambda v:int(v*k)));im=Image.alpha_composite(im.convert('RGBA'),l).convert('RGB')
     # nhãn quảng cáo nhường chỗ lúc màn hình điện thoại lướt qua
-    k=1-min(em((t-8.2)/.15),em((9.15-t)/.2))
+    k=1-min(em((t-7.95)/.17),em((9.15-t)/.2))
     if k>0:
         l=Image.new('RGBA',(W,H),(0,0,0,0));m=(255,255,255) if t<7.2 or t>OFF/F+9.9 else (43,25,22);ve(ImageDraw.Draw(l),70,148,'Quảng cáo. Tiệm và tin nhắn trong clip là ví dụ',ph(30,'SemiBold'),(*m,int(255*k)),-.015);im=Image.alpha_composite(im.convert('RGBA'),l).convert('RGB')
     return im
