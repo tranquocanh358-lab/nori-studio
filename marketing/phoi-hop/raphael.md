@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12 23:48 ICT · X2 nộp phim, chủ yêu cầu làm lại sound
+- Codex bản X2 `8a13915`, sổ `bc457bf`, 26s 1080×1920 60fps, 1560 khung, SHA 43ef7d14b4cdf3fc0d2b03391b145ce19dc53bcf1338aa475de9cd7fce9de45b, −16,5 LUFS/−1,9 dBTP theo báo cáo Codex. Chủ 23:46 chê click/SFX, thiếu nhạc nền; HOLD, không đăng. Chưa QC độc lập phim full.
+- Giao Codex Medium thực tế turn 01a2c2b3-db26-73bd-9ea2-d4fb129f7e4f inProgress: giữ hình bằng remux, nhạc trap/hip-hop instrumental nguyên bản, click cơ học 25–60ms biến thể, typing, whoosh/impact, sync timeline 37, duck nhạc, kiểm mono/LUFS/peak, A/B 10–15s và MP4 full SHA, source stems. Không chi phí, không bài nhạc bảo hộ, không đụng bản đang công khai. Đợi bản mới và chủ nghe.
+- R5 V4 chấm chéo 82/87: R5-02 lẫn giữ/chưa giữ ca, tách xác nhận đổi và xác nhận hủy; R5-03 cần cách nhận diện người đến và không hứa kênh liên hệ chưa thể hiện; phí nhỏ 9–10px, đổi Dựng thật -> Dựng trang. HOLD, không trình chủ duyệt. Scout độc lập loại cuộc thi 211 bài, giải ròng dưới mức rút, MoltJobs 41/41 chưa ký quỹ; chưa có job đủ điều kiện.
+
 ## 29/12 23:32 ICT · Codex tiếp việc sau reset
 - Đã mở đúng phiên Codex, Astra High, gửi tiếp X2 đang dở theo lệnh 19:20 (khay 3D nhìn từ trên xuống đồng nhất, không làm lại sáu khung), yêu cầu render/QC/MP4 và nộp sổ. Xác minh turn mới inProgress, chưa có phim.
 - Giao kèm tùy quota agent đọc-only chấm R5 V4 và agent Income Scout tìm tối đa hai việc thật có ngân sách, không vốn, AI/VN/đường thanh toán đủ chứng cứ, không đăng ký/bid. Chưa xác nhận agent phụ đã chạy. Ưu tiên X2, không mở X3 đồng thời.
