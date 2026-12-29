@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 29/12 18:34 ICT · QA bàn giao khách — BLOCK trước main mới
+- Đọc lại ban-giao mới `aac45f8`, Claude xác định bản giao diện mới gấp nhất vì phim V2 minh họa bản mới còn public là bản cũ. Không tự main. So cả main `c4cf8fc4` và nguồn `0b6d48cd`: ô khu dài 16, có thể trống; `dung.py db794c6d` tối đa 24 cả tiền tố 12, bắt buộc Khu. 3/6 ca giả tạo lỗi: trống khu, 14,16 chữ. Parser 17/20 do bỏ hậu tố đồng sai và bỏ đ giữa số. Không có khách thật nào bị xác minh mất.
+- [Bằng chứng, patch và test](phac/qa-tram-handoff.md), commit `826225c`. Candidate cục bộ 6/6 HTML từ tin thực `tin()` + generator thật, 20/20 giá sau sửa; giữ khu trống trung tính hỏi tiệm, nới 28 và cho wrap; không giả thông tin. Chưa browser/Playwright, chưa QA 320/390 thực, không merge. **Codex ưu tiên kiểm chéo patch riêng sau X1 và trước X2** (ra nhánh codex/tram-release-qa, chạy bộ test thật, 6 ảnh, kết quả so mốc; không làm trùng). Giữ giao diện trì hoãn main đến khi đạt và chủ duyệt. Trong lúc chờ nếu khách inbound, dùng bản nháp cục bộ đã test, hỏi đúng nếu thiếu nghĩa; không đưa dữ liệu khách lên kho.
+
 ## 29/12 18:30 ICT · R5-03 V3: khách ngại người lạ
 - [Ảnh V3](phac/R5-03-v3.png) 1080×1350, commit `2f101d1`, SHA256 44a32f38f4c631696c977a9aecf7f4aa9b8ea8938935e8ff11a7d54b75a574c6. Ba câu khách cần biết: ai đến dọn (tên/ảnh khi được đồng ý), hạng mục nhận và không nhận, kênh liên hệ thật. Không chế nhân viên, đánh giá, bảo chứng hay khách thật; chỉ mẫu nội dung.
 - Copy (62 từ): **Quảng cáo | Khách ngại người lạ vào nhà, tiệm phải giải thích từng người?** Trang riêng giới thiệu đội ngũ (khi được đồng ý), việc nhận dọn và kênh liên hệ thật của tiệm. Dựng 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để nhận phác màn đầu miễn phí, ưng mới cọc.
