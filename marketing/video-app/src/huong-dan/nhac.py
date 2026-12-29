@@ -52,7 +52,7 @@ def theo(v,mn,mx,f,g):
     v=np.interp(np.arange(N)/R,np.arange(len(v))*.005,v); k=np.clip((v-mn)/(mx-mn),0,1)**1.15; k=sosfiltfilt(butter(1,14,'low',fs=R,output='sos'),k); n=on(N/R)[:N]; out=0
     for a,b,lo,hi in f: out=out+loc(n,a,b)*np.clip((k-lo)/(hi-lo),0,1)*k
     return out*g
-m=theo(J['mq'],160,3000,((160,520,0,.3),(420,1300,.1,.7),(1100,3200,.35,1)),1.25)
+m=theo(J['mq'],160,3000,((160,520,0,.3),(420,1300,.1,.8),(1100,2600,.6,1.6)),.46)
 q=np.sin(np.arange(N)/R*2.1)*.5; tieng[:N]+=np.stack([m*(1-q*.5),m*(1+q*.5)],1); vang[:N]+=np.stack([m,m],1)*.18
 c=theo(J['tr'],500,5200,((1500,5200,0,1),),.24); tieng[:N]+=np.stack([c,c],1)
 # lăn chuột khi cuộn trang
