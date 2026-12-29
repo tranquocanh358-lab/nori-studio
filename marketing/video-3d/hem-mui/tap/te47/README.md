@@ -16,3 +16,14 @@ Mỗi cảnh một file `c_<giây đầu>.py`: `KHUNG`, `dung(long)` dựng mộ
 - Trong tối, Dê chìm mất nếu chỉ có đèn sân. Cảnh nào cũng phải có `den_theo`.
 - Trên cột mà quay mặt theo hướng chạy thì chỉ thấy gáy. Giảm `quay_` còn khoảng một nửa thì mặt quay về máy.
 - Xem tiếng ở `../../tieng/am47.py`. Ghép: khung đầu tên `00870.png`, tiếng cắt từ giây 29.
+
+## Ảnh đích `dich_hinh.py` (giây 39,6): đang dở, chưa có `dich-hinh.jpg`
+
+Chạy: `python dich_hinh.py ra.jpg --ti .25 --mau 16 --long 1` (dò), `--ti 1 --long 2` (nét, chưa từng chạy). Đã đo: dò 270x480, 16 mẫu mất 12,4 giây; 454x806, 20 mẫu, lông mức 2 mất 48,4 giây; chuẩn bị 17 tới 29 giây.
+
+- **Lần 1**: ánh sáng trên Dê được, giữ. Yếu: nền quá tối, miệng to, tay trái của Dê (bên phải khung) bị cắt, viền ngọc yếu, vệt ngọc không thấy.
+- **Lần 2** (số đang nằm trong file): hỏng, một vật tối che gần kín máy. Chưa biết vật nào. Giữa hai lần đổi cùng lúc: lùi máy, `--long 1` thành 2, tay trái, độ sáng nền, đèn viền, cỡ vệt ngọc, sương. Dò bằng `scene.ray_cast` từ máy trước khi dựng lại.
+- Muốn về lần 1 thì trả: máy `p+A(-.62,-1.42,-.10)`, nhìn `+A(.03,0,0)`, `tayT (.84,-.30,1.36)`, miệng `(.62,.62,0)`, `nen_diu(.50,.42)`, đèn sân `*.55`, trời `*.75`.
+- Chưa kiểm: mắt lõm, lông mức 2 và nếp vải ở cỡ lớn.
+- 29 tới 41,7: tai, mái, miệng, nón, cận mâm mới xem ảnh rời; `nhap-29-41.mp4` vẫn là bản cũ.
+- Bài học: mỗi lần dò chỉ đổi một nhóm (máy, hoặc đèn, hoặc dáng), đổi hết một lượt thì hỏng không biết tại đâu.
