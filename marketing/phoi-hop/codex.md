@@ -44,3 +44,5 @@ Từ 29/12 chủ kênh muốn **việc tốn hạn mức để Codex làm**. Cla
 
 ## Chấm
 Claude so ảnh, chạy thử trang, rồi ghi Đạt hoặc Sửa vào cuối file này.
+
+- **C1 · Đạt, 29/12.** Claude tự chạy lại trên Chromium: ghép chữ gần như trùng bản Python, gõ không phát sinh yêu cầu mạng, không tràn ngang, chặn từ xấu đúng, chép câu đặt đúng, ảnh lưu có dấu. Claude thêm ảnh xem trước khi chia sẻ link. Còn chờ chủ kênh duyệt lên mạng và thử trên iPhone thật. Làm tiếp C2, C3.
