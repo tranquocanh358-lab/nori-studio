@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#82071b">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; form-action 'none'; base-uri 'none'">
+  <title>Bé Dê gọi tên bạn • Mùi Aura</title>
+  <link rel="icon" href="de.svg">
+  <link rel="stylesheet" href="tet.css">
+  <script type="module" src="ten.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="de.svg" width="50" height="50" alt="">Mùi Aura</div>
+    <span class="rule"></span>
+    <span class="year">Tết 2027</span>
+  </header>
+
+  <main>
+    <h1>Bé Dê <span>gọi tên bạn</span></h1>
+    <div class="poster">
+      <canvas id="picture" width="1080" height="1920" role="img" aria-label="Bé Dê giơ bảng chúc Tết"></canvas>
+      <span id="loading" role="status">Đang mở bảng…</span>
+    </div>
+    <section aria-label="Viết lên bảng">
+      <div class="field">
+        <label for="name">Tên trên bảng</label><span id="nameCount"></span>
+        <input id="name" value="Bảo Bảo" placeholder="Nhập tên" required autocomplete="off"
+          spellcheck="false" autocorrect="off" aria-describedby="nameCount nameError">
+        <p class="error" id="nameError" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="wish">Câu chúc</label><span id="wishCount"></span>
+        <input id="wish" value="Năm nay bớt báo!" placeholder="Viết lời chúc Tết" required
+          autocomplete="off" spellcheck="false" autocorrect="off" aria-describedby="wishCount wishError">
+        <p class="error" id="wishError" role="alert"></p>
+      </div>
+      <p class="error" id="warning" role="alert"></p>
+      <div class="actions">
+        <button type="button" id="save" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Lưu ảnh mẫu
+        </button>
+        <a id="order" href="https://m.me/muiaura.stu" target="_blank" rel="noopener noreferrer" aria-disabled="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path fill-rule="evenodd" d="M12 1C5.7 1 1 5.6 1 11.7c0 3.1 1.2 5.7 3.5 7.6V23l4-1.6c1.1.5 2.3.7 3.5.7 6.3 0 11-4.5 11-10.5S18.3 1 12 1ZM5 15l6-6.5 3.5 2.5 4.5-2.5-6 6.4-3.5-2.5Z"/></svg>
+          Đặt clip này, 49.000đ
+        </a>
+      </div>
+      <p id="status" role="status"></p>
+      <textarea id="copy" readonly hidden aria-label="Nội dung để bạn chép vào Messenger"></textarea>
+      <p class="price">1 tên <b>49.000đ</b> <i>✦</i> 5 tên <b>149.000đ</b></p>
+      <p>Xem clip thử trước rồi mới trả tiền.</p>
+      <p class="privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>Tên và câu chúc chỉ ở trên máy bạn. Trang không gửi đi hay lưu lại. Khi đặt, bạn tự dán vào Messenger của Mùi Aura.</p>
+    </section>
+  </main>
+  <footer>Clip dựng 3D bằng code, có AI hỗ trợ.</footer>
+</body>
+</html>
