@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+H11 29/12/2026 13:00 ICT — 0 tin (không có hỏi mới)
+
+
 ## 29/12/2026 12:15 ICT — T0 bài 1 đã đăng thật
 - [Bài ảnh công khai Trạm 0 Đồng](https://www.facebook.com/photo/?fbid=122105658123594038&set=a.122106078231594038): thấy trực tiếp trên đúng Trang; Facebook ghi 13 phút trước lúc xem đầu, phù hợp lịch 12:00; chưa thấy timestamp tuyệt đối. Có biểu tượng Công khai. Bấm Xem thêm: toàn bộ chữ khớp bài 1 Đừng mua, dòng Quảng cáo đứng đầu, 3.360.000đ/năm. Ảnh xanh “Không nên mua” đúng nội dung bài 1.
 - Bấm trực tiếp link trong bài Facebook, mở tab [Trạm 0đ](https://tranquocanh358-lab.github.io/nori-studio/tram-0d/), tiêu đề “Tôi có cần trả tiền cho LadiPage không?” và bảng giá, ca đừng mua, 4 mẫu đều hiện. Không nhấn affiliate, không gửi form, không sửa/đăng lại. Không coi lượt thử của mình là khách.
