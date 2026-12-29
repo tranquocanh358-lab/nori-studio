@@ -8,7 +8,7 @@ man.push({t:5.6,a:'sdt'},{t:6,a:'nha'},{t:6.4,a:'tuan'},{t:7.3,a:'lich'},{t:9.7,
 for(let i=1;i<=48;i++)man.push({t:11.6+i/40,a:'gia'+i});
 const ngay='url(anh/don-nha/nen-ngay.jpg) center/cover',dem='url(anh/don-nha/nen-dem.jpg) center/cover';
 window.DU_AN={dai:14.4,anh:'anh/don-nha/',may:'#2b2f33',cham:V,ghi:'',gio:'23:52',kieu:'mo',lac:.5,bong:.42,mau_deu:t=>t<1.7||[4,7,9.4].some(a=>t>a-.35&&t<a+1)?6:2,
- phong:{ten:'Paytone One',css:'Paytone+One',them:'.h{font-weight:400!important;letter-spacing:-.02em;line-height:1.1}.h.nho{line-height:1.3}'},
+ phong:{ten:'Be Vietnam Pro',css:'Be+Vietnam+Pro:wght@600;700',them:'.h{font-weight:700!important;letter-spacing:-.045em;line-height:1.14}.h.nho{line-height:1.35;font-weight:600!important;letter-spacing:-.02em}'},
  thanh:n=>n=='lich'?{nen:'#126A64',chu:'#fff',gio:'7:05'}:/^trang0/.test(n)?{nen:V,chu:N}:{nen:/^(xuong|go|sdt|nha|tuan)/.test(n)?V:'#fff',chu:N},
  vao:{y:3.48,s:2.857,rx:-.01,ry:0,rz:0},vao_d:1.7,vao_ease:'io',
  canh:[{t:0,nen:ngay,may:{y:-4.4,s:1.9,rx:.02,ry:.24,rz:-.03},toi:{ry:-.08}},{t:4.1,nen:ngay,may:{y:-4.5,s:1.94,rx:-.03,ry:-.24,rz:.025},toi:{ry:.08}},{t:7.1,nen:ngay,may:{y:-4.5,s:1.9,rx:.02,ry:.18,rz:-.03},toi:{ry:-.06}},{t:9.5,nen:dem,may:{y:-6.1,z:.6,s:1.34,rx:-.06,ry:-.14,rz:.015},toi:{ry:.22,s:.05}}],
