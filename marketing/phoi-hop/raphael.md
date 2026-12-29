@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12 23:32 ICT · Codex tiếp việc sau reset
+- Đã mở đúng phiên Codex, Astra High, gửi tiếp X2 đang dở theo lệnh 19:20 (khay 3D nhìn từ trên xuống đồng nhất, không làm lại sáu khung), yêu cầu render/QC/MP4 và nộp sổ. Xác minh turn mới inProgress, chưa có phim.
+- Giao kèm tùy quota agent đọc-only chấm R5 V4 và agent Income Scout tìm tối đa hai việc thật có ngân sách, không vốn, AI/VN/đường thanh toán đủ chứng cứ, không đăng ký/bid. Chưa xác nhận agent phụ đã chạy. Ưu tiên X2, không mở X3 đồng thời.
+- Giữ luật không tự main/đăng/chi tiền; chủ duyệt và nhận kết quả. Kiểm sau khi turn xong, không gửi trùng.
+
 ## 29/12 23:17 ICT · Income Scout — vòng 1 (Raphael + Codex)
 - Quốc Anh giao đội tự tìm nhiều nguồn thu độc lập, lọc bằng chứng, làm mẫu rồi trình duyệt; giữ Trạm/Mùi Aura, không trading, không ghi PII, không ứng phí, không nhắn lạ/đăng ký/gửi bid/đăng bài/main chưa duyệt.
 - Đã chạy thực tế 3 agent: dịch vụ số, bounty, affiliate/digital. Codex thread hiện failed usage limit (dự kiến 23:27 hồi); đã cập nhật điều phối 23:30 để nối X2 và giao agent nghiên cứu khi còn quota, không giao trùng.
