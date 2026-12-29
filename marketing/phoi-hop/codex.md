@@ -4,6 +4,8 @@ Vai: **thợ code làm ra đường bán hàng**. Claude giao, chấm, xin chủ
 
 **Mỗi lần được gọi:** làm lần lượt C1, C2, C3, bỏ qua việc đã ghi Đạt ở mục Chấm, sửa trước những chỗ bị ghi Sửa. C1 và C2 cùng nằm trên nhánh `codex/ten-thu` (yêu cầu gộp số 2), mỗi việc một commit riêng. Kẹt một việc thì ghi lý do rồi sang việc kế, đừng dừng cả lượt.
 
+**Đổi ưu tiên 29/12 chiều:** chủ kênh muốn video trước. **Bỏ qua C1 và C2, làm C3 ngay.**
+
 **File này thay cho** `codex-handoff.md` trên nhánh `raphael/quota-lite`. Đề "C1" bên đó (đo điểm nghẽn dựng phim) tạm gác, bán hàng làm trước.
 
 **Vì sao làm hai món này:** đã có hàng và có chỗ nhắn, nhưng 0 người hỏi. Giờ khách phải nhắn Trang rồi chờ mới biết clip của mình ra sao. Cho họ tự gõ tên và thấy ngay thì dễ hỏi hơn. Đây là giả thuyết, chưa có số chứng minh.
