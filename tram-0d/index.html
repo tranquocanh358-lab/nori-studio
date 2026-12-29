@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="ladipage-rules" content="v2">
+<meta name="ladipage-rules" content="v3">
 <title>Trạm 0đ: có cần trả tiền cho trang bán hàng không?</title>
-<meta name="description" content="Trả lời 4 tới 5 câu để biết gói 0đ đã đủ, nên trả gói nào, hay đừng mua. Có phép tính số đơn hòa tiền.">
+<meta name="description" content="Trả lời 4 tới 5 câu để biết gói 0đ có đủ không và ước tính số đơn tăng thêm để bù phí nền tảng.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&display=swap" rel="stylesheet">
 <style>
@@ -50,7 +50,7 @@ form{max-width:520px}.buoc{font-size:16px;font-weight:700;color:#dbe7ff}
 .chon button::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border:solid var(--vang);border-width:3px 3px 0 0;transform:rotate(45deg);margin-right:6px}
 .chon button:focus-visible{outline-offset:-3px}@media(hover:hover){.chon button:hover{background:#fff;color:var(--muc);padding-left:12px}}
 .lui{display:inline-flex;align-items:center;min-height:44px;line-height:1.4;background:none;border:0;padding:8px 0 4px;color:#fff;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-.tien{display:flex;gap:8px;margin:12px 0 2px}.tien input{flex:1;min-width:0;height:56px;padding:6px 14px 2px;border:0;border-radius:4px;background:#fff;color:var(--muc);font-size:22px;font-weight:700}
+.tien{display:flex;gap:8px;margin:12px 0 2px}.tien input{flex:1;min-width:0;height:56px;padding:6px 14px 2px;border:0;border-radius:4px;background:#fff;color:var(--muc);font-size:22px;font-weight:700}.nhap-lai label{display:block;font-size:16px;font-weight:700;margin:12px 0 4px}.nhap-lai input{display:block;width:100%;height:48px;font-size:19px;padding:6px 12px;background:white;color:var(--muc);border:0;border-radius:4px}.nhap-lai .nut{margin-top:12px;width:100%;min-height:48px}
 .kq p{max-width:30em}.kq h2{font-size:clamp(32px,8.8vw,46px);font-weight:900;max-width:13ch;outline:0;margin:6px 0 10px}
 .kq .nut{margin-top:16px}.kq .phai{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:6px}
 
@@ -90,7 +90,7 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
  <p class="ten">Trạm <b>0đ</b></p>
  <div class="mo" id="mo">
   <h1>Tôi có cần trả tiền cho LadiPage không?</h1>
-  <p class="dan">Cho người chạy quảng cáo, bán khóa học, mở sự kiện. Trả lời 4 tới 5 câu, biết ngay gói 0đ đủ chưa, nên trả gói nào, hay đừng mua.</p>
+  <p class="dan">Cho người chạy quảng cáo, bán khóa học, mở sự kiện. Trả lời 4 tới 5 câu, biết gói 0đ có đủ không, và cần thêm bao nhiêu đơn để bù phí gói.</p>
   <a class="nut" href="#dung" id="chay">Kiểm tra gói của tôi</a>
  </div>
  <form id="f" hidden onsubmit="return false"></form>
@@ -111,9 +111,9 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
 <main>
 <section class="k" id="hoa"><div class="w">
  <h2>Bao nhiêu đơn thì hòa tiền gói?</h2>
- <p>Lấy giá gói một năm chia cho tiền quảng cáo bạn đang trả để có một đơn. Trang phải đem về thêm từng ấy đơn, với cùng số tiền quảng cáo, thì gói mới hòa.</p>
- <table class="hoa"><thead><tr><th scope="col">Tiền mỗi đơn</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">30.000đ</th><td><b>112</b> <small>10/tháng</small></td><td><b>180</b> <small>15/tháng</small></td><td><b>240</b> <small>20/tháng</small></td></tr><tr><th scope="row">50.000đ</th><td><b>68</b> <small>6/tháng</small></td><td><b>108</b> <small>9/tháng</small></td><td><b>144</b> <small>12/tháng</small></td></tr><tr><th scope="row">70.000đ</th><td><b>48</b> <small>4/tháng</small></td><td><b>78</b> <small>7/tháng</small></td><td><b>103</b> <small>9/tháng</small></td></tr><tr><th scope="row">100.000đ</th><td><b>34</b> <small>3/tháng</small></td><td><b>54</b> <small>5/tháng</small></td><td><b>72</b> <small>6/tháng</small></td></tr><tr><th scope="row">150.000đ</th><td><b>23</b> <small>2/tháng</small></td><td><b>36</b> <small>3/tháng</small></td><td><b>48</b> <small>4/tháng</small></td></tr><tr><th scope="row">200.000đ</th><td><b>17</b> <small>2/tháng</small></td><td><b>27</b> <small>3/tháng</small></td><td><b>36</b> <small>3/tháng</small></td></tr></tbody></table>
- <p style="margin-top:16px;max-width:38em">Số lớn là đơn thêm mỗi năm, đã làm tròn lên. Đây là phép chia, không phải lời hứa: không trang nào tự đem đơn về.</p>
+ <p>Lấy phí gói một năm chia cho lãi đóng góp của một đơn tăng thêm: giá bán trừ hàng, đóng gói, giao hàng, quảng cáo và các chi phí biến đổi khác. Nếu chỉ biết tiền quảng cáo/đơn (CPA) thì chưa tính được điểm hòa phí. Bảng dưới chỉ tính phí gói, chưa gồm thiết kế, tên miền hay chi phí cố định khác.</p>
+ <table class="hoa"><thead><tr><th scope="col">Lãi mỗi đơn thêm</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">30.000đ</th><td><b>112</b> <small>10/tháng</small></td><td><b>180</b> <small>15/tháng</small></td><td><b>240</b> <small>20/tháng</small></td></tr><tr><th scope="row">50.000đ</th><td><b>68</b> <small>6/tháng</small></td><td><b>108</b> <small>9/tháng</small></td><td><b>144</b> <small>12/tháng</small></td></tr><tr><th scope="row">70.000đ</th><td><b>48</b> <small>4/tháng</small></td><td><b>78</b> <small>7/tháng</small></td><td><b>103</b> <small>9/tháng</small></td></tr><tr><th scope="row">100.000đ</th><td><b>34</b> <small>3/tháng</small></td><td><b>54</b> <small>5/tháng</small></td><td><b>72</b> <small>6/tháng</small></td></tr><tr><th scope="row">150.000đ</th><td><b>23</b> <small>2/tháng</small></td><td><b>36</b> <small>3/tháng</small></td><td><b>48</b> <small>4/tháng</small></td></tr><tr><th scope="row">200.000đ</th><td><b>17</b> <small>2/tháng</small></td><td><b>27</b> <small>3/tháng</small></td><td><b>36</b> <small>3/tháng</small></td></tr></tbody></table>
+ <p style="margin-top:16px;max-width:38em">Số lớn là đơn tăng thêm mỗi năm, làm tròn lên. Số nhỏ là mục tiêu mỗi tháng nếu số đơn đều. Đây là ngưỡng bù phí nền tảng theo giả định, không phải lời hứa tăng đơn hay lợi nhuận.</p>
 </div></section>
 
 <section class="k dung" id="dung"><div class="w">
@@ -121,8 +121,8 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
  <p>Hãng không hoàn phí sau khi nâng cấp, và gói tính theo năm. Rơi vào một trong ba ca này thì giữ tiền lại.</p>
  <ol>
   <li><h3>Khách chốt đơn trong tin nhắn</h3><p>Zalo, Messenger đang ra đơn đều thì thêm một trang là thêm một bước cho khách.</p><a href="?ca=1k-co-khong-nhan">Xem ca này</a></li>
-  <li><h3>Chưa biết một đơn tốn bao nhiêu</h3><p>Không có con số đó thì không tính được gói có đáng tiền không. Đo trước, mua sau.</p><a href="?ca=10k-co-can-sheet-0">Xem ca này</a></li>
-  <li><h3>Lượt xem quá ít so với số đơn cần thêm</h3><p>Phải có thêm hơn 1 đơn trên mỗi 100 lượt xem mới hòa thì khó. Mốc 1 trên 100 là của tụi mình, không phải của hãng.</p><a href="?ca=1k-co-can-email-20000">Xem ca này</a></li>
+  <li><h3>Chưa biết một đơn thêm còn lời bao nhiêu</h3><p>Đo lãi đóng góp sau cả quảng cáo và chi phí biến đổi, không dùng riêng CPA.</p><a href="?v=3&ca=10k-co-can-sheet-0-u">Xem ca này</a></li>
+  <li><h3>Chưa đủ đơn tăng thêm để bù phí</h3><p>Ví dụ Core cần 14 đơn thêm mỗi tháng nếu mỗi đơn còn 20.000đ. Dự kiến chỉ 8 đơn thì chưa đủ; hãy đo thử trước khi nâng cấp.</p><a href="?v=3&ca=1k-co-can-email-20000-8">Xem ca này</a></li>
  </ol>
 </div></section>
 
@@ -131,7 +131,7 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
  <p>Đọc từ <a href="https://ladipage.vn/banggia" rel="noopener" target="_blank">bảng giá của hãng</a> ngày 28/12/2026. Giá có thể đổi, xem lại trước khi trả tiền.</p>
  <table class="gia"><thead><tr><th scope="col">Khác nhau</th><th scope="col">Gói 0đ (Starter)</th><th scope="col">Core</th><th scope="col">Grow</th><th scope="col">Max</th></tr></thead><tbody><tr><th scope="row">Giá một năm</th><td>0đ</td><td>3.360.000đ</td><td>5.400.000đ</td><td>7.200.000đ</td></tr><tr><th scope="row">Lượt xem mỗi tháng</th><td>1.000</td><td>100.000</td><td>500.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Ổ khóa https cho tên miền riêng</th><td>Không</td><td>Có</td><td>Có</td><td>Có</td></tr><tr><th scope="row">Đơn đổ về</th><td>Email</td><td>Email, Google Sheet, Telegram...</td><td>Như Core</td><td>Như Core</td></tr><tr><th scope="row">Số trang</th><td>10</td><td>100</td><td>1.000</td><td>Không giới hạn</td></tr><tr><th scope="row">Số người cùng làm</th><td>1</td><td>1</td><td>3</td><td>5</td></tr></tbody></table>
  <p class="gop" style="margin-top:16px"><b>Grow, 5.400.000đ:</b> như Core, thêm tới 500.000 lượt xem, 1.000 trang, 3 người.<br><b>Max, 7.200.000đ:</b> không giới hạn lượt xem và số trang, 5 người.</p>
- <p style="margin-top:20px;max-width:42em"><b>Cách trạm chọn gói:</b> chỉ dựng thử, dưới 1.000 lượt, đơn về email thì gói 0đ. Chạy quảng cáo, cần https hoặc cần đơn vào Google Sheet thì Core. Trên 100.000 lượt mỗi tháng thì Grow, trên 500.000 thì Max. Sau đó mới xét ba ca đừng mua.</p>
+ <p style="margin-top:20px;max-width:42em"><b>Cách trạm chọn gói:</b> chỉ dựng thử, dưới 1.000 lượt, đơn về email thì gói 0đ. Chạy quảng cáo, cần https hoặc cần đơn vào Google Sheet thì Core. Trên 100.000 lượt mỗi tháng thì Grow, trên 500.000 thì Max. Sau đó xét lãi đóng góp và số đơn dự kiến tăng thêm. Không mua chỉ vì đáp ứng nhu cầu kỹ thuật.</p>
 </div></section>
 
 <section class="k mau" style="padding-top:0"><div class="w">
@@ -153,7 +153,7 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
  <details><summary>Trang này được lợi gì?</summary><p>Bạn mở tài khoản qua nút trên trang rồi sau đó mua gói thì hãng trả tụi mình hoa hồng. Kết quả "đừng mua" không có nút nào để bấm mua, và tụi mình không được gì từ kết quả đó.</p></details>
  <details><summary>Chạy quảng cáo bằng gói 0đ được không?</summary><p>Khó. Điều khoản của hãng không cho dùng tên miền miễn phí để quảng cáo và bán hàng. Gói 0đ gắn được một tên miền riêng nhưng không bật được https, nên trình duyệt có thể báo trang không bảo mật.</p></details>
  <details><summary>Mua rồi không hợp thì sao?</summary><p>Hãng ghi rõ là không hoàn phí sau khi nâng cấp. Trang hỏi đáp của hãng có nhắc bản dùng thử gói Max 14 ngày, không cần thẻ. Thử xong rồi hãy quyết.</p></details>
- <details><summary>Câu trả lời của tôi đi đâu?</summary><p>Không đi đâu cả. Phép tính chạy ngay trên máy bạn. Câu trả lời nằm trên thanh địa chỉ, để bạn lưu lại hoặc gửi kết quả cho người khác xem.</p></details>
+ <details><summary>Câu trả lời của tôi đi đâu?</summary><p>Phép tính chạy ngay trên máy bạn, không gửi form cho tụi mình. Kết quả có thể nằm trong đường dẫn để bạn lưu hoặc chia sẻ; chỉ gửi link khi bạn muốn người nhận thấy những con số đó.</p></details>
  </div>
 </div></section>
 </main>
@@ -177,9 +177,20 @@ function som(a){ // đã đủ để kết luận mà chưa cần câu 5
 }
 function xet(a){
  var s=som(a);if(s)return s;
- var g=goi(a),c=+a[4]||0;if(!c)return{k:'khong',ly:'chua',g:g};
- var nam=Math.ceil(GIA[g]/c),thang=GIA[g]/12/c,r={g:g,c:c,nam:nam,thang:Math.ceil(thang),toi:Math.ceil(TRAN[a[0]]/100)};
- r.k=thang>TRAN[a[0]]/100?'khong':'mua';if(r.k=='khong')r.ly='it';return r}
+ var g=goi(a),c=Number(a[4]);if(!Number.isSafeInteger(c)||c<=0||c>999999999)return{k:'khong',ly:'chua',g:g};
+ var count=a[5]==='u'||a[5]===undefined?null:Number(a[5]),
+     monthly=GIA[g]/12/c, upper=a[0]==='chua'?null:TRAN[a[0]],
+     r={g:g,c:c,nam:Math.ceil(GIA[g]/c),thang:Math.ceil(monthly),them:count,k:'khong'};
+ if(count===null||!Number.isSafeInteger(count)||count<0||count>999999999){r.them=null;r.ly='du-bao';return r}
+ if(upper===null||(Number.isFinite(upper)&&count>upper)){r.ly='luot';return r}
+ if(count*c*12<GIA[g]){r.ly='it';return r}
+ r.k='mua';return r
+}
+function soHopLe(v){
+ v=v.trim();
+ if(!/^(?:\d{1,9}|\d{1,3}(?:\.\d{3}){1,2})$/.test(v))return null;
+ return Number(v.replace(/\./g,''))
+}
 window.TRAM={xet:xet,CAU:CAU};
 function bien(n,t){$('bien').innerHTML='<small>'+n+'</small>'+t}
 function xe(m){document.querySelector('.xe').style.setProperty('--m',m)}
@@ -187,23 +198,28 @@ function mo(i){$('mo').hidden=i!='mo';$('f').hidden=i!='f';$('kq').hidden=i!='kq
 function hoi(){
  var i=A.length,f=$('f'),h;tram.className='tram';mo('f');xe([5,4,3,2,.9][i]);bien('Câu '+(i+1),i<4?'? đồng':'Tính tiền');
  if(i<4){var q=CAU[i];h='<p class="buoc">Câu '+(i+1)+', còn '+(i<3?(3-i)+' tới '+(4-i):'nhiều nhất 1')+' câu nữa</p><h2 class="cau" tabindex="-1">'+q[0]+'</h2>'+(q[1]?'<p class="phu">'+q[1]+'</p>':'')+'<div class="chon">'+q[2].map(function(o){return'<button type="button" data-v="'+o[0]+'">'+o[1]+'</button>'}).join('')+'</div>'}
- else{var ad=A[1]=='co';h='<p class="buoc">Câu cuối</p><h2 class="cau" tabindex="-1">'+(ad?'Mỗi đơn đang tốn bao nhiêu tiền quảng cáo?':'Mỗi đơn, trừ hết chi phí, bạn còn lời bao nhiêu?')+'</h2><p class="phu">'+(ad?'Tổng tiền quảng cáo chia cho số đơn có được.':'Không chạy quảng cáo thì lấy tiền lời để tính.')+'</p><div class="tien"><input id="t" inputmode="numeric" autocomplete="off" aria-label="Số tiền mỗi đơn, tính bằng đồng" placeholder="70.000"><button class="nut" type="button" id="xong">Xem kết quả</button></div><p class="phu" id="loi" role="alert"></p><div class="chon"><button type="button" data-v="0">Tôi chưa biết con số này</button></div>'}
+ else{h='<p class="buoc">Câu cuối</p><h2 class="cau" tabindex="-1">Mỗi đơn tăng thêm còn lời bao nhiêu?</h2><p class="phu">Giá bán trừ tiền hàng, giao hàng, đóng gói, phí thanh toán, quảng cáo và các chi phí biến đổi. Không nhập riêng tiền quảng cáo/đơn.</p><div class="nhap-lai"><label for="t">Lãi đóng góp (đồng/đơn)</label><input id="t" inputmode="numeric" autocomplete="off" placeholder="70.000"><label for="them">Dự kiến thêm bao nhiêu đơn mỗi tháng?</label><input id="them" inputmode="numeric" autocomplete="off" placeholder="Ví dụ 4 (có thể để trống)"><button class="nut" type="button" id="xong">Xem kết quả</button></div><p class="phu" id="loi" role="alert"></p><div class="chon"><button type="button" data-v="0">Tôi chưa biết hoặc không còn lãi</button></div>'}
  f.innerHTML=h+'<button class="lui" type="button">Quay lại</button>';
  f.querySelectorAll('.chon button').forEach(function(x){x.onclick=function(){tiep(x.dataset.v)}});
  f.querySelector('.lui').onclick=function(){if(A.length){A.pop();hoi()}else{mo('mo');xe(6);bien('Phí qua trạm','? đồng');$('chay').focus()}};
- if(i==4){var t=$('t'),g=function(){var v=+t.value.replace(/\D/g,'');if(v<1000){$('loi').textContent='Nhập số tiền từ 1.000đ trở lên, ví dụ 70.000.';t.focus();return}tiep(String(v))};t.oninput=function(){var v=t.value.replace(/\D/g,'').slice(0,9);t.value=v?so(+v):''};t.onkeydown=function(e){if(e.key=='Enter'){e.preventDefault();g()}};$('xong').onclick=g}
+ if(i==4){var t=$('t'),them=$('them'),g=function(){
+  var v=soHopLe(t.value),n=them.value.trim()===''?'u':soHopLe(them.value);
+  if(v===null||v<=0){$('loi').textContent='Nhập lãi dương, ví dụ 70.000đ (chỉ nhập số). Nếu chưa biết hoặc không còn lãi, chọn bên dưới.';t.focus();return}
+  if(n===null){$('loi').textContent='Nhập số đơn nguyên không âm, hoặc để trống nếu chưa biết.';them.focus();return}
+  tiep(String(v),String(n))
+ };[t,them].forEach(function(x){x.onkeydown=function(e){if(e.key=='Enter'){e.preventDefault();g()}}});$('xong').onclick=g}
  f.querySelector('.cau').focus({preventScroll:true});scrollTo(0,0)}
-function tiep(v){A.push(v);if(A.length==4&&som(A)||A.length==5)ra(1);else hoi()}
+function tiep(v,n){A.push(v);if(A.length===5){A.push(n===undefined?'u':n);ra(1)}else if(A.length===4&&som(A))ra(1);else hoi()}
 function ra(sua){
  var r=xet(A),ad=A[1]=='co',g=r.g,p=g&&GIA[g],T,D,P,L=[],nut='';mo('kq');
- if(sua)try{history.replaceState(null,'','?ca='+A.join('-'))}catch(e){}
+ if(sua)try{history.replaceState(null,'','?v=3&ca='+A.join('-'))}catch(e){}
  if(r.k=='0'){tram.className='tram b0';bien('Mời qua','0 đồng');
   T='Gói 0đ là đủ';D='Bạn đang dựng thử, ít lượt xem, đơn về email là được. Chưa có lý do để trả tiền.';nut=['Mở gói 0đ','Link có hoa hồng: tụi mình chỉ có tiền nếu sau này bạn mua gói.'];
   P='<h2>Phép tính của bạn</h2><p class="tinh"><span>0đ</span></p><p>Gói 0đ cho 10 trang và 1.000 lượt xem mỗi tháng. Dùng tới khi chạm một trong ba mốc dưới đây rồi quay lại trạm.</p>';
   L=['Bạn bắt đầu chạy quảng cáo hoặc bán hàng thật trên trang. Hãng không cho dùng tên miền miễn phí để bán hàng, còn tên miền riêng ở gói 0đ thì không có https.','Lượt xem gần 1.000 mỗi tháng. Tụi mình chưa thấy hãng ghi rõ vượt mốc này thì trang ra sao.','Bạn cần đơn tự vào Google Sheet hoặc Telegram.']}
  else if(r.k=='mua'){tram.className='tram';xe(.9);bien('Gói '+g+', một năm',so(p)+'đ');
-  T='Nên trả gói '+g;D=so(p)+'đ một năm. Hòa tiền khi trang đem về thêm '+so(r.nam)+' đơn mỗi năm, tức khoảng '+so(r.thang)+' đơn mỗi tháng.';nut=['Xem gói '+g,'Link có hoa hồng.'];
-  P=tinh(r,p,ad);
+  T='Có thể cân nhắc gói '+g;D='Theo dự kiến '+so(r.them)+' đơn tăng thêm mỗi tháng và lãi '+so(r.c)+'đ/đơn, có thể bù phí gói '+so(p)+'đ/năm. Chưa tính chi phí cố định khác, chưa chứng minh được số đơn đó.';nut=['Xem gói '+g,'Link có hoa hồng. Đo thử trước khi trả phí.'];
+  P=tinh(r,p);
   if(ad)L.push('Bạn chạy quảng cáo: hãng không cho dùng tên miền miễn phí để quảng cáo, và gói 0đ không bật được https cho tên miền riêng.');
   if(A[2]=='can')L.push('Bạn cần https cho tên miền riêng: có từ gói Core.');
   if(A[3]=='sheet')L.push('Đơn tự vào Google Sheet, Telegram: có từ gói Core. Gói 0đ chỉ gửi về email.');
@@ -212,18 +228,33 @@ function ra(sua){
  else{tram.className='tram bk';bien('Quay đầu','Đừng mua');
   if(r.ly=='nhan'){T='Không nên mua';D='Khách đang chốt đơn trong tin nhắn và bạn chưa cần bán trên trang. Một trang lúc này là thêm một bước cho khách.';P='<h2>Vì sao quay đầu</h2><p class="tinh"><span>Giữ lại</span> <span>'+so(GIA.Core)+'đ</span></p><p>Đó là giá gói trả tiền rẻ nhất trong một năm. Gói 0đ bạn cũng chưa cần.</p>';
    L=['Lưu sẵn câu trả lời, bảng giá và ảnh món trong Zalo, Messenger để trả lời nhanh hơn.','Quay lại khi tin nhắn nhiều tới mức trả lời không kịp, hoặc khi bạn muốn khách tự đặt và tự trả tiền.']}
-  if(r.ly=='chua'){T='Chưa nên mua';D='Nhu cầu của bạn thuộc gói '+g+', '+so(p)+'đ một năm. Nhưng chưa biết mỗi đơn '+(ad?'tốn':'lời')+' bao nhiêu thì không ai tính được nó có đáng tiền không.';P='<h2>Phép tính còn thiếu một số</h2><p class="tinh"><span>'+so(p)+'đ</span> <span>÷ ?</span></p><p>Hãng không hoàn phí sau khi nâng cấp, nên tìm con số này trước.</p>';
-   L=[ad?'Lấy tiền quảng cáo 2 tuần gần nhất, chia cho số đơn có được trong 2 tuần đó.':'Lấy giá bán trừ tiền hàng, đóng gói, giao hàng của một đơn.','Chưa có đơn nào thì bán qua tin nhắn trước. Có đơn rồi mới có số để tính.','Muốn sờ thử trước: trang hỏi đáp của hãng có nhắc bản dùng thử gói Max 14 ngày, không cần thẻ.']}
-  if(r.ly=='it'){T='Không nên mua';D='Gói '+g+' cần thêm '+so(r.thang)+' đơn mỗi tháng mới hòa, mà bạn '+(A[0]=='chua'?'chưa có lượt xem nào để dựa vào':'có nhiều nhất '+so(TRAN[A[0]])+' lượt xem')+'. Quá khó.';P=tinh(r,p,ad);
-   L=[(A[0]=='chua'?'Tạm tính 1.000 lượt xem mỗi tháng. ':'')+'Mốc của tụi mình là thêm nhiều nhất 1 đơn trên mỗi 100 lượt, tức '+so(r.toi)+' đơn mỗi tháng. Bạn cần '+so(r.thang)+'.','Mốc này tụi mình tự đặt cho chắc tay, không phải số của hãng.','Có thêm lượt xem, hoặc bán món đáng tiền hơn, thì quay lại tính lần nữa.']}}
+  if(r.ly=='chua'){T='Chưa nên mua';D='Chưa biết mỗi đơn tăng thêm còn lãi bao nhiêu sau chi phí biến đổi, hoặc lãi không dương. Không thể tính bằng riêng tiền quảng cáo.';P='<h2>Phép tính còn thiếu một số</h2><p class="tinh"><span>'+so(p)+'đ</span> <span>÷ ?</span></p><p>Hãng không hoàn phí sau khi nâng cấp. Hãy đo lãi đóng góp trước.</p>';
+   L=['Lấy giá bán trừ tiền hàng, đóng gói, giao hàng, phí thanh toán, quảng cáo và các chi phí biến đổi khác của một đơn tăng thêm.','Nếu lãi không dương thì thêm đơn không giúp bù phí gói.','Chỉ cần dựng thử thì xem giới hạn gói 0đ trước.']}
+  else if(r.ly=='du-bao'||r.ly=='luot'||r.ly=='it'){
+   T='Chưa nên mua';
+   D=r.ly=='du-bao'?'Chưa biết trang có thể đem thêm bao nhiêu đơn, nên chỉ tính được ngưỡng bù phí gói.':r.ly=='luot'?'Chưa có số lượt xem đáng tin, hoặc số đơn dự kiến vượt giới hạn lượt xem đã chọn. Kiểm lại dự kiến trước.':'Dự kiến '+so(r.them)+' đơn tăng thêm mỗi tháng chưa đủ bù phí gói '+g+' theo lãi đã nhập.';
+   P=tinh(r,p);
+   L=['Cần thêm '+so(r.nam)+' đơn/năm; nếu đều mỗi tháng thì ít nhất '+so(r.thang)+' đơn/tháng.','Đo số đơn tăng thêm so với cách bán hiện tại; chỉ trả phí khi có cơ sở dự báo.','Phép tính chỉ tính phí nền tảng; nếu thuê thiết kế, mua tên miền hoặc có chi phí cố định khác, cộng các khoản này khi tính toàn bộ dự án.']
+  }}
  $('kq').innerHTML='<p class="buoc">Kết quả của bạn</p><h2 tabindex="-1">'+T+'</h2><p>'+D+'</p>'+(nut?'<a class="nut" id="mua" href="'+LINK+'" target="_blank" rel="sponsored nofollow noopener">'+nut[0]+'</a><span class="hh">'+nut[1]+'</span>':'')+'<div class="phai"><a class="lui" href="#phieu">Xem lý do</a><button class="lui" type="button" id="lai">Làm lại từ đầu</button></div>';
  $('phep').innerHTML=P+'<ul class="ly">'+L.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul>';
  $('lai').onclick=function(){A=[];try{history.replaceState(null,'',location.pathname)}catch(e){}hoi()};
  if(sua){$('kq').querySelector('h2').focus({preventScroll:true});scrollTo(0,0)}}
-function tinh(r,p,ad){return'<h2>Phép tính của bạn</h2><p class="tinh"><span>'+so(p)+'đ</span> <span>÷ '+so(r.c)+'đ</span> <span class="kq2">= '+so(r.nam)+' đơn mỗi năm</span></p><p>'+(ad?'Với cùng số tiền quảng cáo, trang phải đem về thêm ':'Nhờ có trang, bạn phải bán thêm ')+so(r.nam)+' đơn mỗi năm so với cách bạn đang bán, khoảng '+so(r.thang)+' đơn mỗi tháng, thì gói mới hòa. Ít hơn là lỗ.</p>'}
+function tinh(r,p){return'<h2>Phép tính của bạn</h2><p class="tinh"><span>'+so(p)+'đ</span> <span>÷ '+so(r.c)+'đ lãi/đơn</span> <span class="kq2">= '+so(r.nam)+' đơn mỗi năm</span></p><p>Cần thêm '+so(r.nam)+' đơn/năm, hoặc ít nhất '+so(r.thang)+' đơn/tháng nếu đều, để bù phí gói theo giả định. Phép tính chỉ tính phí nền tảng, chưa gồm thiết kế, tên miền hoặc chi phí cố định khác. Không phải dự báo lợi nhuận hay cam kết thêm đơn.</p>'}
 $('chay').onclick=function(e){e.preventDefault();A=[];hoi()};
-var c=(/[?&]ca=([\w-]+)/.exec(location.search)||[])[1];
-if(c){c=c.split('-');var ok=c.length>3&&c.length<6&&CAU.every(function(q,i){return q[2].some(function(o){return o[0]==c[i]})})&&(c[4]===undefined||/^\d{1,9}$/.test(c[4]));if(ok&&(c.length==5||som(c))){A=c;ra(0)}}
+var params=new URLSearchParams(location.search),c=params.get('ca'),v=params.get('v');
+if(c){
+ c=c.split('-');var firstOK=c.length>=4&&CAU.every(function(q,i){return q[2].some(function(o){return o[0]===c[i]})});
+ if(firstOK){
+  if(c.length===4&&som(c)){A=c;ra(0)}
+  else if(v==='3'&&c.length===6&&/^\d{1,9}$/.test(c[4])&&/^(?:u|\d{1,9})$/.test(c[5])){A=c;ra(0)}
+  else if(v!=='3'&&c.length===5&&/^\d{1,9}$/.test(c[4])){
+   // URL cũ có thể chứa CPA, không tái diễn giải thành lãi.
+   A=c.slice(0,4).concat(['0','u']);ra(0)
+  }
+ }
+}
 })();
 </script>
 </body></html>
+
