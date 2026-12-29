@@ -11,6 +11,8 @@ Video có người nói trước máy thì đọc `hoc-tu-video-nguoi-noi.md` tr
 
 **Cần bản sang, có ảnh chụp màn hình app hoặc web thật** thì dùng `marketing/video-app/src/`: chép `du-an/tet.js` và `chup-tet.js` thành dự án mới, đổi ảnh, chữ, màu, rồi chạy `build.sh`. Xem nhanh từng giây trước khi render.
 
+**Quảng cáo dịch vụ, trang web, công cụ (chủ kênh chọn 29/12/2026): hướng dẫn từng bước "ảo diệu"** ở `marketing/video-app/src/huong-dan/`. Trang thật chạy trong cửa sổ nổi, máy quay phóng vào phóng ra, con trỏ lướt, bấm có tiếng, mỗi bước một thay đổi nhìn thấy được. Đọc `LAM-TIEP.md` trong thư mục đó.
+
 Mẫu chạy được: `marketing/affiliate-ladipage/src/`. Bắt đầu từ bản sao của thư mục đó, đừng viết lại từ đầu.
 
 ## Gu của chủ dự án: Gen Z, chọn đúng một kiểu cho mỗi video
@@ -93,7 +95,8 @@ Chủ dự án yêu cầu: video sau phải xịn hơn video trước. Đổi ch
 | 4 | `clip-02-ba-viec-0d` (đang chờ cảnh quay) | Người thật nói, tách nền, chữ nằm sau đầu, màn hình thật làm bằng chứng | | |
 | 5 | `video-app/tet`, `cafe-en`, `tet-sang`, `tet-lay` | Điện thoại 3D có ánh sáng và bóng thật (WebGL), giấy bay, nhạc tự tổng hợp khớp từng cú chạm | Không có giọng đọc, màn hình phẳng không phản chiếu vật bay | |
 | 6 | `video-3d/tet-lay2` | Nhân vật 3D tay chân cao su, vật lý thật, một cú máy liền, 60 khung/giây, quay chậm | Không có giọng đọc, dựng lâu | |
-| 7 | | Nhân vật nói được, miệng khớp lời | | |
+| 7 | `video-app/go-ten-tiem` | Trang thật trong không gian 3D, chữ bay từ ô nhập lên biển hiệu, độ sâu thật, nhạc dày dần theo từng đèn | Căn nhà là ảnh có độ sâu nên không xoay quá 20 độ | |
+| 8 | | Nhân vật nói được, miệng khớp lời | | |
 
 ## Bắt buộc với video affiliate
 

@@ -10,10 +10,12 @@ Không tự khen. Mỗi món nộp phải có đủ ba thứ, thiếu một là 
 
 | Loại | Mốc phải vượt | Đo bằng |
 |---|---|---|
-| Phim quảng cáo | `marketing/trang-mau/don-nha/phim/23-40.mp4` | Tắt tiếng xem 3 giây đầu có hiểu chuyện gì không; mỗi giây có một thứ thay đổi có lý do; khung bất kỳ dừng lại vẫn đẹp như ảnh; ánh sáng có nguồn thật trong cảnh; không cắt để giấu lỗi |
+| Phim quảng cáo | `marketing/video-app/go-ten-tiem.mp4` (kiểu chủ kênh chọn 29/12: hướng dẫn từng bước, phóng vào phóng ra, con trỏ lướt, tiếng bấm) | Tắt tiếng xem 3 giây đầu có hiểu chuyện gì không; mỗi giây có một thứ thay đổi có lý do; khung bất kỳ dừng lại vẫn đẹp như ảnh; ánh sáng có nguồn thật trong cảnh; không cắt để giấu lỗi |
 | Phim Bé Dê | `de-5phut-30s.mp4`, nhánh `dung-tam/goi-ten` | Năm câu trong `vi-sao-chua-viral.md`; Facebook xem trung bình trên 3 giây, là mốc các tập cũ |
-| Trang cho khách | `mau/don-nha/` trên mạng | 390×844: hiểu bán gì, giá, bấm đâu mà chưa cần cuộn; không tràn ngang; bấm thử hết nút; không câu nào khách chưa nói |
+| Trang cho khách | `marketing/trang-mau/ladipage/thu/` | Một bộ chữ, khoảng cách bội số 8, nút và ô cùng cỡ, không gì nhảy chỗ khi sang bước; 390×844: hiểu bán gì, giá, bấm đâu mà chưa cần cuộn; không tràn ngang; bấm thử hết nút; không câu nào khách chưa nói |
 | Bài đăng | Bài 4 trong `bai-dang.md` | Câu đầu nói đúng một nỗi bực của một nghề; dưới 90 chữ; một lời mời; có nhãn quảng cáo |
+
+**Gu chữ của chủ kênh (29/12):** chê chữ tròn ụ kiểu Paytone One là "lỏ". Trang dùng Be Vietnam Pro, biển hiệu và tên tiệm dùng Phudu. Trước khi nộp, tự soi như một khách khó tính: chữ sát mép, dòng lẻ một từ, hai nút cao thấp khác nhau, chữ xám khó đọc.
 
 Không vượt được mốc thì **giữ bản cũ, không đăng bản mới**. Đăng ít mà tốt vẫn hơn.
 
