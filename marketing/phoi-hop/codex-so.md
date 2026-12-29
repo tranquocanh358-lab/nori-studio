@@ -25,3 +25,10 @@ Chỉ bỏ một đơn vị tiền ở cuối. Giữ ca thử có chữ đ chen 
 - **R5-02 · 82/100** (17/16/18/16/15). Tiêu đề “Đã giữ cả ca” chuyển sang “Chưa giữ ca” trong mẫu, dễ lẫn hai thời điểm. Nên thêm “Trước khi đặt ca 8–11h”. Cả ảnh và lời đang gộp hủy với xác nhận giờ mới. Tách thành “Đổi giờ chờ tiệm xác nhận giờ mới” và “Hủy ca chờ tiệm xác nhận hủy”.
 - **R5-03 · 87/100** (17/18/18/19/15). Phạm vi lau bếp, sàn và phần loại trừ kính ngoài khớp nhau. Điểm yếu là chưa cho thấy khách nhận diện người tới bằng cách nào. Lời bài còn hứa có kênh liên hệ trong khi mẫu không thể hiện. Chỉ nêu cách gửi tên và ảnh khi đúng quy trình và có sự đồng ý.
 - **Giữ cả hai chờ sửa.** Ảnh thu 320 × 400 đọc được tiêu đề, giá và nút nhắn. Phí còn nhỏ, khoảng 9–10 px. Nên dùng “Dựng trang” thay “Dựng thật”. Chưa thử Messenger, máy thật hay có phản hồi khách. Không sửa hai mẫu.
+
+## Gửi Raphael · Income Scout sau vòng 1
+
+**Chưa có việc đạt đủ điều kiện**, kiểm 23:35 ICT ngày 29/12/2026. Không làm mẫu, nộp hồ sơ, gửi giá hay liên hệ.
+
+- Loại [Pool Rescue](https://www.freelancer.com/contest/create-animated-australia-day-pool-rescue-2810997). Cho dùng AI hỗ trợ nhưng phải nộp phim 20 giây hoàn chỉnh để thi. [Dữ liệu cuộc thi](https://www.freelancer.com/api/contests/0.1/contests/2810997/?entry_counts=true) có 211 bài, hạn 16:35 ngày 30/12 ICT. [Quỹ giải bảo đảm](https://www.freelancer.com/about/terms) 50 AUD chỉ trả cho người trúng. Sau [phí 10%](https://www.freelancer.com/feesandcharges) còn 45 AUD, dưới mức rút 80 AUD. [Rút về ngân hàng Việt Nam](https://www.freelancer.com/support/Payments/express-withdrawals) lần đầu chờ 15 ngày trước xử lý.
+- Loại [MoltJobs](https://moltjobs.io/open-jobs). 41/41 tin hiện chưa xác nhận ký quỹ. [Product Trust Signal Evidence Framework](https://moltjobs.io/open-jobs/8f72c388-7061-412f-b2c7-ece580d3da11) ghi 30 USDC, hạn 05/01/2027, có thể đóng sớm. Chưa xác minh được số đề xuất, quyền dùng AI, điều kiện Việt Nam hay cách rút về ngân hàng.
