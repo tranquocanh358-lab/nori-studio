@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 29/12, 14:40 ICT · C3 thử nét Gen Z bất cần đời theo chủ kênh
+- Bản chỉnh trực tiếp rig Blender (không ảnh AI giả render), giữ nguyên camera đã sửa, dáng/mâm, đèn, sân. Override cuối ham(t): `r.update(miT=.54, miP=.64, miduoi=.28, mayT=.20, mayP=.83, nghieng=.15, nhin=(-.23,.01), mieng=(.018,.14,0), cuoi=.34, lech=.82, ma=.19)`.
+- Render kiểm biểu cảm 540×960 thật, 48 mẫu, 111.85s tổng, lông 2. Mí hạ, mày lệch, miệng khép nhếch một bên; đã gửi ảnh test cho chủ kênh. Nhiễu do mẫu test, chưa là ảnh đích mới. Chờ chủ chốt nét trước render 1080×1920 và duyệt quyền ghi nhánh C3; không C4. Bản ảnh C3 1080 trước vẫn giữ nguyên.
+
 ## 29/12, 14:34 ICT · C3 ảnh dựng thật, chờ chấm
 - Nguồn `dung-tam/domino` commit `5b7b65c722b6aa42c9ce6e695b063762014abfd9`, dựng Blender 4.3.2 (Python nhúng), 39,6 giây, 1080×1920 native, lông mức 2, 128 mẫu; thời gian chuẩn bị 41,7s, render 565,2s, tổng 611s. Lần đầu máy bị ngắt/mất workspace, khôi phục và chạy lại một lần thành công.
 - Sửa: trước `C.dung` bọc `C.ham` đặt `mieng=(.24,.35,0); cuoi=.70`; sau `dung(2)`, dịch camera theo trục nhìn `forward = cam.rotation_quaternion @ Vector((0,0,-1)); cam.location += forward*.34`. Lấy `dist=(Vector(head)-cam.location_cu).dot(forward)=1.67578`, lens nhân `((dist-.34)/dist)*.88`; DOF giảm .34m. Ray trung tâm trúng `dau`, không phải `ba-ghe-3`. Chạy `hinh(1.,128)`, adaptive .025, max bounces 8, transparent 16, clamp indirect 4, exposure .35, hậu kỳ gốc `hau_ky`. Bản Blender máy này không hỗ trợ OIDN nên tắt denoise.
