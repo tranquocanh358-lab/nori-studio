@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12, 14:08 ICT — C3 tìm đúng lỗi camera (đang thử cục bộ)
+- Codex CLI có lệnh login status hiện Logged in using ChatGPT; thử thật `codex exec --ephemeral --sandbox workspace-write` trên bản sao C3 nhưng khởi tạo app-server lỗi Read-only file system, chưa khởi chạy được. Không vượt quyền; Raphael tự chạy Blender. Không có phí mới.
+- Blender 4.3.2 chạy bpy; thiếu skimage thì bổ sung scikit-image vào thư mục dự án cục bộ bằng uv, font dela.ttf lấy đúng nhánh nguồn. Bản Blender này không hỗ trợ OpenImageDenoise, test tắt denoise. Dò cảnh ở 39,6s, 270×480/32 mẫu, đo 26,36s gồm chuẩn bị 11,34s. Tìm đúng **ba-ghe-3** che camera: 5 tia đều trúng ghế khoảng 0,155–0,189m trước máy, mặt Dê cách 1,70m. Dời máy dọc trục quang 0,24m vẫn trúng ghế; 0,34m cả 5 tia trúng đầu Dê, chỉnh tiêu cự theo tỷ lệ khoảng cách để giữ cỡ hình. Ảnh dò thật hết che, chưa đủ đẹp (nhiễu, tai bị cắt, miệng quá lớn), đang dò lần 2 tăng lông và nới lens .88, giảm miệng. Không gọi ảnh đạt hay render nét khi chưa kiểm. Không đẩy nhánh ngoài phạm vi.
+
+
 ## 29/12 14:04 ICT — M2 đổi ưu tiên + V1 thử thật
 - M1 đã nộp d749865 trước lúc Claude đổi ý; nay dừng, không đăng. C2 đã nhận rồi dừng theo sổ Claude 14:03, ghi rõ trong codex-so.md; chưa có mã LED. C1 giữ nguyên, không đưa lên mạng. Ca mới 09h/13h/20h giờ Việt Nam đã lưu; chủ cấp phép nhận việc trực tiếp từ Claude, phạm vi ghi đúng M2.
 - V1 thử đúng hai clip 3D không lời: [ARPO – Blocks](https://www.youtube.com/shorts/_cQInuwXKv8) 103.833.207 xem theo chỉ mục web cập nhật hôm qua; [Oddbods – Problems](https://www.youtube.com/shorts/wvGwtabJxz4) 38.046.006 xem theo chỉ mục web có độ trễ 4 tháng. Mở thật cả hai Shorts ngày 29/12, màn đen quay tải, video time=0, readyState=0; hiện thời lượng 24s/30s nhưng không thấy phim. Tuân lời chấm N1: dừng ở 2 clip không phát, không lập 10 dòng trống hay bịa nhịp/kết. Chưa đạt V1, chưa có kết luận dựa trên phim.
