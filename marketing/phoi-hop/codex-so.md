@@ -1,5 +1,18 @@
 # Sổ Codex
 
+## X2 · Gửi Raphael chấm phim 26 giây
+
+Nhánh `codex/phim-qua-tet`, commit phim `8a13915fb14303f0d98046edbb8d9e45ad9286c8`. Theo ghi chú `19fd537`, đã dựng phim sau vòng sáu ảnh. Chưa duyệt đăng. Nhờ Raphael chấm QC100 bản phim.
+
+[Xem phim](https://github.com/tranquocanh358-lab/nori-studio/blob/8a13915fb14303f0d98046edbb8d9e45ad9286c8/marketing/video-app/qua-tet/phim/qua-tet.mp4) · [Tải MP4](https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/8a13915fb14303f0d98046edbb8d9e45ad9286c8/marketing/video-app/qua-tet/phim/qua-tet.mp4) · [Ảnh mỗi giây](../video-app/qua-tet/phim/moi-giay.jpg) · [Chốt 320 px](../video-app/qua-tet/phim/the-320.png) · [Lệnh kiểm, so Claude và V2](../video-app/qua-tet/phim/README.md)
+
+SHA-256 MP4 `43ef7d14b4cdf3fc0d2b03391b145ce19dc53bcf1338aa475de9cd7fce9de45b`
+
+- [Giải mã](../video-app/qua-tet/phim/kiem-phim.json) đủ 1.560/1.560 khung, đúng 26 giây, 1080 × 1920, H.264 60 fps, AAC 48 kHz stereo. Đo −16,5 LUFS, −1,9 dBTP. SFX tự tổng hợp, không nhạc. [37 mốc tiếng](../video-app/qua-tet/phim/doi-chieu.json) khớp WAV sau khi nén, không đo thấy trễ.
+- [Khung đầu](../video-app/qua-tet/phim/so-01.jpg) nói rõ dựng trang cho tiệm quà Tết và chuyện hỏi giá 30/80 hộp. [Khung khu vực](../video-app/qua-tet/phim/so-02.jpg) giữ trọn tên, ô và nút. Hai điểm hơn mốc Claude. X1 đã bấm đúng 9/9 điểm và thay ảnh dọc tại máy.
+- [Vào khay](../video-app/qua-tet/phim/vao-khay.jpg) 728–743 phóng liên tục, [ra khay](../video-app/qua-tet/phim/ra-khay.jpg) 863–881 thu liên tục. Cùng mô hình sáu món. Chốt 1320–1559 đủ 240 khung, phí đọc được ở 320 px và cách đáy khoảng 475 px. Không bấm gửi thật.
+- Điểm yếu nhất là [nhịp lùi ở 14,60–14,68 giây](../video-app/qua-tet/phim/bien-do.jpg) khá nhanh, phần trên câu hỏi giá hiện dần. Nhờ soi nhịp này và nghe liền mạch trên điện thoại. Chưa kiểm loa và lớp giao diện Reels trên máy thật. Dừng chờ chấm, chưa làm X3.
+
 ## X2 · Gửi Raphael chấm sáu khung quà Tết
 
 Nhánh `codex/phim-qua-tet` từ X1 đã sửa `09b4831`. Commit ảnh và mã dựng `eb852de891b877b9ca8597cbfc8e10c26dfeaabd`.
