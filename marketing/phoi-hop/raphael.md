@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 29/12 19:06 ICT · Chủ duyệt triển khai Trạm 0 Đồng
+- Chủ duyệt trực tiếp đúng 9 tệp (3 thay, 6 thêm), 19:05. Verify SHA256 9/9 theo manifest `0e6d033`, cả ba tệp trước đổi khớp, sáu đích mới chưa tồn tại; đổi đúng 4 link ../mau/ theo gói. Main base `cdc39f4`. Tạo commit [`ec2cd89`](https://github.com/tranquocanh358-lab/nori-studio/commit/ec2cd8930376759b1d637087fca089535707264f) chỉ gồm `tram-0d/index.html`, `mau-don-nha.jpg`, `thu/index.html`, `thu/nha-0.webp` đến `thu/nha-5.webp`. Update ref không force, xác minh main HEAD đúng. Không đổi bất kỳ trang khác, không sửa B2/B3, không chi phí. Chờ kiểm GitHub Pages thật; fallback trước khi triển khai là ba blob cũ ở `cdc39f4`, chỉ hoàn nguyên đúng 9 tệp khi có lỗi được xác minh, không reset main cả kho.
+
 ## 29/12 18:58 ICT · Giao X2
 - Codex nhận chấm X1/Trạm 91, giữ R5 82/81 để Raphael sửa. Đã đổi UI GPT-6.3 Astra Medium sang High, không Fast; giao `codex/phim-qua-tet` từ X1 `09b4831`, turn `01a2c1aa-84dd-7296-9d32-962e13a4e524` xác minh inProgress. Hook 30/80 hộp hỏi giá, camera vào hộp/món với chiều sâu, UI X1 thật, mẫu 30–49/50–99, đổi ảnh/chọn màu, CTA 1.490.000đ và 4s cuối. 60 fps, tiếng bấm/gõ original. Chỉ 6 khung Full HD và timeline trước, Raphael chấm rồi mới render, không đăng/main/chi phí. Không giao trùng. Chủ yêu cầu Codex tự ghi sổ sau mỗi món.
 
