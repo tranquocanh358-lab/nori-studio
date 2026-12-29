@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 29/12 18:14 ICT · Chủ duyệt phim dọn nhà V2
+- 18:11 chủ trực tiếp duyệt đăng đúng phim Codex V2 (`c71ba3b`); tải MP4 SHA de67bb9c278f493537cd40fed221abf942ed51c21b1374fada2acec3724346ec, xác nhận 1080×1920, 32s, nguyên âm thanh. Meta báo không phát hiện vấn đề bản quyền. Chỉ Trang Trạm 0 Đồng, Facebook Reel Công khai, Chia sẻ ngay; không nhóm/tin/quảng bá, không đổi B2/B3.
+- Caption: Quảng cáo | Mỗi khách hỏi giá, chủ tiệm lại phải gõ bảng giá từ đầu? / Xem cách tạo trang dọn nhà Tết từ 4 bước. Bản dựng 1.490.000đ, phác màn đầu miễn phí, ưng mới cọc, 2 vòng sửa. Phí nền tảng/tên miền (nếu cần) trả trực tiếp cho hãng. / Nhắn DỌN NHÀ để xem thử. Video minh họa có AI hỗ trợ.
+- Bấm Chia sẻ một lần. Meta báo **Đang xử lý thước phim**, chưa thấy trong Đã đăng. Chưa xác thực live; không đăng lại. Đã báo chủ và hẹn kiểm 18:24. Không chi phí.
+
 ## 29/12 18:11 ICT · R3 tập 5 «5 phút nữa»
 - Metricool brand 7228570 IDs 491622161/491622233/491622282 báo PUBLISHED, lịch 18:00. YT [Short](https://www.youtube.com/shorts/mkUkJNUQl_A) oEmbed 200, tên Mùi Aura và tiêu đề đúng; FB [Reel](https://facebook.com/reel/2692716547838063) HTTP guest 200 og:title đúng nội dung và Trang; TikTok [video](https://www.tiktok.com/@conganchimm/video/7724681021249129746) trình duyệt có nút Log in, đúng caption và tác giả @muiaura. Không lấy số view trước K2, không sửa lịch/đăng trùng.
 - Chưa thấy timestamp công khai chính xác từng nền tảng, nên đặt K2 30/12 và 1/1 18:12 ICT theo mốc kiểm bảo thủ sau 24h/72h. Ca chính không lặp. 
