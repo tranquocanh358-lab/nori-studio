@@ -111,10 +111,12 @@ def run(browser, width, height, original=False):
         expect(loc('#bo-anh')).to_be_hidden()
         original_src = loc('.nha img').get_attribute('src')
         choose()
+        expect(loc('#nhac-anh')).to_be_visible()
         inspect_crop(shot('anh'))
         loc('#bo-anh').tap()
         expect(loc('#bo-anh')).to_be_hidden()
         expect(loc('.nha img')).to_have_attribute('src', original_src)
+        expect(loc('#nhac-anh')).to_be_hidden()
         shot('bo')
     loc('#ten').fill('Gánh Chạp')
     positions = [measure(page)]

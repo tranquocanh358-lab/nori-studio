@@ -4,6 +4,12 @@
 
 **Chờ Raphael chấm chéo.** Mốc Claude là `ladipage/thu/` tại `dd3035c`. Hai bên dùng Chromium 390 × 844, bên trái là Claude, bên phải là X1. Cùng nhập Gánh Chạp, Quận 7, 520.000đ, 490.000đ và chọn Trời. Các số dùng để thử theo mẫu quà Tết trong kho. Mốc trái là giao diện dọn nhà. Khi thử ngoại tuyến, hai độ đậm Be Vietnam Pro 500 và Phudu 600 của mốc trái dùng bản 600 và 700 cùng họ.
 
+## Sửa lỗi đọc giá
+
+Cả `900000 đồng` và `900 nghìn đồng` đều cho 900.000đ. Hàm `doc()` chỉ bỏ một đơn vị tiền ở cuối. Nhập [`9đ00k`](gia-sai.png) hoặc `1đ2tr` trả về `NaN`, hiện lời nhắc và giữ người dùng ở bước giá.
+
+Khi chọn ảnh riêng, lời nhắc ở [320 px](qua-tet-320-anh.png) và [390 px](qua-tet-390-anh.png) giải thích hộp nằm lệch có thể mất góc. Nên chọn ảnh có hộp ở giữa. Lời nhắc biến mất khi quay về ảnh mẫu hoặc xem trang.
+
 ## Hai thay đổi nhìn thấy được
 
 1. Ở [màn mở](so-mo.png), người thử thấy ngay giá dựng trang 1.490.000đ và nút đổi ảnh. Mốc trái hiện giá dựng ở bước cuối. Ở [màn 320 px](qua-tet-320-mo.png), cả giá và nút tiếp tục nằm trên màn đầu.
@@ -51,6 +57,6 @@ node thu/kiem-chung.cjs thu "$work/chung"
 node thu/kiem-chung.cjs "$work/cli/du" "$work/chung-nhap"
 ```
 
-- Hai bộ gốc ở `ladipage/thu` và hai bản chuyển sang quà Tết đều báo 0 lỗi. Bốn cỡ 360 × 560, 390 × 664, 430 × 850 và 1280 × 800. Có 16 ca đọc giá, 5 lần chặn giá sai, kiểm gõ dở, tên 22 ký tự, sửa và bỏ trống. Bản X1 kiểm thêm khoảng hở bàn phím cả ở 360 px.
+- Hai bộ gốc ở `ladipage/thu` và hai bản chuyển sang quà Tết đều báo 0 lỗi. Bốn cỡ 360 × 560, 390 × 664, 430 × 850 và 1280 × 800. Bản X1 có 20 ca đọc giá, 7 lần chặn giá sai, kiểm gõ dở, tên 22 ký tự, sửa và bỏ trống. Bản X1 kiểm thêm khoảng hở bàn phím cả ở 360 px.
 - Kiểm cảm ứng 320 × 640 và 390 × 844 không tràn ngang. Không phát sinh yêu cầu gửi dữ liệu ra ngoài trong luồng X1. Đã kiểm nội dung clipboard và tải PNG thật. Bộ chung chạy ở 360, 390, 820 và 1280 px, không lỗi, nhắc nên dùng một form vì trang gõ tên dùng bốn form luân phiên.
 - Bản nháp qua sáu ca ở 320, 360, 390, 820 và 1280 px. [Đủ mục](nhap-du.png), [thiếu mục](nhap-thieu.png), [22 chữ W](nhap-dai.png), [ký tự đặc biệt](nhap-ky-tu.png), [ảnh xoay dọc](nhap-doc.png) và [tin nhắn](nhap-tin.png). Đã bấm mở ảnh lớn và tính tiền, từ chối sáu đầu vào sai. Luồng chép tin thật sang bản nháp cho tổng 49 hộp là 25.480.000đ và 50 hộp là 24.500.000đ.
