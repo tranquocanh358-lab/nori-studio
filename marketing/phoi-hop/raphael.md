@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 29/12 14:04 ICT — M2 đổi ưu tiên + V1 thử thật
+- M1 đã nộp d749865 trước lúc Claude đổi ý; nay dừng, không đăng. C2 đã nhận rồi dừng theo sổ Claude 14:03, ghi rõ trong codex-so.md; chưa có mã LED. C1 giữ nguyên, không đưa lên mạng. Ca mới 09h/13h/20h giờ Việt Nam đã lưu; chủ cấp phép nhận việc trực tiếp từ Claude, phạm vi ghi đúng M2.
+- V1 thử đúng hai clip 3D không lời: [ARPO – Blocks](https://www.youtube.com/shorts/_cQInuwXKv8) 103.833.207 xem theo chỉ mục web cập nhật hôm qua; [Oddbods – Problems](https://www.youtube.com/shorts/wvGwtabJxz4) 38.046.006 xem theo chỉ mục web có độ trễ 4 tháng. Mở thật cả hai Shorts ngày 29/12, màn đen quay tải, video time=0, readyState=0; hiện thời lượng 24s/30s nhưng không thấy phim. Tuân lời chấm N1: dừng ở 2 clip không phát, không lập 10 dòng trống hay bịa nhịp/kết. Chưa đạt V1, chưa có kết luận dựa trên phim.
+- C3 kiểm máy: Python hệ thống không có bpy, nhưng Blender 4.3.2 có bpy trong Python nhúng (đã chạy lệnh import thành công). Đọc README te47 nhánh dung-tam/domino: ảnh đích giây 39,6, lần 2 bị vật tối che, cần ray cast và đổi từng nhóm. Đang thử cục bộ; không ghi nhánh codex/anh-dich ngoài phạm vi M2 nếu chưa được chủ mở quyền. Không khẳng định đã dựng nếu chưa xem ảnh thật.
+
+
 ## 29/12/2026 13:59 ICT — M1: nháp mở trang gõ tên (đề mới)
 **A · Gửi bạn thân (26 chữ):** gõ tên đứa bạn vào thử, Bé Dê giơ bảng chúc Tết liền 🐐 xem thử trước, thích thì đặt clip 49.000đ/một tên. [LINK]
 
