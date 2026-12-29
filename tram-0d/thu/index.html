@@ -12,7 +12,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font:18px/1.5 "Reddit Sans",Arial,sans-serif;color:var(--dam);background:var(--nen);transition:background-color .45s}
 h1,h2,.so,.logo{font-family:"Paytone One","Reddit Sans",sans-serif;font-weight:400;line-height:1.15}
-button,input{font:inherit;color:inherit}
+button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid #1257c9;outline-offset:3px}
 [hidden]{display:none!important}
 
@@ -36,6 +36,7 @@ button,input{font:inherit;color:inherit}
 .bao{font-size:16px;margin-top:10px}
 .xong .hang .nut{flex:1}
 .nut.phu{background:#fff}.nut.phu:hover{background:#e8ebf2}
+.chuyen{margin-top:12px;padding-top:12px;border-top:1px solid #ffffff55}.chuyen label{font-size:16px}.chuyen textarea{display:block;width:100%;height:108px;margin-top:6px;padding:10px 12px;background:#fff;color:var(--tr);border:0;border-radius:10px;font-size:16px;resize:vertical}.chuyen a{display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:8px;height:48px}.hoi:has(.chuyen:not([hidden])){max-height:72vh;overflow:auto}.demo-note{font-size:14px;font-weight:700;text-align:center;margin:6px 20px;color:var(--dam)}.the .demo-note{margin:8px 0 0;font-size:14px}
 
 /* trang của khách */
 .trang{max-width:560px;margin:0 auto;overflow:hidden}
@@ -69,17 +70,17 @@ h2{font-size:31px;text-wrap:balance}
  <form data-b="1" hidden><label for="khu">Bạn nhận dọn ở đâu?</label><div class="hang"><input id="khu" maxlength="16" placeholder="Ví dụ: Quận 7" enterkeyhint="next"><button class="nut">Tiếp</button></div><div class="chan"><button type="button" class="lui">Quay lại</button></div></form>
  <form data-b="2" hidden><p class="cau">Giá rẻ nhất bạn nhận là bao nhiêu?</p><div class="hai-gia"><label for="g1">Căn hộ, từ<input id="g1" inputmode="numeric" placeholder="1.200.000"></label><label for="g2">Nhà 2 tầng, từ<input id="g2" inputmode="numeric" placeholder="2.400.000"></label></div><p class="bao" id="loigia" role="alert" hidden></p><div class="chan"><button type="button" class="lui">Quay lại</button><button class="nut">Tiếp</button></div></form>
  <form data-b="3" hidden><p class="cau">Chọn màu cho tiệm</p><div class="mau"></div><div class="chan"><button type="button" class="lui">Quay lại</button><button class="nut">Xem trang</button></div></form>
- <form data-b="4" class="xong" hidden><p class="cau" id="cauxong"></p><div class="hang"><button type="button" class="nut" id="nhan">Nhờ dựng thật</button><button type="button" class="nut phu" id="luu">Lưu ảnh</button></div><p class="bao" id="bao" role="status">1.490.000đ một trang. Xem bản nháp, ưng rồi mới cọc.</p><div class="chan" style="margin-top:0"><button type="button" class="lui">Sửa lại</button></div></form>
+ <form data-b="4" class="xong" hidden><p class="cau" id="cauxong"></p><div class="hang"><button type="button" class="nut" id="nhan">Nhờ dựng thật</button><button type="button" class="nut phu" id="luu">Lưu ảnh</button></div><p class="bao" id="bao" role="status">1.490.000đ một trang. Xem bản nháp, ưng rồi mới cọc.</p><div class="chuyen" id="chuyen" hidden><label for="brief">Thông tin để gửi cho Trạm 0 Đồng</label><textarea id="brief" readonly rows="4"></textarea><a class="nut" href="https://m.me/61597821166282" target="_blank" rel="noopener noreferrer">Mở Messenger của Trạm</a><p class="bao">Có thể chọn và sao chép nội dung bên trên. Dán rồi tự gửi cho Trang.</p></div><div class="chan" style="margin-top:0"><button type="button" class="lui">Sửa lại</button></div></form>
 </div>
 
 <main class="trang" aria-label="Trang xem thử">
  <div class="dau"><span class="logo" id="v-ten"></span><span id="v-khu"></span></div>
  <h1>Nhà sạch đón Tết,<br>giá rõ từ đầu</h1>
  <p class="loi" id="v-loi"></p>
- <span class="dat">Đặt lịch dọn nhà</span>
+ <span class="dat">Đặt lịch dọn nhà</span><p class="demo-note">Nút minh họa · chưa nhận lịch thật</p>
  <img class="nha" src="nha.webp" width="1200" height="1051" alt="Hình dựng căn nhà ống hai tầng cắt lớp, thấy từng phòng">
  <section id="s-gia"><h2>Bảng giá</h2><div class="bang"><div><span>Căn hộ, từ</span><span class="so" id="v-g1"></span></div><div><span>Nhà 2 tầng, từ</span><span class="so" id="v-g2"></span></div></div></section>
- <section class="o"><h2>Để lại số, tụi mình gọi lại</h2><div class="the"><p>Tên bạn</p><span>Khách gõ ở đây</span><p>Số điện thoại</p><span>Khách gõ ở đây</span><b class="dat">Đặt lịch dọn nhà</b></div></section>
+ <section class="o"><h2>Để lại số, tụi mình gọi lại</h2><div class="the"><p>Tên bạn</p><span>Khách gõ ở đây</span><p>Số điện thoại</p><span>Khách gõ ở đây</span><b class="dat">Đặt lịch dọn nhà</b><p class="demo-note">Ô nhận lịch mẫu, không nhập hoặc gửi thông tin khách.</p></div></section>
 </main>
 
 <footer class="that"><h2>Bản thật có gì thêm</h2>
@@ -90,7 +91,23 @@ h2{font-size:31px;text-wrap:balance}
 <script>
 const $=i=>document.getElementById(i),F=[...document.querySelectorAll('form')],MAU={vang:['Vàng','#F7C643','#2B1916','#CB1F34'],xanh:['Lá','#BFE3D6','#10312A','#0E6B52'],troi:['Trời','#BBDDF2','#10283A','#0F5C96'],hong:['Hồng','#F8C9C4','#3A1418','#B3233F']};
 let b=0,mau='vang';
-const so=i=>+$(i).value.replace(/\D/g,''),tien=n=>n.toLocaleString('vi-VN').replace(/,/g,'.')+'đ',sach=s=>s.replace(/\s+/g,' ').trim();
+function phanGia(raw){
+ const v=raw.trim();
+ if(v==='')return {kind:'blank',n:0};
+ if(!/^(?:\d{1,9}|\d{1,3}(?:\.\d{3}){1,2})$/.test(v))return {kind:'syntax',n:0};
+ const n=Number(v.replace(/\./g,''));
+ if(!Number.isSafeInteger(n)||n<50000||n>99999999)return {kind:'range',n:0};
+ return {kind:'valid',n};
+}
+const so=i=>phanGia($(i).value).n,tien=n=>n.toLocaleString('vi-VN').replace(/,/g,'.')+'đ',sach=s=>s.replace(/\s+/g,' ').trim();
+function kiemGia(khiTiep){
+ const ids=['g1','g2'],bad=ids.find(i=>{const p=phanGia($(i).value);return p.kind==='syntax'||(khiTiep&&p.kind==='range')});
+ const l=$('loigia');
+ ids.forEach(i=>{const p=phanGia($(i).value);$(i).setAttribute('aria-invalid',String(p.kind==='syntax'||(khiTiep&&p.kind==='range')))});
+ l.hidden=!bad;
+ if(bad){l.textContent=phanGia($(bad).value).kind==='syntax'?'Chỉ nhập số tiền nguyên, ví dụ 1.200.000; không dùng số âm, dấu phẩy hoặc chữ.':'Giá từ 50.000đ đến 99.999.999đ, hoặc để trống. Ví dụ 1.200.000.';if(khiTiep)$(bad).focus();return false}
+ return true
+}
 function nay(e){e.classList.remove('moi');void e.offsetWidth;e.classList.add('moi')}
 function ve(){
  const t=sach($('ten').value),k=sach($('khu').value),a=so('g1'),c=so('g2');
@@ -103,20 +120,29 @@ function ve(){
  const [,n,d,r]=MAU[mau],R=document.documentElement.style;R.setProperty('--nen',n);R.setProperty('--dam',d);R.setProperty('--do',r);
  document.querySelectorAll('.mau button').forEach(x=>x.setAttribute('aria-pressed',x.value===mau));
 }
-function toi(n){b=Math.max(0,Math.min(4,n));F.forEach((f,i)=>f.hidden=i!==b);ve();
+function toi(n){b=Math.max(0,Math.min(4,n));F.forEach((f,i)=>f.hidden=i!==b);$('chuyen').hidden=true;$('brief').value='';$('bao').textContent='1.490.000đ một trang. Xem bản nháp, ưng rồi mới cọc.';ve();
  if(b===4)$('cauxong').textContent='Trang của '+(sach($('ten').value)||'tiệm bạn')+' đây';
  const e=F[b].querySelector('input');if(e)e.focus({preventScroll:true});window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});nay(document.querySelector('.trang'))}
 for(const k in MAU){const x=document.createElement('button');x.type='button';x.value=k;x.textContent=MAU[k][0];x.style.background=MAU[k][1];x.onclick=()=>{mau=k;ve()};document.querySelector('.mau').append(x)}
 F.forEach((f,i)=>f.onsubmit=v=>{v.preventDefault();
  if(i===0&&!sach($('ten').value))return $('ten').focus();
- if(i===2){const x=[so('g1'),so('g2')].filter(Boolean),l=$('loigia');l.hidden=!x.some(n=>n<50000||n>99999999);if(!l.hidden){l.textContent='Giá này trông lạ, bạn gõ đủ số 0 nha. Ví dụ 1.200.000.';return}}
+ if(i===2&&!kiemGia(true))return;
  if(i<4)toi(i+1)});
 document.querySelectorAll('.lui').forEach(x=>x.onclick=()=>toi(b===4?0:b-1));
 ['ten','khu'].forEach(i=>$(i).oninput=ve);
-['g1','g2'].forEach(i=>$(i).oninput=()=>{const e=$(i),n=so(i);e.value=n?tien(Math.min(n,999999999)).slice(0,-1):'';$('loigia').hidden=true;ve()});
+['g1','g2'].forEach(i=>{const e=$(i);e.oninput=()=>{kiemGia(false);ve()};e.onblur=()=>{const p=phanGia(e.value);if(p.kind==='valid')e.value=tien(p.n).slice(0,-1);ve()}});
+
 function tin(){const a=so('g1'),c=so('g2');return ['Dựng trang này cho mình nha','Tên: '+sach($('ten').value),sach($('khu').value)&&'Khu: '+sach($('khu').value),a&&'Căn hộ từ: '+tien(a),c&&'Nhà 2 tầng từ: '+tien(c),'Màu: '+MAU[mau][0]].filter(Boolean).join('\n')}
-$('nhan').onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(tin());ok=true}catch(e){const t=document.createElement('textarea');t.value=tin();document.body.append(t);t.select();try{ok=document.execCommand('copy')}catch(e){}t.remove()}
- $('bao').textContent=ok?'Đã chép thông tin tiệm. Vào khung chat, dán rồi bấm gửi.':'Vào khung chat, nhắn tên tiệm và giá của bạn.';setTimeout(()=>location.href='https://m.me/61597821166282',ok?1100:1600)};
+$('nhan').onclick=async()=>{
+ if(!kiemGia(true)){toi(2);kiemGia(true);return}
+ const t=$('brief');t.value=tin();$('chuyen').hidden=false;
+ let ok=false;
+ try{await navigator.clipboard.writeText(t.value);ok=true}catch(e){
+  try{t.focus();t.select();ok=document.execCommand('copy')===true}catch(e){ok=false}
+ }
+ $('bao').textContent=ok?'Đã chép thông tin tiệm. Bấm Mở Messenger, dán rồi tự gửi.':'Chưa chép được tự động. Chọn sao chép thông tin bên dưới, rồi bấm Mở Messenger.';
+ if(!ok){t.focus();t.select()}
+};
 async function anh(){await document.fonts.ready;const c=document.createElement('canvas'),W=c.width=1080,H=c.height=1920,x=c.getContext('2d'),[,n,d,r]=MAU[mau],P='"Paytone One"',R='"Reddit Sans"';
  x.fillStyle=n;x.fillRect(0,0,W,H);const vua=(s,f,z,w)=>{do x.font=`${z--}px ${f}`;while(x.measureText(s).width>w);};
  x.fillStyle=r;vua($('v-ten').textContent,P,82,960);x.fillText($('v-ten').textContent,60,190);x.fillStyle=d;x.font=`500 44px ${R}`;x.fillText($('v-khu').textContent,60,262);
