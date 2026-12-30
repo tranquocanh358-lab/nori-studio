@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 30/12 22:34 ICT — Link hồ sơ YouTube đã duyệt và lưu
+- Quốc Anh chọn duyệt link YouTube cụ thể. Đúng kênh @muiaura.3d, ID UCznRY0mmLh3LEQAacJOCB8Q: YouTube Studio > Tùy chỉnh > Hồ sơ > Đường liên kết, thêm đúng nhãn Shopee - Tiếp thị liên kết và link đã tạo của cây lăn bụi, bấm Xuất bản sau duyệt. UI xác nhận “Đã lưu mọi thay đổi” và nút Xuất bản vô hiệu hóa; không sửa hồ sơ khác. Không click link affiliate để tránh làm nhiễu số. Không đăng quảng cáo. CTA Shorts chỉ dẫn liên kết hồ sơ, FB Reel caption link đúng sau khi QC và duyệt phim.
+
 ## 30/12 22:23 ICT — Xưởng phim Mùi Aura (lệnh chủ, không recut)
 - Chủ yêu cầu phim mới tốt hơn đã đăng, xây xưởng thật với Codex. Đã đọc CACH-LAM, NGHE-PHIM, SIEU-CHUYEN-DONG, ban-giao và wrapper goi/dung/kiem-het. Tạo nhánh riêng [raphael/xuong-phim](https://github.com/tranquocanh358-lab/nori-studio/tree/raphael/xuong-phim/marketing/video-3d/xuong-phim); commit cuối 52ae69f0b0914dfe4b4c1cb8f8c6f1d2b106ffc1. Có dây chuyền 7 cổng, mẫu review JSON, chương trình inspect/gate (không đăng), 9 unit test RED rồi GREEN 9/9 thực tế. Chưa phải bản studio đã tích hợp render tự động; Codex sẽ tích hợp.
 - Benchmark phim nguồn Claude de-5phut-30s (dung-tam/goi-ten) tải từ repo, SHA 4409518e41690cbe378d3017af0cc922585ef4e643330293952ec6cf0829f814, 1080×1920/60fps, 1800 frame/30s, -14.5 LUFS/-2.8 dBTP, full decode PASS, không blackdetect/freeze warning. Đó là sàn kỹ thuật, không tự chấm hay bằng chất lượng điện ảnh.
