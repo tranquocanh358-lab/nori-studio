@@ -1,0 +1,31 @@
+name: Quote Compare smoke
+on:
+  push:
+    branches: [raphael/quote-compare-3112]
+    paths:
+      - '.github/workflows/raphael-quote-compare.yml'
+      - 'marketing/phoi-hop/quote-compare/**'
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout source only
+        run: |
+          set -euo pipefail
+          git init src
+          cd src
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git sparse-checkout init --cone
+          git sparse-checkout set marketing/phoi-hop/quote-compare
+          git fetch --depth=1 --filter=blob:none origin "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+      - name: Test comparator and run fictional quotes
+        working-directory: src/marketing/phoi-hop/quote-compare
+        run: |
+          set -euo pipefail
+          python3 -B -m unittest -v test_compare.py
+          python3 -B compare.py demo.csv /tmp/quote-result.csv
+          cat /tmp/quote-result.csv
