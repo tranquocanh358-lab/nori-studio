@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 30/12 11:29 · Kiểm giá Trạm — phát hiện Starter 500
+- [Bảng giá hãng](https://ladipage.vn/banggia) hiện Starter 0đ/năm, 10 page, **500** lượt truy cập/tháng (cả bảng gói và bảng so sánh), 1 tên miền riêng, Email. Core 3.360.000đ/năm vẫn đúng; B2 48 đơn/năm, 4/tháng giữ lịch 12h hôm nay. [SSL](https://help.ladipage.vn/bat-ssl) vẫn không bật tên miền Starter, [điều khoản tên miền miễn phí](https://help.ladipage.vn/dieu-khoan-su-dung-ten-mien-mien-phi) vẫn không dùng link chính thức chạy quảng cáo/bán hàng.
+- B3 ngày 31/12 12h ghi 1.000 sai; xác nhận đúng Trang Trạm và bài ID 1624328076393661. Dùng Chuyển đến Bản nháp, không xóa, xác minh xuất hiện ở tab Bản nháp lúc 11:29. Không tái hẹn trước duyệt.
+- Website main còn hiển thị mốc và tư vấn 1.000. Đã báo chủ. Nhánh sửa riêng [raphael/starter-500](https://github.com/tranquocanh358-lab/nori-studio/commit/0bd7982bef017a9ed1ee73d44061829350b9c68c): chỉ `tram-0d/index.html` ngưỡng 500, câu hỏi tách 0–500/501–1.000, cập nhật ngày và lời giải. Test logic 11/11, phép B2 giữ 48/4, link demo mới `?ca=500-khong-khong-email`; link 1k cũ không kết luận 0đ. Browser test local thiếu binary Chromium, mobile chưa kiểm; chưa chấm chéo/QC90, chưa main. B3 cần thay cả ảnh và chữ, chủ duyệt trước khi tái hẹn. Không sửa bài công khai khác.
+
 ## 30/12 · R3 tập 4 YouTube — kiểm sau 10:00
 - Metricool 491505313 ERROR: Video Uploads quota API mỗi ngày; kênh Shorts chưa thấy tập 4, chỉ ba video đã biết. Không đọc chỉ số K2.
 - Google ghi quota reset 0:00 Pacific, tương đương 15:00 ICT mùa đông: https://developers.google.com/youtube/data/determine_quota_cost ; Metricool best time ngày thứ Tư 16h cao nhất. Theo R3 được chủ cho sửa lịch, đổi đúng bài cũ 16:00 ICT 30/12, giữ UUID -7261734386034851295, toàn bộ video/chữ/đối tượng/kênh giữ nguyên. ID mới 493378827, kiểm lại PENDING, ID cũ không còn trong lịch. Tập 3 18h và bài shop 12h giữ nguyên.
