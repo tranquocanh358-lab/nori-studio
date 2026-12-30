@@ -1,0 +1,8 @@
+supplier,sku,unit,qty,unit_price_vnd,reported_total_vnd,vat_basis,source
+Nha cung cap A,CB-01,cai,10,125000,1250000,excluded,DEMO-A-trang-1-dong-1
+Nha cung cap B,CB-01,cai,10,119000,1190000,excluded,DEMO-B-trang-1-dong-1
+Nha cung cap A,ONG-02,met,30,20000,600000,excluded,DEMO-A-trang-1-dong-2
+Nha cung cap B,ONG-02,cuon,1,550000,550000,excluded,DEMO-B-trang-1-dong-2
+Nha cung cap A,DAY-03,met,50,8000,400000,excluded,DEMO-A-trang-1-dong-3
+Nha cung cap B,DAY-03,met,50,7900,399000,excluded,DEMO-B-trang-1-dong-3
+Nha cung cap A,HOP-04,cai,5,45000,225000,excluded,DEMO-A-trang-1-dong-4
