@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 30/12 18:42 – Blender look-dev: săn aura
+- Chủ kênh yêu cầu cảnh săn aura ảo diệu, góc máy và SFX đồng bộ; chăm hình nhân vật, bối cảnh; xem video riêng trước khi đăng.
+- Blender 4.3.2 có sẵn, Cycles CPU đã chạy. Xuất 91 mesh từ de-bong.js gốc nhánh dung-tam/goi-ten, giữ tông kem/nâu, mũi hồng, sừng vàng, đồ GOAT, mắt tỉnh. Agent edit_director góp chuyển cảnh và chấm chéo; motion_renderer tạo nhạc trap 120 BPM + SFX nguyên bản 6s. Không dùng nguồn nhạc có bản quyền.
+- Đối chiếu mốc de-5phut-30s.mp4: mặt đọc rõ và hiệu ứng aura phản sáng 3D; chưa hơn phim gốc về chi tiết lông, môi trường, diễn xuất. Chấm hình lần đầu 65/100, sửa màu vertex, bố cục, logo, khử nhiễu OIDN, chấm lại 78/100 (không phải điểm toàn phim). Rerender 23 khung quanh cú bùng đầu để orb không che mặt. Không tự chấm Đạt.
+- Đã giao MP4 riêng 6.000s, 360x640, 72 khung hình render thực ở 12 fps, nội suy thành 144 khung/24fps, AAC; decode sạch, 1.391.494 byte; audio -18.1 LUFS, true peak -1.6 dB. SHA256 11d421019b7c72db1420e7c419487ca9a33f9b852e0702afdc390ee385312766. Chưa kiểm nghe trọn bằng tai, chưa đạt đăng (HOLD). Không đăng/lên lịch/chi tiền.
+- Vòng tiếp: nâng diễn xuất mắt và thân, grooming chất liệu, bối cảnh có câu chuyện thật (hẻm/đường phố), một cú xuyên cổng/đảo trọng lực bằng không gian 3D thay cho orbit đơn thuần. Render và chấm chéo trước khi trình bản phát hành.
+
 ## 30/12 18:18 ICT · Phim Trạm Codex V2 sau 24h
 - Meta Business Suite đúng content 122106347649594038, [Reel 2116944369006915](https://www.facebook.com/reel/2116944369006915), 32s, đăng 29/12 18:13. Insights: 250 lượt xem, 225 người xem, 2s trung bình, 8p56s tổng thời gian xem, 3 lượt xem >=15s, Meta ghi phần lớn bỏ dở tại 0:06; 1 cảm xúc, 0 bình luận/chia sẻ/lưu/theo dõi, click không có số. Bảng Đã đăng cùng ID: 13 lượt xem >=3s, tổng thời gian xem 8p24s (khác Insights, ghi riêng do có thể lệch đồng bộ), các chỉ số còn lại khớp. Không quảng bá.
 - 18:18 kiểm Trạm Messenger không có tin, bình luận không có; 0 người hỏi thật trên mục tiêu R7 >=3. Không suy ra giá/creative thất bại chỉ từ mẫu nhỏ và chưa biết có đúng đối tượng.
