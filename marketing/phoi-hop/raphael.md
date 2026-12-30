@@ -1,5 +1,11 @@
 # Nhật ký Raphael
 
+## 30/12 18:53 – Chủ kênh chấm bản test 2/10, làm lại đúng 10 giây
+- Chủ kênh chê trực tiếp bản test 6s, điểm 2/10. Bỏ cách dựng trưng bày tĩnh, không đăng. Không lấy điểm tự chấm 78/100 thay đánh giá thực của chủ kênh.
+- So 30 khung mỗi giây phim Claude 5 phút nữa: đồ đạc, ánh nắng, mặt, hành động và cú chốt đều tốt hơn mẫu test. Agent chấm chéo xác nhận vấn đề: một bố cục lặp, LED vô nghĩa, nhân vật thiếu hành động.
+- Tách 91 mesh gốc thành 18 dáng có shape key, lông biến dạng theo bề mặt; di chuyển mắt, đầu, chân, tay, tai và thân. Squad dựng hai set bằng Blender: quán cà phê dưới gầm cầu và đô thị đảo trọng lực. Dùng cốc cà phê lơ lửng dẫn qua cổng, bắt lại và chốt aura. Ảnh thật kiểm cổng khung 51/52 khớp tâm/đường cốc (đã sửa lỗi khung 52 trống), sửa cốc khỏi che mắt ở đoạn uống, thêm wide shot. Audio nguyên bản 150 BPM, 10.000s, cue đổi không gian 3.2s/chốt 8.2s. Không giọng thoại.
+- Đang dựng 160 frame thực 16fps (432×768), khử nhiễu OIDN và xuất 24fps, đúng 10s. Chưa đủ frame, chưa giao phim, chưa đạt QC xuất bản. Máy CPU, không mua gì. Chỉ gửi riêng cho chủ kênh xem khi decode/so khung xong; không đăng. 
+
 ## 30/12 18:42 – Blender look-dev: săn aura
 - Chủ kênh yêu cầu cảnh săn aura ảo diệu, góc máy và SFX đồng bộ; chăm hình nhân vật, bối cảnh; xem video riêng trước khi đăng.
 - Blender 4.3.2 có sẵn, Cycles CPU đã chạy. Xuất 91 mesh từ de-bong.js gốc nhánh dung-tam/goi-ten, giữ tông kem/nâu, mũi hồng, sừng vàng, đồ GOAT, mắt tỉnh. Agent edit_director góp chuyển cảnh và chấm chéo; motion_renderer tạo nhạc trap 120 BPM + SFX nguyên bản 6s. Không dùng nguồn nhạc có bản quyền.
