@@ -1,5 +1,7 @@
 # AURA QUOTA OS
 
+[V2 · Ngân sách token, gói ngữ cảnh và phép thử bàn giao](V2.md)
+
 Bộ lệnh cục bộ cho Mùi Aura · [Số đo](benchmark.md) · [Đánh giá và nguồn](report.md) · [Luật dự thảo](draft/AGENTS.md)
 
 ## Khôi phục Cloud
