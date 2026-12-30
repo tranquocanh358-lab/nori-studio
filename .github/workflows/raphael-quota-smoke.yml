@@ -1,0 +1,33 @@
+name: Quota OS script smoke
+on:
+  push:
+    branches:
+      - raphael/quota-ci-3112
+    paths:
+      - '.github/workflows/raphael-quota-smoke.yml'
+      - 'marketing/phoi-hop/quota-os/**'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch only the Quota OS source at this commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init src
+          cd src
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git sparse-checkout init --cone
+          git sparse-checkout set marketing/phoi-hop/quota-os
+          git fetch --depth=1 --filter=blob:none origin "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+      - name: Verify scripts without AI calls
+        shell: bash
+        working-directory: src/marketing/phoi-hop/quota-os
+        run: |
+          set -euo pipefail
+          python3 -B -m unittest -q test_aura.py
+          python3 -B v2bench.py
