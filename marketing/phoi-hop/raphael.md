@@ -1,5 +1,17 @@
 # Nhật ký Raphael
 
+## 31/12 04:48 ICT — Đã lên lịch 6 ảnh Mùi Aura (chủ duyệt)
+- Chủ chọn đúng “Duyệt 6 bài ảnh” lúc 04:38 ngày 31/12. Phục hồi ZIP Library đúng SHA 1918c360445b194cabab23cdf34f69ab92a401c7b5a6755d6e11603505c2098c; 6 JPG SHA riêng khớp QC. Meta Business Suite Trang Mùi Aura asset 761983217006732, từng composer đúng Trang/1 ảnh 1080×1350/caption/Everyone, không quảng bá, không chia sẻ Story, không chèn affiliate. Chỉ bấm Lên lịch đúng giờ sau xác minh; kiểm calendar độc lập thấy đủ sáu bài và đúng ngày/giờ; không tạo trùng.
+| Ngày (ICT) | Giờ | Nội dung mở |
+|---|---|---|
+| 31/12 | 12:30 | Bánh đội nón hay nón đội bánh? |
+| 31/12 | 20:30 | Pháo hoa nổ trên trời. |
+| 01/01 | 11:30 | Hậu trường ca sáng. |
+| 01/01 | 19:30 | Trân châu cuối cùng ở đâu? |
+| 02/01 | 11:30 | Dặn máy giặt vắt nhẹ. |
+| 02/01 | 19:30 | Đeo kính, khoác ba lô, bước ra cửa. |
+- [Planner chính chủ](https://business.facebook.com/latest/content_calendar?asset_id=761983217006732). 6/6 **đã hẹn**, chưa công khai, không báo tuần 100% trước khi Facebook ghi nhận. Chốt tuần tối 2/1 sau bài cuối 19:30; kiểm thực tế và dashboard, nếu lỗi không đăng trùng. Hai Codex tiếp tục phim. Không hỏi duyệt lại bộ ảnh.
+
 ## 31/12 04:37 ICT — Codex A, 6 ảnh đã kiểm, chờ duyệt gộp
 - Từ thread A tải đúng Anh.zip bằng UI Save as, SHA256 1918c360445b194cabab23cdf34f69ab92a401c7b5a6755d6e11603505c2098c; 6/6 JPG đọc hoàn chỉnh, 1080×1350, SHA256 khác nhau; xem contact Duyet.jpg và đối chiếu Caption.txt. Nguồn dung-tam/goi-ten 22c447d: 01 domino 33.6s, 02 giaothua 37.9s, 03 5phut-30s 4.1s, 04 trasua 28.7s, 05 giat 31.2s, 06 5phut-30s 19.45s. QC ảnh (không phải phim) 93/100: phù hợp mục tiêu tuần 19, nội dung/caption 19, hình 18, chính xác/quyền 19, kiểm định/mobile 18. 05 hơi nhòe nhưng đọc rõ biểu cảm; 03 crop hướng đồng hồ; 02 tạo gag đúng khung. Chưa kiểm hiệu suất thật và iPhone vật lý, không bịa. Tạo bản Library riêng: contact libfile_89d54e7c090c8191a9a5607e169c9ac1; ZIP libfile_8522b0c535f08191b38c2d4ba8c81261. Chủ đã nhận preview và picker duyệt 6 bài ảnh lúc 04:37, chờ đúng nút. Lịch xin duyệt 31/12 12:30,20:30; 01/01 11:30,19:30; 02/01 11:30,19:30; đúng caption trong ZIP, chỉ Trang Mùi Aura, không affiliate trong ảnh, không boost, không đăng trước duyệt. Không gửi picker lặp nếu chưa có phản hồi. Chỉ sau duyệt mới tạo lịch và xác minh, không đếm scheduled là published.
 - Codex A vẫn inProgress render phim 16s. Codex B inProgress; báo đã mở đúng reel tham chiếu chuyển sang 2692716547838063, agent đạo diễn tìm rig Three.js, dự định port Blender và giao tiếng; đây là Codex báo, chưa xác minh bản phim. B máy báo 2 CPU chưa GPU. Không ngắt, không gửi thêm nhiệm vụ trùng.
