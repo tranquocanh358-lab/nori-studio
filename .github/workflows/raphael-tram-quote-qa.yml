@@ -1,0 +1,48 @@
+name: Raphael quote draft mobile QA
+on:
+  push:
+    branches: [raphael/tram-quote-offer-3112]
+    paths: [tram-0d/bao-gia/index.html, .github/workflows/raphael-tram-quote-qa.yml]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned browser test tool
+        run: |
+          python3 -m venv /tmp/qa
+          /tmp/qa/bin/pip install --disable-pip-version-check playwright==1.66.1
+          /tmp/qa/bin/playwright install --with-deps --only-shell chromium
+      - name: Local mobile layout and link checks (never click external CTA)
+        run: |
+          /tmp/qa/bin/python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          p=Path("tram-0d/bao-gia/index.html").resolve()
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for w in [320,390,768,1280]:
+                  page=browser.new_page(viewport={"width":w,"height":844})
+                  page.route("**/*",lambda route: route.continue_() if route.request.url.startswith("file:") else route.abort())
+                  page.goto(p.as_uri())
+                  assert page.evaluate("document.documentElement.scrollWidth===innerWidth"),f"overflow at {w}"
+                  cta=page.locator("a.cta")
+                  assert cta.count()==2
+                  for i in range(2):
+                      a=cta.nth(i)
+                      assert a.get_attribute("href")=="https://m.me/61597821166282"
+                      assert a.bounding_box()["height"]>=44
+                      assert a.is_visible()
+                  body=page.locator("body").inner_text()
+                  assert "60.000đ" in body and "4.000đ" in body and "Chưa công bố" in body
+                  page.keyboard.press("Tab")
+                  assert page.evaluate("document.activeElement.tagName==='A'"),"first keyboard focus"
+                  print(f"PASS {w}px: no horizontal scroll; 2 touch-size CTAs; figures, draft label and keyboard focus")
+                  page.close()
+              browser.close()
+          PY
