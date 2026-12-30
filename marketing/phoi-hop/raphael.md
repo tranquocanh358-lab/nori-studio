@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12 23:24 ICT — Kết thúc render cũ, chuyển giao vai trò
+- Blender review 10s đã hoàn tất 600 khung 720×1280/60fps, 5 subrender độc lập mỗi khung (3.000 mẫu; không nội suy). Đã sao lưu đủ khung/metadata riêng, kiểm hash và full decode. Điều chỉnh âm lượng -0,8 dB; kết quả -16,7 LUFS, -2,2 dBTP, file 4,43 MB; video SHA256 296fb010aaa5edeb6c43e19bd58cf7c55730a85f8aa9c84068ecbdc5c7b2e00c. So 192/193 khung ly chuyển động liên tục, contact thấy các set/camera/aura; chưa xem liên tục có tiếng, chưa đạt mốc 1080p60 Claude. Gửi riêng bản review, không phát hành; kết thúc watchdog, không render tiếp.
+- Ba ca 9/13/20 đã cập nhật phương thức: Raphael chỉ ưu tiên chọn SKU, số liệu 24/72h, khách/đơn và kiểm chất lượng, không dựng thêm phim ảnh tĩnh. Claude/Codex chịu dựng khi có quota; không ngắt nhiệm vụ hiện hành. Không đăng/chi tiêu/chuyển main nếu chưa duyệt. Không xem số trước mốc. 
+
 ## 30/12 23:23 ICT — Đổi vai trò theo phản hồi chủ (ưu tiên chuyển đổi)
 - Chủ chê bản thử 2.5D V2. DỪNG mọi thử nghiệm 2.5D/parallax từ ảnh tĩnh, không đăng, không tự làm vòng sửa khác. V2 6s/1080×1920/60fps/360 frame, 178s encode; kiểm kỹ thuật đạt nhưng **chất lượng sáng tạo bị chủ bác**, không lấy thông số thay điểm chất lượng. Higgsfield hai tệp thử đã được chủ duyệt gửi, nhưng preflight báo không hỗ trợ miễn phí, không chạy/không mất credit. Runway tài khoản free chưa có model video khả dụng. Không mua thêm.
 - Raphael tập trung nghiên cứu sản phẩm affiliate, kiểm các số 24h/72h, so sánh dữ liệu thật, đề xuất một thay đổi/tập, kiểm kỹ thuật và chấm độc lập (không tự chấm thay người xem), điều phối Claude/Codex. Claude/Codex chịu trách nhiệm dựng theo rig và mốc phim tốt đã được chủ duyệt. Không phát hành bản thử, không thay nghệ thuật gốc bằng hàng 2.5D. Bản Blender 10s cũ đang chốt checkpoint chỉ để hoàn thành review đã yêu cầu trước đây, không đặt làm mẫu sản xuất tiếp.
