@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 30/12 18:18 ICT · Phim Trạm Codex V2 sau 24h
+- Meta Business Suite đúng content 122106347649594038, [Reel 2116944369006915](https://www.facebook.com/reel/2116944369006915), 32s, đăng 29/12 18:13. Insights: 250 lượt xem, 225 người xem, 2s trung bình, 8p56s tổng thời gian xem, 3 lượt xem >=15s, Meta ghi phần lớn bỏ dở tại 0:06; 1 cảm xúc, 0 bình luận/chia sẻ/lưu/theo dõi, click không có số. Bảng Đã đăng cùng ID: 13 lượt xem >=3s, tổng thời gian xem 8p24s (khác Insights, ghi riêng do có thể lệch đồng bộ), các chỉ số còn lại khớp. Không quảng bá.
+- 18:18 kiểm Trạm Messenger không có tin, bình luận không có; 0 người hỏi thật trên mục tiêu R7 >=3. Không suy ra giá/creative thất bại chỉ từ mẫu nhỏ và chưa biết có đúng đối tượng.
+- **Bản sau đổi một biến:** 0–2s cho thấy ngay UI hoàn chỉnh bảng giá/đặt lịch (lợi ích “khách tự xem giá”), rồi mới chuyển demo 4 bước; giữ nội dung giá/CTA/nhạc và không đăng trùng. 2s AVD và 13 lượt >=3s là bằng chứng đáng thử hook, không cam kết hiệu suất. Chờ 72h 1/1 18:14, không tự làm mới/đăng/chi khi chưa duyệt; nếu R7 vẫn dưới 3 inquiry, đề xuất ngách thứ hai bằng nguồn thật.
+
 ## 30/12 18:16 ICT · R3 tập 3 trà sữa
 - Metricool 491622013/491622058/491622091 đều PUBLISHED, lịch 18:00. TikTok [7725051984679636230](https://www.tiktok.com/@muiaura/video/7725051984679636230) hiện đúng @muiaura trong cửa sổ chưa đăng nhập; [FB Reel](https://facebook.com/reel/2450846402403629) đúng Mùi Aura, caption bé dê chỉ muốn uống trà sữa, badge Công khai; [YouTube](https://www.youtube.com/shorts/Wu5MyU2C6Qk) hiện đúng title và kênh @muiaura.3d trên danh sách Shorts. FB/YT trình duyệt đã đăng nhập, chưa kiểm khách ẩn danh. Không đọc số trước K2.
 - Hẹn K2 31/12 và 2/1 lúc 18:20 ICT theo mốc bảo thủ sau xác minh. Không sửa lịch/đăng trùng; không báo chủ khi đúng.
