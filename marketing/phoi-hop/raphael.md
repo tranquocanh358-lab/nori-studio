@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 30/12 22:23 ICT — Xưởng phim Mùi Aura (lệnh chủ, không recut)
+- Chủ yêu cầu phim mới tốt hơn đã đăng, xây xưởng thật với Codex. Đã đọc CACH-LAM, NGHE-PHIM, SIEU-CHUYEN-DONG, ban-giao và wrapper goi/dung/kiem-het. Tạo nhánh riêng [raphael/xuong-phim](https://github.com/tranquocanh358-lab/nori-studio/tree/raphael/xuong-phim/marketing/video-3d/xuong-phim); commit cuối 52ae69f0b0914dfe4b4c1cb8f8c6f1d2b106ffc1. Có dây chuyền 7 cổng, mẫu review JSON, chương trình inspect/gate (không đăng), 9 unit test RED rồi GREEN 9/9 thực tế. Chưa phải bản studio đã tích hợp render tự động; Codex sẽ tích hợp.
+- Benchmark phim nguồn Claude de-5phut-30s (dung-tam/goi-ten) tải từ repo, SHA 4409518e41690cbe378d3017af0cc922585ef4e643330293952ec6cf0829f814, 1080×1920/60fps, 1800 frame/30s, -14.5 LUFS/-2.8 dBTP, full decode PASS, không blackdetect/freeze warning. Đó là sàn kỹ thuật, không tự chấm hay bằng chất lượng điện ảnh.
+- AFF-02 V2 Codex commit 7caaaaa, tự chấm 90, có động tác con lăn 3D; bản nhẹ 3.3 MB đã tải từ đúng chat Codex, kiểm độc lập 540×960/30fps 18s decode PASS, -15.5 LUFS và **+0.3dBTP**, BLOCK làm master. Không phát hành, bản gốc phải kiểm độc lập chứ không chỉ đọc sổ. Hai phiên CTA FB/YT không tính hai video độc lập; không dùng lời quảng cáo giả. User trực tiếp đã yêu cầu xem bản Codex, không có duyệt đăng trong chat Raphael.
+- W1 Codex Astra Medium đang chạy (giao trực tiếp lúc 22:16): Bé Dê nhặt hạt aura trên phố, phản chiếu thành gương trời, đèn sáng. 7–9s original motion, 4 keyframe trước, không ghép phim cũ, giữ rig Claude và nguyên tắc phim, không làm sáu story khác trước khi W1 qua chất lượng chủ. 7 story recap bị loại vẫn HOLD. Sau W1, Codex đọc xưởng/README + gate trên nhánh riêng và tích hợp script pipeline. Không làm trùng, không chi phí/main/post.
+- YouTube hồ sơ đã điền nháp 1 link affiliate thật với nhãn disclosure (không lưu URL tracking ở kho khi chưa duyệt). Đã gửi hỏi đúng mục này, không bấm Xuất bản. Facebook Reel sẽ có caption công khai link affiliate sau duyệt đúng phim.
+
 ## 30/12 22:10 ICT — Chủ loại 7 Story
 - Chủ đã xem bản ghép 7 story rồi bác toàn bộ: chất lượng kỹ thuật phim/chuyển cảnh thấp. Rút QC90 trước đó; điểm kiểm hình kỹ thuật không đồng nghĩa chất lượng điện ảnh. HỦY đề xuất 4+3 Story, không đăng, không lên lịch, không gửi lại/tiêu quota recut bộ này. Bài học: nội dung mới phải có đạo diễn, hành động và camera có chủ ý; không dùng cắt đoạn phim cũ + chữ để giả chất lượng mới. AFF-02 đang sửa riêng, không gộp hoặc tự đăng.
 
