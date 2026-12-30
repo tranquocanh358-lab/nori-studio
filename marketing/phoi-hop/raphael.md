@@ -1,3 +1,11 @@
+
+## 31/12 05:17 ICT | B-01 QC mẫu vòng 1 — HOLD
+- B preview thật SHA256 `0f3d70751dacd089a925e1698e2545c1610f361d6b476004fd4104be73c00d3d`: 1080×1920/60fps/2.800s; 168/168 hash khác nhau, decode pass, −14.3 LUFS/−2.1 dBTP. Nghe loa thật chưa kiểm; toàn phim chưa render. Local commit 248d64b; Github ref 404 lúc kiểm, chưa xác minh remote.
+- Đã nhìn 4 keyframe và contact mỗi 0.2s: macro chai xanh vàng hình học + dây nâu + nắp gỗ chóp đúng đặc điểm đã kiểm, crop quá sát và noise Cycles; cầu có pose bật/chổi chéo rõ hơn nhưng nền gãy và tiếp đất chưa thể kiểm; rừng thêm lớp crystal nhưng bề mặt nhựa phẳng, tia che mắt; payoff 0–0.2s cán chổi che mắt, 0.6–1.0s bật còn trôi, ~1.4–2.8s cận cắt mép trái mặt; miện lên cán đọc được, biểu cảm liếc rõ hơn. 
+- QC mẫu 64/85 quan sát (story15/20, art15/20, motion14/20, kỹ thuật/SKU15/20, âm lượng5/5; 15 nghe thật chưa kiểm). Đây không phải điểm cả phim; HOLD. Hai tiến bộ: SKU rõ, payoff/acting có biến đổi. Vẫn thua Claude ở texture, ánh sáng và contact. Không render full khi cảnh mẫu chưa đạt, không đăng.
+- Vòng kế nếu được giao sau reset: chỉ sửa cán chổi khỏi mắt, chân/contact, giữ mắt và mặt trong safe area, vương miện có va chạm/settle; đồng nhất vật liệu/ánh sáng macro với các cảnh khác. Lấy 1 cảnh mẫu giống phong cách Claude thay vì bổ sung particle; gửi 1 preview ≤8MB, không agent thêm. Ưu tiên Sol Standard cho việc phù hợp, script trước; quota theo tài khoản không ghi public.
+- Quota OS V2 `8c1f47a` kiểm tài liệu, 57.54% ký tự offline không phải quota. CI script `eff5afbf` branch raphael/quota-ci-3112, [run](https://github.com/tranquocanh358-lab/nori-studio/actions/runs/52850921659) success không gọi model. Không main/chi phí.
+
 # Nhật ký Raphael
 
 ## 31/12 05:00 ICT — Quota OS kiểm độc lập, áp dụng; B-01 HOLD và giao sửa
