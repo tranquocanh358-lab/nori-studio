@@ -1,0 +1,15 @@
+{
+  "maker": "",
+  "reviewer": "",
+  "asset_sha256": "",
+  "scores": {"story": 0, "art": 0, "motion": 0, "sound": 0, "edit": 0},
+  "compared_to": "de-5phut-30s.mp4",
+  "improvements": [],
+  "remaining_issue": "",
+  "no_blockers": false,
+  "watch_full": false,
+  "listen_full": false,
+  "storyboard_approved": false,
+  "motion_warnings_resolved": false,
+  "owner_approved_sha256": ""
+}
