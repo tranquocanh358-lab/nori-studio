@@ -1,5 +1,12 @@
 # Nhật ký Raphael
 
+## 30/12 ca Scout 16h (thực kiểm ~16:33 ICT)
+- H11 cả hai Messenger trống, Trạm không bình luận, Mùi chỉ bình luận cũ do Trang tự viết. 99k Meta ID122106627309594038: 6 xem/3 người xem, 0 tương tác, 0 bình luận, click không có số, không có hỏi thật. Không đủ mẫu kết luận hook; giữ biến thể 13h ở HOLD, không đăng trùng. Halo/SOZO mỗi thread chỉ có email đã gửi, chưa phản hồi.
+- Dịch vụ: [Đức Anh](https://ducanhduhoc.vn/tuyendung/thiet-ke-freelancer/) có tuyển 3 designer cộng tác, [trang tuyển dụng](https://ducanhduhoc.vn/vi/trang-tuyen-dung/) còn ghi Đang tuyển. Trả mức thỏa thuận theo sản phẩm, đòi kỹ năng Adobe, không công bố deadline/rate/kỳ trả/quyền AI. Không xác định đơn gấp trong ngày, không xin duyệt gửi trùng dạng ứng tuyển. [ColorME](https://colorme.vn/tools/invoice) tạo báo giá PDF miễn phí, củng cố lý do bán đối chiếu lỗi dữ liệu thật thay vì mẫu trống. Kênh nhóm Facebook tìm kiếm công khai bị robots.txt, chưa xác minh được nhóm cho phép đăng dịch vụ; không nhắn lạ, không đăng.
+- Gig: [PICKDI](https://pickdi.ninehire.site/job_posting/UlSm7VeK?lang=en) hợp tác remote, có trả ngân hàng Việt Nam nhưng hạn 25/12 đã qua, trả tháng; [Anyone AI](https://techjobs.vn/companies/anyone-ai/jobs/73a9c528-f2ff-408a-90cc-1ff303e04b1c) cập nhật 29/12 yêu cầu 3–7 năm, tiếng Nhật và kỹ năng chuyên môn, không phù hợp. Không thấy bounty hợp lệ trả trước hạn.
+- Affiliate: [Shopee điều khoản 11/2026](https://help.shopee.vn/portal/10/article/208376) xác nhận phải có đơn hoàn thành, đối soát/kỳ thanh toán; không có khả năng xác nhận tiền trong ngày nếu chưa có đơn thật. Không tạo thêm link/sản phẩm.
+- Kết luận không có ứng viên qua điều kiện cứng 24h; không gửi, không chi, không đăng. Chỉ ưu tiên khách có nhu cầu rõ, không làm thêm tài sản lớn. Công cụ scout agent không khả dụng, Raphael kiểm trực tiếp, không giao vào luồng Codex Pulse riêng.
+
 ## 30/12 — 16:28 ICT | R3 T4 YouTube đã lên
 - Metricool ID 493378827, cùng UUID -7261734386034851295, lịch 16:00. 16:05 PUBLISHING; 16:27 PUBLISHED, publicUrl https://www.youtube.com/shorts/jA9vkQdUbVw. Mở link YouTube 16:28, hiện đúng tiêu đề bé dê đá một cái, đổ cả phố | hoạt hình 3d và @muiaura.3d. Không có giờ xuất bản chính xác, trạng thái Metricool là public, trình duyệt đang đăng nhập; chưa kiểm khách ẩn danh. Không đăng lại, không đọc số trước K2.
 - K2 đặt 31/12 16:35 và 2/1 16:35 ICT, mốc bảo thủ sau xác minh. Không có lỗi công khai, không nhắn chủ.
