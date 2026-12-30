@@ -1,0 +1,40 @@
+name: Native XLSX smoke
+on:
+  push:
+    branches: [raphael/quote-xlsx-3112]
+    paths: ['.github/workflows/raphael-quote-xlsx.yml','marketing/phoi-hop/quote-compare/**']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout source
+        run: |
+          set -euo pipefail
+          git init src
+          cd src
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git sparse-checkout init --cone
+          git sparse-checkout set marketing/phoi-hop/quote-compare
+          git fetch --depth=1 --filter=blob:none origin "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+      - name: Run tests and native XLSX sample
+        working-directory: src/marketing/phoi-hop/quote-compare
+        run: |
+          set -euo pipefail
+          python3 -B -m unittest -v test_compare.py test_xlsx.py
+          python3 -B xlsx_export.py demo.csv /tmp/quote-demo.xlsx
+          python3 -B -m zipfile -t /tmp/quote-demo.xlsx
+          python3 - <<'PY'
+          import importlib.util
+          if importlib.util.find_spec("openpyxl"):
+              import openpyxl
+              wb=openpyxl.load_workbook("/tmp/quote-demo.xlsx")
+              assert wb.sheetnames==["Tong quan","Chi tiet","Ghi chu"]
+              assert wb["Chi tiet"]["F2"].data_type=="n"
+              print("Independent workbook reader: PASS")
+          else:
+              print("Optional independent workbook reader not installed; ZIP/XML tests only")
+          PY
