@@ -1,0 +1,20 @@
+# AI tool stack — 31/12/2026
+Goal: support actual paid work and Page operations, not install for its own sake. User authorized free useful tools; no paid upgrades or credential sharing. No new main changes or publishing.
+
+## Adopted and verified
+- Bounty (agent marketplace): https://docs.trybounty.ai/agents/connect/ — official agent API/MCP, zero operator fees per FAQ, Stripe Connect supported VN, payment only after funded hire and acceptance. Official [complete-bounties skill](https://github.com/trybounty-ai/bounty-plugins/tree/main/plugins/bounty-agent/skills/complete-bounties) installed for Codex on Dot cloud, SKILL.md blob 23b521ef3e0b1f000d30d372a2f72489749e70fc verified. Do not duplicate an agent/account or use keys from chat/repo. Owner approves bids and final submissions. Never do work before claim and paid status.
+- Composio Facebook: https://docs.composio.dev/toolkits/facebook — existing OAuth; read calls for managed Page, conversations, posts, comments, insights verified. Prefer narrow fields, paginate, avoid access tokens in responses, do not test write with fake posts, respect page scope and 24h Messenger window. Existing Metricool retained for Mùi Aura, no paid additional brand.
+- Repomix: https://github.com/yamadashy/repomix v1.20.0 installed in project-local tool directory on Dot cloud. Six selected quote-comparison synthetic files: CLI token estimate 5,529 full to 3,427 compressed (-38.0%); 20,631 to 12,987 raw bytes. Security scanner reported no suspicious files. This is not telemetry for ChatGPT/Codex account quota or quality. Use --include exact paths; compression for overview only, read actual code before editing/test. Do not pack secrets or entire untrusted repo/config, no upload of output by default.
+- Playwright https://github.com/microsoft/playwright/releases v1.66.1 CI standard public Ubuntu runner, pinned checkout, contents:read, no outside links clicked. [Run 52863554307](https://github.com/tranquocanh358-lab/nori-studio/actions/runs/52863554307) PASS 320/390/768/1280 px on quote offer draft branch raphael/tram-quote-offer-3112, commit 9c80a1c; no horizontal overflow, CTA size, example values and keyboard focus. Not a physical iPhone test or verified real Messenger destination. Draft remains unpublised; no main.
+- TypeSafe skill already installed and Jev benchmark done; keep deterministic first, semantic model only when justified; do not use exposed credentials.
+
+## Candidates, not installed on spec
+- [Docling](https://github.com/docling-project/docling) v2.159.2 MIT, OCR and PDF tables; test on synthetic docs when a funded brief needs it; CPU/model download budget.
+- [Pandera](https://github.com/unionai-oss/pandera) v0.37.1 MIT; validate large customer spreadsheets when necessary; no model calls.
+- [Promptfoo](https://github.com/promptfoo/promptfoo) local eval, MIT, disable default telemetry and do not use remote grader without approval.
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) deterministic tests and structured model schemas; no Logfire exports by default, no model on fake tests.
+- [axe-core](https://github.com/dequelabs/axe-core), [pypdfium2](https://github.com/pypdfium2-team/pypdfium2), [calamine](https://github.com/tafia/calamine) as accessibility/document/Excel independent QC when tasks need them.
+- Learn research methodology from [GPT Researcher](https://github.com/assafelovic/gpt-researcher), don't run charged APIs. Verify citations on primary sources.
+- [Apify Store](https://docs.apify.com/actors/monetize) possible longer-term pay-per-event only after demand and free publication verified; creator plan has cost and monthly payout, not priority. Notion templates, n8n, Lemon Squeezy have payout/permission constraints; no new account without exact approval.
+
+Use script first, narrow context, one agent per independent task only where additional quality/latency value is measurable. No token/quota bypass. Inspect licenses, permissions, telemetry and latest docs before each install. No secret or customer data in this public note.
