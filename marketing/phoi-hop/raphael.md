@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12 19:27 – Phục hồi render native60 sau cloud reset
+- Máy cloud mở lại lúc 19:12 thì workspace sạch, mất file nguồn và các khung đã render. Không cộng số mất vào tiến độ. Đã tái dựng từ de-bong.js/may.js gốc: 91 mesh, 18 pose, 106.416 đỉnh groom, 2 set đã khôi phục cùng âm thanh 10.000s. Nguồn nén riêng đã xác nhận tải lưu thành công và kiểm unzip; SHA Blender 63db506bf345e4050e21809f546335ba47fa7dd64abb7c56a41519bf46faf774. Không đưa file dự phòng riêng lên kho công khai.
+- Render lại thật 720x1280, 60fps, 5 subframe Cycles độc lập/khung, tích lũy linear EXR + OIDN HDR. Tới 19:27 có 33/600 PNG + metadata (165 mẫu), sao lưu xác minh riêng 20/600 (100 mẫu), tiếp tục backup từng lô 15 khung. Nguồn và lô đã lưu bền vững, nếu reset có thể khôi phục và tiếp tục đúng hash. Chưa hoàn tất phim và chưa gửi/đăng. Không chi tiền.
+
 ## 30/12 19:06 – Nâng chuẩn lên 3.000 mẫu thời gian thật
 - Chủ kênh bác chuẩn 160 khung, yêu cầu 3.000–3.500 khung dựng. Đo tệp Claude de-5phut-30s.mp4: 1080×1920, 60fps, 30.000s, 1.800 khung xuất thực (khung phụ là chỉ tiêu khác). Thống nhất cách làm hữu ích: 10s × 60fps = 600 khung xuất, mỗi khung render 5 thời điểm độc lập = 3.000 mẫu. Không nội suy/nhân khung.
 - Dừng pipeline 16fps chưa xong, không giao/đăng. Sửa lỗi màng cổng cắt ngang đầu/tay làm mảnh nhân vật xuất hiện rời; thử lại khung thật, đưa màng chắn trước toàn bộ nhân vật, cốc phía trước cổng; chỉnh chuyển động và marker cắt. Máy không GPU, đo Blender Eevee software 43.7 giây/khung 540p sau compile nên chuyển Cycles.
