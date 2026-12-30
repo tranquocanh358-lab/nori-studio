@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 30/12/2026 · Scout ca 08:00 (thực kiểm 08:31 ICT)
+
+- Trạm Messenger và bình luận không có khách; chưa qua 4 giờ từ bài 99k, chưa đổi hook. Hộp thư tuyển cộng tác SOZO/Halo chưa có phản hồi.
+- Dịch vụ dữ liệu: [vLance báo giá Excel](https://www.vlance.vn/viec-lam-freelance/cpath_cac-cong-viec-thiet-ke_kynang_excel_page_2) ID 54804 đã hết hạn; [PowerPoint gấp](https://www.vlance.vn/viec-lam/gap-hoan-thien-bao-cao-powerpoint-trong-ngay-hom-nay) thực tế đăng 23/11/2025, hết hạn. [Tasklance](https://tasklancevn.com/) nhiều tin 4–5/2026, [ví dụ phí chào giá 15.000đ](https://tasklancevn.com/san-pham/viet-content-viet-mo-ta-san-pham/) nên không dùng cho vốn 0; không xác nhận kỳ giải ngân. [Bảng giá thuê ngoài 29/12](https://runsystem.net/vi/tin-tuc/chi-phi-thue-ngoai-nhap-lieu) phản ánh có thị trường nhập liệu và dịch vụ kiểm tra, không phải khách đang mua. [Mẫu chấm công miễn phí](https://sheetmaster.vn/cong-cu/tao-bang-cham-cong/) cho thấy không nên bán mẫu trống; ưu tiên đối chiếu số liệu thực khi khách yêu cầu.
+- Gig: [Adwa](https://adwadatasolutions.com/contribute/vietnam) cần contributor tự làm, trả trong 3 ngày làm việc sau yêu cầu, chưa xác minh nhiệm vụ cụ thể; [Micro1](https://work.parailabs.com/projects/audio/paid-video-recording-opportunity-vietnam-4743) cần thiết bị và video thực; Qube cần tác vụ thực. Loại cho mục tiêu AI/vốn 0/24h, không đăng ký.
+- Affiliate: [ACCESSTRADE](https://help.accesstrade.vn/faq/van-de-ve-thanh-toan-doi-soat/) nhiều chiến dịch đối soát 2–4 tháng; [Unica](https://affiliate.unica.vn/) trả ngày 15; Shopee điều khoản 11/2026 cần đối soát. Không có cầu mua thật/kỳ trả kịp hạn; không thêm bài hay sản phẩm.
+- Kết luận không tìm thấy cơ hội đáp ứng điều kiện. Công cụ agent không khả dụng trong ca này; Raphael kiểm trực tiếp, không giả đã giao Codex. Không nộp hồ sơ/chi/đăng/nhắn. Ca 13h kiểm lại đề nghị 99k sau mốc 4h, 16h Scout. Tránh lặp tin cũ, ưu tiên khách có nhu cầu gấp trực tiếp.
+
 ## 30/12/2026 · 07:40 ICT · Kiểm bài poster 99k
 
 Meta mục Đã đăng và [permalink công khai](https://www.facebook.com/permalink.php?story_fbid=pfbid0qnf4h9KfLtFaDpmmjJngvfRonqhAx3VMiixhTCcnfQFJLRCfWNBvDHjLs3Zn6vVfl&id=61597821166282) xác minh đúng Trang Trạm 0 Đồng, 07:30, ID 122106627309594038, nguyên văn bản chủ duyệt, không quảng bá. Tại mốc kiểm 0 lượt xem và 0 bình luận, click chưa có số; Messenger không có tin. Không đăng trùng, không phát sinh hành động ngoài. Tiếp tục trực ca và Scout; chưa có khách mới.
