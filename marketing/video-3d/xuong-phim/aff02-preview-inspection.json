@@ -1,0 +1,23 @@
+{
+  "path": "AFF-02-V2-iPhone.mp4",
+  "sha256": "6ae9c18a925b9733404e2ee6ddac0392622c2fd794da054399a9ff68da66e6a1",
+  "size": 3386214,
+  "video": {
+    "width": 540,
+    "height": 960,
+    "fps": 30.0,
+    "frames": 540,
+    "duration": 18.0,
+    "codec": "h264"
+  },
+  "audio": {
+    "present": true,
+    "duration": 18.005,
+    "lufs": -15.5,
+    "true_peak": 0.3
+  },
+  "decode": true,
+  "black_intervals": [],
+  "motion_warnings": [],
+  "note": "Không tự chấm thẩm mỹ. Xem và nghe bản đầy đủ, đối chiếu từng cảnh."
+}
