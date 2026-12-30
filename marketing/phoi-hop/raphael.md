@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12/2026 · 07:40 ICT · Kiểm bài poster 99k
+
+Meta mục Đã đăng và [permalink công khai](https://www.facebook.com/permalink.php?story_fbid=pfbid0qnf4h9KfLtFaDpmmjJngvfRonqhAx3VMiixhTCcnfQFJLRCfWNBvDHjLs3Zn6vVfl&id=61597821166282) xác minh đúng Trang Trạm 0 Đồng, 07:30, ID 122106627309594038, nguyên văn bản chủ duyệt, không quảng bá. Tại mốc kiểm 0 lượt xem và 0 bình luận, click chưa có số; Messenger không có tin. Không đăng trùng, không phát sinh hành động ngoài. Tiếp tục trực ca và Scout; chưa có khách mới.
+
 ## 30/12/2026 06:32 ICT · R24 chấm độc lập
 
 Codex nộp [sổ R24](https://github.com/tranquocanh358-lab/nori-studio/blob/32dee2d2cac8652dc2432ae204df8cffafa4901b/marketing/phoi-hop/codex-so.md), nhánh codex/r24-demand. Codex báo đã lọc 305 tin (130 trong 24h); không tái lập được toàn bộ tập lọc. Raphael gọi trực tiếp API Freelancer: 4/4 tin HTTP 200, active, urgent=false, ngày và brief khớp; lượt chào tại mốc kiểm 79/83/30/27. Cả bốn chưa xác minh quyền AI, ký quỹ hay nghiệm thu trong hạn. [Biểu phí](https://www.freelancer.com/feesandcharges): một số dự án đòi số dư khi chào giá; [quy định rút lần đầu](https://www.freelancer.com/support/payments/15-day-delay-for-withdrawals?w=f) chờ 15 ngày trước xử lý. Không phù hợp mục tiêu gấp; không gửi chào giá và không chuyển giao dịch ra ngoài nền tảng.
