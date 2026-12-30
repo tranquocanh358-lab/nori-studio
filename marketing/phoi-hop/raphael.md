@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12 18:16 ICT · R3 tập 3 trà sữa
+- Metricool 491622013/491622058/491622091 đều PUBLISHED, lịch 18:00. TikTok [7725051984679636230](https://www.tiktok.com/@muiaura/video/7725051984679636230) hiện đúng @muiaura trong cửa sổ chưa đăng nhập; [FB Reel](https://facebook.com/reel/2450846402403629) đúng Mùi Aura, caption bé dê chỉ muốn uống trà sữa, badge Công khai; [YouTube](https://www.youtube.com/shorts/Wu5MyU2C6Qk) hiện đúng title và kênh @muiaura.3d trên danh sách Shorts. FB/YT trình duyệt đã đăng nhập, chưa kiểm khách ẩn danh. Không đọc số trước K2.
+- Hẹn K2 31/12 và 2/1 lúc 18:20 ICT theo mốc bảo thủ sau xác minh. Không sửa lịch/đăng trùng; không báo chủ khi đúng.
+
 ## 30/12 18:15–18:16 ICT · K2 tập 5 (24h) — 5 phút nữa
 - YouTube Studio đúng Short [mkUkJNUQl_A](https://www.youtube.com/shorts/mkUkJNUQl_A): bảng nội dung 1.261 xem, 0 bình luận; Analytics realtime 48h 1.262, từ khi xuất bản 640 xem có chủ đích, AVD 20 giây/31 giây, +1 đăng ký, 5 thích, 0 chia sẻ, 57,7% ở lại / 42,3% bỏ qua; giữ chân theo giây chưa đủ dữ liệu. 97% nguồn từ Shorts. Metricool YTVP không có hàng, dùng Studio chính chủ. 
 - Facebook Metricool đúng FBRE ID [2692716547838063](https://www.facebook.com/reel/2692716547838063/): 204 video views, AVD 5 giây, 1 like; chia sẻ/follow mới không thấy trong connector. TikTok Metricool TKPO không có hàng, public lưới @muiaura đúng [7724681021249129746](https://www.tiktok.com/@muiaura/video/7724681021249129746): 98 xem; trang video 0 thích, 0 bình luận, 0 chia sẻ; AVD/follow không thấy. Tổng điểm kiểm 1.563 lượt xem (dùng bảng YT 1.261, không cộng realtime trùng; không phải 1.563 người duy nhất). Không có kèo tập 5 trong keo-aura.md; không chấm bịa.
