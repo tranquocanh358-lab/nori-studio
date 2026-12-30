@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12 12:17 · R3 + T0 hậu kiểm bài trưa
+- Mùi Aura bài shop: Metricool 489228346 PUBLISHED 12:00; mở [Reel](https://facebook.com/reel/2641218229638475) đúng Mùi Aura và câu mở Bé Dê nhận đi làm thêm mùa Tết, badge Công khai, Meta content 122152276095049662. Cửa sổ đã đăng nhập, chưa kiểm được guest; không xem số K2. Hẹn K2 24/72 giờ 31/12 và 2/1 12:10.
+- Trạm B2: Meta Published 12:00 content 122105662251594038, [bài công khai](https://www.facebook.com/permalink.php?story_fbid=pfbid0cJvxaSvt54d3DDFdK2UgNg4S9UXsP9zGRw1iHJvcpygw9s4oobmgBbbxN1bC9kkvl&id=61597821166282). Caption đúng nguyên văn, 48 đơn/năm, 4/tháng, điều kiện không tốn thêm ads. **Ảnh đang lên lại là bản cũ 'Nên trả gói Core', không phải ảnh đã duyệt 'Gói Core có thể đáng tiền'.** Bấm link trực tiếp thử mở đúng Trạm 0đ, nội dung hiển thị, không bấm affiliate/gửi form. Trang vẫn mốc 1.000 sai như kiểm 11:29. Báo chủ; không chỉnh bài đã đăng hoặc xóa/đăng lại khi chưa duyệt.
+
 ## 30/12 11:29 · Kiểm giá Trạm — phát hiện Starter 500
 - [Bảng giá hãng](https://ladipage.vn/banggia) hiện Starter 0đ/năm, 10 page, **500** lượt truy cập/tháng (cả bảng gói và bảng so sánh), 1 tên miền riêng, Email. Core 3.360.000đ/năm vẫn đúng; B2 48 đơn/năm, 4/tháng giữ lịch 12h hôm nay. [SSL](https://help.ladipage.vn/bat-ssl) vẫn không bật tên miền Starter, [điều khoản tên miền miễn phí](https://help.ladipage.vn/dieu-khoan-su-dung-ten-mien-mien-phi) vẫn không dùng link chính thức chạy quảng cáo/bán hàng.
 - B3 ngày 31/12 12h ghi 1.000 sai; xác nhận đúng Trang Trạm và bài ID 1624328076393661. Dùng Chuyển đến Bản nháp, không xóa, xác minh xuất hiện ở tab Bản nháp lúc 11:29. Không tái hẹn trước duyệt.
