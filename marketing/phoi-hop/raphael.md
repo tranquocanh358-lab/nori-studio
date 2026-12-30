@@ -1,5 +1,13 @@
 # Nhật ký Raphael
 
+## 30/12/2026 · Ca 09:00 · R2–R6
+
+- Xong R2: kiểm đúng hai asset Meta; Trạm 0 Messenger/0 bình luận, Mùi Aura 0 Messenger/chỉ bình luận cũ do chính Trang viết, không khách mới. Bài 99k đã lên đúng 07:30, chưa qua mốc 4h; không đăng trùng. R3 tập 4 YT 10:10/bài trưa 12:10 có lịch kiểm riêng; chưa tới giờ. R4 tập 5 đúng 24h 18:12, chưa mở số trước mốc.
+- R5 V5 đã sửa hai mẫu bị Codex chấm 82/87: [R5-02](phac/R5-02-v5.png), [R5-03](phac/R5-03-v5.png), [so cùng 320px với Claude B4](phac/compare320-v5.png), commit 5df8f5d1ff8f226a3d1367f28e4c4e5a3473e225. V4 có mâu thuẫn giữ ca, lẫn hủy/đổi và thiếu xác minh qua tên/ảnh; V5 tách hai nhánh, nói “trước khi đặt”, khách đối chiếu và nhắn tiệm nếu chưa khớp, giá/phí tách rõ, chữ phí 36–37px. So B4: (1) gọi đúng chủ tiệm, không phải khách dọn; (2) 1 lời mời rõ, giá dựng không lẫn phí dọn nhà. Bản 1080×1350 test bbox 20/21, không tràn/chồng, đã soi 320/390. Chưa có chủ tiệm thật/kiểm app thật; đây là minh họa nội dung, không cam kết xác minh được ai. SHA 02 40796d01d5fba771d847d6332d5350a79e20fa9f1572d180a79f208615ef2d6d; 03 457397decf689d644121b62d7d8694caabf20d496cf8bd25611f9dd13e55d51f.
+- R5-02 V5 copy (nháp): **Quảng cáo | Khách muốn hủy ca sát giờ dọn?** Trang cho khách đọc điều kiện trước khi đặt. Ví dụ nhắn trước 24 giờ: đổi giờ chờ tiệm xác nhận giờ mới, hủy chờ xác nhận hủy. Tiệm tự đặt điều kiện. Dựng trang 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để phác màn đầu miễn phí, ưng mới cọc.
+- R5-03 V5 copy (nháp): **Quảng cáo | Khách ngại người lạ vào nhà?** Trang cho khách đối chiếu tên, ảnh người đến nếu họ đồng ý; chưa khớp thì nhắn tiệm xác nhận. Phạm vi nhận dọn do tiệm quyết. Dựng trang 1.490.000đ, 2 vòng sửa; phí nền tảng/tên miền nếu cần trả hãng. Nhắn DỌN NHÀ để phác màn đầu miễn phí, ưng mới cọc.
+- Nguồn: JupViec và bTaskee nêu trong V4 (29/12, không gán điều kiện mẫu cho hãng). Tự QC lần lượt 91 và 91 (18/19/19/19/16); HOLD tới khi chấm chéo. Không tự đăng, không main, không chi. Mốc phễu giữ 10, chưa M20 vì chưa kiểm đường app iPhone thật. Ca sau kiểm khách 99k sau 4h, chỉ trình khi cần duyệt.
+
 ## 30/12/2026 · Scout ca 08:00 (thực kiểm 08:31 ICT)
 
 - Trạm Messenger và bình luận không có khách; chưa qua 4 giờ từ bài 99k, chưa đổi hook. Hộp thư tuyển cộng tác SOZO/Halo chưa có phản hồi.
