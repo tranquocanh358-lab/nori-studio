@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 30/12 19:06 – Nâng chuẩn lên 3.000 mẫu thời gian thật
+- Chủ kênh bác chuẩn 160 khung, yêu cầu 3.000–3.500 khung dựng. Đo tệp Claude de-5phut-30s.mp4: 1080×1920, 60fps, 30.000s, 1.800 khung xuất thực (khung phụ là chỉ tiêu khác). Thống nhất cách làm hữu ích: 10s × 60fps = 600 khung xuất, mỗi khung render 5 thời điểm độc lập = 3.000 mẫu. Không nội suy/nhân khung.
+- Dừng pipeline 16fps chưa xong, không giao/đăng. Sửa lỗi màng cổng cắt ngang đầu/tay làm mảnh nhân vật xuất hiện rời; thử lại khung thật, đưa màng chắn trước toàn bộ nhân vật, cốc phía trước cổng; chỉnh chuyển động và marker cắt. Máy không GPU, đo Blender Eevee software 43.7 giây/khung 540p sau compile nên chuyển Cycles.
+- Nguồn v2 render native 720×1280, 60fps, 5 EXR tuyến tính thật quanh shutter/khung, 2 spp/mẫu, cộng dồn và OIDN HDR một lần; có kiểm kích thước/metadata từng khung và lock chạy. Hai khung đầu hoàn tất 10 lần render, khung 2 mất 18.5s; dự kiến vài giờ CPU, chưa nộp phim, không hứa vượt chất Claude khi chưa chấm. Script chạy nền có checkpoint, kiểm lại định kỳ; WAV 10s độc lập của agent. Không mua GPU, không đăng; phải gửi riêng phim đúng 10s/600 khung/3000 mẫu sau kiểm.
+
 ## 30/12 18:53 – Chủ kênh chấm bản test 2/10, làm lại đúng 10 giây
 - Chủ kênh chê trực tiếp bản test 6s, điểm 2/10. Bỏ cách dựng trưng bày tĩnh, không đăng. Không lấy điểm tự chấm 78/100 thay đánh giá thực của chủ kênh.
 - So 30 khung mỗi giây phim Claude 5 phút nữa: đồ đạc, ánh nắng, mặt, hành động và cú chốt đều tốt hơn mẫu test. Agent chấm chéo xác nhận vấn đề: một bố cục lặp, LED vô nghĩa, nhân vật thiếu hành động.
