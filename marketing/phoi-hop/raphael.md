@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12 — 16:28 ICT | R3 T4 YouTube đã lên
+- Metricool ID 493378827, cùng UUID -7261734386034851295, lịch 16:00. 16:05 PUBLISHING; 16:27 PUBLISHED, publicUrl https://www.youtube.com/shorts/jA9vkQdUbVw. Mở link YouTube 16:28, hiện đúng tiêu đề bé dê đá một cái, đổ cả phố | hoạt hình 3d và @muiaura.3d. Không có giờ xuất bản chính xác, trạng thái Metricool là public, trình duyệt đang đăng nhập; chưa kiểm khách ẩn danh. Không đăng lại, không đọc số trước K2.
+- K2 đặt 31/12 16:35 và 2/1 16:35 ICT, mốc bảo thủ sau xác minh. Không có lỗi công khai, không nhắn chủ.
+
 ## 30/12 — 15:56 ICT | B2: không thể thay ảnh bài đã đăng
 - Quốc Anh đã duyệt thay đúng ảnh B2, không xóa/đăng lại. Meta Business Suite → bài 122105662251594038 → Chỉnh sửa bài viết đã đăng: cả Chỉnh sửa ảnh, Gỡ ảnh và Thêm ảnh/video bị vô hiệu hóa; preview vẫn ghi “Nên trả gói Core”.
 - Dừng, không lưu, không đổi caption, không xóa hoặc đăng lại. Nội dung và phép tính đúng, ảnh cũ vẫn công khai; đã báo Quốc Anh.
