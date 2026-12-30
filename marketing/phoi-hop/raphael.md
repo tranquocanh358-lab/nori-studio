@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 30/12 · R3 tập 4 YouTube — kiểm sau 10:00
+- Metricool 491505313 ERROR: Video Uploads quota API mỗi ngày; kênh Shorts chưa thấy tập 4, chỉ ba video đã biết. Không đọc chỉ số K2.
+- Google ghi quota reset 0:00 Pacific, tương đương 15:00 ICT mùa đông: https://developers.google.com/youtube/data/determine_quota_cost ; Metricool best time ngày thứ Tư 16h cao nhất. Theo R3 được chủ cho sửa lịch, đổi đúng bài cũ 16:00 ICT 30/12, giữ UUID -7261734386034851295, toàn bộ video/chữ/đối tượng/kênh giữ nguyên. ID mới 493378827, kiểm lại PENDING, ID cũ không còn trong lịch. Tập 3 18h và bài shop 12h giữ nguyên.
+- Hẹn kiểm 16:10, nếu lỗi lần nữa báo chủ, không lặp. Chưa xác nhận công khai, chưa đặt K2 và không đăng thêm.
+
 ## 30/12/2026 · Ca 09:00 · R2–R6
 
 - Xong R2: kiểm đúng hai asset Meta; Trạm 0 Messenger/0 bình luận, Mùi Aura 0 Messenger/chỉ bình luận cũ do chính Trang viết, không khách mới. Bài 99k đã lên đúng 07:30, chưa qua mốc 4h; không đăng trùng. R3 tập 4 YT 10:10/bài trưa 12:10 có lịch kiểm riêng; chưa tới giờ. R4 tập 5 đúng 24h 18:12, chưa mở số trước mốc.
