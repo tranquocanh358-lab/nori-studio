@@ -1,0 +1,23 @@
+{
+  "path": "benchmark-claude.mp4",
+  "sha256": "4409518e41690cbe378d3017af0cc922585ef4e643330293952ec6cf0829f814",
+  "size": 69292352,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60.0,
+    "frames": 1800,
+    "duration": 30.0,
+    "codec": "h264"
+  },
+  "audio": {
+    "present": true,
+    "duration": 30.0,
+    "lufs": -14.5,
+    "true_peak": -2.8
+  },
+  "decode": true,
+  "black_intervals": [],
+  "motion_warnings": [],
+  "note": "Không tự chấm thẩm mỹ. Xem và nghe bản đầy đủ, đối chiếu từng cảnh."
+}
