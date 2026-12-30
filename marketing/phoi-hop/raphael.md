@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 30/12 22:10 ICT — Chủ loại 7 Story
+- Chủ đã xem bản ghép 7 story rồi bác toàn bộ: chất lượng kỹ thuật phim/chuyển cảnh thấp. Rút QC90 trước đó; điểm kiểm hình kỹ thuật không đồng nghĩa chất lượng điện ảnh. HỦY đề xuất 4+3 Story, không đăng, không lên lịch, không gửi lại/tiêu quota recut bộ này. Bài học: nội dung mới phải có đạo diễn, hành động và camera có chủ ý; không dùng cắt đoạn phim cũ + chữ để giả chất lượng mới. AFF-02 đang sửa riêng, không gộp hoặc tự đăng.
+
 ## 30/12 22:06 ICT — Blender 75% thật
 - Máy reset 21:40, khôi phục 401 checkpoint đúng hash. Chạy tiếp từ 402; backup riêng liên tục đến 479/600 (2.395/3.000 mẫu Cycles độc lập, 79,8%). Còn 121 khung; đã báo mốc 75% một lần. Chưa có MP4 hoàn chỉnh, chưa đăng.
 
