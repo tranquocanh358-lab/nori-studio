@@ -1,5 +1,8 @@
 # Nhật ký Raphael
 
+## 30/12 22:06 ICT — Blender 75% thật
+- Máy reset 21:40, khôi phục 401 checkpoint đúng hash. Chạy tiếp từ 402; backup riêng liên tục đến 479/600 (2.395/3.000 mẫu Cycles độc lập, 79,8%). Còn 121 khung; đã báo mốc 75% một lần. Chưa có MP4 hoàn chỉnh, chưa đăng.
+
 ## 30/12 21:50 ICT — AFF & 7 Story, QC thật
 - AFF-01 V2 16s 720×1280 60fps (960 khung) decode PASS, concept săn aura trong vải bằng cây lăn như nam châm; bỏ đoạn 360p/24, dùng mô hình trục lăn minh họa 3D 2 phối cảnh. Agent QC88/100 (18/18/16/17/19), thiếu tương tác sản phẩm thật trong diễn xuất. HOLD, không public.
 - AFF-02 [commit e630fd0](https://github.com/tranquocanh358-lab/nori-studio/commit/e630fd0af5a074986f58fe18217afe9cf0b190e0) Codex Astra Medium: 18s 1080×1920/60fps, 1080 frame, -15,5 LUFS báo cáo đo; khác hook camera lấy nét xơ vải/outfit Tết, liễn “Xơ thì lăn. Đời thì kệ.”, tự chấm 83/100. Đã giao 1 vòng sửa tập trung: bỏ ảnh đứng 2,4–4,8s, mô hình có tương tác tay/áo, CTA đúng kênh; không lặp sản xuất 7 story, không nâng ảo điểm, giữ quota. UI xác nhận Thinking sau gửi. Chưa đăng.
