@@ -1,0 +1,30 @@
+name: Venture Engine offline tests
+on:
+  push:
+    branches: [raphael/venture-engine-3112]
+    paths:
+      - '.github/workflows/raphael-venture-engine.yml'
+      - 'marketing/phoi-hop/venture-engine/**'
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout only Venture Engine
+        run: |
+          set -euo pipefail
+          git init src
+          cd src
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git sparse-checkout init --cone
+          git sparse-checkout set marketing/phoi-hop/venture-engine
+          git fetch --depth=1 --filter=blob:none origin "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+      - name: Test accounting, approval and evidence gates
+        working-directory: src/marketing/phoi-hop/venture-engine
+        run: |
+          set -euo pipefail
+          python3 -B -m unittest -v test_venture.py
+          python3 -B venture.py --month 2026-12
