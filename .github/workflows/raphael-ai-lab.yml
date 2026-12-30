@@ -1,0 +1,33 @@
+name: Raphael AI Lab smoke
+on:
+  push:
+    branches: [raphael/ai-lab-3112]
+    paths:
+      - '.github/workflows/raphael-ai-lab.yml'
+      - 'marketing/phoi-hop/ai-lab/**'
+permissions:
+  contents: read
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Checkout AI Lab public code only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init src
+          cd src
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git sparse-checkout init --cone
+          git sparse-checkout set marketing/phoi-hop/ai-lab
+          git fetch --depth=1 --filter=blob:none origin "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+      - name: Unit tests on synthetic data
+        shell: bash
+        working-directory: src/marketing/phoi-hop/ai-lab
+        run: python3 -B -m unittest -v test_radar.py
+      - name: One real public-feed sample (no inference)
+        shell: bash
+        working-directory: src/marketing/phoi-hop/ai-lab
+        run: python3 -B radar.py --cache /tmp/raphael-ai-radar.json --fresh
