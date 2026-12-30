@@ -1,5 +1,10 @@
 # Nhật ký Raphael
 
+## 31/12 04:03 ICT — Giao Codex sprint tuần FB + affiliate
+- Quốc Anh yêu cầu Codex tiếp tục và Raphael gửi master prompt trực tiếp. Dashboard Trang Mùi Aura đúng tuần 27/12–2/1 lúc 04:02: 97%, 7/11 bài công khai, 0/6 bài ảnh, 5 Reel và thêm 300 xem đều hoàn thành. Thiếu 6 bài ảnh riêng biệt (đồng thời đủ tổng bài nếu Facebook đếm); mục tiêu 2/ngày 31/12–2/1, phải duyệt trước. Không dùng story/Reel thay ảnh, không spam.
+- Codex thread đã kiểm UI: báo cài và test Context Mode 2.2.25, Serena 2.1.0, RTK 1.4.0; hook RTK chưa trust, persistence khi Cloud đổi máy chưa kiểm. Codex báo kết quả giảm output git status 81%, diff 32%, không phải % quota thực. Đã gửi master prompt thật trong thread 6b3511b1-6184-83ec-844a-fc3edc15e0a8, UI hiện user prompt và Thinking. Giao làm 6 ảnh riêng/caption theo rig Claude trước, sau đó một video affiliate 15–25s giữ chân không lộ quảng cáo, mốc phim 6 giờ sáng, QC93+, 1080p60, original audio; không làm lại bản bị bác. Đưa link Shopee thật trong caption FB và 1 bình luận disclosure + 1 FAQ, YouTube dẫn hồ sơ đã lưu; không đăng TikTok affiliate. Nộp trước để Raphael kiểm và chủ duyệt. Không đăng, không merge main, không chi tiền.
+- Raphael không tự render nữa; chỉ kiểm tuần/QA/caption/link/khách. Không đếm sản phẩm chưa đăng thành hoàn thành. Chờ Codex nộp từng phần, chuẩn bị trình duyệt gộp, tránh trùng bài và tránh ngắt Codex đang chạy.
+
 ## 31/12/2026, 04:00 ICT — K2 tập 1 · chốt 72 giờ (độc lập, thiếu 2 nguồn)
 - Đúng tập Cầu thang thạch, tuổi khoảng 72h10: Metricool planner đã xác nhận Published 03:50 28/12 ở mốc 24h; FBRE02 = 27/12 20:50:20 UTC (28/12 03:50:20 ICT). YT và TikTok giữ căn cứ Published trước đó, chưa có timestamp từng giây. Đọc số ngày 31/12 khoảng 03:59–04:00 ICT từ Metricool brand 7228570, phạm vi 27–31/12.
 | Nền tảng | Xem | TB giây | Chia sẻ | Follow từ tập |
