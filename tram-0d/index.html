@@ -115,6 +115,7 @@ form,.kq{margin-top:40px}section.k{padding:92px 0}.phieu{padding:64px 0 70px}}
  <div class="mo" id="mo">
   <h1>Tôi có cần trả tiền cho LadiPage không?</h1>
   <p class="dan">Cho người chạy quảng cáo, bán khóa học, mở sự kiện. Trả lời 4 tới 5 câu là biết nên trả gói nào, hay đừng mua.</p>
+  <p class="dan" id="legacyStarter" role="status" hidden>Giới hạn gói 0đ đã đổi còn 500 lượt truy cập/tháng. Hãy chọn lại lượt truy cập để xem kết quả đúng.</p>
   <a class="nut" href="#dung" id="chay">Kiểm tra gói của tôi</a>
  </div>
  <form id="f" hidden onsubmit="return false"></form>
@@ -251,7 +252,7 @@ function ra(sua){
 function tinh(r,p,ad){return'<h2>Phép tính của bạn</h2><p class="tinh"><span>'+so(p)+'đ</span> <span>÷ '+so(r.c)+'đ</span> <span class="kq2">= '+so(r.nam)+' đơn mỗi năm</span></p><p>'+(ad?'Không tốn thêm tiền quảng cáo, trang phải giúp bạn bán thêm ':'Nhờ có trang, bạn phải bán thêm ')+so(r.nam)+' đơn mỗi năm so với cách bạn đang bán, khoảng '+so(r.thang)+' đơn mỗi tháng, thì gói mới hòa. Ít hơn là lỗ. Phép tính chưa gồm tên miền và tiền thuê dựng trang.</p>'}
 $('chay').onclick=function(e){e.preventDefault();A=[];hoi()};
 var c=(/[?&]ca=([\w-]+)/.exec(location.search)||[])[1];
-if(c){c=c.split('-');var ok=c.length>3&&c.length<6&&CAU.every(function(q,i){return q[2].some(function(o){return o[0]==c[i]})})&&(c[4]===undefined||/^\d{1,9}$/.test(c[4]));if(ok&&(c.length==5||som(c))){A=c;ra(0)}}
+if(c){c=c.split('-');var ok=c.length>3&&c.length<6&&CAU.every(function(q,i){return q[2].some(function(o){return o[0]==c[i]})})&&(c[4]===undefined||/^\d{1,9}$/.test(c[4]));if(ok&&c.length===4&&c.join('-')==='1k-khong-khong-email'){$('legacyStarter').hidden=false}else if(ok&&(c.length==5||som(c))){A=c;ra(0)}}
 })();
 </script>
 <script>
