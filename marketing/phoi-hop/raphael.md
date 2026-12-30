@@ -1,5 +1,9 @@
 # Nhật ký Raphael
 
+## 30/12 — 15:56 ICT | B2: không thể thay ảnh bài đã đăng
+- Quốc Anh đã duyệt thay đúng ảnh B2, không xóa/đăng lại. Meta Business Suite → bài 122105662251594038 → Chỉnh sửa bài viết đã đăng: cả Chỉnh sửa ảnh, Gỡ ảnh và Thêm ảnh/video bị vô hiệu hóa; preview vẫn ghi “Nên trả gói Core”.
+- Dừng, không lưu, không đổi caption, không xóa hoặc đăng lại. Nội dung và phép tính đúng, ảnh cũ vẫn công khai; đã báo Quốc Anh.
+
 ## 30/12 ca 13h · R2 & đề nghị 99k sau 4 giờ
 - H11 13:07: cả hai Messenger không tin; Trạm không bình luận, Mùi chỉ bình luận cũ do Trang tự viết. Không gửi tin. Halo/SOZO thread chỉ có email đã gửi, chưa có trả lời. B2 và shop trưa đã kiểm riêng; T4 YouTube chờ 16:10, EP5 K2 chờ 18:12.
 - Meta bài 99k ID122106627309594038, sau 5h30: 4 lượt xem, 3 người xem, 0 tương tác/bình luận, click không có số; 0 người hỏi. Mẫu quá nhỏ, chưa kết luận hook thất bại. Nút/link hoạt động trước đó, phân phối mới là điểm nghẽn quan sát được. Không tăng traffic tới phễu Trạm còn mốc Starter sai.
