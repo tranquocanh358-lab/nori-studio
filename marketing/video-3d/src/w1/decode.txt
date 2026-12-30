@@ -1,0 +1,8 @@
+W1.mp4 11194783 bytes 720 1280 h264 High yuv420p 8.000000 s @ 30/1 fps aac 48000 Hz stereo 8.000000 s | PTS OK
+FFmpeg -xerror OK 240 frames + audio | -14.8 LUFS -3.1 dBTP
+MAD <0.02 0 median 6.665 max at [(68, 49.08), (135, 44.49), (195, 36.68), (199, 34.49), (156, 33.84), (138, 29.39)]
+Mean RGB at 6.30 / 6.70 s in lamp area 85.2 145.6
+W1-iPhone.mp4 3406359 bytes 540 960 h264 Main yuv420p 8.000000 s @ 30/1 fps aac 48000 Hz stereo 8.000000 s | PTS OK
+FFmpeg -xerror OK 240 frames + audio | -14.8 LUFS -3.2 dBTP
+MAD <0.02 0 median 6.645 max at [(68, 49.07), (135, 44.45), (195, 36.75), (199, 34.66), (156, 33.73), (138, 29.61)]
+Mean RGB at 6.30 / 6.70 s in lamp area 85.3 146.0
