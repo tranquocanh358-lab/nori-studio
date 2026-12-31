@@ -1,3 +1,8 @@
+## 31/12/2026 18:23 ICT — K2 tập 3 trà sữa, mốc 24h
+- [ĐÃ XÁC MINH] Metricool brand 7228570, đúng [FB Reel 2450846402403629](https://www.facebook.com/reel/2450846402403629/): 123 lượt xem, 1 like, trung bình 3 giây; share/follow chưa kiểm. Metricool ghi giờ đăng 30/12 18:04:25 ICT, mốc công khai bảo thủ 18:20; đọc sau mốc.
+- YouTube Short Wu5MyU2C6Qk: [CẦN XÁC NHẬN] Metricool không trả dòng; API đúng ID lỗi HTTP 403 `quotaExceeded` (dừng, không retry). TikTok 7725051984679636230: [CẦN XÁC NHẬN] Metricool không trả dòng, link công khai không truy cập được. Không ghi 0, không gán số toàn kênh; retention/share/sub/follow chưa kiểm.
+- Một thay đổi thử ở tập sau nếu chủ duyệt sản xuất: mở ngay bằng khoảnh khắc biến hóa trà sữa trong giây đầu thay vì giới thiệu bối cảnh; giả thuyết cần đo thời gian xem trung bình. Không dựng/đăng thêm. Mốc 72h 02/01 18:20 ICT.
+
 
 ## 31/12/2026 16:40 ICT — K2 tập 4 YouTube, 24h
 - [ĐÃ XÁC MINH] [Short jA9vkQdUbVw](https://www.youtube.com/shorts/jA9vkQdUbVw), đúng Mùi Aura, YouTube Data API GET video details: publishedAt 30/12 16:07:24 ICT; mốc xem công khai bảo thủ 16:30 đã qua. Lượt xem 1.177, thích 5, bình luận 0. Metricool brand 7228570 không trả hàng; không thấy retention/xem TB, chia sẻ và đăng ký mới theo tập, không ghi 0.
