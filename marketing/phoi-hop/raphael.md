@@ -1,4 +1,9 @@
 
+## 31/12/2026 12:17 ICT — Trạm 0 Đồng, kiểm bài 3
+- [ĐÃ XÁC MINH] Meta GET_PAGE_POSTS và GET_SCHEDULED_POSTS đúng Trang: không thấy bài “Gói 0đ” công khai lúc 12:00 và không còn bài chờ đăng. Bài mới nhất là poster demo 08:34:26 ICT; giữ chỉ đạo hero poster, không đăng bù/sửa/xóa. Ảnh và thao tác bấm link bài 3: chưa kiểm vì không có bài công khai xác minh được.
+- Bảng giá hãng [LadiPage](https://ladipage.vn/banggia) kiểm trước trưa: Starter 0đ/năm, 10 trang, 500 lượt/tháng (khác mức 1.000 đã ghi); Core 3.360.000đ/năm. Không thay giá trên bài cũ hay nhánh main, đã ghi nhận để tránh sử dụng dữ liệu lỗi thời.
+
+
 ## 31/12/2026 12:10 ICT — K2 24h bài shop Mùi Aura
 - [ĐÃ XÁC MINH] [Reel 2641218229638475](https://www.facebook.com/reel/2641218229638475/) đăng 30/12 lúc 12:01:53 ICT (Meta GET_POST); sau 24h, Metricool brand 7228570 trả 101 lượt xem, xem TB 3 giây, 0 thích. Meta GET_POST đúng content ID 122152276095049662 trả 0 bình luận, 0 reaction; shares không trả trường, không coi 0; follower mới không thấy. Inbox Page trả 0 conversation tại lúc kiểm; không nhắn ai.
 - Tập sau đổi duy nhất: mở bằng thành phẩm của shop trong 1s đầu thay lời dẫn/chờ xuất hiện; đo lại thời gian xem TB. Chưa đủ dữ liệu kết luận vì sao chưa có hỏi mua; đây là đề xuất, không sửa/đăng mới.
