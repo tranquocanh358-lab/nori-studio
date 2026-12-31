@@ -1,4 +1,9 @@
 
+## 31/12/2026 16:40 ICT — K2 tập 4 YouTube, 24h
+- [ĐÃ XÁC MINH] [Short jA9vkQdUbVw](https://www.youtube.com/shorts/jA9vkQdUbVw), đúng Mùi Aura, YouTube Data API GET video details: publishedAt 30/12 16:07:24 ICT; mốc xem công khai bảo thủ 16:30 đã qua. Lượt xem 1.177, thích 5, bình luận 0. Metricool brand 7228570 không trả hàng; không thấy retention/xem TB, chia sẻ và đăng ký mới theo tập, không ghi 0.
+- Tập sau đổi đúng một biến thử nghiệm: cho chuyển động dây chuyền xuất hiện ngay từ nhịp đầu, giữ nguyên các yếu tố khác khi có tập mới được duyệt. Chưa có retention để xác nhận nguyên nhân lượt xem, không làm thêm phim/đăng. Mốc 72h 02/01 lúc 16:35 ICT.
+
+
 ## 31/12/2026 12:17 ICT — Trạm 0 Đồng, kiểm bài 3
 - [ĐÃ XÁC MINH] Meta GET_PAGE_POSTS và GET_SCHEDULED_POSTS đúng Trang: không thấy bài “Gói 0đ” công khai lúc 12:00 và không còn bài chờ đăng. Bài mới nhất là poster demo 08:34:26 ICT; giữ chỉ đạo hero poster, không đăng bù/sửa/xóa. Ảnh và thao tác bấm link bài 3: chưa kiểm vì không có bài công khai xác minh được.
 - Bảng giá hãng [LadiPage](https://ladipage.vn/banggia) kiểm trước trưa: Starter 0đ/năm, 10 trang, 500 lượt/tháng (khác mức 1.000 đã ghi); Core 3.360.000đ/năm. Không thay giá trên bài cũ hay nhánh main, đã ghi nhận để tránh sử dụng dữ liệu lỗi thời.
