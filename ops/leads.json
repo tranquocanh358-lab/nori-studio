@@ -1,0 +1,12 @@
+{
+  "schema": {
+    "id": "ID",
+    "source": "Nguồn",
+    "name": "Tên",
+    "need": "Nhu cầu",
+    "status": "Trạng thái",
+    "date": "Ngày",
+    "notes": "Ghi chú"
+  },
+  "leads": []
+}
