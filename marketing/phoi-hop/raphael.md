@@ -1,4 +1,10 @@
 
+## 31/12/2026 12:10 ICT — K2 24h bài shop Mùi Aura
+- [ĐÃ XÁC MINH] [Reel 2641218229638475](https://www.facebook.com/reel/2641218229638475/) đăng 30/12 lúc 12:01:53 ICT (Meta GET_POST); sau 24h, Metricool brand 7228570 trả 101 lượt xem, xem TB 3 giây, 0 thích. Meta GET_POST đúng content ID 122152276095049662 trả 0 bình luận, 0 reaction; shares không trả trường, không coi 0; follower mới không thấy. Inbox Page trả 0 conversation tại lúc kiểm; không nhắn ai.
+- Tập sau đổi duy nhất: mở bằng thành phẩm của shop trong 1s đầu thay lời dẫn/chờ xuất hiện; đo lại thời gian xem TB. Chưa đủ dữ liệu kết luận vì sao chưa có hỏi mua; đây là đề xuất, không sửa/đăng mới.
+- Mốc 72h 02/01 12:10 ICT; không đo sớm, không công bố doanh thu.
+
+
 ## 31/12/2026 12:03 ICT — K2 tập 2, mốc 72h (đóng hồ sơ)
 - [ĐÃ XÁC MINH] Facebook Reel 1950459789701617: đăng 28/12 lúc 12:02:11 ICT; kiểm sau mốc 72h bằng Metricool brand 7228570: 158 lượt xem, 1 thích, xem TB 3 giây. Cùng nguồn 24h là 156 xem, tăng 2; không so trực tiếp với 167 xem ở lưới công khai lúc 24h. Bình luận, chia sẻ, follower mới và bìa thị giác lần này: không thấy/chưa kiểm.
 - [CẦN XÁC NHẬN] YouTube VEMP53gDbPE: Metricool không trả hàng, YouTube API 403 quotaExceeded, trang công khai không mở được. TikTok 7724215726789102855: Metricool không trả hàng, trang công khai không mở được. Giờ đăng chính xác và toàn bộ số K2 mới ở hai nơi: không thấy (không ghi 0).
