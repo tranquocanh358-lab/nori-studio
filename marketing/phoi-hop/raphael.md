@@ -1,4 +1,11 @@
 
+## 31/12/2026 12:03 ICT — K2 tập 2, mốc 72h (đóng hồ sơ)
+- [ĐÃ XÁC MINH] Facebook Reel 1950459789701617: đăng 28/12 lúc 12:02:11 ICT; kiểm sau mốc 72h bằng Metricool brand 7228570: 158 lượt xem, 1 thích, xem TB 3 giây. Cùng nguồn 24h là 156 xem, tăng 2; không so trực tiếp với 167 xem ở lưới công khai lúc 24h. Bình luận, chia sẻ, follower mới và bìa thị giác lần này: không thấy/chưa kiểm.
+- [CẦN XÁC NHẬN] YouTube VEMP53gDbPE: Metricool không trả hàng, YouTube API 403 quotaExceeded, trang công khai không mở được. TikTok 7724215726789102855: Metricool không trả hàng, trang công khai không mở được. Giờ đăng chính xác và toàn bộ số K2 mới ở hai nơi: không thấy (không ghi 0).
+- Không cộng tổng, không chốt kèo thiếu số đúng mốc, không tính median 5 chưa đủ. Facebook xem TB vẫn 3s/51,2s, giữ đề xuất đã khóa ở 24h: một thay đổi duy nhất là cho trục trặc hiện rõ 3–4s đầu. Không kết luận nguyên nhân; không tự sửa/đăng tập. K2 72h kết thúc với dữ liệu thiếu.
+- Nguồn: [Facebook Reel](https://www.facebook.com/reel/1950459789701617), [YouTube Short](https://www.youtube.com/shorts/VEMP53gDbPE), [TikTok](https://www.tiktok.com/@muiaura/video/7724215726789102855), Metricool 31/12 12:03 ICT.
+
+
 ## 31/12 05:17 ICT | B-01 QC mẫu vòng 1 — HOLD
 - B preview thật SHA256 `0f3d70751dacd089a925e1698e2545c1610f361d6b476004fd4104be73c00d3d`: 1080×1920/60fps/2.800s; 168/168 hash khác nhau, decode pass, −14.3 LUFS/−2.1 dBTP. Nghe loa thật chưa kiểm; toàn phim chưa render. Local commit 248d64b; Github ref 404 lúc kiểm, chưa xác minh remote.
 - Đã nhìn 4 keyframe và contact mỗi 0.2s: macro chai xanh vàng hình học + dây nâu + nắp gỗ chóp đúng đặc điểm đã kiểm, crop quá sát và noise Cycles; cầu có pose bật/chổi chéo rõ hơn nhưng nền gãy và tiếp đất chưa thể kiểm; rừng thêm lớp crystal nhưng bề mặt nhựa phẳng, tia che mắt; payoff 0–0.2s cán chổi che mắt, 0.6–1.0s bật còn trôi, ~1.4–2.8s cận cắt mép trái mặt; miện lên cán đọc được, biểu cảm liếc rõ hơn. 
