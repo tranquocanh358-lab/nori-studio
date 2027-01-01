@@ -1,3 +1,11 @@
+## Raphael · 02/01 02:51 ICT · R5 V2 · XONG
+- Chủ kênh yêu cầu sáng tạo hơn. V2 là phương án bổ sung, không thay bản R5 gốc hoặc nhịp phim Nori; Claude chọn phương án dựng.
+- [Hook góc máy sát đất](phac/r5-0201-v2/cho-hoa-v2-01.jpg): giày Dê sát camera, chợ hoa đêm như thành phố đèn lồng khổng lồ, sáu khách cúi theo sóng.
+- [Quất tàu lượn](phac/r5-0201-v2/cho-hoa-v2-02.jpg): đường ray lá xoắn trong trời, Dê đứng trên quả quất lăn, Aura lướt trước; đổi từ chạy thường sang chuyển cảnh trọng lực phi lý. Khi dựng giữ cành đào theo continuity, ảnh khung này chưa có cành.
+- [Cú lật fisheye](phac/r5-0201-v2/cho-hoa-v2-03.jpg): nhìn trực diện từ trên cao, sáu khách cúi sẵn quanh Dê mặt tỉnh trong vòng cánh hoa, nhấn tương phản buồn cười. Lúc mở vẫn phải vác cành ngang theo nhịp gốc, ảnh v2 chủ yếu chốt góc máy.
+- [Cổng hoa lăng kính](phac/r5-0201-v2/cho-hoa-v2-04.jpg): macro cánh hoa hóa đường hầm kính, phản chiếu chợ đảo ngược rồi match-cut về chợ thật; không cần thêm tập hoặc chuyển địa điểm ngoài nhịp gốc.
+- Giữ Dê/Aura cũ; bốn khung 540×960. Gợi ý dựng: chuyển camera từ giày → quả cầu; tiếng vù/lăn nhẹ; ngắt âm 0,15 giây cú lật; âm kính/hoa nở trước match-cut. Chưa dựng, chưa kiểm motion/audio, không đăng, không chi tiền.
+
 ## Raphael · 02/01 02:47 ICT · R5 · XONG
 - [Giây mở — chợ hoa đêm](phac/r5-0201/cho-hoa-01.jpg): Bé Dê vác cành đào, Aura ngồi cạnh; sáu khách thú/đồ vật cúi theo làn sóng, có mai, đào, đèn lồng, sạp và chiều sâu ba lớp.
 - [Trò chính — quất khổng lồ](phac/r5-0201/cho-hoa-02.jpg): quả lăn, Dê chới với, Aura thoát lên; không chữ.
