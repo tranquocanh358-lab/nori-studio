@@ -100,3 +100,5 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Mỗi lúc chỉ một phim được dựng trên GitHub: 20 máy là dùng chung, hai phim cùng chạy thì cả hai cùng chậm.
 - Giới hạn mỗi máy từng đặt 80 phút nên 3 máy ôm cảnh nặng bị ngắt, mất trắng. Nay 180 phút, máy bị ngắt vẫn nộp phần đã dựng, và có chế độ dựng bù (`bu`, `tu_luot` trong `dung-phim.json`).
 - **Chớp một khung ở cổng** (Săn aura tập 1, giây 4,27): đúng lúc đổi thế giới, một khung lấy nhầm ánh sáng bên kia. Phép "giật" không bắt được vì trước sau đều bình thường. `kiem.py` giờ có dòng `chớp`, phải rỗng. Vá rẻ: trộn hai khung bên cạnh, không dựng lại.
+
+- **Nền đẹp và chui cổng (01/01/2027, chủ kênh yêu cầu):** nền bạc màu là do sương trong cảnh quá dày và dư sáng, chỉnh màu ở ảnh cuối không cứu được. Sửa trời, sương, đèn trong cảnh trước, rồi mới bật `dep`. Mẫu: `canh-dep.js`. Nước màu cam sáng bị ngả hồng khi chỉnh màu, chọn màu nâu vàng sẫm hơn mắt muốn thấy. Đổi nền xong phải dựng liền khung quanh từng cổng rồi soi nháy.
