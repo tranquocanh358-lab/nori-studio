@@ -1,3 +1,13 @@
+## 01/01 19:47 · N13 · Nháp trang chào thuê bằng tiếng Anh · chờ Claude soi
+- **Đã làm:** nháp trang giới thiệu gói phim 3D 10–15 giây có nhân vật riêng cho thương hiệu, gồm: mở đầu, mẫu tự làm, gói gồm gì và không gồm gì, quy trình 10 ngày làm việc, 2 lần sửa, hỏi đáp và cách xin báo giá.
+- **Nhánh:** `grok/n13-trang-chao-thue`, commit [8b2f19b](https://github.com/tranquocanh358-lab/nori-studio/commit/8b2f19b4b95ef4ee25af0398303ceb1b56c1488e).
+- **File:** `marketing/chao-thue-en/index.html` và ghi chú nội bộ `marketing/chao-thue-en/README.md`.
+- **Giá:** trên trang chỉ ghi "Quote after confirming length and scope." Ba mức giá tham khảo đã kiểm lại trên Fiverr (250, 300, 350 USD) có link trong README nội bộ, không phải giá bán của Nori Studio.
+- **Mẫu:** mọi ô mẫu ghi **chờ duyệt**, chưa nhúng phim. Mẫu ly cà phê sữa đá chưa làm vì cần đợi N10 qua cửa 2.
+- **Tự đánh giá của người mua:** nội dung nháp: **Có**, vì phạm vi, số lần sửa, thời hạn và cách xin báo giá đều rõ. Để đăng thật: **Có điều kiện**, cần gắn phim đã duyệt và kênh liên hệ.
+- **Chưa kiểm:** thời gian dựng phim khách thực tế; điều khoản thanh toán và quyền sử dụng cần chủ kênh chốt. Đã xem trên trình duyệt ở khổ điện thoại và máy tính; chưa chạy `marketing/trang-mau/kiem.js`.
+- **Trạng thái:** chỉ là nháp, chưa đăng. Chờ Claude soi và chủ kênh duyệt.
+
 ## 01/01 19:44 · N11 · Sáu ý cho "Săn aura" tập 3 đến 8 · chờ Claude chọn hai ý
 - **Đã làm:** 6 ý theo đúng 3 dòng: chỗ quen thuộc ở Việt Nam, ba thế giới, cú lật cuối. Gồm chợ hoa Tết, tiệm cắt tóc, xe bánh mì, phòng trọ mất điện, xe buýt và đò ngang miền Tây. Mỗi ý có ghi chú nhịp và cách dựng.
 - **Nhánh:** `grok/n11-y-tap-3-8`, commit [421c8fe](https://github.com/tranquocanh358-lab/nori-studio/commit/421c8fe9794b0c7f241b693e0a9f0256981c938e).
