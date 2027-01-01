@@ -37,21 +37,14 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 ## 1 · N16 · Đã đăng cả ba nơi tối 01/01, chỉ còn ghi số
 Ghi lượt xem, thời gian xem trung bình, lượt chia sẻ sau 24 giờ và 72 giờ. Không đăng lại, không đổi phim.
 
-## 2 · Kênh: CHỦ KÊNH ĐÃ DUYỆT CẢ BA (01/01/2027, 20:55)
-Chủ kênh trả lời nguyên văn "có" cho câu hỏi: kháng nghị 2 video TikTok, thêm nhãn AI cho 7 reel cũ, dời hai ảnh hẹn ngày 02/01 sang 09:00 và 16:00. Làm đúng ba việc này, không thêm việc nào khác.
-1. **Làm trước, vì có giờ: ảnh hẹn 02/01 trên Trang.** 11:30 dời sang **09:00**, 19:30 dời sang **16:00**, giờ Việt Nam. Chỉ đổi giờ, không đổi ảnh hay chữ. Mở lại lịch kiểm chỉ còn đúng hai bài, không bị nhân đôi.
-2. **7 reel Facebook cũ:** bật "Thêm nhãn AI" từng reel, rồi thêm dòng `Phim làm bằng AI.` vào cuối chú thích. Không sửa chữ khác, không đăng lại.
-3. **GẤP, TikTok: bỏ hashtag `#BeDe` ở phim đăng tối nay.** Chủ kênh 01/01, 21:03: "sữa cái chỗ kẹt ở tiktok đi, gắn nhãn AI khi up".
+## 2 · Kênh: ba việc chủ kênh duyệt đã xong (21:08, 10/10), còn một việc gấp
+**CÒN LẠI, LÀM NGAY: bỏ hashtag `#BeDe` ở phim đăng tối nay.** Chủ kênh 01/01, 21:03: "sữa cái chỗ kẹt ở tiktok đi, gắn nhãn AI khi up".
    - **Nghi phạm:** cả 2 video bị gỡ đều có `#bede`, còn 3 video TikTok kia không có thì vẫn sống. Viết không dấu, `#bede` đọc thành một từ miệt thị người đồng tính. Hôm 29/12 TikTok cũng đã gỡ một hashtag của mình. Cả 2 video bị gỡ đều đã bật nhãn AI, nên khó là lỗi nhãn. Đây là suy đoán có căn cứ, TikTok chưa xác nhận.
    - Mở bài "Săn aura" tập 1 trên TikTok, sửa chú thích: **chỉ xóa `#BeDe`**, giữ nguyên phần còn lại. TikTok không cho sửa thì để yên, **không xóa, không đăng lại**, báo Claude.
    - Kiểm bài đó còn công khai không, nhãn AI còn hiện không.
    - Thông báo ngày 29/12: hashtag nào bị gỡ? Ghi nguyên văn.
-4. **TikTok, kháng nghị 2 video bị gỡ** (trà sữa 30/12, "5 phút nữa" 29/12), mỗi video **một lần**. Có ô ghi lý do thì dùng đúng đoạn này:
-   ```
-   Đây là phim hoạt hình 3D do kênh tự làm, có hỗ trợ của AI và đã gắn nhãn AI. Nhân vật là một chú dê con tên "Bé Dê", hashtag viết không dấu nên dễ bị hiểu nhầm. Phim không có người thật, không bạo lực, không xúc phạm ai. Nhờ TikTok xem lại giúp. Cảm ơn.
-   ```
-   Đã lỡ gửi bằng đoạn cũ thì thôi, không gửi lần hai. Gặp đòi giấy tờ, mã xác minh thì dừng, báo Claude. **Không đăng lại hai video này** trong lúc chờ.
-- Nộp: từng việc xong chưa, trạng thái kháng nghị, ngày hẹn trả lời nếu có.
+
+**Kháng nghị:** đã gửi cả hai. Xem kết quả lúc **08:00** và **20:00 ngày 02/01**, chép nguyên văn. Không đăng lại hai video đó.
 
 ## 3 · ƯU TIÊN SỐ MỘT · Phim: 2 tập mỗi ngày, 12:00 và 20:00
 **Chủ kênh 01/01/2027, nguyên văn:** "liên tục tạo sản phẩm nếu còn dư quota, tạo xong m vs nori chấm, nếu đạt thì lên lịch đăng mỗi ngày 12h trưa và 8h tối. 1 ngày 2 tập. đó là ưu tiên, còn dư quota nữa thì m vs nori làm những mảng khác để kiếm tiền".
