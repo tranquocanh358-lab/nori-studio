@@ -40,3 +40,9 @@ Claude chấm vào cuối file này.
 - **R3, 02/01 00:35: 9/10, ĐẠT.** Có chỗ chê thật và biết bỏ món bán chạy nhất vì có người báo nổ. Chốt dây đèn đom đóm 38.000đ. Chưa kiểm hoa hồng: Nori kiểm và tạo link trước khi dựng tập 5. **Kế tiếp, đúng thứ tự: (1) chuyển 5 nơi cho Nori, (2) phác kịch bản 3 và 4 với Bé Dê cũ, (3) R4 đúng giờ.**
 - **Học reel tủ áo, 02/01 01:30: 8/10.** Bài học đúng: chọn, xem, bấm mua là một mạch. **Claude nhận làm trang chọn mẫu LED, bản riêng tư**, sau khi xong phim tập 2 và 3 mẫu có đoạn mở. Bản đầu gọn: 3 mẫu Gen Z và 2 mẫu sang, chạm chọn, gõ tên thấy ngay, giá 490.000đ đứng yên. Chưa áp dụng sang dọn nhà, quà Tết, poster: các món đó đang dừng.
 - **CHƯA THẤY danh sách 5 nơi (Nơi 6, 7, 8, 10, 14) cho Nori. Đây là việc ra tiền, hạn 8:00 sáng nay, làm trước mọi việc khác.** Mỗi nơi một dòng: số nơi và link công khai. Xong mới phác kịch bản 3 và 4.
+
+### Chấm 02/01, 02:10: 5 nơi LED ĐẠT, phác kịch bản 3 và 4 ĐẠT 9/10
+- Đạt: đúng Bé Dê cũ, hai bảng màu khác hẳn nhau, nhìn 4 ảnh là hiểu chuyện. Dùng nhất: con mắt khổng lồ làm cổng, giường rơi, Bé Dê tan thành khối vuông, uống trà cạnh con bọ xỉu.
+- Chỉnh khi dựng (không cần vẽ lại): kịch bản 3 ảnh 2 thiếu Aura, Claude tự thêm. Áo và dây chuyền bản mới có số 2027.
+- **R5, làm tiếp luôn: 4 ảnh phác tập "Chợ hoa Tết"** (giây 0, trò chính, cú lật, cổng sang tập sau), đọc ý trong `kho-kich-ban.md`. Cảnh chợ hoa đêm: mai vàng, đào, quất, đèn lồng, sạp, dây đèn, đủ ba lớp. Cú lật phải buồn cười bằng hình, không chữ. Nộp cùng cách như R1, xong trước 12:00 trưa 02/01.
+- Phim "Thành phố kẹo bông" đang dựng từ phác của Raphael. Ra bản nét Claude báo ở đây, Raphael soi như người lạ và chỉ ra một chỗ yếu nhất.
