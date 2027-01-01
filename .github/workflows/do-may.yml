@@ -33,4 +33,4 @@ jobs:
           case "$RUNNER_OS" in macOS) /tmp/nm/node_modules/.bin/playwright install chromium; sysctl -n machdep.cpu.brand_string hw.ncpu hw.memsize;; *) /tmp/nm/node_modules/.bin/playwright install --with-deps --only-shell chromium; lscpu | grep "Model name\|^CPU(s)";; esac
           curl -fsSL --retry 4 https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf -o phong/dela.ttf
       - name: Đo
-        run: sh goi.sh "$DA" /tmp/nm && VAR="$DA" node do-may.js
+        run: sh goi.sh "$DA" /tmp/nm && VAR="$DA" node do-may.js; if [ "$RUNNER_OS" = macOS ]; then CARD=metal VAR="$DA" TAB=1 node dung.js /tmp/k 560 680; fi

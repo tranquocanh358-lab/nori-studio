@@ -1,6 +1,6 @@
 // Lông chải mượt cho con vật to, nhìn gần không lộ ô lưới. Cần thuộc tính ngan (dài ngắn) và ru (hướng chải) theo đỉnh; gọi lechLongMin() mỗi khung phụ.
-import {T,cl,bong,longHaiLuot} from './may.js';
-const LECH={value:0};let dem=0;export const lechLongMin=()=>{dem=(dem+.61803)%1;LECH.value=dem};
+import {PHA,T,cl,bong,longHaiLuot} from './may.js';
+const LECH={value:0};let dem=0,lan=-1;export const lechLongMin=()=>{if(lan!=PHA.lan){lan=PHA.lan;dem=(PHA.so*.7548777)%1}dem=(dem+.61803)%1;LECH.value=dem};
 const ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},V=(x,y,z)=>new T.Vector3(x,y,z);
 const TIENG=`float hs(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}float ns(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z);}`;
 // Ánh tranh: vùng tối ngả ấm chứ không xám, mép lông hứng sáng

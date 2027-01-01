@@ -1,6 +1,6 @@
 // Bé Dê: nhân vật dê bông mini. Lông nhiều lớp mỏng, mỗi khung phụ lệch một chút nên gộp lại thành lông mềm.
-import {T,cl,mix,rnd,nhua,bong,hop,ong,longHaiLuot} from './may.js';import {giayAura,matSo} from './giay-aura.js';
-const LOP=11,U={lech:{value:0}};let dem=0;export const lechLong=()=>{dem=(dem+.61803)%1;U.lech.value=dem};
+import {PHA,T,cl,mix,rnd,nhua,bong,hop,ong,longHaiLuot} from './may.js';import {giayAura,matSo} from './giay-aura.js';
+const LOP=11,U={lech:{value:0}};let dem=0,lan=-1;export const lechLong=()=>{if(lan!=PHA.lan){lan=PHA.lan;dem=(PHA.so*.7548777)%1}dem=(dem+.61803)%1;U.lech.value=dem};
 // GON: lông cừu chải gọn (deBong({gon:1})): ngắn, đều, mịn, rủ xuôi, lọn xoăn nhỏ. Không bật thì y như cũ.
 let GON=0;
 export function vatLong(o={}){if(GON)return longGon(o);const m=new T.MeshStandardMaterial({color:o.mau||'#fff',roughness:.95,vertexColors:!!o.vc});m.lop=o.lop||LOP;if(o.lop)m.customProgramCacheKey=()=>'long'+o.lop+!!o.vc;m.u={keo:{value:1},dai:{value:o.dai||.2},gio:{value:new T.Vector3},day:{value:(o.day||17)*1.55}};
