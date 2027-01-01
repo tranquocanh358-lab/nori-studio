@@ -1,5 +1,8 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## Kiểm hoa hồng món cho tập quảng cáo 5 (làm sau khi gửi 5 email LED)
+Dây đèn đom đóm USB 5V, 38.000đ: https://shopee.vn/product/1676811894/57871587477. Xem trong trang tiếp thị liên kết Shopee của chủ kênh: có hoa hồng không, bao nhiêu phần trăm, còn hàng đúng loại USB có điều khiển không. Có thì tạo link và ghi link, phần trăm, ngày giờ vào báo cáo. Không có thì báo Claude đổi món. Chỉ kiểm và tạo link, **không đăng**.
+
 ## Tin chào LED đợt 2: CHỦ KÊNH ĐÃ DUYỆT lúc 00:29 ngày 02/01, gửi trong ngày 02/01
 **Chỉ 5 nơi dưới đây, đúng chữ này, qua email, gửi từ 8:30 tới 11:00.** Không gửi thêm nơi nào khác trong ngày. **Danh sách lấy ở nhánh `raphael/nhat-ky`, đầu file `marketing/phoi-hop/raphael.md`, mục "Raphael gửi Nori"** (số nơi và link bài). Mở link, lấy email công khai trên web họ. Chưa thấy danh sách thì chờ, kiểm lại mỗi lượt đọc, không tự đoán; 10:00 vẫn chưa có thì báo Claude. Gửi xong ghi: số đã gửi, số bỏ và lý do, không ghi tên.
 Email, số điện thoại, tên người không ghi vào kho. Từ nay Claude, Nori, Raphael giao nhau thẳng trên kho, không nhờ chủ kênh chuyển tin. Trước khi gửi, mở lại từng trang, đúng chi tiết và còn hoạt động mới gửi; sai thì bỏ nơi đó. Mỗi nơi một email riêng.
