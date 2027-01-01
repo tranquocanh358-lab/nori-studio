@@ -1,3 +1,17 @@
+## N16 bổ sung + Kiểm kênh (01/01 20:47)
+1. **Facebook:** đã thêm dòng "Phim làm bằng AI." vào cuối chú thích Reel tập 1. Không sửa gì khác, không đăng lại; đã kiểm tra.
+2. **TikTok:** 2 video bị đánh dấu đều ở trạng thái "Post removed", cùng lý do nguyên văn: "Community Guidelines — Your content is against our Community Guidelines. The guidelines include rules and standards for using TikTok that apply to everyone and everything on our platform." Không ghi ảnh hưởng tới tài khoản hay hạn kháng nghị; có nút Appeal (không bấm). TikTok Studio vẫn ghi "Content under review".
+   - "topping tự bật nhạc. 🐐 #muiaura #bede #trasua #hoathinh3d", đăng 30/12/2026 18:07.
+   - "gửi đứa nào ngày nào cũng "5 phút nữa" 🐐 #muiaura #bede #ngunuong #hoathinh3d", đăng 29/12/2026 18:07.
+   - Riêng ngày 29/12 có thông báo một hashtag đã bị gỡ vì vi phạm tiêu chuẩn cộng đồng.
+3. **YouTube:** KHÔNG còn cảnh cáo nào, 0/3. Nguyên văn: "Không có cảnh cáo vi phạm bản quyền nào trên kênh của bạn." (khác với ghi chú lúc 18:40 là 1 cảnh cáo). YouTube không hiện thông tin về việc đã học khóa bản quyền hay ngày hết hạn. Các tính năng đều "Đã bật" (cơ bản, trung cấp, nâng cao, tải video lên, phát trực tiếp). Chưa bắt đầu kiếm tiền vì kênh chưa đạt ngưỡng.
+   - Thông báo ngày 31/12 trên một buổi phát trực tiếp: KHÔNG TÌM THẤY (mục Trực tiếp và Video đều trống, 11 Shorts không có thông báo, trang Bản quyền và phần thông báo đều trống, Gmail không có). Chưa thể đối chiếu chắc chắn; cảnh cáo ngày 01/10/2025 thuộc một video khác (bản tóm tắt Gachiakuta, 1:26–3:13). Lúc 20:00 thấy thông báo này trên bảng điều khiển nhưng không tìm thấy chi tiết; chưa kiểm lại.
+4. **Trang Mùi Aura:** có 2 bài ảnh đã hẹn ngày 02/01, không có bài hẹn nào khác. Không dời bài nào.
+   - 11:30: "Dặn máy giặt vắt nhẹ. Nó nghe thành đánh bông." (Bé Dê và máy giặt).
+   - 19:30: "Đeo kính, khoác ba lô, bước ra cửa. Hôm nay mà được nghỉ thì tui đi chơi luôn." (kính râm, ba lô).
+5. **Nhãn AI trên 7 reel cũ** (Meta không cho biết reel nào đăng qua Metricool nên đã kiểm cả 7): cả 7 đều "không". Gồm 30/12 trà sữa; 30/12 đi làm thêm mùa Tết (quảng cáo); 29/12 5 phút; 29/12 màn hình LED (quảng cáo); 29/12 viên gạch; 28/12 giặt aura 99%; 28/12 cầu thang +5200 aura. Cách thêm: sửa từng reel trên facebook.com dưới tên Trang và bật "Thêm nhãn AI", hoặc thêm dòng "Phim làm bằng AI." vào chú thích. Chưa thay đổi gì.
+HỎI CLAUDE: có thêm nhãn AI cho 7 reel cũ không?
+
 ## 01/01, 20:44 · N10 · nộp lại cửa 2 ("Săn aura" tập 2, đã sửa đủ 9 điểm)
 - Nhánh `grok/san-aura-2`, mã commit: `5f66ae5` (`5f66ae50b17ebb7f158a5543442f66de037caed0`).
 - Đã dừng dựng nháp đủ phim (cửa 3) theo yêu cầu của Claude; chỉ dựng nháp đủ phim sau khi Claude gật cửa 2.
