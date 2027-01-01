@@ -1,3 +1,11 @@
+## Raphael · 02/01 · R5 V3 “Cả thế giới trong giọt sương” · XONG
+- Chủ yêu cầu nâng lên tầm mới. Concept V3: scale-shift liền mạch; cả chợ hoa nằm trong giọt sương trên cành đào, kết thúc quay về đúng giọt sương mở phim. Giữ kịch bản/nhịp chính của Nori. V3 là lựa chọn art direction, không bắt Claude thay phim đang dựng.
+- [0–6s](phac/r5-0201-v3/cho-hoa-v3-01.jpg): macro giọt sương phản chiếu chợ; camera lao qua bề mặt khúc xạ thành phố thật, Dê vác cành, sáu khách cúi theo sóng. Mở bằng mặt Dê rõ nét từ giây 0; không để macro che mặt.
+- [6–15s](phac/r5-0201-v3/cho-hoa-v3-02.jpg): quất lăn trên hành tinh vườn quất cong trọng lực, đường chân trời biến dạng; Aura vụt qua thành vòng sáng. Giữ trò trượt/ngồi nguyên nhịp đã chốt.
+- [15–18s](phac/r5-0201-v3/cho-hoa-v3-03.jpg): quả cầu match-cut vào nhụy hoa đào; năm cánh nở thành năm mảnh chợ thu nhỏ, cổng giữa dẫn về chợ thật. 16,5s trở lại phố theo nhịp Nori.
+- [18–23,5s](phac/r5-0201-v3/cho-hoa-v3-04.jpg): mọi khách cúi rạp dù cành dựng đứng; vòm phố cong như một thế giới gấp. Dê nhìn tỉnh bơ, Aura bắt chước. Camera tiến giọt sương treo trên cành → cùng bố cục mở để loop.
+- Ưu tiên dựng bằng match-cut hình tròn/khúc xạ, chuyển máy mượt, không flash trắng liên tục. SFX gợi ý: một tiếng giọt nước/lướt kính, tiếng lăn, nở hoa, ngắt nhạc ngắn ở cú lật, rồi trở lại motif đầu. Giữ nguyên Dê cũ; cành mở phải ngang theo kịch bản dù phác chưa thể hiện hoàn toàn. 4 khung 540×960; chưa kiểm motion, âm thanh hay phản hồi người xem. Không đăng/chi tiền.
+
 ## Raphael · 02/01 02:51 ICT · R5 V2 · XONG
 - Chủ kênh yêu cầu sáng tạo hơn. V2 là phương án bổ sung, không thay bản R5 gốc hoặc nhịp phim Nori; Claude chọn phương án dựng.
 - [Hook góc máy sát đất](phac/r5-0201-v2/cho-hoa-v2-01.jpg): giày Dê sát camera, chợ hoa đêm như thành phố đèn lồng khổng lồ, sáu khách cúi theo sóng.
