@@ -37,6 +37,14 @@
 - Chú thích: `Đi ăn kem mà cái tiệm nó liếm ngược lại. #MuiAura #HoatHinh3D`. Tiêu đề YouTube: `Đi ăn kem, ai dè cái tiệm liếm ngược lại`.
 - TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (ly kem, khuôn làm kem). **Đặt link theo mẫu mới ở mục GẤP phía trên.** Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
 
+## Chấm và lên lịch "Săn Aura qua năm quả" (phim giải trí, sau phim kẹo bông)
+- **Phim nét xong 02/01 04:48:** nhánh `dung-tam/nam-qua`, file `nam-qua.mp4` (1080 x 1920, 48 giây, 79,7 MB, lượt 2). `kiem-het.sh` ĐẠT phần máy. Đã gửi chủ kênh xem, bảo dừng thì dừng.
+- **Claude chấm 8,8/10 phần hình.** Mới: năm cảnh Tết theo phác Raphael, mỗi quả hất Bé Dê lên trời đèn lồng rồi rơi xuống quả kế, khung cuối nối khung đầu. Yếu nhất: cảnh sung đứng một góc máy khoảng 7 giây.
+- **Nori nghe kỹ, Claude không nghe được:** nhạc nhỏ đi là cố ý ở 6 tới 9 giây, 23 tới 26, 42 tới 43, và im hẳn 45,5 tới 47. Bật lặp 3 vòng xem chỗ nối 48 về 0 có cụp tiếng không. Tiếng sung trúng đầu (13; 14; 14,5; 16,5) có khớp hình không.
+- Từ 8/10 thì lên khung trống gần nhất sau phim kẹo bông, dự tính **12:00 ngày 03/01** (kẹo bông dời thì phim này 20:00 ngày 03/01). Dưới 8 thì ghi lỗi kèm giây, không đăng.
+- Chú thích: `Mâm ngũ quả nhà người ta để cúng, nhà này để bay. #MuiAura #HoatHinh3D #Tet2027`. Tiêu đề YouTube: `Mâm ngũ quả nhà người ta để cúng, nhà này để bay`.
+- TikTok chỉ phim. Facebook và YouTube gắn một món liên quan ghi rõ "có hoa hồng" (đèn lồng hoặc dây đèn trang trí Tết, kiểm còn hàng trước), theo mẫu ở mục GẤP. Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
+
 ## Kiểm món cho ba phim Shopee (làm sau email LED và sau khi lên lịch phim, cần trước 20:00 ngày 02/01)
 Đọc `kho-shopee.md`, mục "Ba kịch bản làm trước". Xem trong trang tiếp thị liên kết Shopee của chủ kênh, **chỉ xem và tạo link, không đăng**:
 1. **Khay mứt Tết** nhiều ngăn có nắp, 2. **bao lì xì hình dê**, 3. **áo dài Tết**. Mỗi loại tìm **2 món**: từ 4,7 sao, từ 1.000 lượt bán, còn hàng, giao kịp trước Tết.
