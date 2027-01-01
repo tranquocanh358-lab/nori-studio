@@ -31,3 +31,5 @@ Claude chấm vào cuối file này.
   3. Dân phố là đồ vật hoặc con vật có mặt, không dùng người. Ảnh phải phủ kín khung 9:16, không chừa viền.
 - Làm tiếp R2, rồi R3. Xong cả hai mới vẽ phác kịch bản 3 và 4.
 - **R2, 02/01 00:30: 8/10, ĐẠT phần soạn.** Claude không thấy tên và link nên chưa kiểm được nguồn. Lỗi chữ: "bên mình" lẫn với "mình" là người gửi, phải viết "bên anh/chị". Claude sửa 5 tin đợt 2 trong `viec-nori.md`, chờ chủ kênh duyệt. Làm tiếp R3.
+- **Đổi lại lời chấm R1, 02/01 00:32:** chủ kênh thích đúng nét của Raphael, Claude đòi về bản cũ là sai hướng. Từ tập "Thành phố kẹo bông", tranh phác là **ảnh đích**: Claude nâng bản 3D của Bé Dê theo tranh (áo hoodie đen, quần jean rộng, tai nghe đeo cổ, tai cụp dài, chỏm tóc, mắt lờ đờ, ánh sáng và chất liệu như tranh vẽ). Bỏ yêu cầu 1 về áo GOAT. Dựng một ảnh 1080 đặt cạnh tranh cho chủ kênh so trước khi làm phim.
+- **Việc thêm R1b, làm sau R3:** vẽ tờ dáng Bé Dê đúng nét này: chính diện, nghiêng, sau lưng, cận mặt 4 biểu cảm, cận áo quần giày tai nghe. Nền trơn, cùng tỉ lệ, để Claude nặn theo.
