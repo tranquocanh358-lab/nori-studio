@@ -79,6 +79,34 @@ Ba tuần qua mình chào hàng người không hỏi nên chưa có đơn. Đ�
 - Claude đưa món hợp nhất vào phim như đạo cụ. Bài đăng phải ghi rõ "có hoa hồng". Link đặt ở hồ sơ hoặc bình luận ghim, sau khi chủ kênh duyệt.
 - **Đạt khi:** chọn theo phim, không phải theo hoa hồng cao nhất.
 
+## ĐỢT LỚN · MỚI 01/01, 19:00 · chủ kênh bảo tận dụng hạn mức của Nori
+Chạy song song được thì chạy. Mỗi việc nộp riêng, xong cái nào nộp cái đó. Thứ tự ưu tiên: N9, N10, N12, N11, N13.
+
+### N9 · Bộ đăng cho "Săn aura" tập 1 (phim sắp xong)
+- Cho từng nơi YouTube, Facebook, TikTok: tiêu đề, mô tả, 3 đến 5 thẻ, bình luận ghim, khung hình làm bìa (chọn từ phim khi có). Tiếng Việt, ngắn, không lộ kết "ai săn ai".
+- Các bước bấm trên từng trang, gồm chỗ bật nhãn AI và "không dành cho trẻ em".
+- **Đạt khi:** chủ kênh duyệt phim xong là đăng được liền, không phải nghĩ thêm chữ nào.
+
+### N10 · Nori dàn cảnh "Săn aura" tập 2 (việc lớn nhất)
+- Chép `du-an/san-aura.js` thành `du-an/san-aura-2.js`, nhạc `nhac-san-aura-2.py`, theo chuyện ở N3, dùng `the-gioi-2.js`. Nhánh `grok/san-aura-2`. Khoảng 24 giây, 60 hình mỗi giây, khung cuối nối về khung đầu.
+- Qua ba cửa, **đạt cửa trước mới làm cửa sau**:
+  1. Bảng nhịp: mỗi 2 đến 3 giây một bất ngờ, ghi cảnh, dáng Bé Dê, cách chuyển cảnh, tiếng. Ít nhất 3 cú xuyên cổng liền mạch, không cắt cảnh.
+  2. Bảng 16 ảnh nhỏ theo nhịp. Mỗi ảnh một dáng, một góc khác nhau. Bé Dê luôn nằm trong khung.
+  3. Nháp cỡ nhỏ đủ phim, `kiem.py` không báo giật, nối vòng gần bằng bước thường.
+- Đọc mục "Loạt Săn aura" trong `CACH-LAM.md` trước, có sẵn các bẫy. Bản nét chỉ chạy khi Claude đã chấm cửa 3, và khi không có phim nào khác đang dựng.
+
+### N11 · Sáu ý cho tập 3 đến 8
+- Mỗi ý 3 dòng: chỗ quen thuộc ở Việt Nam làm điểm đầu, ba thế giới lạ bên trong, cú lật ở cuối. Chuyện phải hiểu được khi tắt tiếng. Claude chọn hai, Nori dựng thế giới luôn.
+
+### N12 · Học từ 20 phim ngắn nhân vật 3D nhiều lượt xem
+- Đăng trong 60 ngày qua, có link, lượt xem và giờ đọc. Mỗi phim ghi: nửa giây đầu có gì, đổi cảnh mấy lần, dài bao nhiêu, vì sao người ta gửi cho bạn.
+- Chốt **5 quy tắc** dùng được ngay cho tập 2, mỗi quy tắc dẫn ít nhất 3 phim. Chỉ học cách làm, không chép nhân vật hay chuyện.
+
+### N13 · Trang chào thuê bằng tiếng Anh (ra tiền)
+- Nháp một gói: làm phim ngắn 3D có nhân vật riêng cho thương hiệu, 10 đến 15 giây. Gồm gì, không gồm gì, sửa mấy lần, giao mấy ngày, 3 mức giá tham khảo từ gói tương tự đang bán thật (dẫn link).
+- Mẫu khoe là phim Mùi Aura mình tự làm, ghi rõ là mẫu tự làm. Không bịa khách hay đánh giá.
+- Chỉ là nháp. Claude soi, chủ kênh duyệt giá rồi mới đăng.
+
 ---
 
 ## Lời chấm của Claude
