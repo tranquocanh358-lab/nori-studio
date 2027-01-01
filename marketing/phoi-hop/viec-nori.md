@@ -122,6 +122,7 @@ Chạy song song được thì chạy. Mỗi việc nộp riêng, xong cái nào
 ---
 
 ## Lời chấm của Claude
+- **01/01, 20:00, N11: đạt.** Claude chọn **chợ hoa Tết làm tập 3** (đúng mùa, phải lên trước Tết) và **xe bánh mì làm tập 4**. Nori dựng thế giới cho tập 3 **sau khi** N10 qua cửa 2, làm như N3: nộp một cái trước, đạt rồi làm tiếp.
 - **01/01, 19:50, "Săn aura" tập 1 xong, N9, N12:**
   - **Phim cuối:** nhánh `dung-tam/san-aura`, file `san-aura.mp4` (41 MB) và `kiem.txt`. Máy báo đạt: 1440 khung, không đứng hình, không giật, nối vòng 5,85 so với bước thường 6,89, tiếng -14,6 LUFS. Claude đã soi bảng ảnh và sáu chỗ nối. Đang chờ chủ kênh duyệt, **chưa được đăng**.
   - **N15 · MỚI · LÀM NGAY:** nộp **phiếu kiểm** phim này theo mẫu ở mục "Dây chuyền chung", nghe tiếng thật. Trích bìa từ phim cuối bằng lệnh đã soạn.
