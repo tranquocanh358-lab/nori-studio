@@ -4,12 +4,14 @@
 Khung cuối của đoạn mở nối liền khung đầu phim lặp. --vong 0: chỉ xuất đoạn mở đầu để khách chạy một lần rồi chuyển sang phim lặp."""
 import argparse,os,subprocess,sys,numpy as np
 from PIL import Image
-P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--mo',required=True);A('--lap',required=True);A('--vong',type=int,default=4);A('--nhac');A('--ra',required=True);A('--crf',default='16');o=P.parse_args()
+P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--mo',required=True);A('--lap',required=True);A('--vong',type=int,default=4);A('--nhac');A('--mau',action='store_true',help='in dấu chìm lên đoạn mở; phim lặp phải là bản --mau');A('--ra',required=True);A('--crf',default='16');o=P.parse_args()
 W,H,NM,NL=1920,1080,216,360
 em=lambda k:(lambda k:k*k*(3-2*k))(min(1,max(0,k)))
 def mep(t):k=em((t-3.55)/3.35);return 1-min(1,max(0,k+.040*np.sin(k*2*np.pi*3)))   # trùng MEP trong led-mo.js
 def nguon(f,loop=0):return subprocess.Popen(['ffmpeg','-v','error',*(['-stream_loop',str(loop)] if loop else []),*(['-framerate','30','-i',f+'/%05d.png'] if os.path.isdir(f) else ['-i',f]),'-vf',f'scale={W}:{H}:in_color_matrix=bt709:out_range=pc','-pix_fmt','rgb24','-f','rawvideo','-'],stdout=subprocess.PIPE)
 def doc(p):b=p.stdout.read(W*H*3);return np.frombuffer(b,np.uint8).reshape(H,W,3) if len(b)==W*H*3 else None
+if o.mau:
+    import importlib.util;sp=importlib.util.spec_from_file_location('gl',os.path.join(os.path.dirname(os.path.abspath(__file__)),'ghep-led.py'));G=importlib.util.module_from_spec(sp);sp.loader.exec_module(G);mc,ma=G.dau_mau();mc=mc*255;ma=ma[...,None]
 # thanh vàng ở mép tấm, có vệt sáng, và bóng đổ phía trước
 BW=34;x=np.linspace(-1,1,BW);sang=(.42+.58*np.sqrt(1-x*x*.96))+.55*np.exp(-((x+.35)/.16)**2);TH=np.clip(np.array([255,186,52])[None]*sang[:,None],0,255);TH=np.repeat(TH[None],H,0);TH*=(1+.06*np.sin(np.arange(H)/H*np.pi*26))[:,None,None]
 BG=150;BO=.50*(np.arange(BG)/BG)**2.2
@@ -27,6 +29,7 @@ mo=nguon(o.mo)
 for k in range(NM):
     f=doc(mo)
     if f is None:sys.exit(f'Đoạn mở chỉ có {k} khung, cần {NM}')
+    if o.mau:f=np.clip(f*(1-ma)+mc+.5,0,255).astype(np.uint8)
     X=mep(k/30+.15+.5/60)*(W+BW+6)-BW-4;i=int(np.floor(X))
     if i<W:
         g=f.astype(np.float32);fr=X-i

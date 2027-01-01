@@ -62,3 +62,4 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 - Ghép: trong `src/`, `python3 ghep-mo.py --mo ../led/mo-dau-2027.mp4 --lap <bản ghep-genz đã có tên> --vong 4 --nhac <nhạc> --ra <ngoài kho>/day-du.mp4`. `--vong 0` chỉ ra đoạn mở.
 - Nhạc: `python3 nhac-tet.py mo.wav` (có đoạn mở) và `--lap lap.wav` (48 giây, nối vòng). Chủ kênh muốn **hăng say, tươi vui, nhảy Tết**: kick dồn, bass nhún, đàn tranh, sáo, trống lân, pháo, hô "Hê!", **giai điệu tự soạn**, 120 nhịp/phút khớp nhân vật nhảy. Không dùng bài Tết có sẵn khi chưa mua quyền.
 - Giao khách 3 file: đoạn mở chạy một lần, phim lặp, bản đầy đủ có nhạc.
+- **Chủ kênh duyệt 02/01: đoạn mở và nhạc nhảy Tết dùng cho cả 3 mẫu Gen Z.** Bản xem thử gửi khách: thêm `--mau` và lấy phim lặp bản `--mau`, để đoạn mở cũng có dấu chìm.

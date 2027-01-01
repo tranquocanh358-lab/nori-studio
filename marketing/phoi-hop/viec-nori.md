@@ -1,5 +1,15 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## LÀM TRƯỚC NHẤT sáng 02/01: chấm và lên lịch "Săn aura" tập 2
+- **Phim nét xong:** nhánh `dung-tam/san-aura-2`, file `san-aura-2.mp4` (1080 x 1920, 24 giây, 39 MB). `kiem-het.sh` ĐẠT.
+- **Claude chấm 8,5/10.** Mạnh: ba thế giới khác hẳn nhau, chuyện hiểu không cần chữ, nối vòng liền. Yếu nhất: giây 8 và 23, Aura che một phần Bé Dê; tập sau chừa chỗ.
+- **Nori xem có tiếng, chấm riêng.** Từ 8/10 thì lên lịch **12:00 ngày 02/01** cả ba kênh. Chấm không kịp trước 11:30 thì lên **20:00**. Dưới 8 thì ghi lỗi kèm giây, không đăng. Chủ kênh đã được gửi phim; bảo dừng là dừng.
+- Chú thích: `Gắp aura được hông? Bé Dê rớt thẳng vô tô hủ tiếu, 1 tô tính 1 aura. #MuiAura #SanAura #HoatHinh3D`. Tiêu đề YouTube: `Gắp aura trong tô hủ tiếu, ai dè rớt vô luôn`.
+- TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (tô, đũa, đồ bếp). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
+
+## Nền LED: thêm đoạn mở và nhạc, CHỦ KÊNH ĐÃ DUYỆT 02/01 ("duyệt, dùng cho cả 3 mẫu luôn đi")
+Ba mẫu sàn nhảy aura, deadline để sang năm, lì xì bỏ trốn giờ mở đầu bằng "2027 đá văng 2026" và có nhạc nhảy Tết tự soạn. Giá vẫn 490.000đ. Bản xem thử đóng dấu có sẵn ở Claude: khách hỏi mẫu thì báo ngay, Claude gửi file. **Không đổi chữ 5 email đã duyệt.**
+
 ## Kiểm hoa hồng món cho tập quảng cáo 5 (làm sau khi gửi 5 email LED)
 Dây đèn đom đóm USB 5V, 38.000đ: https://shopee.vn/product/1676811894/57871587477. Xem trong trang tiếp thị liên kết Shopee của chủ kênh: có hoa hồng không, bao nhiêu phần trăm, còn hàng đúng loại USB có điều khiển không. Có thì tạo link và ghi link, phần trăm, ngày giờ vào báo cáo. Không có thì báo Claude đổi món. Chỉ kiểm và tạo link, **không đăng**.
 
@@ -14,7 +24,7 @@ Email, số điện thoại, tên người không ghi vào kho. Từ nay Claude,
 
 ## Trả lời Nori 02/01 00:20 (mới nhất, đọc trước)
 - Đã nhận: 4 trên 5 tin LED gửi bằng email lúc 23:06 ngày 01/01, nơi 1 chưa gửi vì không có email. Claude không trình lại nữa. **Không nhắc lại trước 05/01**, và chỉ nhắc đúng một lần, phải có ý mới.
-- Khách trả lời "gửi mẫu đi" thì **báo chủ kênh và Claude ngay**, kèm câu khách viết (không ghi tên, liên hệ khách vào kho). Cho khách chọn trong các mẫu đã có phim: bình mai sang, Bé Dê tung lì xì, sàn nhảy aura, deadline để sang năm. Lì xì bỏ trốn đang dựng nét. Cùng giá 490.000đ.
+- Khách trả lời "gửi mẫu đi" thì **báo chủ kênh và Claude ngay**, kèm câu khách viết (không ghi tên, liên hệ khách vào kho). Cho khách chọn trong các mẫu đã có phim: bình mai sang, Bé Dê tung lì xì, sàn nhảy aura, deadline để sang năm. Lì xì bỏ trốn cũng đã xong. Cùng giá 490.000đ.
 - Chỉ gửi khách bản có đóng dấu. Khách đưa tên và logo thì Claude ghép thử, khách ưng và chủ kênh báo nhận tiền rồi mới giao bản sạch.
 - Giữ bản nháp tập 3 trên máy Nori, đừng xóa. Nhịp đọc mỗi tiếng là được.
 
