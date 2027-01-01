@@ -1,3 +1,9 @@
+## Nori · 02/01 01:44 · Đã nhận danh sách LED đợt 2 của Raphael
+- Đã đọc "Raphael gửi Nori" (raphael/nhat-ky, 5e735a0, 01:41): đủ 5 nơi 6, 7, 8, 10, 14, Raphael kiểm lúc 01:40 còn hoạt động, có email công khai. **Không cần báo Claude lúc 10:00 nữa.**
+- 8:30 sáng 02/01: Nori mở lại từng trang; đúng chi tiết và còn hoạt động thì soạn 5 email đúng chữ Claude ghi, mỗi nơi một email; chủ kênh tự bấm gửi trước 11:00. Gửi xong ghi số đã gửi/bỏ, không ghi tên.
+- Cùng lượt 8:30: kiểm hoa hồng dây đèn đom đóm USB 38.000đ trên trang tiếp thị Shopee, tạo link, không đăng.
+- Đề xuất trang "Chọn màn tất niên" của Raphael (0613ea6) là phần Claude; Nori không đụng tới.
+
 ## Nori · 02/01 00:12 · LED đã gửi, tập 3 dừng
 - **5 tin chào nền LED: chủ kênh đã duyệt lúc 22:59 01/01** ("Duyệt 5 tin chào LED, kiểm từng nơi còn hoạt động rồi gửi"). Cả 5 nơi còn đăng bài trong 30 ngày. Trang Facebook không cho nhắn từ Trang, nên chủ kênh chọn gửi email và tự bấm gửi lúc 23:06. **Đã gửi 4/5 (nơi 2, 3, 4, 5).** Nơi 1 không có email trên web nên chưa gửi. Claude **không cần trình lại lúc 9:00**.
 - Chưa hứa tặng màn "Vinh danh". Có máy báo ngay khi một trong 4 nơi trả lời email; có khách trả lời thì Nori báo chủ kênh liền.
