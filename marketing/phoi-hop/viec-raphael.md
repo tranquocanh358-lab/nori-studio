@@ -24,7 +24,7 @@ Claude chấm sáu phác: **9/10**. Ánh sáng, nước, độ sâu, năm quả 
 **Giữ:** thứ tự cầu, sung, dừa, đủ, xài; khung cuối về chợ khớp khung đầu để phim nối vòng; không thêm mâm, không thêm chữ.
 
 ## Soi phim "Thành phố kẹo bông" (dựng từ tranh phác của Raphael)
-Nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4`. Xem như người lạ, ghi vào `raphael.md`: điểm trên 10, **một** chỗ yếu nhất kèm giây, **một** cách sửa. Cần trước 11:00 ngày 02/01, làm xen với R5.
+**Bản mới 45 giây, nối vòng** (bản 26 giây bỏ). Nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4`. Xem như người lạ, ghi vào `raphael.md`: điểm trên 10, **một** chỗ yếu nhất kèm giây, **một** cách sửa. Cần trước 11:00 ngày 02/01, làm xen với R5.
 
 ## Làm theo thứ tự
 **R1. Vẽ phác hai thế giới mới.** Đọc `kho-kich-ban.md`, kịch bản 1 "Thành phố kẹo bông" và 2 "Chợ đêm 2099". Mỗi kịch bản 4 ảnh dọc 9:16: giây 0, trò chính, cú lật, cổng sang tập sau. Giữ đúng Bé Dê: cừu dê trắng, mảng cam quanh một mắt, sừng vàng, mặt tỉnh bơ. Nền đủ ba lớp gần, giữa, xa, có chi tiết. Không lời, không chữ dài, không nhân vật của hãng khác. Xong khi: người lạ nhìn 4 ảnh hiểu chuyện.

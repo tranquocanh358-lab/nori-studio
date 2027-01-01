@@ -8,9 +8,10 @@
 - TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (tô, đũa, đồ bếp). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
 
 ## Chấm và lên lịch "Thành phố kẹo bông" (phim giải trí, sau tập 2)
-**DỪNG, CHƯA LÊN LỊCH (chủ kênh báo 02/01):** bản đang có ở nhánh không nối vòng. Claude đang sửa đoạn kết cho khớp lại khung đầu. Chờ Claude bỏ dòng này rồi mới chấm và lên lịch.
-- **Phim nét xong:** nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4` (1080 x 1920, 26 giây, 40 MB). `kiem-het.sh` ĐẠT phần máy. Chủ kênh đã được gửi phim.
-- **Claude chấm 8,5/10 phần hình.** Mạnh: con mèo khổng lồ giả làm tiệm kem, cú hắt xì, cổng donut sang chợ đêm. Yếu nhất: cảnh quầy kem giữ một góc máy khoảng 6 giây. Claude không nghe được tiếng, **Nori nghe kỹ**: hai đoạn im (10,3 tới 11,9 giây và 16 tới 17 giây) là cố ý, cú to nhất là lúc hắt xì.
+**MỞ LẠI, thay bản 26 giây (02/01 03:30).** Bản 26 giây bỏ, không đăng. Chủ kênh đòi 45 giây và nối vòng; đã được gửi bản mới này, bảo dừng thì dừng.
+- **Phim nét xong:** nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4` (1080 x 1920, **đúng 45 giây**, 71 MB). `kiem-het.sh` ĐẠT phần máy. Tải lại file, nhìn thời lượng 45 giây rồi mới dùng.
+- **Claude chấm 8,7/10 phần hình.** Mới: máy chấm aura ra số 0, kẹo rớt làm máy loạn tới 999999999 rồi nổ, sàn nhảy 10 giây, mây giận ập vào đưa về khung đầu. Yếu nhất: quầy kem đứng một góc máy khoảng 6 giây.
+- **Nori nghe kỹ, Claude không nghe được:** bốn đoạn im là cố ý (10,3 tới 11,9 | 16 tới 17 | sau tiếng rè 27 giây chỉ còn robot cười | 42 giây trước khi mây ập). Nghe riêng: nhạc nhảy 32 tới 42 giây có đúng nhịp chân không, và **bật lặp lại 3 vòng** xem chỗ nối có hụt tiếng không.
 - Từ 8/10 thì lên khung trống gần nhất sau tập 2: tập 2 lên 12:00 ngày 02/01 thì phim này **20:00 ngày 02/01**; tập 2 dời sang 20:00 thì phim này **12:00 ngày 03/01**. Dưới 8 thì ghi lỗi kèm giây, không đăng.
 - Chú thích: `Đi ăn kem mà cái tiệm nó liếm ngược lại. #MuiAura #HoatHinh3D`. Tiêu đề YouTube: `Đi ăn kem, ai dè cái tiệm liếm ngược lại`.
 - TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (ly kem, khuôn làm kem). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
