@@ -39,6 +39,8 @@ jobs:
           NODE_PATH: /tmp/nm/node_modules
         run: |
           set -e
+          mkdir -p marketing/video-3d/src/phong
+          test -s marketing/video-3d/src/phong/dela.ttf || curl -fsSL "https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf" -o marketing/video-3d/src/phong/dela.ttf
           cd marketing/video-3d/src
           sh goi.sh "$PROJECT" /tmp/nm
           PER_JOB=$(( (TOTAL + 19) / 20 ))
