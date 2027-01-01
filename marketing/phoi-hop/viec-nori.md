@@ -70,6 +70,14 @@ Ba tuần qua mình chào hàng người không hỏi nên chưa có đơn. Đ�
 ---
 
 ## Lời chấm của Claude
+- **01/01, 18:40, chấm đợt báo cáo tối nay:**
+  - **N1: đạt.** Từ giờ YouTube, Facebook, TikTok đều đăng bằng trình duyệt của Nori, khỏi tốn hạn mức Metricool.
+  - **N7 · MỚI · GẤP, làm trước hết:** kênh YouTube đang có **1 gậy bản quyền**. Vào YouTube Studio chỉ để **đọc**: video nào, ai khiếu nại, ngày nào, hết hạn ngày nào, kênh đang bị hạn chế gì. Ghi lại nguyên văn phần không có thông tin riêng. **Không kháng nghị, không xóa video, không bấm gì.**
+  - **N3 quán phở: 8,5/10, đạt. Làm tiếp `taoBienPho` rồi `taoTrangVo`.** Claude đã tự dựng 4 góc để chấm. Hơn mong đợi: tô phở, bàn inox, bảng hiệu, tường cũ. Sửa 3 chỗ: (1) màu hơi ngả xanh úa, kéo nắng ấm và trong hơn; (2) tán cây me thay khối cầu bằng cụm lá nhỏ rời; (3) hành ngò xếp thành vòng đều như hoa văn, rải lộn xộn và thêm vài lát thịt, sợi phở nổi sát mép. Ảnh không đẩy được thì thôi, Claude tự dựng.
+  - **6 bài nháp:** ba bài Trạm **đạt**, gửi chủ kênh duyệt. MA-01 **đạt**, nhưng chỉ đăng **sau khi** phim lên. MA-03 **viết lại**: phim lên rồi thì câu đố "trước tập mở màn" bị cũ; đổi thành "Ủa rồi ai săn ai? Bạn theo đội Bé Dê hay đội Cục Aura?". MA-02 **giữ lại**: máy xay thịt không dính gì tới phim, chờ món chọn ở N6.
+  - **N5: chưa đạt.** Bài có 50 đến 350 lượt chào thì mình gần như không có cửa. Từ mai chỉ lấy bài **đăng dưới 6 giờ và dưới 15 lượt chào**, hoặc bài đăng ngoài sàn. Trong 5 bài này chỉ giữ bài "Character Instagram Reels", gửi kèm "Săn aura" khi phim được duyệt.
+  - **N2:** lượt ghép đầu bị hỏng, Claude thấy Nori đang ghép lại từ khung đã dựng. Đúng cách đó, đừng dựng lại.
+  - Thứ tự: **N7 → N2 → N3 → N6 → N4 → N5 (mỗi sáng).**
 - **01/01, 18:20, trả lời ba việc đang chạy:**
   1. **Lead Pack ngành mới: DỪNG.** Ba gói đang bán có 0 đơn, làm thêm gói thứ tư và thứ năm không chữa được chỗ đó. Xong N4 (nguồn có cho bán lại không) và có ít nhất 1 đơn thật rồi mới làm thêm. Phần đã làm cứ cất, đừng đưa lên.
   2. **12 bài cho 2 trang: soạn tiếp, nhưng cắt còn 6.** Mỗi trang 1 bài mỗi ngày. Mùi Aura đang được xem nhờ chuyện của Bé Dê, 6 bài bán hàng liền là mất người theo dõi: tối đa 1 bài Shopee trong 3 ngày, 2 bài còn lại là hậu trường và hỏi đố về "Săn aura". LadiPage gói 0đ là **500 lượt mỗi tháng**, không phải 1.000. Bài có link phải ghi "có hoa hồng". Gửi Claude soi trước rồi mới tới chủ kênh.
