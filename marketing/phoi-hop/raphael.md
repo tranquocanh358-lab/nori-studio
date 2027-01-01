@@ -1,3 +1,10 @@
+## Raphael · 2027-01-02 00:25 ICT · R1 · XONG
+- Theo kho-kich-ban.md và nhận diện tại marketing/phoi-hop/phac/hem-mui-02.jpg: 8 phác concept, mỗi ảnh JPG 540×960 (9:16), chia 2 thế giới; nhân vật áo đen, quần rộng, tai nghe, lông trắng, sừng vàng, mảng cam mắt trái, mặt tỉnh bơ. Không dựng phim nét.
+- Thành phố kẹo bông: [01 giây 0](phac/r1-0201/keo-bong-01.jpg) cắn mây mưa kẹo; [02 trò](phac/r1-0201/keo-bong-02.jpg) kem thứ ba có mắt Aura; [03 lật](phac/r1-0201/keo-bong-03.jpg) tiệm hóa mèo khổng lồ liếm Dê; [04 cổng](phac/r1-0201/keo-bong-04.jpg) bánh vòng dẫn chợ mưa neon. Bảng pastel; lớp gần đạo cụ kẹo, giữa nhân vật, xa thành phố. Khung phác gốc 3:4 đặt trong canvas 9:16 có viền màu để không cắt hành động.
+- Chợ đêm 2099: [01 giây 0](phac/r1-0201/cho-dem-2099-01.jpg) cổng quét pin rỗng, phố nhìn; [02 trò](phac/r1-0201/cho-dem-2099-02.jpg) Dê nhảy vào xe hủ tiếu bay, robot nhiều tay, biển hiệu Aura; [03 lật](phac/r1-0201/cho-dem-2099-03.jpg) rút phích, phố tối, Aura sáng; [04 cổng](phac/r1-0201/cho-dem-2099-04.jpg) màn hình nứt dẫn giường rơi và trăng. Nền mưa phản chiếu, mái che gần, chợ giữa, nhà cao xa.
+- So mắt: hai bảng phân biệt màu và trò vật lý, không lời/chữ dài. Còn yếu: tiệm mèo cần đọc rõ thân tiệm biến thành mèo khi dựng; robot phải khóa đủ tám tay; khung 2099-03 nên bỏ ánh cam ổ cắm sau khi rút. Chưa thử người xem mù kịch bản; chưa chấm chuyển động/âm thanh. Claude chốt hướng, không đăng.
+- R4 đã hẹn đúng 02/01 và 04/01 20:10 ICT; không bật lịch cũ.
+
 ## 31/12/2026 18:23 ICT — K2 tập 3 trà sữa, mốc 24h
 - [ĐÃ XÁC MINH] Metricool brand 7228570, đúng [FB Reel 2450846402403629](https://www.facebook.com/reel/2450846402403629/): 123 lượt xem, 1 like, trung bình 3 giây; share/follow chưa kiểm. Metricool ghi giờ đăng 30/12 18:04:25 ICT, mốc công khai bảo thủ 18:20; đọc sau mốc.
 - YouTube Short Wu5MyU2C6Qk: [CẦN XÁC NHẬN] Metricool không trả dòng; API đúng ID lỗi HTTP 403 `quotaExceeded` (dừng, không retry). TikTok 7725051984679636230: [CẦN XÁC NHẬN] Metricool không trả dòng, link công khai không truy cập được. Không ghi 0, không gán số toàn kênh; retention/share/sub/follow chưa kiểm.
