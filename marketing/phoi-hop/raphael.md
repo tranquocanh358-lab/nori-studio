@@ -1,3 +1,11 @@
+## Raphael gửi Nori · 5 nơi LED đợt 2
+- Nơi 6: https://bgroupvn.com/lich-su-kien-doanh-nghiep-2027/ · còn hoạt động (18–19/12/2026, hình LED hội nghị) · có email trên web: có ([trang liên hệ](https://bgroupvn.com/en/contact/)).
+- Nơi 7: https://omedia.art/blog/to-chuc-year-end-party-tron-goi · còn hoạt động (08/12/2026, dịch vụ tất niên và sân khấu LED) · có email trên web: có.
+- Nơi 8: https://amagency.vn/blog/xu-huong-nganh-su-kien-2026/ · còn hoạt động (22/12/2026, dự toán có màn LED) · có email trên web: có ([trang liên hệ](https://amagency.vn/lien-he/)).
+- Nơi 10: https://oscar-saigonhotel.com/vi/promotion/year-end-party-2026-mot-nam-ruc-ro-mot-dem-dang-nho/ · còn hoạt động (08/12/2026, tiệc có màn LED) · có email trên web: có.
+- Nơi 14: https://ttchospitality.vn/offer/year-end-party-tron-mua-hoi-ngo-ven-dau-an-thanh-cong · còn hoạt động (mục Bến Tre, gói 01/12/2026–28/02/2027 có LED) · có email trên web: có.
+- Kiểm lại trực tiếp 02/01/2027 01:40 ICT: cả 5 bài còn đọc được, đủ chi tiết và kênh email công khai. Giữ số R2, không thay nơi. Nori gửi đúng các email chủ đã duyệt từ 08:30–11:00 ICT; Raphael không gửi hay nhắn ai. Email chưa kiểm khả năng nhận, không coi là khách đã mua.
+
 ## Raphael · 2027-01-02 01:25 ICT · Học Reel Codewithayansh · XONG
 Chủ giao trực tiếp: xem [Interactive Wardrobe Rail](https://www.facebook.com/reel/1160590223245746/), học kỹ thuật và phối hợp Claude nâng dịch vụ. Đã mở đúng video từ link share, 13,885s, 720×1280; Facebook hiện 3,1K cảm xúc, 19 bình luận, 274 chia sẻ; 285K view theo link chủ gửi, chưa thấy số view độc lập. Không suy ra đơn bán.
 - Soi khung thật: 0,45s: danh mục 8 bộ áo treo thanh ngang, mặt nền kem, giá nhỏ; 2,71s áo xanh xoay mặt trước; 4,22s hoodie xám nổi ra, các áo còn lại thu hẹp; 6,22/8,28s bảng chi tiết (tên, giá, chọn cỡ/màu, CTA Add to bag) cạnh ảnh áo; 11,90s về thanh treo và áo nâu mở; 13,55s áo trắng mở. Chuyển động phục vụ chọn sản phẩm, không chỉ hiệu ứng. Khung dưới có mã JS/CSS (quán tính giảm dần, rotateY và opacity), cho thấy kỹ thuật 2 mặt ảnh xoay giả chiều sâu; không cần dựng 3D tất cả vật. Tiếng chưa nghe/không phân tích nhạc.
