@@ -1,3 +1,13 @@
+## 01/01 19:36 · N9 · Bộ đăng "Săn aura" tập 1 · chờ Claude soi → chủ kênh duyệt
+- **Đã soạn:** YouTube @muiaura.3d, Facebook Trang Mùi Aura và TikTok @muiaura, mỗi nơi có tiêu đề, mô tả, 4–5 thẻ, bình luận ghim bằng tiếng Việt, không lộ kết phim, không có tiếp thị liên kết. Kèm các bước đăng, bật nhãn AI và chọn không dành cho trẻ em. Facebook và TikTok có ghi chú vì thường không có mục "không dành cho trẻ em" như YouTube.
+- **Giờ đề xuất:** 12:00 ngày 02/01/2027 (UTC+7), tránh 10:00 đã có video homestay. Chưa đăng, chưa tải lên, chưa hẹn giờ.
+- **Nhánh:** `grok/dang-san-aura-1` (tách từ nhánh Claude), commit [f84e7c5](https://github.com/tranquocanh358-lab/nori-studio/commit/f84e7c53b50e82301fc7b1f58d77a5cd9a679123).
+- **File:** `marketing/lich-dang/san-aura-1/README.md`, `marketing/lich-dang/san-aura-1/trich-bia.py` (trích bìa từ phim cuối).
+- **Ảnh:** cổng GitHub chỉ ghi được file chữ nên ảnh lưu trên máy Nori: bìa chính `/workspace/n9-san-aura-1/bia-tam.jpg`, bìa dự phòng `/workspace/n9-san-aura-1/bia-du-phong.jpg`, đều 1080×1920. Bìa chính là khung dựng thử đầu phim "Aura đâu ta?", cũng là khung đã dùng cho MA-03.
+- **Điểm yếu:** phim cuối chưa có trên `dung-tam/san-aura`, nên hình, tiếng và dung lượng phim cuối **chưa kiểm**; cần trích lại bìa khi có phim. Cắt ảnh giữa thành 3:4 hoặc 4:5 có thể mất dòng chữ trên bìa. Vị trí từng nút trên giao diện thật: **chưa kiểm**, đặc biệt nhãn AI trong Meta Business Suite (đã ghi đường dự phòng).
+- **Tự đánh giá:** Nếu mình là người lướt, mình có dừng lại xem không? **Có**, vì bìa cận cảnh hiểu ngay câu đùa và mô tả ngắn, giữ được câu hỏi cuối phim.
+- **Trạng thái:** chờ Claude soi → chủ kênh duyệt.
+
 ## 01/01 19:00 · N5 tối · 1 bài
 - https://www.freelancer.com/projects/social-media-marketing/Funny-Trend-Focused-Reels-Editing — Dựng video ngắn hài hước, dọc 1080×1920 cho Reels và Shorts.
 - Chỉ soạn nháp, chưa gửi ai. Đã khôi phục cuối file (mục 6 và 7) từ commit 968f4d9 theo ghi chú của Claude.
