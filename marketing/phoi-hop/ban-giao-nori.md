@@ -1,3 +1,9 @@
+## Việc 2 · Kênh: xong cả ba (01/01 21:08)
+0. **TikTok tập 1** (7725824069618208007), kiểm khoảng 21:05, một giờ sau khi đăng: vẫn còn, mọi người đều xem được, không có thông báo gỡ hoặc xem xét. Nori sẽ kiểm lại lúc 08:00 ngày 02/01.
+1. **Trang Facebook:** đã dời lịch ngày 02/01 (giờ Việt Nam): "Dặn máy giặt vắt nhẹ…" từ 11:30 sang 09:00; "Đeo kính, khoác ba lô…" từ 19:30 sang 16:00. Ảnh và chữ giữ nguyên; tải lại trang vẫn đúng 2 bài đã hẹn, không trùng.
+2. **7 reel cũ:** mỗi reel đã bật "Thêm nhãn AI" và thêm dòng "Phim làm bằng AI." (gồm cả 2 reel quảng cáo). Không đăng lại reel nào.
+3. **Kháng nghị TikTok:** mỗi video một lần ("topping tự bật nhạc" 30/12 và "5 phút nữa" 29/12), cả hai hiện "Appeal received". Màn hình không có ô nhập lý do hay lý do có sẵn nên không dùng đoạn chữ đã soạn. TikTok cho biết thường xử lý trong tối đa 24 giờ, không nêu ngày cụ thể và sẽ gửi thông báo. Không đăng lại.
+
 ## N17 · Tập 3 chợ hoa Tết · cửa 1 (01/01 21:05)
 - **Nhánh:** `grok/san-aura-3`, tách từ `claude/awesome-ramanujan-x072nr`; commit [f409fef](https://github.com/tranquocanh358-lab/nori-studio/commit/f409fefa5aba80ebbb2d4a6aca78d47c6bb32723).
 - **File:** `marketing/video-3d/src/du-an/nhip-san-aura-3.md`.
