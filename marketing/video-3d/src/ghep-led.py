@@ -187,7 +187,7 @@ def main():
         i=r.integers(len(py));q=(int(py[i]),int(px[i]))
         if all(abs(q[1]-w[1])>110 for w in ch):ch.append(q)
     doc,docm=ong(o.nen,'rgb24',3),ong(o.mat_na,'gray',1) if o.mat_na else (lambda z=np.zeros((H,W),np.uint8):z);R=54;ngs=sao(R)[...,None]*np.array([255,240,205],np.float32);ra=None
-    if o.anh is None:ra=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','medium','-crf',o.crf,'-maxrate','45M','-bufsize','60M','-profile:v','high','-level','4.2','-g','30','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-an','-movflags','+faststart',o.ra],stdin=subprocess.PIPE)
+    if o.anh is None:ra=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','medium',*(['-tune','grain'] if o.kieu=='sang' else []),'-crf',o.crf,'-maxrate','45M','-bufsize','60M','-profile:v','high','-level','4.2','-g','30','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-an','-movflags','+faststart',o.ra],stdin=subprocess.PIPE)
     k=0
     while True:
         f,g=doc(),docm()

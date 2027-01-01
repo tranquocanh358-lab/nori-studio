@@ -44,3 +44,5 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 1. Chào thêm nhóm **cho thuê màn LED, âm thanh ánh sáng** bằng chính mẫu tất niên 490.000đ. Tin vẫn gom cho chủ kênh duyệt trước khi gửi.
 2. **Mẫu nền LED đám cưới**, ghép tên cô dâu chú rể, tên giả. Chỉ làm mẫu cho chủ kênh xem, **chưa bán, chưa đặt giá**. Làm sau khi tập 2 và mẫu tất niên xong.
 3. Nền tân niên, khai trương: để sát Tết (06/02/2027).
+
+**Bản sang đã xong (01/01/2027, 21:26):** `nen-sang.mp4`, 360 khung. Ghép màn chính và "Vinh danh" mỗi màn khoảng 60 giây, file khoảng 20 MB. Nén phải có `-tune grain` (máy ghép tự thêm), không thì hạt nhiễu rơi rụng làm mối nối nhích. Trượt ở `kiem-led.py` thì so với ảnh gốc chưa nén trước, đừng nới ngưỡng cho đậu.
