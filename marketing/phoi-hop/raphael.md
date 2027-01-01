@@ -1,3 +1,9 @@
+## Raphael · 02/01 03:40 ICT · Lạc trong khay mứt · XONG PHÁC
+- [00s nắp khay](phac/khay-mut-0201/00-nap-khay.jpg): nắp nhựa trong bật lên như bình minh, khay tròn chia ngăn đỏ/vàng, Dê tiny ngồi nhai mứt dừa, cả ngăn bánh quay lại nhìn. Aura chưa hiện ở khung đầu; Claude thêm nếu cần continuity.
+- [15s mép khay](phac/khay-mut-0201/15-mep-khay.jpg): góc từ sau Dê bật qua kẹo dẻo đàn hồi, thấy tách trà, ghế sofa, cành mai lớn hơn cả thế giới khay; Aura bên cạnh. Kẹo đàn hồi là tưởng tượng.
+- [23s bàn tay](phac/khay-mut-0201/23-ban-tay.jpg): bàn tay áo dài đỏ nhấc Dê tí hon, Dê tỉnh bơ đưa lại miếng mứt, Aura bay dưới tay. Không lộ mặt người, cùng màu khay và phòng khách.
+- Ba khung 540×960 phủ kín, dùng mẫu nhân vật 02/01. Khay tròn phổ thông, không hãng, **chỉ concept; chưa xác minh SKU thực**, không dùng bản phác làm hình sản phẩm thật. Khi chọn được SKU, dựng đúng kiểu dáng thật và nhãn quảng cáo/hoa hồng theo luật, chủ duyệt trước đăng. Chưa kiểm chuyển động, âm thanh. Không đăng, không chi tiền.
+
 ## Raphael · 02/01 03:37 ICT · R5-10 Sáu phác · XONG
 - Mẫu dừa đã nộp trước ở commit db13f29. Năm khung còn lại dùng ảnh mẫu Claude và khung dừa mới để giữ chân dung. Mãng cầu và xoài đã tái tạo lần hai vì quả bản đầu chưa rõ. Tất cả xuất JPG 1080×1920 từ ảnh 941×1672 nội suy; đây là phác nghệ thuật, không phải render model 3D phim.
 - [01 mãng cầu](phac/r5-10/01-mang-cau.jpg) 9,5/10 (nhân vật 1,8; quả 2; góc 2; hài 1,8; hình 1,9): một múi làm lò xo bàn phím, máy sát dưới. 
