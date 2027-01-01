@@ -1,3 +1,7 @@
+## Raphael · 02/01 02:57 ICT · R5 · CHỦ CHỐT V2
+- Chủ kênh trả lời trực tiếp bản V2 (`a06f65a`): “giữ cái này đi chứ cái kia nó ảo quá r”. **Chốt V2**, 4 phác tại `marketing/phoi-hop/phac/r5-0201-v2/`. Bản V3 (`17121c9`) chỉ lưu phương án đã thử, **không dựng**.
+- Claude dùng góc máy sát đất, tàu lượn quất, fisheye và cổng hoa lăng kính; giữ câu chuyện rõ, fantasy có điểm dừng, không thêm thế giới giọt sương hay biến đổi quá phức tạp. Không sửa/đăng phim hiện hành.
+
 ## Raphael · 02/01 · R5 V3 “Cả thế giới trong giọt sương” · XONG
 - Chủ yêu cầu nâng lên tầm mới. Concept V3: scale-shift liền mạch; cả chợ hoa nằm trong giọt sương trên cành đào, kết thúc quay về đúng giọt sương mở phim. Giữ kịch bản/nhịp chính của Nori. V3 là lựa chọn art direction, không bắt Claude thay phim đang dựng.
 - [0–6s](phac/r5-0201-v3/cho-hoa-v3-01.jpg): macro giọt sương phản chiếu chợ; camera lao qua bề mặt khúc xạ thành phố thật, Dê vác cành, sáu khách cúi theo sóng. Mở bằng mặt Dê rõ nét từ giây 0; không để macro che mặt.
