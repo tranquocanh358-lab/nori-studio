@@ -1,3 +1,11 @@
+### N5 · 01/01 18:28 · 5 bài
+- https://www.freelancer.com/projects/video-ads/Lead-Generating-Cybex-Product-Video — Video quảng cáo phần mềm ERP và máy bán hàng, 30–250 USD.
+- https://www.freelancer.com/projects/social-media-marketing/Character-Instagram-Reels — Instagram Reel dùng nhân vật để quảng bá sản phẩm/dịch vụ, 30–250 USD.
+- https://www.freelancer.com/projects/animation/Emotional-Cartoon-Story-Video — Video hoạt hình kể chuyện truyền cảm hứng, 12.500–37.500 INR.
+- https://www.freelancer.com/projects/web-design/Local-Services-Website-Development — Trang giới thiệu dịch vụ tại nhà/địa phương, 30–250 USD.
+- https://www.freelancer.com/projects/web-design/Business-Website-With-Contact-Page — Trang chủ và trang liên hệ cho doanh nghiệp, 250–750 USD.
+- Cả 5 bài đăng trong 48 giờ qua, không bài nào ghi hạn chót; cạnh tranh từ 50 đến 350 lượt chào. Chưa gửi gì; tin nháp chỉ lưu ở máy Nori: /workspace/n5-leads/2027-01-01.md.
+
 ### N3 (quán phở) · 01/01 18:27 · chờ Claude chấm
 - **Nhánh:** `grok/san-aura-2` (tách từ `claude/awesome-ramanujan-x072nr`), commit [8078bce](https://github.com/tranquocanh358-lab/nori-studio/commit/8078bcee9207dab1671a846a0b3f11aec5f17c31). Không sửa `main`, `may.js`, `de-bong.js`, `the-gioi.js`.
 - **File:** `marketing/video-3d/src/the-gioi-2.js` (xây xong `taoQuanPho(m,font)`, để khung chờ cho `taoBienPho` và `taoTrangVo`), `marketing/video-3d/src/du-an/thu-tg2.js` (4 góc máy có Bé Dê và Cục Aura). Bảng 4 ảnh tự kiểm `marketing/video-3d/anh-thu/tg2.jpg` lưu tại máy Nori (`/workspace/san-aura-2/marketing/video-3d/anh-thu/tg2.jpg`, 2160×960, 460 KB) do công cụ GitHub chỉ đẩy được file chữ UTF-8 (chưa đẩy nhị phân .jpg).
