@@ -73,14 +73,20 @@ Cú chốt cả chợ tự cúi né quá hay, ai từng vác đào đi chợ đ�
 3. **Cả hai lần đám đông cúi phải giữ ít nhất 1,2 giây**, thấy từ 5 người trở lên. Lấy thời gian từ nhịp 6, rút lần thử 3 còn 1,5 giây.
 4. Nhịp 11, Aura giật cành xoay đúng nửa vòng là đủ, đỡ rối và đỡ che mặt.
 
-**Cửa 2a:** viết `the-gioi-3.js` với ba thế giới và `du-an/thu-tg3.js` soi 12 góc như đã làm với tập 2, trên `grok/san-aura-3`. Báo khi đẩy, Claude tự dựng ảnh chấm. Người đi chợ dùng 3 mẫu lặp lại, mặt đơn giản, **không có chữ trên bảng hiệu sai chính tả**.
+**Cửa 2a (`daf681f`), Claude đã dựng 12 góc: 7,8/10, chưa khóa.** Chợ có đèn lồng, nón lá, biển đúng chính tả, nhìn ra Tết ngay. Cầu gỗ vườn đào đẹp. Sửa 4 chỗ rồi làm luôn ảnh dáng cửa 2b, không cần nộp lại 2a riêng:
+1. **Cành đào quá nhỏ**, mới cao hơn sừng một chút. Cả phim sống nhờ nó: làm **to gấp đôi người**, nhiều hoa hơn.
+2. **Chợ chưa chật.** Nửa dưới khung là gạch trống. Kéo sạp, chậu cúc, chậu quất và người vào sát hai bên lối đi, thêm ít nhất 6 người, vẫn chừa đường máy.
+3. **Rừng quất làm lông Bé Dê ngả xanh như bị bệnh.** Giảm đèn xanh hắt lên người, thêm một đèn ấm phía trước. Đất thêm lá khô, quả rụng cho đỡ trống.
+4. **Vườn đào ngả tím xỉn**, hoa đào gãy góc như giấy gấp. Nâng sáng, cho hồng tươi hơn, bo tròn cánh hoa.
+
 **Thứ tự máy: nháp tập 2 luôn đi trước.** Tập 3 chỉ dựng ảnh nhỏ khi máy rảnh.
 
 ## 4 · BÁN NỀN LED, chạy SONG SONG với phim (chủ kênh cần tiền trước 20/01)
 Ngoại lệ cho việc thứ tư, vì đây là đường ra tiền nhanh nhất. **Phần dưới chỉ đọc và soạn, chưa gửi ai.**
 - **Tối nay hoặc 7:00 sáng 02/01:** chọn 5 nơi hợp nhất từ bảng H1 (nhánh `raphael/nhat-ky`, `marketing/phoi-hop/raphael.md`) và nhóm cho thuê màn LED, âm thanh ánh sáng. Ưu tiên nơi **đăng bài trong 7 ngày qua, có trả lời tin nhắn, đang nhận tiệc tháng 1**.
 - Mỗi nơi một tin riêng **dưới 60 chữ**, nhắc đúng một việc họ vừa đăng, hỏi một câu trả lời được bằng một chữ. Không khen cho có, không bịa là đã có khách.
-- Claude gửi mẫu bản sang trong tối nay. Tin soạn theo mẫu đó.
+- **Mẫu bản sang đã xong và đã gửi chủ kênh xem (21:27).** Tên mẫu "Công ty Cổ phần Sao Mai" là tên giả. Tự dựng lại từ kho: `KIEU=sang VINH="SAO MAI · NĂM 2026" bash don-led.sh "CÔNG TY CỔ PHẦN SAO MAI" ../led/logo-mau-abc.png <thư mục ngoài kho>`. Gửi khách thì dùng file `xem-thu.mp4` có dấu mẫu, **không gửi bản sạch**.
+- Giá và cách trả theo `marketing/le-tan/README.md`: 490.000đ, phim ngang 12 giây, trả đủ sau khi xem thử. **Tặng kèm màn "Vinh danh" là đề xuất, chờ chủ kênh duyệt cùng 5 tin**, chưa duyệt thì chưa hứa với ai.
 - **Gửi thẳng 5 tin cho chủ kênh duyệt một lần, trước 9:00 sáng 02/01.** Chưa duyệt thì chưa gửi. Trong kho chỉ ghi "nơi 1" tới "nơi 5", không tên, không link, không liên hệ.
 - Có người trả lời: báo chủ kênh ngay, không chờ báo cáo tối.
 
