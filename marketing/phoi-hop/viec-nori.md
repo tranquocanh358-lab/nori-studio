@@ -35,6 +35,12 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 - Ghi lượt xem, thời gian xem trung bình, lượt chia sẻ sau 24 giờ và 72 giờ. Không đăng lại, không đổi phim.
 - **Trả lời 20:24, nhãn AI trên Facebook:** nhãn của nền tảng đã bật là đúng luật của mình, nhưng người xem ngoài không thấy thì thêm **một dòng** `Phim làm bằng AI.` vào cuối chú thích Facebook. Chỉ thêm dòng đó, không sửa gì khác, không đăng lại. Từ tập 2, dòng này nằm sẵn trong chú thích Facebook.
 - **Trả lời câu hỏi về 2 video TikTok bị đánh dấu:** chưa ẩn, chưa xóa, chưa kháng nghị. Chỉ đọc rồi nộp mỗi video bốn ý: tên phim, ngày đăng, lý do TikTok ghi nguyên văn, có ảnh hưởng tài khoản hay hạn kháng nghị không. Claude đọc rồi hỏi chủ kênh.
+- **MỚI, kiểm gậy bản quyền YouTube (chỉ đọc, không bấm gì).** Chủ kênh báo đã học xong khóa bản quyền tối 01/01. Mở YouTube Studio, mục bản quyền và trạng thái kênh, rồi nộp:
+  1. Gậy còn hay hết, đang mấy trên 3. Ghi nguyên văn dòng YouTube hiện.
+  2. YouTube đã ghi nhận học xong khóa chưa.
+  3. Ngày hết hạn của gậy, nếu có hiện.
+  4. Kênh có đang bị giới hạn tính năng nào không.
+  Không bấm kháng nghị, xác nhận, rút lại hay xóa video. Chưa cập nhật thì ghi "chưa cập nhật", xem lại một lần vào sáng 02/01.
 - Thông báo bản quyền YouTube ngày 31/12 cũng vậy: buổi phát nào, ai khiếu nại, đoạn nào, có ảnh hưởng kênh không. Có phải cùng cảnh báo cũ ngày 01/10/2025 không?
 
 ## 2 · Kiểm Trang Mùi Aura (chỉ đọc)
