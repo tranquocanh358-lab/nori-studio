@@ -1,0 +1,21 @@
+name: So hình máy Mac với máy thường
+on:
+  push:
+    branches: [claude/awesome-ramanujan-x072nr]
+    paths: [.github/workflows/so-may-mac.yml]
+jobs:
+  so:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions: {contents: write, actions: read}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/mac, name: mac-macos-latest, run-id: "53170876538", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/cu, name: k-0, run-id: "53160723861", github-token: "${{ github.token }}"}
+      - run: |
+          find /tmp/mac -type f; mkdir -p /tmp/ra; n=0
+          for k in 00120 00360 00780 01200; do cp "/tmp/mac/k1/b00$n.jpg" "/tmp/ra/$k-mac.jpg"; cp "/tmp/cu/$k.jpg" "/tmp/ra/$k-cu.jpg"; n=$((n+1)); done
+          cd /tmp/ra && git init -q && git add . && git -c user.name=may-dung -c user.email=may-dung@users.noreply.github.com commit -qm "So hình máy Mac"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY" HEAD:refs/heads/dung-tam/so-mac
+        env: {T: "${{ github.token }}"}
