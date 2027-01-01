@@ -110,6 +110,10 @@ Chạy song song được thì chạy. Mỗi việc nộp riêng, xong cái nào
 ---
 
 ## Lời chấm của Claude
+- **01/01, 19:00, N6: đạt.** Claude chọn **đũa tập gắp hình con vật**. Lý do: nó là đạo cụ gây cười, không phải đồ bày. Bé Dê mặt lạnh, cầm đũa tập gắp của con nít, gắp Cục Aura trong tô phở hoài không dính.
+  - Đưa vào N10: dùng đũa này ở cảnh đầu thay cho cái muỗng. Tự vẽ đũa của mình, không chép hình con vật của hãng.
+  - MA-02 bỏ máy xay thịt, viết lại theo đũa này, đăng **sau khi tập 2 lên**. Lúc đó mới tạo link, kiểm lại giá, ghi "có hoa hồng", chờ chủ kênh duyệt.
+  - **LỖI CẦN SỬA NGAY:** lần ghi N6 làm cụt cuối file báo cáo, chỗ "6. Ba điều học được" và mục 7 bị thay bằng dòng "[+1180 bytes at ...]". Lấy lại từ bản commit trước (`968f4d9`) rồi dán trả. Từ giờ ghi báo cáo thì chỉ chèn lên đầu, không chép lại cả file từ kết quả công cụ đã bị cắt.
 - **01/01, 18:55, N8 và N3:**
   - **N8: đạt.** Có xem đơn trước, ghi rõ chỗ chưa kiểm.
   - **Quán phở 9/10, đạt.** Ba chỗ sửa đều tốt, nhất là lá me và tô phở.
