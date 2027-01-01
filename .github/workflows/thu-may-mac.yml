@@ -1,0 +1,40 @@
+name: Thử máy Mac dựng phim
+# Đo xem máy Mac miễn phí của GitHub có dùng được card đồ họa để dựng khung phim không. Chỉ chạy khi sửa chính file này.
+on:
+  push:
+    branches: [claude/awesome-ramanujan-x072nr]
+    paths: [.github/workflows/thu-may-mac.yml]
+permissions: {contents: read}
+concurrency: {group: thu-may-mac, cancel-in-progress: true}
+defaults: {run: {working-directory: marketing/video-3d/src}}
+jobs:
+  do:
+    runs-on: ${{ matrix.may }}
+    timeout-minutes: 25
+    strategy: {fail-fast: false, matrix: {may: [macos-15, macos-14]}}
+    env: {NODE_PATH: /tmp/nm/node_modules}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Cài
+        run: |
+          mkdir -p /tmp/nm phong && npm i --silent --prefix /tmp/nm three@0.170.0 @dimforge/rapier3d-compat@0.21.0 esbuild@0.28.2 playwright@1.56.1
+          /tmp/nm/node_modules/.bin/playwright install chromium
+          curl -fsSL --retry 4 https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf -o phong/dela.ttf
+          sysctl -n machdep.cpu.brand_string hw.ncpu; system_profiler SPDisplaysDataType | head -20
+      - name: Hỏi card đồ họa
+        run: |
+          cat > /tmp/hoi.js <<'J'
+          const {chromium}=require('playwright');(async()=>{for(const a of ['metal','gl','swiftshader'])for(const h of [true,false]){let b;try{b=await chromium.launch({channel:'chromium',headless:h,timeout:40000,args:['--use-angle='+a,'--enable-gpu','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']});const p=await b.newPage();console.log(a,h?'ẩn':'hiện',await p.evaluate(()=>{const g=document.createElement('canvas').getContext('webgl2');if(!g)return 'không có webgl2';const e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)+' | ảnh tối đa '+g.getParameter(g.MAX_TEXTURE_SIZE)}))}catch(e){console.log(a,h,'lỗi',String(e).slice(0,200))}finally{b&&await b.close().catch(()=>{})}}})()
+          J
+          node /tmp/hoi.js
+      - name: Đo khung thật
+        run: |
+          sh goi.sh san-aura-2 /tmp/nm
+          sed "s/'--use-angle=swiftshader','--enable-unsafe-swiftshader'/'--use-angle=metal','--enable-gpu'/; s/chromium.launch({/chromium.launch({channel:'chromium',/" dung.js > dung-mac.js
+          grep -c "use-angle=metal" dung-mac.js
+          for t in 1 2; do echo "== $t cửa sổ"; rm -rf /tmp/k$t; S0=$(date +%s); VAR=san-aura-2 THAT=1 TAB=$t perl -e 'alarm 420; exec @ARGV' node dung-mac.js /tmp/k$t --s 2,6,13,20 || echo "hỏng"; echo "mất $(( $(date +%s)-S0 )) giây cho 4 khung"; ls -la /tmp/k$t || true; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "mac-${{ matrix.may }}", path: "/tmp/k*", retention-days: 2}
