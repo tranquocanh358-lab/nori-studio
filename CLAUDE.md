@@ -35,7 +35,7 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 
 ## Phim
 - Tập sau phải hơn tập trước. Chất lượng trước số lượng. Chủ kênh chỉ xem hình nét: duyệt một ảnh đích 1080 trước khi diễn hoạt, không gửi nháp cỡ nhỏ.
-- Đăng tối đa 2 tập mỗi ngày, **12:00 và 20:00** giờ Việt Nam (chủ kênh chốt 01/01). Nori đăng bằng trình duyệt, không qua Metricool (hết hạn mức). Facebook và YouTube gắn link Shopee có ghi "có hoa hồng", TikTok chỉ có video. Có nhãn AI, "không dành cho trẻ em".
+- Đăng tối đa 2 tập mỗi ngày, **12:00 và 20:00** giờ Việt Nam (chủ kênh chốt 01/01). Nori đăng bằng trình duyệt, không qua Metricool (hết hạn mức). Facebook và YouTube gắn link Shopee có ghi "có hoa hồng", TikTok chỉ có video. Có nhãn AI (bật trước khi đăng, đăng xong kiểm lại), "không dành cho trẻ em". **Cấm hashtag `#bede`**: viết không dấu đọc thành từ miệt thị, nghi là lý do TikTok gỡ 2 video.
 - File phim dưới 95 MB (GitHub giới hạn 100 MB).
 
 ## Học sau mỗi việc

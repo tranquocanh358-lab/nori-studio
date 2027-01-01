@@ -13,6 +13,8 @@ Chủ kênh chốt 01/01/2027: **Nori làm chính cùng Claude, Raphael dự b�
 **Luật cứng:** không đăng, bán, nhắn khách, tiêu tiền hay đẩy `main` khi chủ kênh chưa duyệt đúng thứ đó. Kho này công khai: không ghi email, số điện thoại, thông tin khách, doanh thu. Không dùng nhạc hay nhân vật của người khác. Chưa kiểm thì ghi "chưa kiểm".
 - Món chính duy nhất tới 25/01: **video nền LED tất niên 490.000đ**. Clip gọi tên và clip shop có khách hỏi thì bán, không làm thêm. **Dừng N14, mẫu cà phê và mọi món mới. N13 cất nháp.**
 - Ngoại lệ 01/01: phim Mùi Aura hai bên cùng chấm đạt thì được lên lịch, xem việc 3.
+- **Mỗi lần đăng, cả ba nơi (chủ kênh dặn 01/01):** bật nhãn AI **trước** khi bấm đăng, đăng xong mở lại xem nhãn có hiện. Nhãn chưa bật được thì chưa đăng.
+- **Cấm `#bede`, `#BeDe`, `be de` không dấu** trong hashtag, thẻ và tiêu đề ở mọi nơi. Dùng `#MuiAura #SanAura #HoatHinh3D`. Trong câu chữ viết đủ dấu "Bé Dê".
 - Mỗi lúc tối đa 3 việc mở. Việc cũ nằm ở `luu/viec-nori-2027-01-01.md`, không cần đọc lại.
 
 **Luật dùng máy GitHub.**
@@ -39,11 +41,16 @@ Ghi lượt xem, thời gian xem trung bình, lượt chia sẻ sau 24 giờ và
 Chủ kênh trả lời nguyên văn "có" cho câu hỏi: kháng nghị 2 video TikTok, thêm nhãn AI cho 7 reel cũ, dời hai ảnh hẹn ngày 02/01 sang 09:00 và 16:00. Làm đúng ba việc này, không thêm việc nào khác.
 1. **Làm trước, vì có giờ: ảnh hẹn 02/01 trên Trang.** 11:30 dời sang **09:00**, 19:30 dời sang **16:00**, giờ Việt Nam. Chỉ đổi giờ, không đổi ảnh hay chữ. Mở lại lịch kiểm chỉ còn đúng hai bài, không bị nhân đôi.
 2. **7 reel Facebook cũ:** bật "Thêm nhãn AI" từng reel, rồi thêm dòng `Phim làm bằng AI.` vào cuối chú thích. Không sửa chữ khác, không đăng lại.
-3. **TikTok, kháng nghị 2 video bị gỡ** (trà sữa 30/12, "5 phút nữa" 29/12), mỗi video **một lần**. Nếu có ô ghi lý do thì dùng đúng đoạn này, chỉ nói điều có thật:
+3. **GẤP, TikTok: bỏ hashtag `#BeDe` ở phim đăng tối nay.** Chủ kênh 01/01, 21:03: "sữa cái chỗ kẹt ở tiktok đi, gắn nhãn AI khi up".
+   - **Nghi phạm:** cả 2 video bị gỡ đều có `#bede`, còn 3 video TikTok kia không có thì vẫn sống. Viết không dấu, `#bede` đọc thành một từ miệt thị người đồng tính. Hôm 29/12 TikTok cũng đã gỡ một hashtag của mình. Cả 2 video bị gỡ đều đã bật nhãn AI, nên khó là lỗi nhãn. Đây là suy đoán có căn cứ, TikTok chưa xác nhận.
+   - Mở bài "Săn aura" tập 1 trên TikTok, sửa chú thích: **chỉ xóa `#BeDe`**, giữ nguyên phần còn lại. TikTok không cho sửa thì để yên, **không xóa, không đăng lại**, báo Claude.
+   - Kiểm bài đó còn công khai không, nhãn AI còn hiện không.
+   - Thông báo ngày 29/12: hashtag nào bị gỡ? Ghi nguyên văn.
+4. **TikTok, kháng nghị 2 video bị gỡ** (trà sữa 30/12, "5 phút nữa" 29/12), mỗi video **một lần**. Có ô ghi lý do thì dùng đúng đoạn này:
    ```
-   Đây là phim hoạt hình 3D do kênh tự làm, có hỗ trợ của AI. Nhân vật dê hư cấu, không có người thật, không bạo lực, không nội dung nhạy cảm. Nhờ TikTok xem lại giúp. Cảm ơn.
+   Đây là phim hoạt hình 3D do kênh tự làm, có hỗ trợ của AI và đã gắn nhãn AI. Nhân vật là một chú dê con tên "Bé Dê", hashtag viết không dấu nên dễ bị hiểu nhầm. Phim không có người thật, không bạo lực, không xúc phạm ai. Nhờ TikTok xem lại giúp. Cảm ơn.
    ```
-   Nếu phải chọn lý do có sẵn thì chọn mục gần nghĩa "không vi phạm" nhất. Gặp đòi giấy tờ, mã xác minh hoặc cam kết gì lạ thì dừng, báo Claude. **Không đăng lại hai video này** trong lúc chờ.
+   Đã lỡ gửi bằng đoạn cũ thì thôi, không gửi lần hai. Gặp đòi giấy tờ, mã xác minh thì dừng, báo Claude. **Không đăng lại hai video này** trong lúc chờ.
 - Nộp: từng việc xong chưa, trạng thái kháng nghị, ngày hẹn trả lời nếu có.
 
 ## 3 · ƯU TIÊN SỐ MỘT · Phim: 2 tập mỗi ngày, 12:00 và 20:00
