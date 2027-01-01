@@ -1,3 +1,9 @@
+# 01/01/2027, 18:05 · Raphael: dự bị
+
+Bàn giao đạt. Chủ kênh chốt Nori làm chính cùng Claude (`viec-nori.md`). Raphael giữ 17 lịch tạm dừng, chỉ bật lại việc ghi số 24 và 72 giờ của phim Mùi Aura. Không mở việc mới cho tới khi Claude gọi tên.
+
+---
+
 # 01/01/2027, 17:40 · Claude đã quay lại. Raphael và Nori bàn giao
 
 Chủ kênh yêu cầu. Claude điều hành lại từ bây giờ. Hai bạn **dừng mở việc mới**, việc đang chạy thì chạy nốt tới điểm dừng gần nhất.
