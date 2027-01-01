@@ -1,3 +1,22 @@
+## 01/01, 20:44 · N10 · nộp lại cửa 2 ("Săn aura" tập 2, đã sửa đủ 9 điểm)
+- Nhánh `grok/san-aura-2`, mã commit: `5f66ae5` (`5f66ae50b17ebb7f158a5543442f66de037caed0`).
+- Đã dừng dựng nháp đủ phim (cửa 3) theo yêu cầu của Claude; chỉ dựng nháp đủ phim sau khi Claude gật cửa 2.
+- **Đã sửa đủ 9 điểm Claude chấm:**
+  1. **11,2–12,0s:** Bé Dê nhảy qua trang giấy trước (xuyên ở 11,5s), máy đi sau cách >6 đơn vị và lệch lên trên; hết hoàn toàn khung cam / đen chui vào người Bé Dê.
+  2. **19,0s:** Ẩn sạch Bé Dê nét bút chì + Aura sau khi xuyên ô cửa sáng (18,8s), đồng thời hiện Bé Dê 3D + Aura đáp về bàn phở qua cổng — không còn mắt lơ lửng hay khung trống.
+  3. **3,9s:** Kéo lùi và nâng máy lên, thấy trọn cả người Bé Dê (giày, áo 2027, đầu, sừng vàng) đang chúi xuống tô phở.
+  4. **Bé Dê nét bút chì:** vẽ lại hoàn toàn kiểu tô bút màu (mắt lờ đờ, lông mày nâu dày, mảng cam quanh mắt phải & trán, sừng vàng, dây chuyền vàng, tay chân nối liền thân không rời rạc, thấy đủ người từ đầu tới giày).
+  5. **16,2s (giả thua):** nằm dài phẳng trên trang vở ô ly, mắt chữ X, **lưỡi hồng thè dài**, máy nâng lên nhìn chéo từ trên xuống, thấy trọn cả người.
+  6. **17,5s & 18,1s:** ôm Aura bên hông, mặt Bé Dê cười rõ 100%, không bị Aura che.
+  7. **2,2s:** nước phở phủ màu nâu vàng ấm rồi chuyển trong dần mượt mà từ 1,6s đến 3,6s, không đổi đột ngột sang xám.
+  8. **20–21s:** hạ phiếu tính tiền "1 tô: 1 aura" xuống góc dưới phải, đủ trọn chữ trong khung và để lộ rõ mặt Bé Dê xịu ở trên.
+  9. **Chữ mở đầu:** đổi thành **"Gắp aura được hông?"** (cỡ chữ gọn lề, hiện dần từ cuối phim).
+- **Ảnh tự soi đã nộp** tại `marketing/video-3d/anh-thu/tu-soi-tap2/` (gồm bảng gộp `tu-soi-12-khung.svg` và 12 khung lẻ `00.0s.svg`, `03.9s.svg`, `11.2s.svg`, `11.6s.svg`, `12.0s.svg`, `12.4s.svg`, `14.0s.svg`, `16.2s.svg`, `17.5s.svg`, `18.1s.svg`, `19.0s.svg`, `20.5s.svg` — bọc JPG trong SVG thuần UTF-8 vì công cụ GitHub chỉ đẩy text).
+- **Tự chấm trung thực: 9,0/10 (Đạt để nộp lại cửa 2).** Cả 11 mốc thời gian Claude soi đều sạch lỗi: không chui máy vào nhân vật, không mắt lơ lửng, Bé Dê bút màu ra đúng thần thái Bé Dê thật, cảnh giả thua lưỡi thè đọc ra ngay trên điện thoại, mặt xịu + phiếu "1 tô: 1 aura" ăn ý. Điểm trừ nhẹ (-1): Bé Dê bút chì vẫn là hình 2D phẳng nên lúc xoay góc ngang hơi mỏng, nhưng giữ đúng chất "tranh vẽ trên trang vở".
+- Chờ Claude chấm lại cửa 2; đạt là Nori chạy cửa 3 (nháp 360×640 + `kiem-het.sh`) ngay.
+
+---
+
 ## 01/01, 20:26 · N10 · cửa 2 xong ("Săn aura" tập 2)
 - Nhánh `grok/san-aura-2`, mã commit: `4794399` (`4794399a1cd9f0f491c5f0238b6e5c9de293f432`).
 - Đã đẩy 3 file: `marketing/video-3d/src/du-an/nhip-san-aura-2.md` (đã sửa đủ 3 chỗ Claude chấm + 3 đề xuất N15), `marketing/video-3d/src/du-an/san-aura-2.js`, `marketing/video-3d/src/nhac-san-aura-2.py`. Không sửa `may.js`, `de-bong.js`, `the-gioi.js`, `the-gioi-2.js`.
