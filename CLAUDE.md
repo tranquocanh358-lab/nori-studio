@@ -28,6 +28,7 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 | Làm đơn nền LED | `marketing/video-3d/led/README.md` |
 | Dựng tập phim: lệnh, bẫy, sổ nâng cấp | `marketing/video-3d/src/CACH-LAM.md` |
 | Soi phim trước khi nộp | `marketing/video-3d/src/NGHE-PHIM.md` |
+| **Kịch bản sắp dựng, tỉ lệ 80% giải trí và 20% quảng cáo, sổ chấm sau khi đăng** | `marketing/phoi-hop/kho-kich-ban.md` |
 | Nhân vật, khung tập loạt phim "Hẻm Mùi" | `marketing/phoi-hop/series-be-de.md` |
 | Viết, dàn cảnh, lồng tiếng, dựng phim ngắn | skill `phim-ngan` |
 | Chào hàng, đặt giá | skill `kiem-khach` |

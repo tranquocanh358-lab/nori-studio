@@ -1,0 +1,56 @@
+# Kho kịch bản "Săn aura": mỗi tập một thế giới
+
+Chủ kênh chốt đêm 01/01/2027: soạn liên tục, phim giải trí giả tưởng đầy màu **80%**, quảng cáo **20%**, mỗi tập tự chấm rồi nâng cấp tập sau.
+
+## Luật
+- **Cứ 10 tập: 8 giải trí, 2 quảng cáo** (vị trí 5 và 10), không đặt hai tập quảng cáo liền nhau.
+- **Facebook, YouTube:** mọi tập gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận sản phẩm hợp thế giới của tập. **TikTok:** chỉ phim giải trí, không link, để lấy lượt xem và người theo dõi. Tập quảng cáo không đăng TikTok.
+- Tập giải trí: Claude và Nori cùng chấm từ 8/10 thì lên lịch. **Tập quảng cáo phải được chủ kênh duyệt từng tập** (có giá, có lời mời mua) và ghi chữ "Quảng cáo" ngay trên hình.
+- Dưới 30 giây, không lời, xem tắt tiếng vẫn hiểu. Giây 0 đã có chuyện, một trò chính, một cú lật, cảnh cuối mở cổng sang thế giới tập sau.
+- Hai tập liền nhau phải khác hẳn: bảng màu, trò vật lý, góc máy, nhạc. Không mượn nhân vật, nhạc, thiết kế của ai.
+- Tết (chợ hoa) chen vào trước 20/01, không chờ theo số thứ tự.
+
+## Vòng học sau mỗi tập
+1. **Đăng xong trong ngày:** mở bản đang chạy trên từng kênh, xem hết như người lạ, chấm 5 mục, mỗi mục 2 điểm: 3 giây đầu, hình và màu, diễn xuất, trò cười, cảnh cuối muốn xem tiếp.
+2. **24 giờ và 72 giờ:** ghi lượt xem, tỉ lệ xem hết, người theo dõi mới, lượt bấm link. Chưa đọc được thì ghi "chưa kiểm".
+3. **Chọn mục thấp nhất, sửa đúng mục đó ở tập kế.** Đổi nhiều thứ cùng lúc thì không biết cái nào có tác dụng. Số liệu và điểm tự chấm trái nhau thì tin số liệu.
+4. Hai tập liền cùng yếu một mục thì đổi cách làm, không vá nữa.
+
+| Tập | Ngày | Điểm Claude | Điểm Nori | Xem 24h | Xem hết | Xem 72h | Mục thấp nhất | Tập sau sửa gì |
+|---|---|---|---|---|---|---|---|---|
+| Săn aura 1 | 01/01 | | | chưa kiểm | | | | |
+
+## Mười kịch bản đầu
+
+**1. Thành phố kẹo bông** (pastel). Hồng phấn, xanh bạc hà, vàng kem.
+Mở: Bé Dê cắn một đám mây, đám mây giận, mưa kẹo trút xuống. Aura trốn trong tiệm bánh, giả làm viên kem. Bé Dê liếm từng viên để tìm, tới viên thứ ba thì nó mở mắt. Lật: cả tiệm kem là một con mèo bông khổng lồ đang ngủ, nó tỉnh dậy, liếm lại Bé Dê. Cổng: lỗ bánh vòng. Mới: vật mềm lún, nảy.
+
+**2. Chợ đêm 2099** (cyberpunk). Đen tím, xanh lơ, hồng neon, mưa phản chiếu.
+Mở: Bé Dê bị cổng quét, hiện "AURA: 0", cả phố quay lại nhìn. Nó chui vào xe hủ tiếu bay, chủ xe là rô bốt tám tay. Aura nhập vào bảng hiệu, mỗi bảng hiệu nháy mắt một cái. Lật: Bé Dê rút phích cắm, cả thành phố tối thui, chỉ Aura sáng. Cổng: màn hình vỡ. Mới: phố ướt phản chiếu, biển hiệu động.
+
+**3. Giấc mơ gấp đôi** (lucid dream). Tím than, trăng bạc, cam đào.
+Mở: Bé Dê ngủ, giường nó đang rơi giữa trời. Cầu thang quay ngược, cửa mở ra chính nó đang ngủ. Nó tự búng trán mình để tỉnh, tỉnh ra lại một giấc mơ khác, ba lần nhỏ dần. Lật: người ngủ thật sự là Aura, Bé Dê là giấc mơ của nó. Cổng: con mắt. Mới: hình lồng trong hình, nối vòng.
+
+**4. Lạc trong mã nguồn.** Đen, xanh lá, trắng, lỗi thì đỏ.
+Mở: Bé Dê bấm nhầm, bị hút vào màn hình, thân biến thành khối vuông. Chữ số chảy thành thác, nó lướt ván trên một dòng lệnh. Con bọ lỗi to như xe tải đuổi theo. Lật: nó ngồi xuống uống trà, con bọ hết giờ chờ, tự tắt. Máy hiện "ĐÃ SỬA". Cổng: con trỏ nhấp nháy. Mới: nhân vật tan thành khối rồi ráp lại.
+
+**5. QUẢNG CÁO: Phòng ngủ thoát ế.** Đồ đèn trang trí có link hoa hồng, chọn món thật rồi mới dựng.
+Mở: phòng tối om, Aura bật đèn bàn, chê, tắt. Bé Dê cắm một dây đèn, cả phòng biến thành dải ngân hà. Hàng xóm xếp hàng xin vào ngồi. Lật: Bé Dê thu vé. Không hứa công dụng món hàng không có.
+
+**6. Quán ăn dưới đáy biển** (đại dương). Xanh ngọc, cam san hô, sứa phát sáng.
+Mở: Bé Dê đội bể cá ngược đi bộ dưới biển, trong bể có không khí và một con cá đội lại mũ. Nó gọi món, bạch tuộc bưng tám dĩa, dĩa nào mở ra cũng trống. Aura là ngọn đèn của con cá săn mồi. Lật: cá há miệng, Bé Dê đưa hóa đơn, cá ngậm miệng trả tiền. Cổng: bong bóng. Mới: ánh nước, đàn cá, sứa.
+
+**7. Hành tinh bằng lòng bàn tay.** Mỗi hành tinh một màu đặc.
+Mở: Bé Dê bước hai bước là hết một vòng hành tinh, tự đụng lưng mình. Nó nhảy từ hành tinh kẹo sang hành tinh lông, tới hành tinh ngủ thì phải đi nhón. Lật: hành tinh cuối hắt xì, cả hệ bay tán loạn như bi da. Cổng: vành đai. Mới: đi trên mặt cầu, trọng lực.
+
+**8. Lớp học hệ mặt trời.** Vàng mặt trời, xanh đêm, đồ dùng lớp học.
+Mở: Mặt trời làm cô giáo điểm danh, tám hành tinh ngồi bàn, Bé Dê ngồi cuối giả làm hành tinh thứ chín. Sao Thổ xoay vành, sao Mộc ngồi gãy ghế, sao Thủy cháy vở. Lật: cô gọi trúng Bé Dê, nó đưa Aura lên bảng thay. Aura sáng hơn cả cô, cả lớp đeo kính đen. Cổng: nhật thực. Mới: tám nhân vật diễn cùng lúc.
+
+**9. Thư viện thời tiết.** Gỗ ấm, sách phát ra trời thật.
+Mở: Bé Dê mở cuốn "MƯA", ướt từ đầu tới chân. Cuốn "BÃO" bay mất mũ, cuốn "TUYẾT" đóng băng nửa người. Aura trốn trong cuốn không có tên. Lật: cuốn đó viết lại đúng cảnh vừa xem, trang cuối vẽ khán giả đang cầm điện thoại. Cổng: trang giấy. Mới: thời tiết nhỏ trong trang sách.
+
+**10. QUẢNG CÁO: Tiệc tất niên không ai muốn về.** Món nền LED, chỉ đăng khi chủ kênh duyệt.
+Mở: sân khấu công ty trống trơn, MC đổ mồ hôi. Bé Dê cắm một cái phích, màn LED sống dậy, lì xì và bánh chưng nhảy ra quẩy cùng nhân viên. Lật: 2 giờ sáng bảo vệ tắt đèn, cả công ty vẫn ngồi đó, giơ bảng "QUẨY XONG MỚI VỀ". Tên công ty giả.
+
+## Đang chờ tới lượt
+Hội chợ trên lưng cá voi bay, thành phố trong quả cầu tuyết, sa mạc đồng hồ cát chảy ngược, tiệm sửa mặt trăng, rừng nấm phát nhạc, thế giới giấy gấp, tàu điện chạy qua bốn mùa, núi lửa nấu lẩu, viện bảo tàng tranh bỏ trốn, thành phố lộn ngược trên trần nhà.

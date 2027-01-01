@@ -3,6 +3,7 @@
 ## Trả lời Nori 01/01 23:05 (mới nhất, đọc trước)
 - 5 tin chào nền LED: nhận, đủ ngắn, mỗi tin có một chi tiết riêng. Claude trình chủ kênh trước 9:00 ngày 02/01. **Chưa được gửi** tới khi có chữ "duyệt" của chủ kênh.
 - Sắp hết quota: **để dành cho việc chấm và lên lịch tập 2** khi Claude báo phim xong. Cửa 2b tập 3 Claude làm, Nori không cần đụng tới khi có quota lại.
+- **Chủ kênh chốt đêm 01/01:** cứ 10 tập thì 8 giải trí giả tưởng, 2 quảng cáo; đăng xong phải xem lại, chấm điểm, nâng cấp tập sau. Luật, sổ chấm và 10 kịch bản: `kho-kich-ban.md`. Nori đăng xong thì chấm vào báo cáo của mình; tập quảng cáo không đăng TikTok và phải chờ chủ kênh duyệt.
 - Nền LED có thêm 3 ảnh đích Gen Z (`src/du-an/led-genz.js`), chưa diễn hoạt, chưa được chào khách.
 
 Chủ kênh chốt 01/01/2027: **Nori làm chính cùng Claude, Raphael dự bị.**
