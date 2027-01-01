@@ -31,9 +31,9 @@ export function taoNuoc(cha,den,o={}){const N=Math.min(24,den.length),U={t:{valu
    float hh(vec2 p){vec2 q=p+.35*vec2(n3(vec3(p*.9,t*.35)),n3(vec3(p*.9+7.,t*.35)));return cao(p)+.10*n3(vec3(q*vec2(1.5,2.3),t*.9))+.050*n3(vec3(q*vec2(3.6,5.2)+3.,t*1.3))+.022*n3(vec3(q*vec2(9.,12.),t*1.9));}
    void main(){vec3 E=cameraPosition-w;float D=length(E);E/=D;float e=.02+.0035*D;vec2 p=w.xz;float a=hh(p),b=hh(p+vec2(e,0.)),c=hh(p+vec2(0.,e));float gi=mix(1.25,.55,smoothstep(8.,60.,D));vec3 n=normalize(vec3(-(b-a)/e*gi,1.,-(c-a)/e*gi));
    float nv=max(dot(n,E),0.),F=.03+.97*pow(1.-nv,4.2);vec3 R=reflect(-E,n);R.y=abs(R.y);vec3 k=mix(sau,can,smoothstep(.18,.95,nv)*.55+.45*smoothstep(-.05,.28,a));
-   vec3 s=troi(R)*1.35;s+=vec3(1.25,.50,.15)*smoothstep(.20,.02,R.y)*smoothstep(.0,-.4,R.z)*(.25+1.1*pow(n3(vec3(R.x*26.,R.y*9.,1.)),2.));
+   vec3 s=troi(vec3(R.x,R.y+.12,R.z))*1.2;s+=vec3(.62,.30,.05)*smoothstep(.09,.01,R.y)*smoothstep(.0,-.4,R.z)*(.05+1.3*pow(n3(vec3(R.x*26.,R.y*9.,1.)),3.));
    float trung=0.;if(cau.y>-20.){vec3 f=w-cau.xyz;float B=dot(f,R),C=dot(f,f)-cau.w*cau.w;trung=step(0.,B*B-C)*step(B,0.);s=mix(s,cauM*(.25+.55*R.y),trung);}
-   vec3 g=vec3(0.);for(int i=0;i<${N};i++){vec3 l=L[i]-w;float d=length(l);float q=max(dot(R,l/d),0.);g+=(vec3(3.4,1.35,.36)*pow(q,900.)+vec3(.80,.27,.07)*pow(q,110.))/(1.+d*.045);}
+   vec3 g=vec3(0.);for(int i=0;i<${N};i++){vec3 l=L[i]-w;float d=length(l);float q=max(dot(R,l/d),0.);g+=(vec3(1.55,.80,.14)*pow(q,1600.)+vec3(.20,.085,.012)*pow(q,140.))/(1.+d*.045);}
    k=mix(k,s,clamp(F,0.,1.))+g*(.35+.65*F)*(1.-trung*.8);
    // bọt trắng: vành quanh chỗ rẽ nước và vệt dài phía sau
    if(bot>0.){vec2 v=w.xz-cau.xz;float r=length(v)/cau.w,x=dot(v,normalize(di))/cau.w,y=abs(dot(v,vec2(-di.y,di.x)/length(di)))/cau.w;float bo=exp(-pow((r-1.02)*3.2,2.));bo=max(bo,smoothstep(.1,-.6,x)*exp(-pow((y-.55-.28*max(-x-.5,0.))*3.4,2.))*exp(max(x,-9.)*.28));bo=max(bo,.55*smoothstep(0.,-1.,x)*smoothstep(1.,.2,y)*exp(x*.35));
