@@ -1,3 +1,17 @@
+## 01/01 · N8 ẩn 3 gói Gumroad · ĐẠT
+Đã ẩn lúc 18:46 01/01/2027 (UTC+7) theo duyệt của chủ kênh. Trước khi ẩn, đã kiểm tra số đơn bằng cả dữ liệu sản phẩm và danh sách đơn hàng Gumroad. Chỉ ẩn 3 gói; không xóa, không sửa giá, file hay nội dung, không đụng sản phẩm khác.
+
+| Gói | Số đơn trước khi ẩn | Trước | Sau | Kiểm tra công khai không đăng nhập, không cookie (18:46 UTC+7) |
+|---|---|---|---|---|
+| [50 dòng](https://tranquocanh1.gumroad.com/l/us-hvac-plumbing-leads-50) | 0 | Đang bán (`published=true`) | Đã ẩn (`published=false`) | HTTP 200; trang vẫn mở, `is_published=false`; HTML không có nút/form mua; vẫn còn metadata giá và ghi `InStock` |
+| [200 dòng](https://tranquocanh1.gumroad.com/l/us-hvac-plumbing-leads-200) | 0 | Đang bán (`published=true`) | Đã ẩn (`published=false`) | HTTP 200; trang vẫn mở, `is_published=false`; HTML không có nút/form mua; vẫn còn metadata giá và ghi `InStock` |
+| [500 dòng](https://tranquocanh1.gumroad.com/l/us-hvac-plumbing-leads-500) | 0 | Đang bán (`published=true`) | Đã ẩn (`published=false`) | HTTP 200; trang vẫn mở, `is_published=false`; HTML không có nút/form mua; vẫn còn metadata giá và ghi `InStock` |
+
+- File: `.github/workflows/lead-pack-unpublish.yml` và `ops/lead_pack_unpublish.py` trên `main` của kho riêng `raphael-bounty-private`, chạy thành công.
+- Còn yếu: các link công khai vẫn trả về trang sản phẩm. Giao diện sau khi trình duyệt chạy JavaScript và việc thanh toán có thực sự bị chặn hay không: **chưa kiểm**. Không đăng bán lại 3 gói này khi chưa xử lý vấn đề nguồn dữ liệu và chưa có chủ kênh duyệt.
+
+---
+
 ### N4 · 01/01 18:40 · nguồn Lead Pack
 - Đã đối chiếu README trên `main` của `raphael-bounty-private`, 3 workflow `lead-pack-p8/p9/p10-release.yml` và script build tương ứng. Các workflow chỉ đóng gói CSV và README có sẵn trong `products/<gói>/source/`, không tự thu thập dữ liệu. CSV P8 và P9 trên GitHub khớp dữ liệu máy local; SHA-256 của CSV P10 khớp bản duyệt trong script.
 - Nguồn ban đầu: **P8 (50 dòng)** có 50 dòng tìm qua tìm kiếm web. **P9 (200 dòng)** gồm 50 dòng của P8 và 150 dòng từ OpenStreetMap. **P10 (500 dòng)** gồm 449 dòng từ OpenStreetMap và 51 dòng từ danh sách tìm kiếm web ban đầu. Trong P10, script thu thập ưu tiên lấy tên doanh nghiệp và giữ ngành từ danh sách ứng viên; 439/500 tên cuối trùng tên ứng viên từ OpenStreetMap. Email, điện thoại và link liên hệ trong cả 3 gói đều ghi nguồn là website của chính doanh nghiệp (500/500 dòng P10).
