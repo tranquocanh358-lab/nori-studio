@@ -64,9 +64,11 @@ const CA=qua([
   [2.2,0,4.30,10.2,-7.5,0,35,8.5],
   [3.4,0,4.35,10.6,-8.5,0,36,8.5],
   [5.2,0,5.30,10.2,-17,0,39,8.5],
-  [6.8,0,6.80,10.0,-28,0,42,8.5],
-  [7.8,0,10.6,9.2,-48,0,46,8.2],
-  [8.4,0,5.60,4.2,-85,0,50,3.8],
+  [6.4,0,6.20,10.2,-22,0,40,8.8],
+  [7.2,5.4,4.6,9.4,-10,32,44,8.5],
+  [7.8,15.0,4.2,5.0,-2,88,58,15],   // 3.9s: bên hông, đủ cả người chúi đầu
+  [8.25,4.2,6.4,5.6,-48,28,48,5.5],
+  [8.55,0,4.40,4.05,-86,0,50,3.2],
   [8.7,0,3.66,3.85,-90,0,50,2.8],
   [9.0,0,2.46,3.85,-90,0,50,2.2],
   [9.3,0,1.26,3.85,-90,0,50,2.0]
@@ -75,15 +77,22 @@ const CA=qua([
 const CB=qua([
   [8.7, 0,34.0,0,-90,0,50,28],
   [9.0, 0,22.0,0,-90,0,50,22],
-  [9.3, 0,10.0,0,-90,0,50,14],
-  [10.3,0,9.2,6.0,-50,0,46,12],
+  [9.18,8.5,13.6,2.2,-18,78,52,12],   // né sang bên ngay sau cổng 1
+  [9.35,13.5,10.6,2.4,-10,82,54,14],  // 4.67s: xa bên hông, đủ cả người
+  [9.6,14.2,9.6,2.6,-8,84,54,14],     // 4.8s
+  [9.8,14.0,9.0,3.2,-8,82,54,14],
+  [10.0,13.4,8.6,4.0,-10,78,52,14],   // 5.0s
+  [10.4,11.6,7.8,6.2,-12,68,50,13],
+  [10.9,5.5,6.2,9.4,-16,32,44,11],
   [11.4,0,4.8,11.6,-13,0,40,11.5],
   [13.4,0,4.5,11.2,-11,0,39,11],
   [15.2,0.5,4.6,12.2,-12,-2,40,10.5],
   [17.2,1.2,4.4,12.8,-13,-4,41,9.5],
   [18.8,0.8,4.2,11.8,-10,-2,40,9.5],
   [20.4,0.2,4.6,8.2,-8,0,40,10],
-  [22.4,0,5.2,3.6,-12,0,42,9.5],   // 11.2s: Bé Dê ở z=-4.6, máy cách >8 đơn vị, lệch lên trên, đủ đầu lẫn chân
+  [21.4,4.6,4.4,4.2,-8,42,42,9.0],
+  [22.4,10.4,4.6,-1.8,-10,74,48,10.4],  // 11.2s: bên hông, lùi để đủ sừng và giày
+  [23.0,4.0,4.4,-1.2,-8,32,42,6.8],
   [23.2,0,4.3,-1.8,-6,0,42,6.5],   // 11.6s: Bé Dê đã xuyên trang giấy, máy cách cổng 5.7 đơn vị
   [24.0,0,3.7,-5.6,-1,0,42,5.0],   // 12.0s: sát cổng trang giấy, nhìn xuyên rõ sang trang vở
   [24.4,0,3.6,-7.5,0,0,42,4.5],    // 12.2s: Cổng 2
@@ -93,13 +102,14 @@ const CB=qua([
 const CC=qua([
   [24.0,0,3.7,13.9,-1,0,42,5.0],
   [24.4,0,3.6,12.0,0,0,42,4.5],
-  [25.0,0,3.6,10.4,-8,0,41,7.0],
-  [26.2,-0.8,3.6,11.2,-9,4,40,9.0],
-  [28.0,-2.0,3.5,11.2,-9,8,40,9.0],  // 14.0s: đủ người đâm cục tẩy
-  [29.8,-1.2,3.6,10.6,-10,4,40,8.5],
-  [31.4,-0.4,6.4,8.6,-42,2,40,8.0],  // 15.7s: nâng máy nhìn chéo xuống
-  [32.4,-0.3,6.8,8.6,-45,1,40,7.8],  // 16.2s: thấy trọn Bé Dê nằm dài lưỡi thè từ đầu tới giày!
-  [34.2,-0.2,6.4,8.6,-42,1,40,8.0],  // 17.1s: Aura tò mò tiến lại gần
+  [25.0,0,3.2,9.8,-14,0,40,6.6],     // 12.5s: cúi máy để đủ giày, người ~40% chiều cao
+  [26.2,-0.6,3.3,8.8,-7,3,40,6.6],
+  [28.0,-1.8,3.1,9.8,-16,6,40,6.8],  // 14.0s: cúi máy, đủ sừng tới giày
+  [29.8,-1.0,3.4,8.8,-8,3,40,6.8],
+  [31.2,-0.4,7.6,7.4,-58,8,42,7.4],  // nâng máy nhìn chéo từ trên xuống
+  [32.4,-0.4,8.2,7.2,-62,6,42,7.0],  // 16.2s: từ trên chéo, thấy nằm ngang trên ô ly
+  [34.2,-0.2,7.4,7.6,-56,4,42,7.4],
+  [34.8,0,4.2,9.4,-16,0,38,8.0],
   [35.0,0,3.5,9.6,-11,0,38,8.0],     // 17.5s: Bé Dê bật dậy!
   [36.2,0,3.3,9.2,-9,0,38,7.8],      // 18.1s: Ôm Aura bên hông, mặt Bé Dê cười rõ
   [37.2,0,3.5,4.2,-6,0,36,7.0],
@@ -398,7 +408,50 @@ function veDeButMau(kieu){
     vien(()=>{x.beginPath();if(kieu==='om'){x.arc(320,324,24,.15,PI-.15)}else{x.moveTo(298,334);x.quadraticCurveTo(320,342,342,334)}},6);
   }
   const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;
-  return new T.MeshStandardMaterial({map:tx,transparent:true,alphaTest:.35,roughness:.88,side:T.DoubleSide});
+  return new T.MeshStandardMaterial({map:tx,transparent:true,alphaTest:.35,roughness:.88,side:T.FrontSide});
+}
+
+function veDeButMauSau(){
+  const c=document.createElement('canvas');c.width=640;c.height=900;const x=c.getContext('2d');
+  const vien=(ve,w)=>{x.save();x.strokeStyle='#3a2a22';x.lineWidth=w;x.lineJoin='round';x.lineCap='round';ve();x.stroke();x.restore()};
+  const toMau=(ve,mau)=>{x.save();x.fillStyle=mau;ve();x.fill();x.restore()};
+  // mặt sau: tay, chân, thân, đầu nhìn từ lưng — không có mặt, không có chữ GOAT
+  for(const s of[-1,1]){
+    x.save();x.translate(320+s*112,430);x.rotate(s*.28);
+    toMau(()=>{x.beginPath();x.roundRect(-34,-12,68,155,30)},'#26222c');
+    vien(()=>{x.beginPath();x.roundRect(-34,-12,68,155,30)},8);
+    toMau(()=>{x.beginPath();x.arc(0,145,33,0,V2)},'#fff0d8');
+    vien(()=>{x.beginPath();x.arc(0,145,33,0,V2)},7);
+    x.restore();
+  }
+  for(const sx of[256,384]){
+    toMau(()=>{x.beginPath();x.roundRect(sx-42,630,84,165,26)},'#6a9ce2');
+    vien(()=>{x.beginPath();x.roundRect(sx-42,630,84,165,26)},8);
+    toMau(()=>{x.beginPath();x.roundRect(sx-48,770,96,56,22)},'#f8f4ea');
+    vien(()=>{x.beginPath();x.roundRect(sx-48,770,96,56,22)},7);
+  }
+  toMau(()=>{x.beginPath();x.roundRect(198,388,244,218,38)},'#24202a');
+  vien(()=>{x.beginPath();x.roundRect(198,388,244,218,38)},9);
+  toMau(()=>{x.beginPath();x.roundRect(204,578,232,82,24)},'#6a9ce2');
+  vien(()=>{x.beginPath();x.roundRect(204,578,232,82,24)},8);
+  // "2027" đọc xuôi trên lưng áo
+  x.fillStyle='#fff6e6';x.font='900 62px sans-serif';x.textAlign='center';x.fillText('2027',320,522);
+  for(const s of[-1,1]){
+    const pS=()=>{x.beginPath();x.moveTo(320+s*56,154);x.quadraticCurveTo(320+s*92,58,320+s*142,46);x.quadraticCurveTo(320+s*126,112,320+s*92,168);x.closePath()};
+    toMau(pS,'#f0b328');vien(pS,8);
+  }
+  for(const s of[-1,1]){
+    const pT=()=>{x.beginPath();x.ellipse(320+s*176,278,38,76,s*-.38,0,V2)};
+    toMau(pT,'#fff2db');vien(pT,8);
+  }
+  const pD=()=>{x.beginPath();x.ellipse(320,255,152,144,0,0,V2)};
+  toMau(pD,'#fff2dc');
+  vien(pD,9);
+  // gáy: vài nét lông, không mắt
+  x.strokeStyle='#e8d3b0';x.lineWidth=6;
+  for(const yy of[250,278,306]){x.beginPath();x.moveTo(286,yy);x.quadraticCurveTo(320,yy+10,354,yy);x.stroke()}
+  const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;
+  return new T.MeshStandardMaterial({map:tx,transparent:true,alphaTest:.35,roughness:.88,side:T.FrontSide});
 }
 
 function taoDeChi(){
@@ -406,10 +459,14 @@ function taoDeChi(){
   const matDung=veDeButMau('dung'),matOm=veDeButMau('om'),matNam=veDeButMau('nam');
   const mDung=new T.Mesh(new T.PlaneGeometry(3.1,4.34),matDung);mDung.position.y=2.17;
   const mOm=new T.Mesh(new T.PlaneGeometry(3.1,4.34),matOm);mOm.position.y=2.17;mOm.visible=false;
+  const matSau=veDeButMauSau();
+  const mSau=new T.Mesh(new T.PlaneGeometry(3.1,4.34),matSau);mSau.position.set(0,2.17,-.02);mSau.rotation.y=PI;mSau.visible=false;
+  const mOmSau=new T.Mesh(new T.PlaneGeometry(3.1,4.34),matSau);mOmSau.position.set(0,2.17,-.02);mOmSau.rotation.y=PI;mOmSau.visible=false;
   // Bản nằm dài phẳng sát mặt trang vở (xoay -PI/2 nằm ngửa lên trời, tâm ở y=0.06)
-  const mNam=new T.Mesh(new T.PlaneGeometry(3.2,4.48),matNam);mNam.rotation.x=-PI/2;mNam.position.set(0,.06,0);mNam.visible=false;
-  g.add(mDung,mOm,mNam);
-  g.cheDo=(k)=>{mDung.visible=k==='dung';mOm.visible=k==='om';mNam.visible=k==='nam'};
+  const mNam=new T.Mesh(new T.PlaneGeometry(3.2,4.48),matNam);mNam.rotation.x=-PI/2;mNam.position.set(0,.06,0);
+  const namG=new T.Group;namG.rotation.y=PI/2;namG.add(mNam);namG.visible=false;mNam.visible=true;
+  g.add(mDung,mOm,mSau,mOmSau,namG);
+  g.cheDo=(k,sau)=>{mDung.visible=k==='dung'&&!sau;mOm.visible=k==='om'&&!sau;mSau.visible=k==='dung'&&!!sau;mOmSau.visible=k==='om'&&!!sau;namG.visible=k==='nam'};
   return g;
 }
 
@@ -509,7 +566,7 @@ function datDe(b){
   if(DE_CHI.visible){
     const nam=nh(b,M_.namIm,34.6);
     const om_=nh(b,M_.om,M_.qua3);
-    DE_CHI.cheDo(nam?'nam':om_?'om':'dung');
+    DE_CHI.cheDo(nam?'nam':om_?'om':'dung', !nam && Math.abs(g.r[1])>1.6);
     if(nam){
       DE_CHI.position.set(g.c[0],.05,g.c[2]);
       DE_CHI.rotation.set(0,0,0,'YXZ');
@@ -569,7 +626,7 @@ function datAura(b,g){
     p1.set(-.45,2.85,3.25);s=.42;di=1;
   }else if(b<M_.rutTay){
     const u=cl((b-M_.tra)/(M_.rutTay-M_.tra));
-    nhay([-.45,2.85,3.25],[.95,2.75,3.75],em(u),.55);s=.42;
+    nhay([-.35,2.55,3.55],[.90,2.50,3.70],em(u),0);s=.40; // 21.9s: Aura trước ngực, chừa mặt buồn
   }else if(b<45.3){
     const u=cl((b-M_.rutTay)/(45.3-M_.rutTay));
     p1.set(mix(.95,3.2,vao(u)),2.75,3.75);s=.42;vis=b<45.1;
