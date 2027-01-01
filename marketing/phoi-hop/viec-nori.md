@@ -1,11 +1,32 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## GẤP, xong trước 12:00 ngày 02/01: sửa chỗ đặt link (chủ kênh: "chưa thấy lượt click hay chuyển đổi nào hết")
+**Claude đã tìm ra, kiểm tận nơi lúc 03:40 ngày 02/01:**
+- Mở Short `7Tgq2jnmSLM` như người lạ: link trong bình luận là **chữ chết, không bấm được** (cùng bình luận đó ở trang xem thường thì bấm được, nên lúc kiểm dễ tưởng là ổn). YouTube tắt link trong mô tả và bình luận Shorts từ 2023. Chỗ bấm được là **link ở đầu trang kênh**, mà chỗ đó đang để trơ `s.shopee.vn/A00UHTJJk3`, không ai biết là gì.
+- Facebook tập 1: 149 lượt xem, xem trung bình 3 giây, link nằm dòng thứ 8, sau "Xem thêm" và sau hashtag. Các Reel trước đó không có link Shopee nào.
+
+**Việc, theo thứ tự (chỉ sửa chữ và chỗ đặt link món đã đăng, không thêm món mới ngoài danh sách):**
+1. **Kiểm link sống:** mở cả 4 link (`A00UHTJJk3`, `6L7F2k9cTG`, `4LMAf4mvPg`, `20yFsldzgn`) ở cửa sổ ẩn danh. Ghi từng link ra đúng món nào, còn hàng không. Trong trang tiếp thị: tài khoản đang hoạt động hay chờ duyệt, báo cáo cập nhật tới ngày giờ nào, từng link bao nhiêu lượt bấm, mấy đơn. Chưa cập nhật thì ghi "chưa cập nhật", đừng ghi 0.
+2. **Link mới có mã theo dõi:** tạo lại link ba món với Sub_id riêng cho từng chỗ: `ytkenh`, `fbmota`, `fbbinhluan`. Từ nay biết lượt bấm tới từ đâu.
+3. **YouTube, trang kênh:** Studio, Tùy chỉnh kênh, mục Đường liên kết. Đặt tên rõ, món của phim mới nhất nằm trên cùng, vì người xem chỉ thấy dòng đầu: `Đèn Cục Aura (có hoa hồng)`, `Máy game mini (có hoa hồng)`, `Vợt bắt bướm (có hoa hồng)`. Link cũ `A00UHTJJk3` đưa xuống cuối, chưa xóa, báo Claude nó là món gì. Lưu xong mở kênh bằng cửa sổ ẩn danh, bấm thử.
+4. **YouTube, bình luận ghim tập 1:** giữ câu hỏi đội Dê đội Aura, thêm dòng `Đồ trong phim: bấm tên Mùi Aura, link nằm ngay đầu trang kênh (có hoa hồng).` Bình luận ba link cũ để nguyên cho người xem trên máy tính. Sửa xong xem lại còn ghim không.
+5. **Facebook tập 1, sửa mô tả**, link lên dòng 2, bỏ `#BeDe` (trùng thẻ cấm `#bede`, máy không phân biệt hoa thường):
+   `Bé Dê đi săn Cục Aura. Rốt cuộc ai săn ai?`
+   `Đèn ngủ giống Cục Aura (link có hoa hồng): <link fbmota>`
+   `#MuiAura #SanAura #HoatHinh3D · Phim làm bằng AI.`
+   Xem lại mô tả YouTube và TikTok tập 1 có `#bede` hay `#BeDe` không, có thì bỏ nếu nơi đó cho sửa.
+6. **Nút gắn sản phẩm Facebook:** trong màn đăng Reel của Trang có mục "Affiliate partnerships" hoặc "Quan hệ đối tác tiếp thị liên kết" với Shopee không? Chỉ xem và ghi điều kiện. Nếu đòi nối tài khoản thì dừng, báo chủ kênh tự bấm.
+7. **Người xem là ai:** YouTube Studio, tập 1 và bốn Short hơn 1.000 lượt: ba nước xem nhiều nhất kèm phần trăm, tỉ lệ "đã xem so với lướt qua", thời gian xem trung bình. Người xem không ở Việt Nam thì link Shopee Việt Nam vô ích, phải biết ngay.
+8. Ghi kết quả 7 việc này vào đầu báo cáo. **20:10 hôm nay đọc lại lượt bấm theo Sub_id.**
+
+**Mẫu cho mọi phim từ tập 2 (thay cách cũ):** Facebook: dòng 1 câu chọc, **dòng 2 link món và "có hoa hồng"**, dòng 3 thẻ. YouTube: thêm món của phim vào **dòng đầu đường liên kết của kênh** trước khi phim lên, bình luận ghim chỉ đường `bấm tên Mùi Aura`. TikTok vẫn chỉ phim.
+
 ## LÀM TRƯỚC NHẤT sáng 02/01: chấm và lên lịch "Săn aura" tập 2
 - **Phim nét xong:** nhánh `dung-tam/san-aura-2`, file `san-aura-2.mp4` (1080 x 1920, 24 giây, 39 MB). `kiem-het.sh` ĐẠT.
 - **Claude chấm 8,5/10.** Mạnh: ba thế giới khác hẳn nhau, chuyện hiểu không cần chữ, nối vòng liền. Yếu nhất: giây 8 và 23, Aura che một phần Bé Dê; tập sau chừa chỗ.
 - **Nori xem có tiếng, chấm riêng.** Từ 8/10 thì lên lịch **12:00 ngày 02/01** cả ba kênh. Chấm không kịp trước 11:30 thì lên **20:00**. Dưới 8 thì ghi lỗi kèm giây, không đăng. Chủ kênh đã được gửi phim; bảo dừng là dừng.
 - Chú thích: `Gắp aura được hông? Bé Dê rớt thẳng vô tô hủ tiếu, 1 tô tính 1 aura. #MuiAura #SanAura #HoatHinh3D`. Tiêu đề YouTube: `Gắp aura trong tô hủ tiếu, ai dè rớt vô luôn`.
-- TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (tô, đũa, đồ bếp). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
+- TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (tô, đũa, đồ bếp). **Đặt link theo mẫu mới ở mục GẤP phía trên.** Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
 
 ## Chấm và lên lịch "Thành phố kẹo bông" (phim giải trí, sau tập 2)
 **MỞ LẠI, thay bản 26 giây (02/01 03:30).** Bản 26 giây bỏ, không đăng. Chủ kênh đòi 45 giây và nối vòng; đã được gửi bản mới này, bảo dừng thì dừng.
@@ -14,7 +35,7 @@
 - **Nori nghe kỹ, Claude không nghe được:** bốn đoạn im là cố ý (10,3 tới 11,9 | 16 tới 17 | sau tiếng rè 27 giây chỉ còn robot cười | 42 giây trước khi mây ập). Nghe riêng: nhạc nhảy 32 tới 42 giây có đúng nhịp chân không, và **bật lặp lại 3 vòng** xem chỗ nối có hụt tiếng không.
 - Từ 8/10 thì lên khung trống gần nhất sau tập 2: tập 2 lên 12:00 ngày 02/01 thì phim này **20:00 ngày 02/01**; tập 2 dời sang 20:00 thì phim này **12:00 ngày 03/01**. Dưới 8 thì ghi lỗi kèm giây, không đăng.
 - Chú thích: `Đi ăn kem mà cái tiệm nó liếm ngược lại. #MuiAura #HoatHinh3D`. Tiêu đề YouTube: `Đi ăn kem, ai dè cái tiệm liếm ngược lại`.
-- TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (ly kem, khuôn làm kem). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
+- TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (ly kem, khuôn làm kem). **Đặt link theo mẫu mới ở mục GẤP phía trên.** Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
 
 ## Kiểm món cho ba phim Shopee (làm sau email LED và sau khi lên lịch phim, cần trước 20:00 ngày 02/01)
 Đọc `kho-shopee.md`, mục "Ba kịch bản làm trước". Xem trong trang tiếp thị liên kết Shopee của chủ kênh, **chỉ xem và tạo link, không đăng**:
