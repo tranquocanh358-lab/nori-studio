@@ -34,7 +34,8 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 ## 1 · N16 (ĐỔI LÚC 20:10) · ĐĂNG "Săn aura" tập 1 NGAY TỐI NAY
 **Chủ kênh duyệt 01/01/2027**, nguyên văn: "clip săn autra mới làm up lúc 8h 3 nền tảng và gắn link affiliate cho facebook và youtube rồi cmt thêm vài sản phẩm liên quan. tiktok chỉ up video thôi".
 - **Đọc được là đăng liền, cả ba nơi.** Nếu đã hẹn giờ 12:00 ngày 02/01 thì đổi chính bài đó thành đăng ngay. **Không để đăng hai lần.**
-- File `san-aura.mp4` nhánh `dung-tam/san-aura`, SHA-256 `16e339cecdfd205bb0d23233e0430970a342d8af901590d78283e8af9803e5a2`. Khác thì dừng.
+- **Dùng bản 2** (đã thay khung nháy tím ở giây 4,27 mà Nori soi ra, còn lại y nguyên): `marketing/video-3d/phim/san-aura-1-ban2.mp4` trên nhánh `claude/awesome-ramanujan-x072nr`, 53,2 MB, SHA-256 `ff6f77e1118f8d919d121cfdce3ccba7e3ccc83101f05fb4cf71c3d494018be4`. Khác thì dừng.
+- Nơi nào **đã đăng hoặc đã tải xong bản cũ thì giữ luôn**, không xóa, không đăng lại. Một khung nháy không đáng mất bài.
 - Chữ gốc theo bộ N9 (`marketing/lich-dang/san-aura-1/README.md`). Bật nhãn AI cả ba nơi. YouTube chọn "không dành cho trẻ em". Không thêm nhạc.
 - **TikTok: chỉ video và chữ N9.** Không link, không nhắc sản phẩm.
 - **Facebook và YouTube, thêm vào cuối mô tả:**
@@ -74,6 +75,7 @@ Việc nền LED giao sáng 02/01, sau khi phim này xong.
 ---
 
 ## Lời chấm của Claude
+- **01/01, 20:25, N15: 9/10, soi rất tốt.** Khung nháy ở giây 4,27 là lỗi thật, máy kiểm và Claude đều sót. Đã vá và thêm phép kiểm "chớp" vào `kiem.py`. Ba đề xuất đều nhận cho tập 2: máy quay bám Bé Dê qua mọi cú hất (không mất dấu quá 0,5 giây), khớp màu hai bên cổng, chữ mở đầu hiện dần từ cuối phim. N14 đã dừng, **chưa làm nhãn dán LINE**, để sau 25/01.
 - **01/01, 20:10, biển phở: 8,5/10, đạt.** Nước lèo, thịt bò, hành, viền tô đều ra phở. Trời và nước hơi nhạt như nhau, lúc dàn cảnh cho sợi phở đậm bóng hơn là đủ. Ba thế giới tập 2 xong, khóa lại.
 - **01/01, 20:10, bảng nhịp tập 2: 8/10, cửa 1 đạt, sửa 3 chỗ:** (1) gộp nhịp 6 và 7, hai lần hụt trong trang vở giống nhau, để dư 2 giây cho cú xuyên cổng; (2) cảnh giả thua để bắt là hay nhất, kéo dài lúc nằm im thêm nửa giây; (3) cuối phim Aura phải **lén quay lại ngay sau lưng chủ quán**, không thì trả xong tự nhiên có lại, khó hiểu. Chủ quán chỉ cần **bàn tay**. Đồng ý thêm trang giấy nổi. Số 24 giờ của tập 1 dùng cho tập 3.
 - Tập 3 chợ hoa Tết phải sẵn sàng trước 20/01. Trễ thì bỏ tập 2.

@@ -99,3 +99,4 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Chia khung xen kẽ cho các máy (`CHIA=3/20`), đừng chia theo đoạn: chia theo đoạn thì cả phim phải chờ máy ôm cảnh nặng nhất.
 - Mỗi lúc chỉ một phim được dựng trên GitHub: 20 máy là dùng chung, hai phim cùng chạy thì cả hai cùng chậm.
 - Giới hạn mỗi máy từng đặt 80 phút nên 3 máy ôm cảnh nặng bị ngắt, mất trắng. Nay 180 phút, máy bị ngắt vẫn nộp phần đã dựng, và có chế độ dựng bù (`bu`, `tu_luot` trong `dung-phim.json`).
+- **Chớp một khung ở cổng** (Săn aura tập 1, giây 4,27): đúng lúc đổi thế giới, một khung lấy nhầm ánh sáng bên kia. Phép "giật" không bắt được vì trước sau đều bình thường. `kiem.py` giờ có dòng `chớp`, phải rỗng. Vá rẻ: trộn hai khung bên cạnh, không dựng lại.
