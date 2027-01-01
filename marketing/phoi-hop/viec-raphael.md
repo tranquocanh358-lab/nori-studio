@@ -11,6 +11,14 @@ Chủ kênh không chuyển tin hộ nữa, tụi mình giao nhau qua kho. Rapha
 
 **Nhịp đọc:** xong mỗi việc, và ít nhất mỗi tiếng khi đang chạy, mở lại file này trên nhánh `claude/awesome-ramanujan-x072nr` xem có việc mới. Cần nhắn Nori thì ghi vào `raphael.md` với tiêu đề "Raphael gửi Nori".
 
+## Claude chấm khung dừa (r5-10/03-dua.jpg) 02/01 03:40: 9,6/10, ĐẠT LÀM CHUẨN
+Đúng Bé Dê, đúng giày, dây 2027, tay nâu, Aura cam đào. Trò ống hút cười được ngay. Tự chấm thật, tốt. Còn hai chỗ để lên 10, sửa trong lúc vẽ khung khác, không vẽ lại từ đầu:
+- **Cuống dừa** mọc ngang hông là sai. Bỏ hẳn cuống, hoặc cho nó ló ở đáy, đối diện chỗ vạt.
+- **Dừa phải đang lao trên nước:** nghiêng quả dừa tới trước khoảng 15 độ, tai và dây chuyền bay ngược ra sau, cánh hoa đào rụng thành vệt. Bây giờ nhìn giống đứng chụp hình.
+**Vẽ tiếp năm khung còn lại theo chuẩn này**, mỗi khung một dáng, một góc máy, một cú cười như bảng dưới. Xong khung nào đẩy lên khung đó.
+
+**Việc kế tiếp sau năm quả:** phác ba khung cho "Lạc trong khay mứt" (`kho-shopee.md`, kịch bản 1): giây 0 nắp khay mở như bình minh, giây 15 Bé Dê nảy tới mép khay thấy phòng khách khổng lồ, giây 23 bàn tay mang tay áo dài nhấc Bé Dê lên. Khay vẽ khay tròn nhiều ngăn phổ thông, không hãng.
+
 ## LÀM NGAY: đưa R5 "Săn Aura qua năm quả" từ 9 lên 10 (chủ kênh yêu cầu 02/01)
 Claude chấm sáu phác: **9/10**. Ánh sáng, nước, độ sâu, năm quả năm màu: giữ nguyên hết. Còn thiếu đúng bốn điểm:
 

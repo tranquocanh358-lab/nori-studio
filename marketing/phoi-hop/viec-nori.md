@@ -16,6 +16,13 @@
 - Chú thích: `Đi ăn kem mà cái tiệm nó liếm ngược lại. #MuiAura #HoatHinh3D`. Tiêu đề YouTube: `Đi ăn kem, ai dè cái tiệm liếm ngược lại`.
 - TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (ly kem, khuôn làm kem). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
 
+## Kiểm món cho ba phim Shopee (làm sau email LED và sau khi lên lịch phim, cần trước 20:00 ngày 02/01)
+Đọc `kho-shopee.md`, mục "Ba kịch bản làm trước". Xem trong trang tiếp thị liên kết Shopee của chủ kênh, **chỉ xem và tạo link, không đăng**:
+1. **Khay mứt Tết** nhiều ngăn có nắp, 2. **bao lì xì hình dê**, 3. **áo dài Tết**. Mỗi loại tìm **2 món**: từ 4,7 sao, từ 1.000 lượt bán, còn hàng, giao kịp trước Tết.
+Ghi mỗi món: link, giá, phần trăm hoa hồng, tiền mỗi đơn, trần mỗi đơn nếu trang có ghi, số sao, lượt bán, điều khách chê nhiều nhất, ngày giờ đọc. Không thấy thì ghi "chưa kiểm".
+4. **Quan trọng hơn cả ba món trên:** lúc đăng Reel lên Trang Mùi Aura có nút gắn thẳng sản phẩm Shopee vào Reel không? Có hoặc không, tên mục là gì. Và link trong mô tả, trong bình luận của Shorts bấm được không, thử bằng tài khoản không phải chủ kênh nếu có. Chỗ đặt link mà không bấm được thì phim hay mấy cũng không ra đơn.
+5. Từ trước tới giờ các link đã đăng có bao nhiêu lượt bấm, bao nhiêu đơn? Đọc trong báo cáo Shopee. **Số tiền không ghi vào kho**, chỉ ghi lượt bấm và số đơn.
+
 ## Nền LED: thêm đoạn mở và nhạc, CHỦ KÊNH ĐÃ DUYỆT 02/01 ("duyệt, dùng cho cả 3 mẫu luôn đi")
 Ba mẫu sàn nhảy aura, deadline để sang năm, lì xì bỏ trốn giờ mở đầu bằng "2027 đá văng 2026" và có nhạc nhảy Tết tự soạn. Giá vẫn 490.000đ. Bản xem thử đóng dấu có sẵn ở Claude: khách hỏi mẫu thì báo ngay, Claude gửi file. **Không đổi chữ 5 email đã duyệt.**
 

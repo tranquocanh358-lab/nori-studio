@@ -20,6 +20,8 @@ Chủ kênh chốt đêm 01/01/2027: soạn liên tục, phim giải trí giả 
 |---|---|---|---|---|---|---|---|---|
 | Săn aura 1 | 01/01 | | | chưa kiểm | | | | |
 
+**Kịch bản bán hàng Shopee:** 200 ý, 12 kịch bản đã trộn và 3 kịch bản chi tiết nằm ở `kho-shopee.md`.
+
 ## Mười kịch bản đầu
 
 **1. Thành phố kẹo bông** (pastel). Hồng phấn, xanh bạc hà, vàng kem.
