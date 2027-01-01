@@ -1,0 +1,15 @@
+// Lông chải mượt cho con vật to, nhìn gần không lộ ô lưới. Cần thuộc tính ngan (dài ngắn) và ru (hướng chải) theo đỉnh; gọi lechLongMin() mỗi khung phụ.
+import {T,cl,bong} from './may.js';
+const LECH={value:0};let dem=0;export const lechLongMin=()=>{dem=(dem+.61803)%1;LECH.value=dem};
+const ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},V=(x,y,z)=>new T.Vector3(x,y,z);
+const TIENG=`float hs(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}float ns(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z);}`;
+// Ánh tranh: vùng tối ngả ấm chứ không xám, mép lông hứng sáng
+const ANH=(k=.22)=>`{float nv=1.-abs(dot(normalize(normal),normalize(vViewPosition)));outgoingLight+=diffuseColor.rgb*pow(nv,2.5)*${k.toFixed(3)};float y=dot(outgoingLight,vec3(.2126,.7152,.0722)),yd=dot(diffuseColor.rgb,vec3(.2126,.7152,.0722));outgoingLight+=diffuseColor.rgb*vec3(.10,.035,.03)*(1.-smoothstep(.15,.75,y/max(yd,.05)));}`;
+// Lông ngắn nhiều lớp, chải theo hướng ru (thuộc tính từng đỉnh), ngan: dài ngắn
+export function longMin(mesh,{lop=16,dai=.13,day=34}={}){const g=mesh.geometry,n=g.attributes.position.count;if(!g.attributes.goc)g.setAttribute('goc',g.attributes.position.clone());if(!g.attributes.ngan)g.setAttribute('ngan',new T.BufferAttribute(new Float32Array(n).fill(1),1));if(!g.attributes.ru)g.setAttribute('ru',new T.BufferAttribute(new Float32Array(n*3),3));
+  const m=new T.MeshStandardMaterial({color:'#fff',roughness:.9,vertexColors:true,envMapIntensity:.8}),u={dai:{value:dai},day:{value:day},gio:{value:V(0,0,0)},lech:LECH};m.customProgramCacheKey=()=>'longmin'+lop;m.onBeforeCompile=s=>{Object.assign(s.uniforms,u);
+   s.vertexShader='attribute vec3 goc,ru;attribute float ngan;varying vec3 vG,vR;varying float vH;uniform float dai,lech;uniform vec3 gio;\n'+s.vertexShader.replace('#include <begin_vertex>',`vH=(float(gl_InstanceID)+lech)/${lop}.;vG=goc;vR=ru;vec3 rr=ru+gio;rr-=normal*dot(rr,normal);vec3 transformed=position+(normal*(1.-.35*vH)+rr*1.5*vH)*dai*vH*ngan;`);
+   s.fragmentShader=`varying vec3 vG,vR;varying float vH;uniform float day;${TIENG}\n`+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
+     vec3 h=normalize(vR+vec3(1e-4)),c=vG-h*dot(vG,h)*.86;float lon=ns(c*9.)*.6+ns(c*21.)*.4;c=c*day+.5*sin(vG.yzx*day*.35);vec3 id=floor(c),f=fract(c)-.5;float h0=hs(id),len=(.55+.45*h0)*mix(.55,1.1,lon);
+     if(vH>.05&&(vH>len||length(f)>.66*sqrt(max(0.,1.-vH/len))+.10))discard;float net=ns(vec3(dot(vG,h)*2.4,0.,0.)+(vG-h*dot(vG,h))*17.);diffuseColor.rgb*=mix(.70,1.05,pow(vH,.55))*mix(.86,1.06,lon)*(.94+.12*h0)*(.93+.14*net);`).replace('#include <opaque_fragment>',ANH()+'\n#include <opaque_fragment>')};
+  const i=new T.InstancedMesh(g,m,lop),e=new T.Matrix4;for(let k=0;k<lop;k++)i.setMatrixAt(k,e);i.receiveShadow=true;i.frustumCulled=false;mesh.add(i);mesh.long=u;return mesh}
