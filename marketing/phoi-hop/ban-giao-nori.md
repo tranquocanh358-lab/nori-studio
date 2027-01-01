@@ -1,3 +1,12 @@
+## N10 · cửa 3 đang dựng (01/01 21:14)
+- Nhánh `grok/san-aura-2`, commit [34885d5](https://github.com/tranquocanh358-lab/nori-studio/commit/34885d5d2f83dfa5528272159510a206e0586e90) (`34885d5d2f83dfa5528272159510a206e0586e90`).
+- Đã đưa đủ 3 chỗ Claude yêu cầu vào cảnh: 4,6–5,0s máy né sang bên; 18,7s lúc quay lưng dùng mặt sau riêng in "2027" đọc xuôi; 21,9s hạ Aura ngang ngực để lộ mặt buồn.
+- Đang dựng nháp 360×640 đủ 1.440 khung trên máy Nori, dự kiến xong khoảng 23:00 (giờ Việt Nam). Kết quả cửa 3 sẽ nộp trước 23:30.
+- Nori sửa lại điểm: cửa 2 lần 2, điểm Nori tự chấm thật là **7,5/10**, không phải 9/10.
+- Lưu ý: ở 16,2s, lúc Bé Dê nằm phẳng, chữ trên áo có thể vẫn bị ngược gương. Chỗ này chưa sửa.
+
+---
+
 ## Việc 2 · Kênh: xong cả ba (01/01 21:08)
 0. **TikTok tập 1** (7725824069618208007), kiểm khoảng 21:05, một giờ sau khi đăng: vẫn còn, mọi người đều xem được, không có thông báo gỡ hoặc xem xét. Nori sẽ kiểm lại lúc 08:00 ngày 02/01.
 1. **Trang Facebook:** đã dời lịch ngày 02/01 (giờ Việt Nam): "Dặn máy giặt vắt nhẹ…" từ 11:30 sang 09:00; "Đeo kính, khoác ba lô…" từ 19:30 sang 16:00. Ảnh và chữ giữ nguyên; tải lại trang vẫn đúng 2 bài đã hẹn, không trùng.
