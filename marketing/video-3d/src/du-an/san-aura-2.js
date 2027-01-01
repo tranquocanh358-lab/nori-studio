@@ -1,5 +1,6 @@
 // "Săn aura" tập 2: Quán phở -> (mặt nước tô) -> Biển phở -> (trang giấy nổi) -> Trang vở ô ly -> (ô cửa sáng) -> Quán phở.
 // 120 nhịp/phút, 48 nhịp = 24 giây, một cú máy liền, 0 lần cắt, khung cuối trùng khung đầu.
+import * as CTI from '../chi-tiet.js';
 import * as CDEP from '../canh-dep.js';
 import {T,cl,mix,em,ra,vao,rnd,lx,kenh,san,taiPhong,bong} from '../may.js';
 import {deBong,lechLong} from '../de-bong.js';
@@ -124,16 +125,16 @@ const CD=qua([
 ]);
 
 const TG=b=>b<M_.qua1?0:b<M_.qua2?1:b<M_.qua3?2:0;
-const RUNG=[[M_.kep,.07],[M_.tom,.12],[M_.nuoc1,.18],[M_.dapBe,.26],[M_.ngaBe,.28],[M_.damTay,.36],[M_.om,.16],[M_.veGhe,.18]];
+const RUNG=[[M_.kep,.07],[M_.tom,.12],[M_.nuoc1,.18],[M_.dapBe,.26],[M_.ngaBe,.20],[M_.damTay,.36],[M_.om,.16],[M_.veGhe,.18]];
 
 function cuaMay(b){
   const w=TG(b),c=(b<M_.qua1?CA:w==1?CB:w==2?CC:CD)(b);
-  let sh=0;for(const[q,mag]of RUNG){const x=e0(b,q);if(x>0&&x<.65)sh+=mag*Math.exp(-x*9)*Math.min(1,x*60)*Math.sin(x*48)}
+  let sh=0;for(const[q,mag]of RUNG){const x=e0(b,q);if(x>0&&x<.65)sh+=mag*Math.exp(-x*9)*Math.min(1,x*25)*Math.sin(x*48)}
   const p=c[3]*DO,y=c[4]*DO;
   const d=[-Math.sin(y)*Math.cos(p),Math.sin(p),-Math.cos(y)*Math.cos(p)];
   const u=[Math.sin(y)*Math.sin(p),Math.cos(p),Math.cos(y)*Math.sin(p)];
   const v=[c[0]+sh*.28,c[1]+sh*u[1],c[2]+sh*u[2]*.5];
-  return{vi:v,nhin:v.map((x,i)=>x+d[i]*c[6]),up:u,fov:c[5],d,khau:.036*cl(c[6]/12,.2,1)};
+  return{vi:v,nhin:v.map((x,i)=>x+d[i]*c[6]),up:u,fov:c[5],d,khau:.015*cl(c[6]/12,.2,1)};
 }
 
 // ---------- Vị trí Bé Dê theo thế giới
@@ -513,14 +514,14 @@ const P={duoi:0,taiy:0,nang:0,trz:0,vui:0,kinh:0,tl:[0,0,0],tr:[0,0,0],cl:[0,0,0
 
 function datDe(b){
   const t=b*B,g=choDe(b),k=n=>k_[n](t);
-  const chay=nh(b,14.6,17.2)||nh(b,20.4,21.8)?1:0;
+  const chay=em((b-14.3)/.7)*(1-em((b-16.9)/.5))+em((b-20.1)/.6)*(1-em((b-21.5)/.5)); // bước chân vào ra dần
   const f=b*V2;
   Object.assign(P,{
     sq:k('sq')+.012*Math.sin(b*PI)*(b<6.6||b>46?1:0),
     mi:k('mi'),nhinx:k('nhinx'),nhiny:k('nhiny'),mato:k('mato'),
     mayl:k('may'),mayr:k('may')*.92,nghieng:0,
     drx:k('drx'),dry:k('dry'),drz:0,
-    tai:k('tai')+(chay?.2*Math.sin(f*2):0),vai:chay?.22*Math.sin(f*2+1):0,
+    tai:k('tai')+chay*.2*Math.sin(f*2),vai:chay*.22*Math.sin(f*2+1),
     ha:cl(k('ha')),trx:0,nhayl:nh(b,1.2,1.4)?.9:0,nhayr:nh(b,1.2,1.4)?.9:0,
     rau:.08*Math.sin(b*PI),rauz:.06*Math.sin(b*PI*.5),duoiz:.25*Math.sin(b*PI*2)
   });
@@ -530,8 +531,8 @@ function datDe(b){
   P.tr[0]=oQuan?1.05:1.5;P.tr[1]=oQuan?2.25+(.35*k('kep')):2.1;P.tr[2]=oQuan?1.35:.6;
   P.cl[0]=P.cr[0]=.45;P.cl[1]=P.cr[1]=P.cl[2]=P.cr[2]=P.cl[3]=P.cr[3]=0;
   if(chay){
-    for(const[a,s]of[[P.cl,0],[P.cr,PI]]){const h=f+s;a[1]=.15+.85*Math.max(0,Math.sin(h));a[2]=1.0*Math.cos(h);a[3]=-.5*Math.sin(h-.6)}
-    P.nang=.2*Math.abs(Math.sin(f));
+    for(const[a,s]of[[P.cl,0],[P.cr,PI]]){const h=f+s;a[1]=chay*(.15+.85*Math.max(0,Math.sin(h)));a[2]=chay*Math.cos(h);a[3]=-.5*chay*Math.sin(h-.6)}
+    P.nang=.2*chay*Math.abs(Math.sin(f));
   }
   const bay=nh(b,6.8,11.4)||nh(b,21.8,23.2)||nh(b,38.4,39.4);
   if(bay){for(const[a,s]of[[P.cl,0],[P.cr,PI]]){a[1]=.35+.5*Math.max(0,Math.sin(b*V2+s));a[2]=.6*Math.cos(b*V2+s)-.2;a[3]=.45}}
@@ -807,14 +808,15 @@ function veChu(t){
   ve('Gắp aura được hông?',290,aMo,74,'#fff6e0');
 }
 
-window.soPhu=()=>9;
+// máy lia nhanh thì lấy thêm mẫu để vệt nhòe mịn, không thành sọc
+window.soPhu=t=>nh(t,3.3,4.9)||nh(t,10.6,12.3)||nh(t,18.3,19.4)?24:12;
 window.seek=(t,n=8,so=0)=>{veChu(t);m.chup(t,n,dat,.55/60,so)};
 window.ready=(async()=>{
   m=san({...(window.NHO?(/nho2/.test(location.search)?{w:360,h:640}:{w:540,h:960}):{w:1080,h:1920}),sau:1,gan:.28,xa:240});
   m.nen.visible=false;
   const f=await taiPhong('phong/dela.ttf','Dela');
   W=[G2.taoQuanPho(m,f),G2.taoBienPho(m),G2.taoTrangVo(m)];
-  CDEP.dep1(W[0]);CDEP.dep2(W[1]);CDEP.dep3(W[2]);
+  CDEP.dep1(W[0]);CDEP.dep2(W[1]);CDEP.dep3(W[2]);CTI.ct1(W[0]);CTI.ct2(W[1]);CTI.ct3(W[2]);
   if(W[1].pho)W[1].pho.forEach(o=>o.traverse(c=>{if(c.isMesh&&c.material&&c.material.color){c.material.roughness=.52;c.castShadow=c.receiveShadow=true}}));
   DE=deBong({matdep:1,do:{ao:'#1b1722',in:'#fff6e6',quan:'#6f9fe6'}});
   DE_CHI=taoDeChi();
