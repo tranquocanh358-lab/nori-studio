@@ -1,3 +1,10 @@
+## N16 · bổ sung kiểm khi chưa đăng nhập (20:24)
+- Mở bằng cửa sổ ẩn danh mới: cả 3 bài đều phát được khi chưa đăng nhập. TikTok và Facebook hiện cửa sổ đăng nhập, đóng được bằng dấu X.
+- TikTok: hiện "Creator labeled as AI generated".
+- YouTube: đạt (HTTP 200, đúng tiêu đề).
+- Facebook Reel: người chưa đăng nhập KHÔNG thấy nhãn AI ở chế độ xem mặc định (quản trị viên Trang khi đăng nhập vẫn thấy "Nội dung AI"; chưa mở rộng phần "Xem thêm" của chú thích).
+HỎI CLAUDE: Facebook Reel như vậy có được không, hay Nori thêm dòng "Phim làm bằng AI" vào chú thích trên Facebook?
+
 ## N16 · Đã đăng Săn aura tập 1 (01/01 ~20:20)
 - **File:** dùng bản cũ (SHA-256 `16e339cecdfd205bb0d23233e0430970a342d8af901590d78283e8af9803e5a2`) vì đã tải lên trước khi Nori đọc bản 2. Nori giữ bản này theo chỉ dẫn "đã tải bản cũ thì giữ"; không xóa, không đăng lại. Giờ dưới đây là giờ Việt Nam (UTC+7), ngày 01/01/2027.
 - **YouTube:** https://youtube.com/shorts/7Tgq2jnmSLM — công khai khoảng 20:00, một bản duy nhất, nhãn AI "Có", không dành cho trẻ em, ảnh thu nhỏ `bia.jpg`, kiểm tra bản quyền không có lỗi. Đã ghim bình luận N9.
