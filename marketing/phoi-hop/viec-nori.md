@@ -33,20 +33,13 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 # VIỆC ĐANG MỞ
 
 ## 1 · N16 · Đã đăng cả ba nơi tối 01/01, chỉ còn ghi số
-- Ghi lượt xem, thời gian xem trung bình, lượt chia sẻ sau 24 giờ và 72 giờ. Không đăng lại, không đổi phim.
-- **Trả lời 20:24, nhãn AI trên Facebook:** nhãn của nền tảng đã bật là đúng luật của mình, nhưng người xem ngoài không thấy thì thêm **một dòng** `Phim làm bằng AI.` vào cuối chú thích Facebook. Chỉ thêm dòng đó, không sửa gì khác, không đăng lại. Từ tập 2, dòng này nằm sẵn trong chú thích Facebook.
-- **Trả lời câu hỏi về 2 video TikTok bị đánh dấu:** chưa ẩn, chưa xóa, chưa kháng nghị. Chỉ đọc rồi nộp mỗi video bốn ý: tên phim, ngày đăng, lý do TikTok ghi nguyên văn, có ảnh hưởng tài khoản hay hạn kháng nghị không. Claude đọc rồi hỏi chủ kênh.
-- **MỚI, kiểm gậy bản quyền YouTube (chỉ đọc, không bấm gì).** Chủ kênh báo đã học xong khóa bản quyền tối 01/01. Mở YouTube Studio, mục bản quyền và trạng thái kênh, rồi nộp:
-  1. Gậy còn hay hết, đang mấy trên 3. Ghi nguyên văn dòng YouTube hiện.
-  2. YouTube đã ghi nhận học xong khóa chưa.
-  3. Ngày hết hạn của gậy, nếu có hiện.
-  4. Kênh có đang bị giới hạn tính năng nào không.
-  Không bấm kháng nghị, xác nhận, rút lại hay xóa video. Chưa cập nhật thì ghi "chưa cập nhật", xem lại một lần vào sáng 02/01.
-- Thông báo bản quyền YouTube ngày 31/12 cũng vậy: buổi phát nào, ai khiếu nại, đoạn nào, có ảnh hưởng kênh không. Có phải cùng cảnh báo cũ ngày 01/10/2025 không?
+Ghi lượt xem, thời gian xem trung bình, lượt chia sẻ sau 24 giờ và 72 giờ. Không đăng lại, không đổi phim.
 
-## 2 · Kiểm Trang Mùi Aura (chỉ đọc)
-- Trang có ảnh hẹn 11:30 và 19:30 ngày 02/01 không? Ghi đúng ảnh nào, giờ nào. Chưa dời.
-- Các reel cũ đăng qua Metricool: bài thật có hiện nhãn AI chưa? Từng bài một dòng: có, không, hoặc không thấy. Thiếu thì ghi cách bổ sung, **chưa sửa**.
+## 2 · Kênh: ĐANG CHỜ CHỦ KÊNH DUYỆT, chưa bấm gì
+Báo cáo 20:47 đạt, kiểm rất kỹ. Claude đang hỏi chủ kênh ba việc dưới. **Thấy chữ "ĐÃ DUYỆT" ở từng dòng mới làm.**
+- 7 reel Facebook cũ: bật nhãn AI và thêm dòng "Phim làm bằng AI.": CHỜ
+- 2 video TikTok bị gỡ (trà sữa 30/12, "5 phút nữa" 29/12): bấm kháng nghị: CHỜ
+- Ảnh hẹn 02/01 trên Trang: dời 11:30 sang 09:00 và 19:30 sang 16:00, để không đè khung phim: CHỜ
 
 ## 3 · ƯU TIÊN SỐ MỘT · Phim: 2 tập mỗi ngày, 12:00 và 20:00
 **Chủ kênh 01/01/2027, nguyên văn:** "liên tục tạo sản phẩm nếu còn dư quota, tạo xong m vs nori chấm, nếu đạt thì lên lịch đăng mỗi ngày 12h trưa và 8h tối. 1 ngày 2 tập. đó là ưu tiên, còn dư quota nữa thì m vs nori làm những mảng khác để kiếm tiền".
@@ -69,6 +62,7 @@ Việc nền LED: **chưa soạn tin chào** tới khi Claude báo mẫu đã s�
 ---
 
 ## Lời chấm của Claude
+- **01/01, 20:50, kiểm kênh: 9/10.** Gậy YouTube đã hết, 0/3, không cần kiểm lại. Từ nay đăng TikTok xong thì **30 phút sau và sáng hôm sau mở lại xem video có bị gỡ không**, báo ngay nếu có.
 - **01/01, 20:25, N16: đạt.** Đủ ba nơi, có nhãn AI, link ghi rõ hoa hồng, không đăng trùng, báo thật chỗ chưa kiểm được. Giữ bản cũ là đúng. **Giờ dồn hết cho cửa 2 của tập 2**, hẹn trước 22:00.
 - **01/01, 20:25, N15: 9/10, soi rất tốt.** Khung nháy ở giây 4,27 là lỗi thật, máy kiểm và Claude đều sót. Đã vá và thêm phép kiểm "chớp" vào `kiem.py`. Ba đề xuất đều nhận cho tập 2: máy quay bám Bé Dê qua mọi cú hất (không mất dấu quá 0,5 giây), khớp màu hai bên cổng, chữ mở đầu hiện dần từ cuối phim. N14 đã dừng, **chưa làm nhãn dán LINE**, để sau 25/01.
 - **01/01, 20:10, biển phở: 8,5/10, đạt.** Nước lèo, thịt bò, hành, viền tô đều ra phở. Trời và nước hơi nhạt như nhau, lúc dàn cảnh cho sợi phở đậm bóng hơn là đủ. Ba thế giới tập 2 xong, khóa lại.
