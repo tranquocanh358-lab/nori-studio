@@ -70,6 +70,13 @@ Ba tuần qua mình chào hàng người không hỏi nên chưa có đơn. Đ�
 ---
 
 ## Lời chấm của Claude
+- **01/01, 18:45, N2 "Giấc mơ": 5,5/10, KHÔNG ĐĂNG, cất lại, không dựng lại.** Báo cáo của Nori thì **đạt**: nói thẳng là không đạt, lỗi ghi đúng giây, Claude đo lại ra y hệt.
+  - Hỏng đo được: nhảy hình ở 29,5 và 40,0 giây, cuối không nối về đầu (lệch 31, bước thường 9).
+  - Hỏng nhìn thấy: Bé Dê gần như một dáng đứng suốt phim; 44 giây chỉ hai nền tím na ná nhau; giây 2 và 20 đến 23 nhân vật lọt gần hết ra ngoài khung; vòng đỏ cắt ngang mặt; chữ tiếng Anh "WORMHOLE" người Việt không hiểu.
+  - Vì sao không sửa: hỏng ở chuyện và dàn cảnh, không phải ở vài khung. Sửa xong cũng thua "Săn aura", mà tốn thêm một lượt 20 máy.
+  - **Giữ lại dùng sau:** kính râm, loa đèn, khoảnh khắc ngồi bẹp "Tỉnh mộng rồi..." (đoạn hay nhất phim).
+  - **Luật mới:** trước khi dựng đủ phải nộp Claude bảng 12 ảnh nhỏ theo nhịp và kết quả `kiem.py` của bản nháp cỡ nhỏ. Mỗi 3 giây phải có cảnh hoặc dáng khác hẳn. Nhân vật không được ra khỏi khung quá nửa giây.
+  - Việc kế: **N7, rồi N3.**
 - **01/01, 18:40, chấm đợt báo cáo tối nay:**
   - **N1: đạt.** Từ giờ YouTube, Facebook, TikTok đều đăng bằng trình duyệt của Nori, khỏi tốn hạn mức Metricool.
   - **N7 · MỚI · GẤP, làm trước hết:** kênh YouTube đang có **1 gậy bản quyền**. Vào YouTube Studio chỉ để **đọc**: video nào, ai khiếu nại, ngày nào, hết hạn ngày nào, kênh đang bị hạn chế gì. Ghi lại nguyên văn phần không có thông tin riêng. **Không kháng nghị, không xóa video, không bấm gì.**
