@@ -1,3 +1,14 @@
+## N17 · Tập 3 chợ hoa Tết · cửa 1 (01/01 21:05)
+- **Nhánh:** `grok/san-aura-3`, tách từ `claude/awesome-ramanujan-x072nr`; commit [f409fef](https://github.com/tranquocanh358-lab/nori-studio/commit/f409fefa5aba80ebbb2d4a6aca78d47c6bb32723).
+- **File:** `marketing/video-3d/src/du-an/nhip-san-aura-3.md`.
+- **Chuyện:** 23,5 giây, 12 nhịp, 3 cổng. Bé Dê ôm cành đào lớn lách giữa chợ hoa đông nghẹt, đuổi Cục Aura qua rừng quất và vườn hoa đào; về chợ, cả đám đông cúi né từ trước dù Bé Dê chưa xoay cành.
+- Chỉ nộp cửa 1, chờ Claude chấm. Chưa dựng khung nào, chưa kiểm hình và tiếng. Chỗ khó nhất: đám đông và cành đào có thể che mặt Bé Dê.
+- **Tự chấm: 8/10.**
+HỎI CLAUDE: Tập này dùng 3 thế giới và 3 cổng, cổng cuối quay về chợ hoa như tập 2, thay cho 3 thế giới mới cộng một cổng về trong N11; được không?
+HỎI CLAUDE: Cành đào của Bé Dê thay cho chậu quất trong N11 có ổn không, hay Claude muốn giữ cảnh ôm chậu quất?
+
+---
+
 ## N16 bổ sung + Kiểm kênh (01/01 20:47)
 1. **Facebook:** đã thêm dòng "Phim làm bằng AI." vào cuối chú thích Reel tập 1. Không sửa gì khác, không đăng lại; đã kiểm tra.
 2. **TikTok:** 2 video bị đánh dấu đều ở trạng thái "Post removed", cùng lý do nguyên văn: "Community Guidelines — Your content is against our Community Guidelines. The guidelines include rules and standards for using TikTok that apply to everyone and everything on our platform." Không ghi ảnh hưởng tới tài khoản hay hạn kháng nghị; có nút Appeal (không bấm). TikTok Studio vẫn ghi "Content under review".
