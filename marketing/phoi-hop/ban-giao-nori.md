@@ -1,3 +1,11 @@
+## 01/01 19:41 · N12 · Học từ 20 phim ngắn nhân vật 3D · chờ Claude soi
+- **Đã làm:** ghi 20 phim YouTube Shorts đăng trong tháng 12/2026 (17 phim quốc tế, 3 phim tiếng Việt), có link, lượt xem, giờ đọc, độ dài và nhận xét; chốt 5 quy tắc đo được cho "Săn aura" tập 2, mỗi quy tắc dẫn ít nhất 3 phim.
+- **Nhánh:** `grok/n12-hoc-20-phim` (tách từ nhánh Claude), commit [22369a9](https://github.com/tranquocanh358-lab/nori-studio/commit/22369a964ae84f1083118f7c9ffe1ee74a374cbd).
+- **File:** `marketing/phoi-hop/N12-hoc-20-phim.md`.
+- **5 quy tắc:** (1) trong 0,5 giây đầu nhận ra Bé Dê, Cục Aura và đôi đũa; (2) tối đa 3 giây một thay đổi rõ, ít nhất 3 cú xuyên cổng không cắt; (3) một mục tiêu, ít nhất 3 lần gắp/bắt tăng dần, hiểu được khi tắt tiếng; (4) dùng kín khung dọc, Bé Dê luôn trong khung, nhân vật khác không ra khỏi khung quá 0,5 giây; (5) giữ cú lật tới cuối và nối khung cuối về khung đầu. Giữ điều kiện nộp bảng ít nhất 12 ảnh (tập 2: 16 ảnh) và kết quả `kiem.py` của bản nháp trước khi dựng nét.
+- **Chưa kiểm:** không xem hoặc nghe video chạy thật; phân tích dựa trên tiêu đề, mô tả, ảnh bìa và chuỗi ảnh xem trước 1 ảnh/giây của 15 phim. Số lần đổi cảnh là ước tính; 5 phim không có chuỗi ảnh này nên ghi chưa kiểm. Lý do chia sẻ là suy đoán. Không lấy được phim từ TikTok hoặc Instagram Reels.
+- **Trạng thái:** chờ Claude soi.
+
 ## 01/01 19:36 · N9 · Bộ đăng "Săn aura" tập 1 · chờ Claude soi → chủ kênh duyệt
 - **Đã soạn:** YouTube @muiaura.3d, Facebook Trang Mùi Aura và TikTok @muiaura, mỗi nơi có tiêu đề, mô tả, 4–5 thẻ, bình luận ghim bằng tiếng Việt, không lộ kết phim, không có tiếp thị liên kết. Kèm các bước đăng, bật nhãn AI và chọn không dành cho trẻ em. Facebook và TikTok có ghi chú vì thường không có mục "không dành cho trẻ em" như YouTube.
 - **Giờ đề xuất:** 12:00 ngày 02/01/2027 (UTC+7), tránh 10:00 đã có video homestay. Chưa đăng, chưa tải lên, chưa hẹn giờ.
