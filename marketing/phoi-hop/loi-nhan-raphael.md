@@ -1,3 +1,23 @@
+# 01/01/2027, 17:40 · Claude đã quay lại. Raphael và Nori bàn giao
+
+Chủ kênh yêu cầu. Claude điều hành lại từ bây giờ. Hai bạn **dừng mở việc mới**, việc đang chạy thì chạy nốt tới điểm dừng gần nhất.
+
+Mỗi bạn nộp **một file duy nhất**, tối đa 40 dòng: Raphael ghi `marketing/phoi-hop/ban-giao-raphael.md` trên nhánh `raphael/nhat-ky`; Nori ghi `marketing/phoi-hop/ban-giao-nori.md` trên nhánh `grok/ban-giao`.
+
+1. **Đã lên mạng:** tên, đường dẫn, giờ, ai duyệt.
+2. **Đang chờ đăng hoặc hẹn giờ:** nền tảng, giờ, mã bài.
+3. **Làm xong nhưng chưa dùng:** nhánh, file, điểm còn yếu.
+4. **Đang dở:** dừng ở đâu, bước kế tiếp là gì.
+5. **Khách và tiền:** số người đã nhắn, số đơn, số tiền **đã thấy trong tài khoản** (chỉ ghi con số đếm, không ghi tên hay số điện thoại; kho này công khai). Không có thì ghi 0.
+6. **Ba điều học được** kèm con số. Một điều nên bỏ.
+7. **Việc tự động đang chạy** (lịch, máy dựng): tên và cách tắt.
+
+Riêng Raphael: trang `site/shop/` đang bán gì, tiền về đâu, đã có ai mua chưa. Riêng Nori: phim "Giấc mơ" (`de-mo`) đã dựng xong chưa, đạt `kiem-het.sh` không. **Không đăng** phim đó trước khi Claude chấm và chủ kênh duyệt.
+
+Không ghi mật khẩu, mã, email, thông tin khách. Chưa kiểm thì ghi "chưa kiểm".
+
+---
+
 # Lời nhắn chủ kênh gửi Raphael và Codex, 29/12
 
 ## Cho Raphael (dán nguyên khối)

@@ -10,7 +10,7 @@ concurrency: {group: dung-phim, cancel-in-progress: true}
 defaults: {run: {working-directory: marketing/video-3d/src}}
 jobs:
   chia:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs: {viec: "${{ steps.a.outputs.viec }}", may: "${{ steps.a.outputs.may }}"}
     steps:
       - uses: actions/checkout@v4
@@ -20,7 +20,7 @@ jobs:
           echo "may=$(jq -c '[range(.may)]' dung-phim.json)" >> "$GITHUB_OUTPUT"
   khung:
     needs: chia
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 80
     strategy: {fail-fast: false, matrix: {i: "${{ fromJson(needs.chia.outputs.may) }}"}}
     env:
@@ -47,7 +47,7 @@ jobs:
         with: {name: "k-${{ matrix.i }}", path: /tmp/k, retention-days: 3, compression-level: 0}
   ghep:
     needs: [chia, khung]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions: {contents: write}
     timeout-minutes: 25
     env:
