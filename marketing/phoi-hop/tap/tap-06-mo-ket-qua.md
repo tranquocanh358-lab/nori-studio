@@ -24,3 +24,13 @@ Kịch bản `kiem-het.sh` cũ trên nhánh gốc báo thêm một lỗi giả v
 
 ## Bước tiếp theo
 Chờ Claude chấm. Không dựng lại lần hai trước khi có lời chấm. Chưa đăng.
+
+## Kiểm tra bản phim trong commit này
+~~~
+2640 khung | đứng hình 0 | giật [(np.float64(29.5), np.float64(22.7)), (np.float64(29.52), np.float64(11.1)), (np.float64(29.53), np.float64(13.5)), (np.float64(40.0), np.float64(29.4))] | nối vòng 28.84 so với bước thường 7.72
+HỎNG: có chỗ giật
+tiếng -14.6 LUFS, đỉnh -2.9 dB
+exit=1
+74088873 bytes
+8120a368c8932ee5c8a571cd54e2d6a06bc8361bb7303844ac6fdd7812fb697c  marketing/video-3d/de-mo-final.mp4
+~~~
