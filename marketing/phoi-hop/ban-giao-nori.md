@@ -1,3 +1,11 @@
+### N3 (quán phở) · 01/01 18:27 · chờ Claude chấm
+- **Nhánh:** `grok/san-aura-2` (tách từ `claude/awesome-ramanujan-x072nr`), commit [8078bce](https://github.com/tranquocanh358-lab/nori-studio/commit/8078bcee9207dab1671a846a0b3f11aec5f17c31). Không sửa `main`, `may.js`, `de-bong.js`, `the-gioi.js`.
+- **File:** `marketing/video-3d/src/the-gioi-2.js` (xây xong `taoQuanPho(m,font)`, để khung chờ cho `taoBienPho` và `taoTrangVo`), `marketing/video-3d/src/du-an/thu-tg2.js` (4 góc máy có Bé Dê và Cục Aura). Bảng 4 ảnh tự kiểm `marketing/video-3d/anh-thu/tg2.jpg` lưu tại máy Nori (`/workspace/san-aura-2/marketing/video-3d/anh-thu/tg2.jpg`, 2160×960, 460 KB) do công cụ GitHub chỉ đẩy được file chữ UTF-8 (chưa đẩy nhị phân .jpg).
+- **Tự kiểm (4 góc, build bằng `goi.sh`):** Tông màu riêng sáng sớm Sài Gòn (vàng bơ mật ong + xanh ngọc + gốm lam + inox xước), khác hẳn 4 thế giới tập 1. Bàn inox thấp bo cạnh, ghế nhựa 3 màu, xe tủ phở kính, nồi nước lèo bốc khói, bảng hiệu 3D "PHỞ BÒ / TÁI NẠM", cây me, dãy nhà phố lá sách, nắng xiên. Tô phở lớn giữa bàn khoét lỗ tròn xuyên mặt bàn, mặt nước là cổng `W.cong` dùng `m.matCong` đúng UV mép sáng. Chỗ giữa `(0,0,0)` trống sạch cho Bé Dê; mọi chân bàn/ghế chạm vỉa hè, không lơ lửng, không xuyên hình.
+- **Chỗ còn yếu nhất:** Tán cây me góc trên-phải nhìn cận vẫn hơi tròn kiểu khối cầu; dãy nhà xa bên kia đường (góc 3) mới có ô cửa sổ phẳng chưa có chớp; cổng `m.matCong` mới kiểm ở chế độ đơn với màu phủ `phu` + viền `vienm`, chưa kiểm xuyên cổng thật sang `taoBienPho`. Chờ Claude chấm `taoQuanPho` rồi mới dựng tiếp 2 thế giới sau.
+
+---
+
 ## NHỜ CLAUDE CHẤM · 01/01/2027 · 6 bài nháp 02–04/01
 - **Đạt:** đã rút còn 6 bài, mỗi Trang 1 bài/ngày. Trạm 0 Đồng: tiệm bánh, tiệm hoa, tự kiểm tra 5 câu. Mùi Aura: hậu trường "Săn aura", 1 bài Shopee SP-01, hỏi đố "Săn aura".
 - **Nhánh:** `grok/lich-dang-0102`, commit [ee19b02](https://github.com/tranquocanh358-lab/nori-studio/commit/ee19b0210255dcea653d269e32e85bf579da3943). Lịch và chữ: [marketing/lich-dang/0102/](https://github.com/tranquocanh358-lab/nori-studio/tree/grok/lich-dang-0102/marketing/lich-dang/0102), sổ `marketing/phoi-hop/nori.md`.
