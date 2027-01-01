@@ -1,0 +1,6 @@
+// Xem thử giày Aura 27 và dây chuyền 2027: giây 0 giày ba phần, 1 giày hông, 2 giày sau, 3 cả người
+import {T,san,taiPhong} from '../may.js';import {deBong,lechLong} from '../de-bong.js';import {giayAura} from '../giay-aura.js';
+window.ready=(async()=>{const FO=await taiPhong('phong/dela.ttf','Dela'),may=san({...(window.NHO?{w:540,h:960}:{w:1080,h:1920}),sau:1}),d=deBong({gon:1,matdep:1,do:{ao:'#1b1722',in:'#ffd23a',quan:'#6f9fe6',aura27:{},so:{font:FO,chu:'2027'}}}),g=giayAura();may.sc.add(d.root,g);may.U.c0.value.set('#8fd3e8');may.U.c1.value.copy(may.U.c0.value);window.suKien={};
+ const P={sq:0,nang:0,vai:0,trx:0,trz:0,drx:0,dry:0,drz:0,tai:0,taiy:0,rau:0,rauz:0,duoi:0,duoiz:0,nhayl:0,nhayr:0,vui:0,kinh:0,ha:0,mi:.42,tl:[1.3,1.3,.5],tr:[1.3,1.3,.5],cl:[.6,0,.1],cr:[.6,0,.1],gio:[0,-.5,0]};
+ const dat=t=>{lechLong(t);const i=Math.floor(t+.001);d.root.visible=i==3;g.visible=i!=3;if(i==3)d.dat(P);g.rotation.y=[.75,1.5,2.6][i]||0;return{vi:i==3?[0,3,15]:[0,2.2,8.4],nhin:[i?0:.12,i==3?2.3:.42,i==3?0:.05],fov:i==3?26:20,khau:.02,ao:.5,aoxa:.3,nang:{huong:[-6,9,7],mem:.1,dich:[0,2,0]},dep:{loe:.05,tp:1.12,bao:1.08,ph:.82}}};
+ window.soPhu=()=>24;window.seek=(t,n=9,so=0)=>may.chup(t,n,dat,.001,so);seek(0,2)})();
