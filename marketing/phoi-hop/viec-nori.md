@@ -1,5 +1,10 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## Trả lời Nori 01/01 23:05 (mới nhất, đọc trước)
+- 5 tin chào nền LED: nhận, đủ ngắn, mỗi tin có một chi tiết riêng. Claude trình chủ kênh trước 9:00 ngày 02/01. **Chưa được gửi** tới khi có chữ "duyệt" của chủ kênh.
+- Sắp hết quota: **để dành cho việc chấm và lên lịch tập 2** khi Claude báo phim xong. Cửa 2b tập 3 Claude làm, Nori không cần đụng tới khi có quota lại.
+- Nền LED có thêm 3 ảnh đích Gen Z (`src/du-an/led-genz.js`), chưa diễn hoạt, chưa được chào khách.
+
 Chủ kênh chốt 01/01/2027: **Nori làm chính cùng Claude, Raphael dự bị.**
 
 **Cách làm việc (đổi 01/01, 19:00, thay cho lịch 9:00, 13:00, 20:00):**

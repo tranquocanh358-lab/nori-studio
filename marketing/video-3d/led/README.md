@@ -52,3 +52,4 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 - **Bé Dê tung lì xì**: bán được, chỉ 16:9.
 - **Gen Z 1 Sàn nhảy aura, 2 Deadline để sang năm, 3 Lì xì bỏ trốn** (`src/du-an/led-genz.js`, `VAR=led-gz1|2|3`): MỚI LÀ ẢNH ĐÍCH, chờ chủ kênh duyệt, chưa diễn hoạt, **chưa được chào khách**.
 - Khi diễn hoạt: tên khách ghép sau bằng `ghep-led.py` (cần kiểu chữ khối tròn vui, màu theo mẫu), không dựng lại 3D cho từng đơn.
+- **Bài học 01/01 (bản ảnh đầu bị chủ kênh chê):** mỗi mẫu phải có bối cảnh và bố cục riêng, không dùng chung nền tia quạt; luôn có đủ logo, tên, dòng "Tất niên · Xuân Đinh Mùi"; không vật gì được che chữ; chữ có chuyển màu, vệt bóng, viền dày; mỗi mẫu ít nhất 3 trò đùa đọc được từ xa; mặt phẳng tự tạo phải gọi `computeVertexNormals`, thiếu là đen và lóa trắng cả hình.
