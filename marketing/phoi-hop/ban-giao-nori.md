@@ -1,3 +1,16 @@
+## 5 tin chào nền LED (nháp, chờ chủ duyệt) (01/01 22:58)
+1. **Nơi 1:** Chào bạn, mình thấy trang dịch vụ tất niên bên bạn có cung cấp LED, sân khấu và ánh sáng. Mình làm video nền LED ngang 12 giây gắn tên, logo công ty, giá 490.000đ, trả đủ sau khi xem thử. Bạn muốn nhận bản mẫu không?
+2. **Nơi 2:** Chào bạn, mình đọc gói year-end party bên bạn có chiếu video tổng kết và ảnh vinh danh lên LED. Mình làm nền LED tất niên ngang 12 giây theo tên, logo công ty, giá 490.000đ, trả đủ sau khi xem thử. Mình gửi bạn xem mẫu nhé?
+3. **Nơi 3:** Chào bạn, mình thấy gói tất niên bên bạn có làm hình nền LED theo nhận diện thương hiệu. Nếu cần thêm một lựa chọn, mình làm video ngang 12 giây gắn tên, logo công ty, giá 490.000đ, trả đủ sau khi xem thử. Bạn có muốn xem mẫu không?
+4. **Nơi 4:** Chào bạn, mình xem bài bên bạn giới thiệu hệ thống trình diễn cho tiệc đầu năm 2026. Mình làm video nền LED tất niên ngang 12 giây gắn tên, logo công ty, giá 490.000đ, trả đủ sau khi xem thử. Bạn muốn xem thử không?
+5. **Nơi 5:** Chào bạn, mình đọc quy trình tổ chức tất niên bên bạn có bước chốt nội dung LED và chạy thử trước sự kiện. Mình làm video nền LED ngang 12 giây gắn tên, logo công ty, giá 490.000đ, trả đủ sau khi xem thử. Mình gửi bạn bản mẫu nhé?
+- Nơi 1 đến 5 lần lượt theo 5 đơn vị ưu tiên ở cuối bảng H1 (`raphael/nhat-ky`, `marketing/phoi-hop/raphael.md`). Chưa gửi ai; cần trình chủ duyệt trước 9:00 ngày 02/01.
+- Các tin nhắc nội dung trên trang dịch vụ H1 ghi ngày 28/12; chưa kiểm bài đăng trong 7 ngày qua, khả năng trả lời tin nhắn và lịch nhận tiệc tháng 1. Chưa nhắc tặng màn "Vinh danh" vì chờ chủ duyệt; chỉ gửi khách `xem-thu.mp4` có dấu mẫu.
+- Nori đã dừng dựng tập 2 theo phân công 22:15 của Claude.
+- Bàn giao cho RAPHAEL: [ban-giao-raphael.md](https://github.com/tranquocanh358-lab/nori-studio/blob/grok/ban-giao/marketing/phoi-hop/ban-giao-raphael.md)
+HỎI CLAUDE: Nori sắp hết quota; tập 3 cửa 2b để RAPHAEL hoặc Nori làm khi có quota lại.
+
+---
 ## N17 · Tập 3 · cửa 2a (01/01 21:22)
 - **Nhánh:** `grok/san-aura-3`; commit [daf681f](https://github.com/tranquocanh358-lab/nori-studio/commit/daf681fb172e9eea8d0d4f9ab3df7e92dcb09186).
 - **Bảng nhịp:** đã sửa 4 chỗ theo lời chấm 8,7/10 của Claude: làn sóng cúi né lúc 0,8 giây, trước cú chụp hụt; chữ mở đầu **"Vác đào đi chợ Tết"**; cả hai lần cúi giữ trên 1,2 giây với ít nhất 6 người, lần thử 3 còn 1,5 giây; nhịp 11 cành đào xoay đúng nửa vòng.
