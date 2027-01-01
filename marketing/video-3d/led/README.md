@@ -46,3 +46,9 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 3. Nền tân niên, khai trương: để sát Tết (06/02/2027).
 
 **Bản sang đã xong (01/01/2027, 21:26):** `nen-sang.mp4`, 360 khung. Ghép màn chính và "Vinh danh" mỗi màn khoảng 60 giây, file khoảng 20 MB. Nén phải có `-tune grain` (máy ghép tự thêm), không thì hạt nhiễu rơi rụng làm mối nối nhích. Trượt ở `kiem-led.py` thì so với ảnh gốc chưa nén trước, đừng nới ngưỡng cho đậu.
+
+## Bảng mẫu cho khách chọn (chủ kênh chốt 01/01: nhiều lựa chọn, thêm bản Gen Z cợt nhả)
+- **Sang, bình mai**: bán được, lệnh ở trên. `TILE=2:1` cho màn 6x3 mét, `TILE=4:3` cho màn 4x3 mét: mới xem ảnh, chưa dựng trọn phim để kiểm.
+- **Bé Dê tung lì xì**: bán được, chỉ 16:9.
+- **Gen Z 1 Sàn nhảy aura, 2 Deadline để sang năm, 3 Lì xì bỏ trốn** (`src/du-an/led-genz.js`, `VAR=led-gz1|2|3`): MỚI LÀ ẢNH ĐÍCH, chờ chủ kênh duyệt, chưa diễn hoạt, **chưa được chào khách**.
+- Khi diễn hoạt: tên khách ghép sau bằng `ghep-led.py` (cần kiểu chữ khối tròn vui, màu theo mẫu), không dựng lại 3D cho từng đơn.
