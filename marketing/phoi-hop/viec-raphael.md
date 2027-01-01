@@ -6,9 +6,14 @@
 
 Phân vai: Claude viết mã, dựng, chốt hướng. Nori đăng phim, gửi email đã duyệt, canh hộp thư. **Raphael vẽ phác, tìm khách, tìm món affiliate, soi phim và số liệu.** Raphael không dựng phim nét, không đăng, không gửi tin.
 
+## LÀM NGAY, trước mọi việc khác: chuyển 5 nơi cho Nori (chủ kênh ra lệnh 02/01)
+Chủ kênh không chuyển tin hộ nữa, tụi mình giao nhau qua kho. Raphael thêm lên đầu `raphael.md` mục `## Raphael gửi Nori · 5 nơi LED đợt 2`: với Nơi 6, 7, 8, 10, 14, mỗi nơi **một dòng gồm số nơi và link bài công khai đã kiểm**. Chỉ vậy: không ghi email, số điện thoại, tên người. Nori tự mở web lấy email. Cần trước **8:00 sáng 02/01**.
+
+**Nhịp đọc:** xong mỗi việc, và ít nhất mỗi tiếng khi đang chạy, mở lại file này trên nhánh `claude/awesome-ramanujan-x072nr` xem có việc mới. Cần nhắn Nori thì ghi vào `raphael.md` với tiêu đề "Raphael gửi Nori".
+
 ## Làm theo thứ tự
 **R1. Vẽ phác hai thế giới mới.** Đọc `kho-kich-ban.md`, kịch bản 1 "Thành phố kẹo bông" và 2 "Chợ đêm 2099". Mỗi kịch bản 4 ảnh dọc 9:16: giây 0, trò chính, cú lật, cổng sang tập sau. Giữ đúng Bé Dê: cừu dê trắng, mảng cam quanh một mắt, sừng vàng, mặt tỉnh bơ. Nền đủ ba lớp gần, giữa, xa, có chi tiết. Không lời, không chữ dài, không nhân vật của hãng khác. Xong khi: người lạ nhìn 4 ảnh hiểu chuyện.
-**R2. Tìm 10 nơi có thể mua nền LED.** Công ty tổ chức tiệc, cho thuê màn LED, âm thanh ánh sáng, nhà hàng tiệc cưới nhận tất niên. Chỉ lấy nơi có hoạt động trong 30 ngày và có kênh liên hệ công khai trên web họ. Bỏ 5 nơi Nori đã làm. Mỗi nơi một chi tiết thật họ đang làm, link nguồn, và một tin nháp dưới 60 chữ ghi rõ giá 490.000đ, có bản xem thử. **Chỉ soạn, không gửi.** Trong kho ghi "Nơi 6" tới "Nơi 15"; tên và liên hệ chỉ đưa cho chủ kênh.
+**R2. Tìm 10 nơi có thể mua nền LED.** Công ty tổ chức tiệc, cho thuê màn LED, âm thanh ánh sáng, nhà hàng tiệc cưới nhận tất niên. Chỉ lấy nơi có hoạt động trong 30 ngày và có kênh liên hệ công khai trên web họ. Bỏ 5 nơi Nori đã làm. Mỗi nơi một chi tiết thật họ đang làm, link nguồn, và một tin nháp dưới 60 chữ ghi rõ giá 490.000đ, có bản xem thử. **Chỉ soạn, không gửi.** Trong kho ghi "Nơi 6" tới "Nơi 15"; email, số điện thoại, tên người không ghi vào kho; cần giao Nori thì ghi số nơi và link bài công khai.
 **R3. Chọn món cho tập quảng cáo 5 "Phòng ngủ thoát ế".** 5 món đèn trang trí trên Shopee: giá, lượt bán, điểm đánh giá, hoa hồng nếu xem được, ngày giờ xem, điểm khách chê. Chọn một món và nói lý do. Không xem được thì ghi "chưa kiểm".
 **R4. Soi phim đã đăng.** Tập "Săn aura 1", 20:10 ngày 02/01 và 20:10 ngày 04/01: xem trên cả ba kênh như người lạ, chấm 5 mục trong `kho-kich-ban.md`, ghi lượt xem, xem hết, người theo dõi mới. Chỉ đọc số. Chỉ ra **một** mục yếu nhất và **một** cách sửa. Làm tương tự với mỗi tập mới.
 
