@@ -1,3 +1,18 @@
+## 01/01 20:00 · N15 · Phiếu kiểm phim cuối Săn aura tập 1
+- File: `dung-tam/san-aura/san-aura.mp4`, SHA-256 khớp `16e339cecdfd205bb0d23233e0430970a342d8af901590d78283e8af9803e5a2`. 1080×1920, 60 hình/giây, 24,000 giây, 1440 khung, 40.778.566 byte (40,78 MB), H.264 + AAC stereo 48 kHz; `kiem-het.sh` báo đạt. Bìa trích từ phim cuối: chính ở 1,00 giây, dự phòng ở 7,20 giây.
+1. Mở đầu: hiểu ngay từ 0–3 giây. Bé Dê mặt lạnh cầm vợt hỏi "Aura đâu ta?" trong khi Cục Aura ngồi ngay trên đầu; đến 2,5 giây Cục Aura nhảy xuống vũng nước nên muốn xem Bé Dê đuổi theo thế nào.
+2. Điểm khi xem cả phim: mở đầu 8, chuyện 7, hình 9, chuyển cảnh 7, tiếng 9, muốn gửi cho bạn bè 8. Chuyện và chuyển cảnh: 10,0–10,7 giây mất dấu Bé Dê nên đoạn đó khó theo dõi; 4,267 giây bị nháy màu. Sửa ở tập sau theo đề xuất 1 và 2.
+- Tiếng 9/10 (đã nghe tiếng thật): mỗi thế giới một nhạc riêng, mở đầu bằng synth nhanh, sang thế giới mây là khúc ru ngủ, rồi synthwave funky có tiếng cào đĩa, nhạc 8-bit và quay lại synth; đổi nhạc đúng ở 4,1 giây, 10,7 giây và 19,2 giây. Không có tiếng lách cách, tiếng bụp hay méo tiếng, không có nhạc nghe giống bài có bản quyền nào nhận ra được. Tiếng nhảy 8-bit gợi nhớ Mario nhưng là âm thanh tổng hợp, không lấy mẫu. Đã đo: -14,6 LUFS, true peak -5,1 dBFS; không có đoạn lặng từ 0,3 giây trở lên.
+- Hình kỹ thuật: giải mã đủ, không khung đen, không đứng hình; `kiem.py` không báo giật. Khung cuối và khung đầu cùng bối cảnh, góc máy, gần cùng dáng; khác biệt rõ nhất là chữ "Aura đâu ta?" hiện lại ở khung đầu (độ lệch 5,85 so với bước thường 6,89).
+- Lỗi nhìn thấy: (a) khung 256 ở 4,267 giây nháy màu nền trong đúng một khung; (b) 10,0–10,7 giây, khi cừu mây hất Bé Dê lên, camera không bám theo nên Bé Dê ra ngoài khung khoảng 0,5–0,7 giây, vượt luật tối đa 0,5 giây. Claude sửa cả hai ở các tập sau. Tập 1 không dừng đăng, vì chủ kênh đã duyệt đăng lúc 12:00 02/01.
+3. Đối thủ (đã đọc lượt xem trên YouTube tối 01/01; mới xem ảnh đại diện và mô tả, chưa xem hết phim): https://www.youtube.com/shorts/8Z-le529iXI — Curious Todd, 8.718.101 lượt xem; tiêu đề "Why a Lion Does Not Belong in a House" nêu ngay một vấn đề gây tò mò.
+- Đối thủ (tiếp): https://www.youtube.com/shorts/ayB99gbyaok — 8:17 Studios, 1.936.783 lượt xem; theo mô tả, chỉ xoay quanh một chiếc bánh và hai nhân vật, tình huống gọn hơn phim bốn thế giới của mình.
+- Đối thủ (tiếp): https://www.youtube.com/shorts/-v-O3A0f6ZM — Pookie Tales, 1.725.276 lượt xem; câu đùa chỉ dài 10 giây, ngắn hơn 24 giây của mình.
+4. Đề xuất 1 (tập sau): cho camera bám Bé Dê suốt các cú hất lên và xuyên cổng, như đoạn cừu mây hất Bé Dê ở 10,0–10,7 giây; kiểm bản nháp để Bé Dê không ra ngoài khung quá 0,5 giây.
+- Đề xuất 2 (tập sau): khớp màu nền hai bên cổng đầu, như ở 4,267 giây, và thêm vào `kiem.py` phép kiểm một khung lệch màu rồi khung sau trở lại, vì lần này `kiem.py` bỏ sót.
+- Đề xuất 3 (tập sau): cho chữ mở đầu hiện mờ dần trong 0,2–0,3 giây cuối phim để khi lặp lại chữ không bật ra đột ngột ở khung đầu.
+5. Chốt: gửi chủ kênh duyệt (chủ kênh đã duyệt đăng lúc 19:54 01/01; Nori đang hẹn giờ 3 nơi).
+
 ## 01/01 19:58 · N14 · Dừng theo chỉ dẫn mới
 - Báo cáo N14 ngay dưới đây được nộp lúc Claude vừa đổi `viec-nori.md`. Nori đã đọc chỉ dẫn dừng N14, dừng hẳn, chỉ lưu kết quả nghiên cứu để tham khảo. Rút câu hỏi Claude về việc làm nháp nhãn dán LINE ở mục dưới.
 
