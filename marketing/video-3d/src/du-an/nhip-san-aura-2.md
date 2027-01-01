@@ -5,7 +5,11 @@
 - Khuôn: 120 nhịp/phút, 48 nhịp = 24 giây, một cú máy liền, 0 lần cắt, khung cuối trùng khung đầu. 1 nhịp = 0,5 giây.
 - Không sửa `may.js`, `de-bong.js`, `the-gioi.js`, `the-gioi-2.js`. Mọi đạo cụ mới (đũa tập gắp hình dê con, trang giấy nổi trên biển phở, Bé Dê nét bút chì, ô cửa sáng, bàn tay chủ quán + tờ tính tiền) dựng trong `du-an/san-aura-2.js`.
 
-## Các sửa đã áp dụng từ lời chấm cửa 1 & N15
+## Các sửa đã áp dụng từ lời chấm cửa 1, N15 & cửa 2 lần 1 (đủ 9 điểm)
+- Chữ mở đầu: **"Gắp aura được hông?"** (hiện dần từ b=47,2).
+- Sửa đủ 9 lỗi cửa 2: (1) Bé Dê nhảy qua trang giấy trước, máy theo sau ≥3,5 đơn vị lệch lên trên; (2) ẩn hẳn Bé Dê + Aura khi qua cổng 3 và hiện bản 3D đáp quán phở bên kia cổng; (3) kéo lùi máy ở 3,9s thấy đủ người chúi xuống tô; (4) vẽ lại Bé Dê nét bút chì tô bút màu (mắt lờ đờ, lông mày, mảng cam quanh mắt, sừng vàng, dây chuyền, tay chân nối liền, đủ người); (5) nằm dài lưỡi thè ở 16,2s, máy nhìn chéo từ trên xuống; (6) ôm Aura bên hông ở 17,5–18,1s không che mặt; (7) nước phở chuyển trong dần mượt mà từ 1,6–3,6s; (8) hạ phiếu tính tiền xuống góc dưới phải để lộ trọn mặt Bé Dê xịu ở 20–21s; (9) đổi chữ mở đầu.
+
+### Sửa từ cửa 1 & N15
 1. **Gộp nhịp 6 và 7 cũ** thành một lần hụt duy nhất trong trang vở (đâm cục tẩy), để dư 2 giây cho ba cú xuyên cổng và cảnh giả thua.
 2. **Kéo dài cảnh nằm im giả thua thêm 0,5 giây** (nằm im 1,5 giây: 15,7–17,2s) để nhịp hài rõ ràng trước khi bật dậy ôm gọn Aura.
 3. **Cuối phim Aura lén quay lại ngay sau lưng bàn tay chủ quán** (chủ quán chỉ là bàn tay + ống tay áo), nhảy lại vào giữa đôi đũa.
