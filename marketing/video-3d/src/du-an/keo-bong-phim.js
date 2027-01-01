@@ -290,7 +290,7 @@ const NH='float h3(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.
    KH4.forEach((o,i)=>{if(!o.p1)o.p1=o.position.clone();const q=u>1.0?Math.abs(Math.sin((u-1)*6.283+i*.8)):0;o.position.y=o.p1.y+.16*q*(u<1.6?1.6:.6);o.rotation.z=.08*Math.sin(u*6.283+i)});
    // đoạn dài ở chợ đêm
    MC.visible=CHUM.visible=VO.visible=SAN.visible=KR.visible=false;PHAO.forEach(m=>m.visible=false);TIAN.forEach(g=>g.visible=false);
-   if(v5>0){const y=MY(v5),nx=(t-32)*2,ph=((nx%1)+1)%1,nhip=t>32&&t<42.6?1:0,loan=em((t-29.9)/1.9)*(t<32?1:0),[ra_,rb]=rung(t,.045*loan+.02*(t>27&&t<27.35?1:0),5);
+   if(v5>0){const y=MY(v5),nx=(t-32)*2,ph=((nx%1)+1)%1,nhip=t>32&&t<42.6?1:0,loan=em((t-29.9)/1.9)*(t<32?1:0),[ra_,rb]=rung(t,.045*loan+.02*em((t-27)/.14)*(1-em((t-27.2)/.2)),5);
     MC.visible=t<32.03;MC.position.set(y.x+ra_,y.y+rb+.02*Math.sin(t*3),-4.4);MC.rotation.set(.06,0,y.rz*.12+ra_*.8);MC.scale.setScalar(y.s);
     const q_=Math.floor(t*20);if(t<25.15)manHinh('...','#2fe6ff','#0b0a2a','MÁY CHẤM AURA');else if(t<27)manHinh(String(Math.floor(rnd(q_*3.7)*900+100)),'#3dffa0','#06221c','ĐANG QUÉT');else if(t<29.55)manHinh('0',(t*4)%1<.5||t>28?'#ff3b5c':'#7a1230','#2a0610','AURA');else if(t<29.9)manHinh('0','#ffd24a','#2a0610','AURA');else{const k=em((t-29.9)/1.8),z=Math.pow(10,k*9);manHinh(t>31.7?'999999999':String(Math.floor(z*(1+.9*rnd(q_)))).slice(0,9),KE[q_%6],'#150a33','AURA')}
     DEN_.forEach((o,i)=>o.material.color.set(t>27&&t<29.5?'#ff2a4a':t>29.9?KE[(q_+i)%6]:i%2?'#2fe6ff':'#ffd24a').multiplyScalar(1+.8*(((q_>>1)+i)%2)));
@@ -308,9 +308,9 @@ const NH='float h3(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.
    KB.position.set(cx,cy+.05,cz-3.6);KB.rotation.x=.04;if(u<.60)kemBan(1,vao((u+.06)/.60)*1.05);
    const kc=cz-DZ;FD.near=Math.max(2.5,kc+3.5);FD.far=FD.near+38;const sh=(u>1?.07*Math.exp(-(u-1)*7):0)+(u>5.02?.05*Math.exp(-(u-5.02)*7):0),[p,q]=rung(u,sh,3),o={...may0,vi:[cx+p,cy+q,cz],nhin:[mix(.26,.40,gz)+p,mix(2.86,mix(2.2,1.95,gz),gz)+q,mix(0,-9,gz)],fov,nang:NG,dep:dep(.065)};
    if(trong){TREN.forEach(e=>e.visible=false);C4.visible=false;KB.visible=false;C5.visible=true;R.fog=FD;dem_(1);o.tia=undefined;o.ao=.3;o.aomau='#120630';o.nang={huong:[-3,8,6],mem:.1,dich:[0,2,-5]};o.khau=.02;
-    if(v5>0){const k=C5_(v5),e=em((t-42.1)/.75),a_=em(v5/.3)*(1-e),no=t>32?.10*Math.exp(-(t-32)*5):t>27?.03*Math.exp(-(t-27)*9):0,[x_,y_]=rung(t,no,3);o.vi=[mix(cx,k.x,a_)+x_,mix(cy,k.y,a_)+y_,mix(cz,k.z,a_)];const kn=5.15/7.65;o.nhin=[mix(mix(cx,.40,kn),k.nx,a_)+x_,mix(mix(cy,1.95,kn),k.ny,a_)+y_,-6.5];o.fov=mix(fov,k.f,a_);const sg=em((t-32)/.15)*(1-em((t-42)/.6));o.dep=dep(mix(.065,.085,sg))}
+    if(v5>0){const k=C5_(v5),e=em((t-42.1)/.75),a_=em(v5/.3)*(1-e),no=t>32?.10*Math.exp(-(t-32)*5):t>27?.022*em((t-27)/.14)*Math.exp(-(t-27)*7):0,[x_,y_]=rung(t,no,3);o.vi=[mix(cx,k.x,a_)+x_,mix(cy,k.y,a_)+y_,mix(cz,k.z,a_)];const kn=5.15/7.65;o.nhin=[mix(mix(cx,.40,kn),k.nx,a_)+x_,mix(mix(cy,1.95,kn),k.ny,a_)+y_,-6.5];o.fov=mix(fov,k.f,a_);const sg=em((t-32)/.15)*(1-em((t-42)/.6));o.dep=dep(mix(.065,.085,sg))}
     // mây giận đuổi tới, ập kín ống kính; lúc đã kín thì đổi dần sang nắng thành phố kẹo để khớp cảnh sau
-    if(uk>7.45){const e=em((uk-7.50)/.44),l=em((uk-7.90)/.18),[ra_,rb]=rung(u,.05*e*(1-l),3);M.visible=true;M.position.set(cx+mix(-.5,-.20,e)+ra_,cy+.10+.10*e+4.6*(1-e)+rb,cz-4.0);M.scale.setScalar(1.55);M.rotation.z=.35*(1-e)+.05*Math.sin(-1.4*1.9)*e;
+    if(uk>7.45){const e=em((uk-7.50)/.44),l=em((uk-7.90)/.18),[ra_,rb]=rung(u,.05*e*(1-l),3);M.visible=true;M.position.set(cx+mix(-.5,-.206,e)+ra_,cy+.10+.043*e+4.6*(1-e)+rb,cz-4.0);M.scale.setScalar(1.55);M.rotation.z=.35*(1-e)+.05*Math.sin(-1.4*1.9)*e;
      dem_(1-l);FD.near+=12*l;FD.far+=12*l;o.ao=mix(.3,.62,l);o.aomau='#'+new T.Color('#120630').lerp(new T.Color('#b0527c'),l).getHexString();o.nang={huong:[mix(-3,-6,l),mix(8,10,l),mix(6,8,l)],mem:.1,dich:[mix(0,cx,l),2,mix(-5,cz-4,l)]};o.dep=dep(mix(.065,.05,l))}}else o.hai=neo;return o}};
  if(!/khonggop/.test(location.search)){const moc=[];for(let t=0;t<DAI;t+=.05)moc.push(t);window.gop=gopTinh(R,dat,moc)}
  window.suKien={dai:DAI,T:[0,T1,T2,T3],trung:TRUNG};
