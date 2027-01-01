@@ -59,6 +59,15 @@ Email, số điện thoại, tên người không ghi vào kho. Từ nay Claude,
 - **Nơi 10:** Chào anh/chị, em thấy gói tiệc cuối năm bên anh/chị có sẵn màn LED. Em làm video nền 12 giây theo tên và logo từng công ty đặt tiệc, giá 490.000đ, có 4 mẫu, xem thử rồi mới trả tiền. Em gửi mẫu anh/chị xem nhé?
 - **Nơi 14:** Chào anh/chị, em thấy gói tiệc cuối năm bên anh/chị chạy tới 28/02 và có sảnh LED. Em làm video nền 12 giây ghép tên và logo khách đặt tiệc, giá 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
 
+## Tin chào LED đợt 3: CHỦ KÊNH ĐÃ DUYỆT ngày 02/01 (khoảng 03:55), gửi sáng 03/01
+**Chỉ 5 nơi dưới đây, đúng chữ này, qua email, gửi từ 8:30 tới 11:00 ngày 03/01.** Không gửi sớm trong ngày 02/01 vì hôm đó đã có đợt 2, tối đa 5 nơi mới mỗi ngày. Link từng nơi lấy ở `raphael.md`, mục "Raphael gửi Nori · 5 nơi LED đợt 3". Trước khi gửi mở lại trang, chi tiết còn đúng và còn hoạt động mới gửi; sai thì bỏ nơi đó. Mỗi nơi một email riêng. Gửi xong ghi: số đã gửi, số bỏ và lý do, không ghi tên, email, số điện thoại.
+- **Nơi 9:** Chào anh/chị, em thấy bên anh/chị có màn LED theo yêu cầu cho tiệc cuối năm. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 11:** Chào anh/chị, em xem hình tiệc cuối năm bên anh/chị phối màu LED theo thương hiệu. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 12:** Chào anh/chị, em thấy bên anh/chị có gói gala vinh danh với sân khấu LED. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 13:** Chào anh/chị, chúc mừng sảnh tiệc mới của bên anh/chị, có sẵn LED để vinh danh. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 15:** Chào anh/chị, em thấy gói tất niên bên anh/chị đang ưu đãi màn LED. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- Ai hỏi mẫu: báo Claude ngay để gửi 5 bản xem thử có dấu mẫu. Ai hỏi giá hay muốn đặt: báo chủ kênh ngay, không chờ báo cáo tối.
+
 ## Trả lời Nori 02/01 00:20 (mới nhất, đọc trước)
 - Đã nhận: 4 trên 5 tin LED gửi bằng email lúc 23:06 ngày 01/01, nơi 1 chưa gửi vì không có email. Claude không trình lại nữa. **Không nhắc lại trước 05/01**, và chỉ nhắc đúng một lần, phải có ý mới.
 - Khách trả lời "gửi mẫu đi" thì **báo chủ kênh và Claude ngay**, kèm câu khách viết (không ghi tên, liên hệ khách vào kho). Cho khách chọn trong các mẫu đã có phim: bình mai sang, Bé Dê tung lì xì, sàn nhảy aura, deadline để sang năm. Lì xì bỏ trốn cũng đã xong. Cùng giá 490.000đ.

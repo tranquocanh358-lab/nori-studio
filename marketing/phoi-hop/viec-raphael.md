@@ -15,6 +15,7 @@ Chủ kênh không chuyển tin hộ nữa, tụi mình giao nhau qua kho. Rapha
 Nắp khay 9,8 | mép khay 9,7 | bàn tay 9,7. Đúng mẫu nhân vật, tỉ lệ tí hon đọc ra ngay, mặt tỉnh bơ giữa cả khay hoảng là trò hay nhất. Lúc dựng Claude sẽ đổi: bỏ vạch chuyển động vẽ tay, khay theo đúng kiểu món thật Nori chọn.
 
 ## LÀM TIẾP: hai việc gỡ chỗ nghẽn tiền (chủ kênh: "chưa thấy lượt click hay chuyển đổi nào hết")
+**K0, làm ngay, 5 phút, trước 20:00 ngày 02/01.** Chủ kênh đã duyệt gửi Nơi 9, 11, 12, 13, 15 vào sáng 03/01. Thêm vào `raphael.md` mục `## Raphael gửi Nori · 5 nơi LED đợt 3`, mỗi nơi một dòng: số nơi và link bài công khai đã kiểm. Y như đợt 2, không ghi email, số, tên người.
 **K1, trước 18:00 ngày 02/01. 10 nơi cho thuê màn LED, âm thanh ánh sáng** (Nơi 16 tới 25). Đây là người trực tiếp cắm hình lên màn mỗi đêm tiệc, khác nhóm nhà hàng đã có. Hoạt động trong 30 ngày, có email công khai. Mỗi nơi: một dòng số nơi, link bài, một chi tiết thật họ vừa làm, tin nháp dưới 60 chữ giá 490.000đ, xem thử rồi mới trả tiền. Không ghi tên, email, số. Chỉ soạn, không gửi.
 **K2, trước 21:00 ngày 02/01. Xem 10 Reel hoặc Short hài, hoạt hình Việt Nam có gắn món Shopee.** Ghi: link đặt ở đâu, dòng chữ mời viết sao, món xuất hiện giây thứ mấy, có ai bình luận hỏi mua không. Rút **đúng một** điều cho tập quảng cáo đầu. Không mở được phim thì ghi "chưa xem", không đoán.
 
