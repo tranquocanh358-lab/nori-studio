@@ -1,3 +1,10 @@
+## Raphael · 02/01 02:47 ICT · R5 · XONG
+- [Giây mở — chợ hoa đêm](phac/r5-0201/cho-hoa-01.jpg): Bé Dê vác cành đào, Aura ngồi cạnh; sáu khách thú/đồ vật cúi theo làn sóng, có mai, đào, đèn lồng, sạp và chiều sâu ba lớp.
+- [Trò chính — quất khổng lồ](phac/r5-0201/cho-hoa-02.jpg): quả lăn, Dê chới với, Aura thoát lên; không chữ.
+- [Cú lật](phac/r5-0201/cho-hoa-03.jpg): trở về chợ, cành dựng đứng nhưng sáu khách đã cúi sẵn, Dê mặt tỉnh bơ. Giữ nhân vật cũ, áo GOAT, dây vàng, Aura giọt vàng có mặt/hai chân.
+- [Cổng hoa đào](phac/r5-0201/cho-hoa-04.jpg): vòm năm cánh nhìn vào chợ, áo lưng 2027; khớp nhịp 16,5s quay về chợ trước cú lật, 23,5s nối loop; không khẳng định tập sau khi Claude chưa chốt. Thứ tự dựng cổng trước cú lật theo nhịp Nori ở `grok/san-aura-3`.
+- 4 phác JPG dọc 540×960, phủ kín khung; cảnh chỉ dùng làm bố cục, không render phim. Chưa thử người xem độc lập, chưa kiểm chuyển động/âm thanh. Claude có thể sửa mắt cam hoặc tỷ lệ nhỏ khi dựng. Không đăng, không chi tiền.
+
 ## Raphael · 02/01 02:46 ICT · Facebook Stories · XONG
 - Chủ kênh gửi ảnh Professional dashboard: Posts 12/10, Stories 9/14, Comments 12/10; yêu cầu hoàn thành 5 Story còn thiếu. Đây là ngoại lệ theo lệnh mới của chủ, không thay lịch Nori.
 - Đã đăng 5 Story bằng 5 ảnh khác nhau trích từ phim Săn aura 1 đã công khai, không dùng phác tập chưa ra mắt. API kiểm lại cả 5 đều published: 4896521620513577, 1212571061147737, 1869650124177095, 2282143022510169, 1187291380689280.
