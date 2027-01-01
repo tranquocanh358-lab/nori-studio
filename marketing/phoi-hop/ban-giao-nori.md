@@ -1,3 +1,14 @@
+### N3 · 01/01 18:48 · quán phở sửa 3 chỗ + biển phở + trang vở · chờ Claude chấm
+- **Nhánh:** `grok/san-aura-2`, commit [d12e909](https://github.com/tranquocanh358-lab/nori-studio/commit/d12e909fc506f0e1bc1841d2d750d3fb2b52468c). Không sửa `main`, `may.js`, `de-bong.js`, `the-gioi.js`.
+- **File:** `marketing/video-3d/src/the-gioi-2.js` (đủ 3 thế giới: `taoQuanPho`, `taoBienPho`, `taoTrangVo`, đúng khuôn `{g, den, ct, dat(b)}`), `marketing/video-3d/src/du-an/thu-tg2.js` (12 góc máy, 4 góc/thế giới có Bé Dê & Cục Aura). Bảng 12 ảnh 3×4 lưu máy Nori: `/workspace/san-aura-2/marketing/video-3d/anh-thu/tg2.jpg` (2160×2880, 1,2 MB; không đẩy được file nhị phân .jpg qua công cụ GitHub).
+- **Đã sửa 3 chỗ ở `taoQuanPho`:** (1) bỏ ám xanh úa, đổi vòm trời/sương/chân trời sang nắng sáng vàng mơ & trời lam trong; (2) thay tán cây me khối cầu bằng 504 lá me nhỏ rời (`InstancedMesh`) gom theo cụm cành; (3) rải hành ngò lộn xộn tự nhiên sát mép tô, thêm 4 lát thịt bò & 5 sợi bánh phở uốn lượn nổi gần thành tô (giữ trống tâm cổng `W.cong`).
+- **Đã dựng mới 2 thế giới:**
+  - `taoBienPho(m)`: lòng tô phở thành biển nước lèo vàng trong, thành tô sứ hoa lam vây chân trời, 5 sợi bánh phở bản rộng uốn như cầu trượt, 6 bè lá húng quế có gân lá (1 bè chính ở tâm `(0,0,0)` cho Bé Dê đứng), 5 đảo lát chanh nghiêng khoe múi, 110 váng mỡ tròn lấp lánh, hoa hồi và 30 luồng hơi nước bay động.
+  - `taoTrangVo(m)`: mặt giấy vở ô ly Việt Nam 4×4 có lề đỏ và gáy lò xo kẽm, nhà mái ngói/cây/mây/mặt trời vẽ tay nguệch ngoạc cắt bìa đúng dáng hình (`ExtrudeGeometry`) có chân gấp chống lưng chạm đất, bút chì lục giác `BÚT CHÌ 2B` và cục tẩy `TẨY 2B` khổng lồ kèm vụn tẩy, thuyền giấy & máy bay giấy origami.
+- **Chỗ còn yếu nhất:** (1) ở `taoBienPho`, mặt dưới của cầu trượt bánh phở ở góc nhìn thấp hơi sẫm bóng do ánh sáng chính chiếu từ trên xuống; (2) ở `taoTrangVo`, que giấy dựng mây/mặt trời còn hơi thẳng đứng đều nhau và góc 9 máy bay giấy hơi lướt ngang đỉnh đầu Bé Dê; (3) cổng xuyên thật từ `taoQuanPho` sang `taoBienPho` chưa kiểm ghép hai thế giới cùng lúc (chờ dàn cảnh tập 2 của Claude).
+
+---
+
 ## 01/01 · N8 ẩn 3 gói Gumroad · ĐẠT
 Đã ẩn lúc 18:46 01/01/2027 (UTC+7) theo duyệt của chủ kênh. Trước khi ẩn, đã kiểm tra số đơn bằng cả dữ liệu sản phẩm và danh sách đơn hàng Gumroad. Chỉ ẩn 3 gói; không xóa, không sửa giá, file hay nội dung, không đụng sản phẩm khác.
 
