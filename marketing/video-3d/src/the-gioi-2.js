@@ -472,59 +472,164 @@ export function taoQuanPho(m,font){
 }
 
 // ================= 2. BIỂN PHỞ (LÒNG TÔ PHỞ TO NHƯ BIỂN, NƯỚC LÈO VÀNG TRONG) =================
-// Tông màu riêng: hổ phách mật ong trong veo + trắng ngà sợi phở + xanh ngọc lá húng & lát chanh + hơi nước vàng kem
+// Nước lèo vàng nhạt trong suốt, thấy đáy tô sứ trắng; bánh phở trắng ngà hai mặt; ngoài miệng tô là quán phở buổi sáng.
 export function taoBienPho(m){
   const g=nhom(m.sc),W={g};
-  const v=vom([[-.25,'#a6520e'],[0,'#e89f2c'],[.14,'#ffd56e'],[.36,'#fff1c2'],[.68,'#ffe09c'],[1,'#d99c48']],{nang:[.45,.52,-.72],mn:'#fff9e0'});
+  const v=vom([[-.25,'#e8d5ae'],[0,'#ffd58a'],[.14,'#ffedc6'],[.32,'#e4f2fd'],[.62,'#91c8ee'],[1,'#4388cc']],{nang:[.45,.52,-.72],mn:'#fff9e0'});
   g.add(v);
   const env=lopVo(m.R,v,s=>{
     const ts=(p,w,h,c,k)=>{const o=new T.Mesh(new T.PlaneGeometry(w,h),phat(c,k));o.position.set(...p);o.lookAt(0,0,0);s.add(o)};
-    ts([18,18,-14],20,20,'#fff3c4',3.8);
-    ts([-20,12,16],18,18,'#ffcf6b',2.0);
-    ts([0,28,0],26,26,'#fff6dc',1.6);
+    ts([18,18,-14],20,20,'#fff8e8',3.2);
+    ts([-20,12,16],18,18,'#f4f6ff',1.8);
+    ts([0,28,0],26,26,'#fffaf0',1.8);
   });
   W.den={
-    nang:'#ffe6a6',kn:3.1,
-    troi:'#fff2c8',kt:1.15,
-    vien:'#ffbe4a',kv:1.85,pv:[-9,9,-12],
-    hem:['#fff5d6','#b86918'],kh:.85,
-    env,ke:.78,bong:16,
-    suong:new T.Fog('#f5cc74',34,105)
+    nang:'#fff0cf',kn:2.35,
+    troi:'#f2f6ff',kt:1.05,
+    vien:'#ffe6b0',kv:1.25,pv:[-9,9,-12],
+    hem:['#fffaf0','#e8dcc0'],kh:.72,
+    env,ke:.62,bong:18,
+    suong:new T.Fog('#f6f0df',85,210)
   };
   W.ct={nang:{huong:[11,14,10],mem:.055,dich:[0,2.5,0]},vom:{rong:.85,dich:[0,2.5,0]}};
 
-  // Thành tô sứ khổng lồ vây tròn chân trời
-  const thanhToTex=tranh(2048,512,(x,w,h)=>{
-    const gr=x.createLinearGradient(0,0,0,h);
-    gr.addColorStop(0,'#fbf3e0');gr.addColorStop(.55,'#f7e6c0');gr.addColorStop(1,'#e6b65a');
-    x.fillStyle=gr;x.fillRect(0,0,w,h);
-    x.fillStyle='#1f5294';x.fillRect(0,36,w,18);x.fillRect(0,66,w,8);
-    for(let i=0;i<24;i++){
-      const cx=(i+.5)*w/24;
-      x.strokeStyle='#245da6';x.lineWidth=7;x.beginPath();x.arc(cx,118,28,0,V2);x.stroke();
-      x.fillStyle='#2a69b5';for(let k=0;k<5;k++){const a=k/5*V2;x.beginPath();x.arc(cx+Math.cos(a)*15,118+Math.sin(a)*15,7,0,V2);x.fill()}
-      x.fillStyle='#d99c30';x.beginPath();x.arc(cx,118,6,0,V2);x.fill();
+  // --- QUÁN PHỞ VÀ TRỜI SÁNG BÊN NGOÀI MIỆNG TÔ ---
+  {
+    const t=tranh(4096,1024,(x,w,h)=>{
+      x.clearRect(0,0,w,h);
+      x.fillStyle='#8a6540';x.fillRect(0,630,w,h-630);
+      x.save();x.translate(0,155);x.scale(1,.485);
+      // dãy nhà phố xa
+      let X=0,k=0;
+      while(X<w){
+        const bw=150+110*rnd(k*3+1),bh=260+150*rnd(k*7+2),y=h-bh;
+        x.fillStyle=['#d9cbb4','#e4d2b2','#d2c8b8','#e6d8c0'][k%4];x.fillRect(X,y,bw-8,bh);
+        x.fillStyle='rgba(92,112,112,.45)';
+        for(let yy=y+30;yy<h-20;yy+=72)for(let xx=X+22;xx<X+bw-35;xx+=52)x.fillRect(xx,yy,25,43);
+        X+=bw;k++;
+      }
+      // mặt quán phở gần hơn
+      for(let i=0;i<8;i++){
+        const cx=i*w/8+256,top=i%2?590:535;
+        x.fillStyle=['#efd9a8','#ead0a0','#f1e2bf','#e8c29e'][i%4];
+        x.fillRect(cx-250,top-110,500,h-top+110);
+        x.fillStyle='#fff0cc';x.fillRect(cx-256,top-126,512,22);
+        // cửa sổ lá sách
+        for(const e of[-145,145]){
+          x.fillStyle='#315d50';x.fillRect(cx+e-40,top-88,80,100);
+          x.fillStyle='#527e69';for(let j=0;j<6;j++)x.fillRect(cx+e-36,top-82+j*16,72,5);
+        }
+        // bảng hiệu
+        if(true){
+          x.fillStyle='#1c5e4d';x.fillRect(cx-190,top+18,380,120);
+          x.fillStyle='#fdf1cc';x.fillRect(cx-178,top+29,356,98);
+          x.fillStyle='#c83228';x.font='900 64px Dela, sans-serif';x.textAlign='center';x.textBaseline='middle';
+          x.fillText(i%2==0?'PHỞ BÒ':'PHỞ SÁNG',cx,top+80);
+        }
+        // mái hiên sọc
+        const ay=top+160;
+        for(let j=0;j<10;j++){x.fillStyle=j%2?'#fff5df':(i%3==0?'#bd493b':'#237d68');x.fillRect(cx-250+j*50,ay,51,78);x.beginPath();x.arc(cx-225+j*50,ay+78,25,0,PI);x.fill()}
+        x.fillStyle='#8a6540';x.fillRect(cx-230,ay+102,460,h-ay);
+        x.fillStyle='#d6a86c';x.fillRect(cx-205,ay+115,410,Math.max(20,h-ay-115));
+        x.fillStyle='#d9dde0';x.fillRect(cx-150,h-150,125,150);
+        x.fillStyle='#eef0ee';x.beginPath();x.ellipse(cx-87,h-150,64,18,0,0,V2);x.fill();
+      }
+      // dây điện và bóng đèn ngang
+      for(let q=0;q<3;q++){
+        x.strokeStyle='#4b443c';x.lineWidth=4;x.beginPath();
+        for(let xx=0;xx<=w;xx+=16){const yy=250+q*33+65*Math.sin((xx/w)*PI*4)**2;if(xx==0)x.moveTo(xx,yy);else x.lineTo(xx,yy)}
+        x.stroke();
+      }
+      for(let xx=64;xx<w;xx+=128){const yy=250+66+65*Math.sin((xx/w)*PI*4)**2;x.strokeStyle='#4b443c';x.lineWidth=3;x.beginPath();x.moveTo(xx,yy);x.lineTo(xx,yy+24);x.stroke();x.fillStyle='#ffe49a';x.beginPath();x.arc(xx,yy+34,11,0,V2);x.fill()}
+      x.restore();
+    });
+    t.wrapS=T.RepeatWrapping;t.repeat.x=3;
+    const bg=new T.CylinderGeometry(86,86,44,96,1,true),bu=bg.attributes.uv;for(let i=0;i<bu.count;i++)bu.setX(i,1-bu.getX(i));
+    const o=new T.Mesh(bg,new T.MeshBasicMaterial({map:t,transparent:true,side:T.BackSide,depthWrite:false,fog:false}));
+    o.position.y=7;o.renderOrder=-4;g.add(o);
+    // mặt bàn inox ngoài tô, thấp hơn miệng tô
+    const ban=kimLoai('#dce3e5',{side:T.DoubleSide,roughness:.7});
+    const mt=new T.Mesh(new T.RingGeometry(25,85,96),ban);mt.rotation.x=-PI/2;mt.position.y=-5;g.add(mt);
+  }
+
+  // --- TÔ SỨ TRẮNG: đáy nông dần về bờ, thành cong và miệng tô cuộn tròn ---
+  const suTex=tam('su_bien_pho',512,512,(u,w)=>{
+    const a=may4(u,w,5,5,31,3),s=nhieu(u*130,w*130,130,130,12);
+    const k=.98+.025*(a-.5)-.035*(s>.97?1:0);
+    return [[k,k*.995,k*.965],.12*a+.08*s,.16+.10*a];
+  },.3);
+  const suBien=new T.MeshStandardMaterial({map:suTex.map,normalMap:suTex.normalMap,roughnessMap:suTex.roughnessMap,color:'#fffdf6',roughness:.30,envMapIntensity:.65,side:T.FrontSide});
+  const RN=29;
+  // cao độ đáy theo bán kính
+  const dayY=r=>-1.35+1.35*Math.pow(Math.min(1,r/RN),3.2);
+  {
+    const prof=[new T.Vector2(0,dayY(0))];
+    for(let i=1;i<=40;i++){const r=RN*i/40;prof.push(new T.Vector2(r,dayY(r)))}
+    for(let i=1;i<=24;i++){const u=i/24;prof.push(new T.Vector2(RN+5.2*(1-Math.pow(1-u,1.65)),4.15*Math.pow(u,1.08)))}
+    prof.push(new T.Vector2(34.55,4.35),new T.Vector2(35.1,4.25),new T.Vector2(35.35,3.85),new T.Vector2(35.1,3.45),new T.Vector2(30.2,-1),new T.Vector2(18,-5));
+    const geo=new T.LatheGeometry(prof,128);
+    const p=geo.attributes.position,uv=geo.attributes.uv;
+    for(let i=0;i<p.count;i++)uv.setXY(i,p.getX(i)/12,p.getZ(i)/12+p.getY(i)/12);
+    geo.computeVertexNormals();
+    // đảo chiều tam giác nếu cần để mặt trước hướng vào lòng tô
+    {let sy=0;const nn=geo.attributes.normal;for(let i=0;i<p.count;i++)if(Math.hypot(p.getX(i),p.getZ(i))<20)sy+=nn.getY(i);
+    if(sy<0&&geo.index){const ix=geo.index.array;for(let i=0;i<ix.length;i+=3){const t=ix[i+1];ix[i+1]=ix[i+2];ix[i+2]=t}geo.index.needsUpdate=true;geo.computeVertexNormals()}}
+    const to=M(geo,suBien);to.castShadow=false;g.add(to);
+    const suTron=su('#fffdf5',{roughness:.18,envMapIntensity:1.2});
+    g.add(M(new T.TorusGeometry(34.75,.48,20,160),suTron,[0,4.07,0],[PI/2,0,0]));
+
+    // hai chỉ lam chạy sát dưới viền trong của miệng tô
+    const lam=su('#245a9c',{side:T.DoubleSide,roughness:.25});
+    for(const[u0,u1]of[[.80,.825],[.88,.895]]){
+      const ps=[];for(let j=0;j<=3;j++){const u=mix(u0,u1,j/3);ps.push(new T.Vector2(RN+5.2*(1-Math.pow(1-u,1.65))-.025,4.15*Math.pow(u,1.08)))}
+      const o=M(new T.LatheGeometry(ps,128),lam);o.castShadow=false;g.add(o);
     }
-  });
-  const thanhTo=new T.Mesh(new T.CylinderGeometry(64,54,32,64,1,true),new T.MeshStandardMaterial({map:thanhToTex,side:T.BackSide,roughness:.35,envMapIntensity:1.1}));
-  thanhTo.position.y=13;g.add(thanhTo);
+    // hoa lam dưới đáy tô, vòng gần bờ
+    const hoa=tranh(2048,2048,(x,w,h)=>{
+      const cx=w/2,cy=h/2,sc=w/(2*RN);
+      x.clearRect(0,0,w,h);
+      x.strokeStyle='rgba(36,88,152,.78)';x.lineWidth=9;
+      for(const r of[25.2,27.5,14]){x.beginPath();x.arc(cx,cy,r*sc,0,V2);x.stroke()}
+      for(let i=0;i<36;i++){
+        const a=i/36*V2,r=26.35*sc;
+        x.save();x.translate(cx+Math.cos(a)*r,cy+Math.sin(a)*r);x.rotate(a);
+        x.fillStyle='rgba(36,88,152,.75)';x.beginPath();x.ellipse(0,0,22,40,0,0,V2);x.fill();x.restore();
+      }
+      for(let i=0;i<10;i++){
+        const a=i/10*V2+.2,r=17.8*sc;
+        x.save();x.translate(cx+Math.cos(a)*r,cy+Math.sin(a)*r);
+        x.strokeStyle='rgba(36,88,152,.68)';x.lineWidth=8;
+        for(let k=0;k<5;k++){x.rotate(V2/5);x.beginPath();x.ellipse(0,-42,23,42,0,0,V2);x.stroke()}
+        x.restore();
+      }
+    });
+    const hg=new T.RingGeometry(0.01,RN-.02,128,48),hp=hg.attributes.position,hu=hg.attributes.uv;
+    for(let i=0;i<hp.count;i++){const x=hp.getX(i),y=hp.getY(i);hp.setXYZ(i,x,dayY(Math.hypot(x,y))+.012,-y);hu.setXY(i,x/(2*RN)+.5,y/(2*RN)+.5)}
+    hg.computeVertexNormals();
+    const ho=new T.Mesh(hg,new T.MeshStandardMaterial({map:hoa,transparent:true,depthWrite:false,roughness:.25,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-2}));
+    ho.renderOrder=0;g.add(ho);
+  }
 
-  // Đáy nước hổ phách + mặt biển nước lèo vàng trong
-  const dayNuoc=new T.Mesh(new T.CircleGeometry(66,48),new T.MeshStandardMaterial({color:'#a6560c',emissive:'#5c2c04',emissiveIntensity:.55,roughness:.9}));
-  dayNuoc.rotation.x=-PI/2;dayNuoc.position.y=-1.8;g.add(dayNuoc);
-
+  // nước lèo vàng nhạt trong: giữa hơi đậm nhẹ, sát bờ gần như trong suốt
   const nuocTex=tam('nuoc_pho',512,512,(u,w)=>{
     const a=may4(u,w,6,6,19,4),b=nhieu(u*28,w*28,28,28,7);
-    const k=.92+.08*(a-.5)+.05*(b-.5);
-    return [[k*1.04,k*.95,k*.70],.65*a+.35*b,.08+.06*a];
+    const k=.96+.04*(a-.5)+.03*(b-.5);
+    return [[k,k*.97,k*.84],.65*a+.35*b,.08+.06*a];
   },.45);
+  const moNuoc=(()=>{
+    const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');
+    const gr=x.createRadialGradient(256,256,0,256,256,256);
+    gr.addColorStop(0,'rgb(145,145,145)');gr.addColorStop(.55,'rgb(120,120,120)');gr.addColorStop(.82,'rgb(65,65,65)');gr.addColorStop(1,'rgb(18,18,18)');
+    x.fillStyle=gr;x.fillRect(0,0,512,512);
+    const t=new T.CanvasTexture(c);return t;
+  })();
   const matNuoc=new T.MeshStandardMaterial({
-    map:nuocTex.map.clone(),normalMap:nuocTex.normalMap.clone(),roughnessMap:nuocTex.roughnessMap.clone(),
-    color:'#f0b030',transparent:true,opacity:.76,roughness:.08,metalness:.08,envMapIntensity:2.5
+    normalMap:nuocTex.normalMap.clone(),color:'#f1d16b',alphaMap:moNuoc,transparent:true,opacity:.95,
+    depthWrite:false,roughness:.12,metalness:0,envMapIntensity:.85
   });
-  for(const k of['map','normalMap','roughnessMap']){matNuoc[k].repeat.set(10,10);matNuoc[k].needsUpdate=true}
-  const matBien=new T.Mesh(new T.CircleGeometry(64,64),matNuoc);
-  matBien.rotation.x=-PI/2;matBien.position.y=0;matBien.receiveShadow=true;g.add(matBien);
+  matNuoc.normalMap.repeat.set(8,8);matNuoc.normalMap.needsUpdate=true;matNuoc.normalScale.set(.45,.45);
+  const matBien=new T.Mesh(new T.CircleGeometry(RN+.03,128),matNuoc);
+  matBien.rotation.x=-PI/2;matBien.position.y=0;matBien.receiveShadow=true;matBien.renderOrder=2;g.add(matBien);
 
   // --- LÁ HÚNG QUẾ LÀM BÈ (1 bè chính ở tâm 0,0,0 cho Bé Dê đứng + 5 bè trôi quanh) ---
   const laHungTex=tam('la_hung',512,512,(u,w)=>{
@@ -553,52 +658,189 @@ export function taoBienPho(m){
     return o;
   };
   W.be=[];
-  [[0,0,0,4.6,6.4,0],[-7.8,0,-7.5,3.2,4.6,.55],[8.2,0,-1.8,3.2,4.5,-.7],[-7.5,0,6.2,3.0,4.4,1.1],[5.8,0,6.6,3.2,4.5,-1.25],[.8,0,-11.5,3.6,5.0,.3]].forEach(([x,y,z,w,l,ry],idx)=>{
+  [[0,0,0,4.6,6.4,0],[-14.5,0,5.5,3.0,4.3,.55],[11.2,0,0,3.0,4.3,-.7],[-9.5,0,8.5,2.8,4.0,1.1],[4.8,0,11.2,2.8,4.0,-1.25],[1.0,0,14.5,3.3,4.6,.3]].forEach(([x,y,z,w,l,ry],idx)=>{
     const b_=taoBeLa(w,l);b_.position.set(x,y,z);b_.rotation.y=ry;b_.gocY=y;b_.k=idx*1.3;
     g.add(b_);W.be.push(b_);
   });
 
-  // --- SỢI BÁNH PHỞ KHỔNG LỒ DẸT BẢN RỘNG UỐN NHƯ CẦU TRƯỢT NƯỚC ---
+  // --- SỢI BÁNH PHỞ TRẮNG NGÀ CẢ HAI MẶT, HƠI TRONG; VÀI BÓ QUẤN VÀO NHAU ---
   const phoTex=tam('banh_pho',512,512,(u,w)=>{
     const a=may4(u,w,4,10,9,4),b=nhieu(u*20,w*120,20,120,3);
     const k=.97+.03*(a-.5)+.02*(b-.5);
     return [[k,k*.99,k*.94],.22*a+.14*b,.22+.10*a];
   },.35);
   const matPho=new T.MeshStandardMaterial({
-    map:phoTex.map,normalMap:phoTex.normalMap,roughnessMap:phoTex.roughnessMap,
-    color:'#fffcf4',emissive:'#755520',emissiveIntensity:.14,roughness:.24,envMapIntensity:1.6
+    map:phoTex.map,normalMap:phoTex.normalMap,color:'#fffdf3',emissive:'#fff9e8',emissiveIntensity:.36,
+    vertexColors:true,roughness:.32,envMapIntensity:1.0,side:T.DoubleSide,transparent:true,opacity:.87,depthWrite:true
   });
-
-  // Dựng dải bánh phở bản rộng nằm ngang (mặt phẳng rộng luôn hướng lên +Y như cầu trượt thật!)
-  const taoCauTruotPho=(pts,w=1.9,h=.24,seg=72)=>{
-    const curve=new T.CatmullRomCurve3(pts.map(p=>V(...p)));
-    const prof=[[-w/2,0],[-w/2+h*.4,h/2],[w/2-h*.4,h/2],[w/2,0],[w/2-h*.4,-h/2],[-w/2+h*.4,-h/2]];
-    const M_=prof.length,P=[],U=[],I=[];
+  const taoCauTruotPho=(curve,w=1.9,h=.22,seg=72,nghieng=0)=>{
+    const prof=[[-w/2,0],[-w/2+h*.35,h*.35],[-w/2+h,h/2],[w/2-h,h/2],[w/2-h*.35,h*.35],[w/2,0],[w/2-h*.35,-h*.35],[w/2-h,-h/2],[-w/2+h,-h/2],[-w/2+h*.35,-h*.35]];
+    const M_=prof.length,P=[],U=[],I=[],COL=[];
     const up=V(0,1,0),t_=V(0,0,0),s_=V(0,0,0),n_=V(0,0,0);
+    const tilt=nghieng;
     for(let i=0;i<=seg;i++){
       const u=i/seg,c=curve.getPoint(u);
       curve.getTangent(u,t_).normalize();
-      s_.crossVectors(t_,up);
-      if(s_.lengthSq()<.001)s_.set(1,0,0);else s_.normalize();
+      s_.crossVectors(t_,up);if(s_.lengthSq()<.001)s_.set(1,0,0);else s_.normalize();
       n_.crossVectors(s_,t_).normalize();
+      if(nghieng){
+        // giữ cùng chiều nghiêng trên toàn sợi để không bị gãy hoặc xoắn đột ngột
+        const ang=tilt;
+        const ss=s_.clone().multiplyScalar(Math.cos(ang)).addScaledVector(n_,Math.sin(ang));
+        n_.multiplyScalar(Math.cos(ang)).addScaledVector(s_,-Math.sin(ang));s_.copy(ss);
+      }
       for(let j=0;j<=M_;j++){
-        const [px,py]=prof[j%M_];
+        const[px,py]=prof[j%M_];
         P.push(c.x+s_.x*px+n_.x*py,c.y+s_.y*px+n_.y*py,c.z+s_.z*px+n_.z*py);
         U.push(j/M_,u*6);
-        if(i<seg&&j<M_){const a=i*(M_+1)+j,b=a+M_+1;I.push(a,b,a+1,a+1,b,b+1)}
+        const e=Math.pow(Math.abs(px)/(w/2),3);
+        COL.push(1-.10*e,1-.13*e,1-.22*e);
+        if(i<seg&&j<M_){const a=i*(M_+1)+j,b=a+M_+1;I.push(a,a+1,b,a+1,b+1,b)}
       }
     }
     const geo=new T.BufferGeometry;
     geo.setAttribute('position',new T.Float32BufferAttribute(P,3));
     geo.setAttribute('uv',new T.Float32BufferAttribute(U,2));
+    geo.setAttribute('color',new T.Float32BufferAttribute(COL,3));
     geo.setIndex(I);geo.computeVertexNormals();
-    return M(geo,matPho);
+    const o=M(geo,matPho);o.renderOrder=1;return o;
   };
-  g.add(taoCauTruotPho([[-14,-1,-7],[-8.5,3.8,-6.2],[-3.8,6.4,-8.2],[1.2,4.8,-10.5],[6.5,7.0,-8.5],[11.5,3.2,-6],[16,-1,-3.5]],2.0,.24,80));
-  g.add(taoCauTruotPho([[-11,-1,7.5],[-7.5,2.5,4.2],[-5.0,4.2,.2],[-6.6,2.8,-3.8],[-10.8,-1,-7.2]],1.7,.22,64));
-  g.add(taoCauTruotPho([[11.5,-1,8.5],[8.0,2.8,4.8],[5.6,4.5,.8],[7.6,3.0,-4.0],[12.5,-1,-8]],1.75,.22,64));
-  g.add(taoCauTruotPho([[-18,-1,-16],[-10,7.8,-15],[-1,10.6,-17],[9,8.2,-16],[18,-1,-14]],2.4,.28,84));
-  g.add(taoCauTruotPho([[-6.0,-1,11.5],[-3.8,1.5,9.2],[-.8,2.1,7.6],[2.6,1.3,8.6],[6.0,-1,11.2]],1.45,.20,52));
+  W.pho=[];
+  // Bó sợi phở: các sợi rộng quấn quanh nhau, giữ khe giữa các sợi
+  const taoBo=(pts,n=3,w=2.2,nghieng=.5)=>{
+    const base=new T.CatmullRomCurve3(pts.map(p=>V(...p)));
+    const khung=(u)=>{
+      const c=base.getPoint(u),t=base.getTangent(u).normalize();
+      const s=new T.Vector3().crossVectors(t,V(0,1,0));
+      if(s.lengthSq()<.001)s.set(1,0,0);else s.normalize();
+      const normal=new T.Vector3().crossVectors(s,t).normalize();
+      return{c,s,normal};
+    };
+    const mid=khung(.5);
+    const nhin=V(-mid.c.x*.45,0,28-mid.c.z*.35).normalize();
+    const thu=mid.normal.clone().multiplyScalar(Math.cos(nghieng)).addScaledVector(mid.s,-Math.sin(nghieng));
+    const tilt=nhin.dot(thu)<nhin.dot(mid.normal)?-nghieng:nghieng;
+    const midAcross=mid.s.clone().multiplyScalar(Math.cos(tilt)).addScaledVector(mid.normal,Math.sin(tilt));
+    const dau=midAcross.y<0?-1:1;
+    for(let j=0;j<n;j++){
+      if(n==1){const o=taoCauTruotPho(base,w,.24,100,tilt);g.add(o);W.pho.push(o);continue}
+      const P=[];
+      for(let i=0;i<=80;i++){
+        const u=i/80,{c,s,normal}=khung(u);
+        const across=s.clone().multiplyScalar(Math.cos(tilt)).addScaledVector(normal,Math.sin(tilt)).multiplyScalar(dau);
+        const depth=normal.clone().multiplyScalar(Math.cos(tilt)).addScaledVector(s,-Math.sin(tilt));
+        const ph=(u-.5)*PI*1.65+j/n*V2+PI/2;
+        // các sợi quấn theo đường xoắn quanh tâm bó, không cắt qua nhau
+        c.addScaledVector(across,Math.cos(ph)*w*1.12);
+        c.addScaledVector(depth,Math.sin(ph)*1.65);
+        P.push(c);
+      }
+      const o=taoCauTruotPho(new T.CatmullRomCurve3(P),w,.24,120,tilt);g.add(o);W.pho.push(o);
+    }
+  };
+  // bó chính nâng cao, uốn chéo phía sau Bé Dê
+  taoBo([[-19,-2,-9],[-12,.2,-11],[-7,5.4,-14],[-2,8.1,-17],[3,8.5,-18],[8,5.7,-17],[13,.4,-15],[17,-2,-13]],3,2.25,.48);
+  // bó bên trái phía sau, thấy rõ từ góc bên phải
+  taoBo([[-20,-2,8],[-21,.3,4],[-21.5,4.8,-1],[-21,6.3,-6],[-21,4.6,-10],[-21,.2,-14],[-20,-2,-17]],3,2.15,.42);
+  // bó bên phải
+  taoBo([[16,-2,10],[19,.3,6],[20.5,4.3,1],[21,6.1,-4],[22,4.5,-8],[22,.3,-11],[21,-2,-14]],3,2.2,.5);
+  // bó nổi lượn gần thành tô phía sau
+  taoBo([[-9,-2,-23],[-5,.15,-24],[0,.25,-24.5],[5,.18,-23.8],[9,-2,-22]],2,2.35,.3);
+  // bó bên trái gần rìa
+  taoBo([[-16,-2,19],[-18,.2,16],[-17,2.0,13],[-14,-2,14]],1,2.4,.45);
+
+  // sợi riêng phía trước, nổi thấp để không che nhân vật
+  taoBo([[-2,-2,5.0],[-1.5,.08,6.0],[1.5,.12,7.0],[4.0,.10,6.4],[7.5,-2,5.8]],1,2.1,.15);
+  taoBo([[3.5,-2,-11.5],[5.0,.08,-11.2],[7.0,.15,-12.0],[8.2,-2,-15.8]],1,2.25,.35);
+
+  // vài sợi nằm chìm dưới nước lèo, nhìn xuyên qua mặt nước
+  for(let i=0;i<14;i++){
+    const a=i*2.399+.4,r=5+16*rnd(i+70),P=[];
+    for(let j=0;j<=8;j++){
+      const u=j/8-.5,ang=a+u*.65,rr=r+u*5+Math.sin(u*6+i)*1.1;
+      P.push(V(Math.cos(ang)*rr,dayY(Math.min(rr,28))+.10,Math.sin(ang)*rr));
+    }
+    // chỉ giữ sợi nằm chìm hoàn toàn dưới mặt nước
+    if(P.every(p=>p.y<-.25)){const o=taoCauTruotPho(new T.CatmullRomCurve3(P),.65,.07,40);o.castShadow=false;o.renderOrder=0;g.add(o)}
+  }
+
+  // --- BA LÁT THỊT BÒ LỚN VÀ HÀNH LÁ KHỔNG LỒ TRÔI ---
+  const thitTex=tranh(1024,1024,(x,w,h)=>{
+    x.fillStyle='#9c5746';x.fillRect(0,0,w,h);
+    for(let i=0;i<650;i++){
+      const px=rnd(i*3+1)*w,py=rnd(i*5+7)*h;
+      x.strokeStyle=i%3?'rgba(111,53,42,.18)':'rgba(194,119,91,.22)';x.lineWidth=2+rnd(i)*5;
+      x.beginPath();x.moveTo(px,py);x.lineTo(px+35,py-70);x.stroke();
+    }
+    x.fillStyle='rgba(177,103,86,.32)';x.beginPath();x.ellipse(510,520,330,250,-.3,0,V2);x.fill();
+    // vân mỡ trắng kem chạy theo thớ thịt
+    x.lineCap='round';
+    for(let j=0;j<13;j++){
+      x.strokeStyle=j%3?'rgba(239,204,166,.68)':'rgba(250,224,190,.85)';x.lineWidth=j%3?5:11;
+      x.beginPath();let px=80+j*66,py=960;x.moveTo(px,py);
+      for(let k=1;k<=10;k++){px+=18*Math.sin(k*.8+j)+25;py-=90;x.lineTo(px,py)}
+      x.stroke();
+    }
+  });
+  const viTriNoi=[]; // [x,z,bán kính] để tránh váng mỡ chồng lên đồ nổi
+  const mThitBien=new T.MeshStandardMaterial({map:thitTex,color:'#ffffff',roughness:.43,side:T.DoubleSide,envMapIntensity:1.1});
+  const mMoThit=caoSu('#e5c6a4',{roughness:.48,side:T.DoubleSide});
+  for(const[x,z,rx,rz,ry,seed]of[[-1.0,-6.3,3.6,2.35,-.12,1],[-5.8,4.6,3.0,2.05,.48,2],[12.0,-7.0,3.8,2.55,-.6,3]]){
+    const o=nhom(g);o.position.set(x,.12,z);o.rotation.y=ry;
+    const N=18,K=64,P=[],U=[],I=[];
+    const bien=a=>1+.10*Math.sin(a*3+seed)+.065*Math.sin(a*5+seed*2)+.035*Math.cos(a*7-seed);
+    const diem=(r,a)=>{
+      const e=bien(a),px=Math.cos(a)*rx*r*e,pz=Math.sin(a)*rz*r*e;
+      const py=.12*Math.sin(px*1.1+seed)*r+1.15*Math.pow(Math.max(0,-Math.cos(a+.6)*r-.15),2)+.18*Math.pow(r,4);
+      return[px,py,pz];
+    };
+    for(let side=0;side<2;side++)for(let i=0;i<=N;i++)for(let j=0;j<=K;j++){
+      const r=i/N,a=j/K*V2,[px,py,pz]=diem(r,a);
+      P.push(px,py+(side==0?.10:-.10),pz);U.push(.5+px/(rx*2.5),.5+pz/(rz*2.5));
+    }
+    const L=(N+1)*(K+1);
+    for(let side=0;side<2;side++)for(let i=0;i<N;i++)for(let j=0;j<K;j++){
+      const a=side*L+i*(K+1)+j,b=a+K+1;
+      if(side==0)I.push(a,a+1,b,a+1,b+1,b);else I.push(a,b,a+1,a+1,b,b+1);
+    }
+    const geo=new T.BufferGeometry;geo.setAttribute('position',new T.Float32BufferAttribute(P,3));geo.setAttribute('uv',new T.Float32BufferAttribute(U,2));geo.setIndex(I);geo.computeVertexNormals();
+    o.add(M(geo,mThitBien));
+    const EP=[];for(let j=0;j<K;j++)EP.push(V(...diem(1,j/K*V2)));
+    o.add(M(new T.TubeGeometry(new T.CatmullRomCurve3(EP,true),128,.12,8,true),mMoThit));
+    o.gocY=.12;o.k=seed;g.add(o);W.be.push(o);
+  }
+
+  // hành lá cắt khúc: thân rỗng, đầu cắt thấy rõ vòng xanh và lòng trắng
+    const taoHanh=(x,z,dai,r,ry,nghieng=0)=>{
+    const o=nhom(g);o.position.set(x,r*.62,z);o.rotation.set(nghieng,ry,0);
+    const prof=[];
+    const inner=r*.70;
+    prof.push(new T.Vector2(inner,-dai/2),new T.Vector2(r-.06,-dai/2),new T.Vector2(r,-dai/2+.07),new T.Vector2(r*.94,dai/2-.07),new T.Vector2(r*.94-.06,dai/2),new T.Vector2(inner*.94,dai/2),new T.Vector2(inner,-dai/2));
+    const geo=new T.LatheGeometry(prof,40),p=geo.attributes.position,col=[];
+    for(let i=0;i<p.count;i++){
+      const y=p.getY(i),rr=Math.hypot(p.getX(i),p.getZ(i)),u=(y/dai+.5);
+      const ngoai=new T.Color('#e9edc4').lerp(new T.Color('#3f9b38'),cl(.25+u*.95));
+      if(Math.abs(Math.abs(y)-dai/2)<.002)ngoai.set(u>.3?'#c9e6a0':'#f5f3d8');
+      else if(rr<r*.82)ngoai.set('#b5d88b');
+      col.push(ngoai.r,ngoai.g,ngoai.b);
+    }
+    geo.setAttribute('color',new T.Float32BufferAttribute(col,3));
+    // UV chỉ lấy sắc trung gian; màu đỉnh quyết định dải xanh
+    const uv=geo.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,.40,uv.getY(i));
+    const mesh=M(geo,hanhMat,[0,0,0],[0,0,-PI/2]);o.add(mesh);
+    o.gocY=r*.62;o.k=x*.7+z;g.add(o);W.be.push(o);return o;
+  };
+  const hanhMat=new T.MeshStandardMaterial({vertexColors:true,roughness:.32,side:T.DoubleSide,envMapIntensity:1.1});
+  taoHanh(6.3,-7.0,4.6,.92,-.38,.08);
+  taoHanh(-10.0,-1.8,4.2,.80,1.25,-.06);
+  taoHanh(-12.5,1.0,5.8,1.05,-1.2,.05);
+  taoHanh(7.8,-17.0,5.2,1.0,.55,0);
+  taoHanh(10.8,8.6,3.8,.80,-.8,.1);
+  // khoanh hành ngắn dựng nghiêng, nhìn thẳng thấy lỗ rỗng
+  taoHanh(-7.8,-9.8,1.25,1.05,-.65,0);
+  taoHanh(-3.0,-16.8,1.3,1.15,-.4,0);
+
+  viTriNoi.push([0,0,3.4],[-14.5,5.5,2.5],[11.2,0,2.5],[-9.5,8.5,2.3],[4.8,11.2,2.3],[1.0,14.5,2.6],[-1,-6.3,4],[-5.8,4.6,3.4],[12,-7,4.2],[6.3,-7.0,2.5],[-10.0,-1.8,2.5],[-12.5,1,3],[7.8,-17,2.8],[10.8,8.6,2],[-7.8,-9.8,1.4],[-3,-16.8,1.5]);
 
   // --- LÁT CHANH LÀM ĐẢO (ĐẶT RÕ TRONG TẦM MẮT CẢ 4 GÓC, NGHIÊNG NHẸ KHOE MÚI CHANH) ---
   const chanhTopTex=tranh(512,512,(x,w,h)=>{
@@ -618,20 +860,21 @@ export function taoBienPho(m){
   const mChanhTop=new T.MeshStandardMaterial({map:chanhTopTex,roughness:.16,envMapIntensity:1.8});
   const mChanhVo=caoSu('#2b7d2e',{roughness:.52});
   W.dao=[];
-  for(const[x,z,r,h,rx,rz]of[[-5.6,-3.8,2.6,.68,.16,-.10],[5.9,-5.4,2.8,.74,.14,.10],[-5.0,4.8,2.1,.58,.12,.08],[10.4,2.8,2.6,.68,.10,.06],[-10.8,-12.5,3.8,.88,.12,-.08]]){
+  for(const[x,z,r,h,rx,rz]of[[-6.3,-3.7,1.8,.62,.10,-.08],[6.7,-1.0,2.2,.64,.08,.08],[-4.6,10.0,1.9,.55,.10,.06],[15.0,-20.5,2.0,.64,.06,.06],[-8.5,-20.0,2.6,.82,.10,-.06],[-12.5,18.5,2.0,.65,.05,.05]]){
     const d=nhom(g);d.position.set(x,.20,z);d.rotation.set(rx,rnd(x+z)*V2,rz);
-    d.add(M(new T.CylinderGeometry(r,r*.96,h,40,1,true),mChanhVo));
-    d.add(M(new T.CircleGeometry(r,40),mChanhTop,[0,h/2,0],[-PI/2,0,0]));
-    d.add(M(new T.TorusGeometry(r*.98,.06,10,40),mChanhVo,[0,h/2-.02,0],[PI/2,0,0]));
-    d.gocY=.20;d.k=x*.3;W.dao.push(d);
+    d.add(M(new T.CylinderGeometry(r,r*.96,h,48,1,true),mChanhVo));
+    d.add(M(new T.CircleGeometry(r,48),mChanhTop,[0,h/2,0],[-PI/2,0,0]));
+    d.add(M(new T.TorusGeometry(r*.98,.06,10,48),mChanhVo,[0,h/2-.02,0],[PI/2,0,0]));
+    d.gocY=.20;d.k=x*.3;W.dao.push(d);viTriNoi.push([x,z,r+.15]);
   }
 
-  // Hoa hồi nổi
+  // Hoa hồi nổi gần bờ
   const mHoi=go('#5c2b16',{roughness:.55});
-  for(const[hx,hz,s]of[[-3.8,-12.2,1.25],[6.8,-13.8,1.15]]){
+  for(const[hx,hz,s]of[[3.8, -10.0,1.0],[22.5,-3,1.1]]){
     const hh=nhom(g);hh.position.set(hx,.14,hz);hh.scale.setScalar(s);
     for(let k=0;k<8;k++){const a=k/8*V2;hh.add(M(new T.SphereGeometry(.42,10,8),mHoi,[Math.cos(a)*.55,.06,Math.sin(a)*.55],[0,-a,0],[1.45,.42,.52]))}
     hh.add(M(new T.CylinderGeometry(.32,.36,.28,12),mHoi,[0,.08,0]));
+    viTriNoi.push([hx,hz,1.3]);
   }
 
   // --- VÁNG MỠ TRÒN LẤP LÁNH TRONG BÓNG ---
@@ -653,7 +896,8 @@ export function taoBienPho(m){
     const a=i*2.39996,rr=2.5+Math.pow(i/110,.72)*26;
     const x=Math.cos(a)*rr,z=Math.sin(a)*rr;
     if(Math.hypot(x,z)<3.0)continue;
-    const sz=.22+.92*Math.pow(rnd(i*7+2),1.5);
+    if(viTriNoi.some(([a,b,r])=>Math.hypot(x-a,z-b)<r+.65))continue;
+    const sz=.15+.58*Math.pow(rnd(i*7+2),1.5);
     dsVang.push({p:[x,.035+(i%3)*.004,z],s:[sz,1,sz*(.92+.16*rnd(i))]});
     if(sz>.72&&i%2==0)tan(g,[x,.09,z],sz*2.4,'#fffbe0',.45);
   }
@@ -879,7 +1123,7 @@ export function taoTrangVo(m){
     th.add(M(new T.ConeGeometry(1.15,1.35,4),giayBia,[0,.82,0],[0,PI/4,0],[1,1,.55]));
     th.add(M(new T.CylinderGeometry(1.75,1.15,.65,4),giay('#d8eefc',{roughness:.88}),[0,.325,0],[0,PI/4,0],[1,1,.52]));
   }
-  W.mayBay=nhom(g);W.mayBay.position.set(-4.0,4.5,3.5);W.mayBay.rotation.set(.15,.72,-.18);
+  W.mayBay=nhom(g);W.mayBay.position.set(0.6,6.3,-0.5);W.mayBay.rotation.set(.15,.72,-.18);
   {
     const shC=new T.Shape;shC.moveTo(0,1.4);shC.lineTo(.95,-1.1);shC.lineTo(0,-.65);shC.lineTo(-.95,-1.1);shC.closePath();
     const gC=new T.ExtrudeGeometry(shC,{depth:.04,bevelEnabled:false});gC.rotateX(-PI/2);W.mayBay.add(M(gC,giayBia));
@@ -890,7 +1134,7 @@ export function taoTrangVo(m){
   W.dat=(b)=>{
     W.matTroi.rotation.z=.06*Math.sin(b*PI*.6);
     for(const o of W.may)o.position.y=o.gocY+.16*Math.sin(b*PI*.5+o.k);
-    W.mayBay.position.y=4.5+.22*Math.sin(b*PI*.8);W.mayBay.rotation.z=-.18+.06*Math.sin(b*PI*.8);
+    W.mayBay.position.y=6.3+.22*Math.sin(b*PI*.8);W.mayBay.rotation.z=-.18+.06*Math.sin(b*PI*.8);
   };
   return W;
 }
