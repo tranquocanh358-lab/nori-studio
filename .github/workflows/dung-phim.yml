@@ -1,6 +1,7 @@
 name: Dựng phim Bé Dê
 # Sửa marketing/video-3d/src/dung-phim.json rồi đẩy nhánh lên là 20 máy GitHub chia nhau dựng. Phim ra nhánh dung-tam/<dự án>.
 # Có máy hỏng: thêm "bu":"72-144,432-504" và "tu_luot":<số lượt cũ> vào file json để chỉ dựng đoạn thiếu rồi ghép với lượt cũ. Dựng phim mới thì bỏ hai mục đó.
+# Thêm "loai":"mac","may":4 để dựng bằng máy Mac có card đồ họa (tối đa 5 máy). Một phim chỉ dùng MỘT loại máy, kể cả lúc dựng bù: màu hai loại lệch nhẹ, trộn khung là chớp.
 # Dựa trên ý của Nori (nhánh grok/render-mo-v2).
 on:
   push:
@@ -21,7 +22,7 @@ jobs:
           echo "may=$(jq -c '[range(.may)]' dung-phim.json)" >> "$GITHUB_OUTPUT"
   khung:
     needs: chia
-    runs-on: ubuntu-24.04
+    runs-on: ${{ fromJson(needs.chia.outputs.viec).loai == 'mac' && 'macos-latest' || 'ubuntu-24.04' }}
     timeout-minutes: 180
     strategy: {fail-fast: false, matrix: {i: "${{ fromJson(needs.chia.outputs.may) }}"}}
     env:
@@ -31,6 +32,7 @@ jobs:
       I: ${{ matrix.i }}
       BU: ${{ fromJson(needs.chia.outputs.viec).bu }}
       NODE_PATH: /tmp/nm/node_modules
+      LOAI: ${{ fromJson(needs.chia.outputs.viec).loai }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,12 +40,13 @@ jobs:
       - name: Cài
         run: |
           mkdir -p /tmp/nm phong && npm i --silent --prefix /tmp/nm three@0.170.0 @dimforge/rapier3d-compat@0.21.0 esbuild@0.28.2 playwright@1.56.1
-          /tmp/nm/node_modules/.bin/playwright install --with-deps --only-shell chromium
+          if [ "$LOAI" = mac ]; then /tmp/nm/node_modules/.bin/playwright install chromium; else /tmp/nm/node_modules/.bin/playwright install --with-deps --only-shell chromium; fi
           curl -fsSL --retry 4 https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf -o phong/dela.ttf
       - name: Dựng
         run: |
           sh goi.sh "$DA" /tmp/nm
-          CHIA="$I/$MAY" VAR="$DA" TAB=4 node dung.js /tmp/k 0 "$K"
+          if [ "$LOAI" = mac ]; then export CARD=metal T=2; else T=4; fi
+          CHIA="$I/$MAY" VAR="$DA" TAB=$T node dung.js /tmp/k 0 "$K"
           if [ "$I" = 0 ]; then VAR="$DA" NHO=1 TAB=1 node dung.js /tmp/k --e; fi
       - uses: actions/upload-artifact@v4
         if: always()
