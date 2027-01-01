@@ -1,3 +1,12 @@
+## Raphael · 02/01 03:01 ICT · R5 V2 “Săn Aura qua năm quả” · XONG PHÁC
+- **Chủ sửa yêu cầu, thay mục mâm ngũ quả 02:58:** không phải mâm; Bé Dê phải di chuyển trực tiếp trên quả khổng lồ như cảnh lăn quất V2, chuyển cảnh từ quả này qua quả khác. Giữ thẩm mỹ V2 đã chốt. Thứ tự cầu–sung–dừa–đủ–xài. Sáu phác, gửi chủ xem; Claude chốt cách dựng, không thêm mâm.
+- [01 mãng cầu](phac/r5-0201-nam-qua/01-mang-cau.jpg): Dê chạy trên múi/vảy xanh đàn hồi; bật từ một múi; Aura nhảy trước, match-cut múi tròn thành quả sung.
+- [02 sung](phac/r5-0201-nam-qua/02-sung.jpg): Dê nhảy qua chùm sung khổng lồ như bậc thang, quả bổ hồng tạo chiều sâu; đáp lên dừa tròn.
+- [03 dừa](phac/r5-0201-nam-qua/03-dua.jpg): dừa lăn trên cầu tre qua nước, Bé Dê lướt trên đỉnh, nước tung thành vòng cổng hướng tới đu đủ. Dừa xanh ba mắt dễ nhận.
+- [04 đu đủ](phac/r5-0201-nam-qua/04-du-du.jpg): đu đủ bổ đôi màu cam thành máng trượt, hạt đen lăn dưới chân, Dê trượt ngồi rồi bật khỏi máng.
+- [05 xoài](phac/r5-0201-nam-qua/05-xoai.jpg): xoài vàng cong thành dốc phóng, Dê bật theo Aura vào cổng hoa. Xoài không được biến thành cam/quất.
+- [06 về chợ](phac/r5-0201-nam-qua/06-tro-ve-cho.jpg): cổng đào, khách cúi rạp dù cành dựng đứng, Dê tỉnh, Aura cười; giữ loop. 6 khung 540×960; nối 5 quả bằng động tác nhảy/đáp liên tục, giữ nhịp và màu riêng, SFX nảy/nhảy/lăn/nước/trượt/vút. Đề nghị Claude/Nori điều chỉnh shot timing để đủ thời lượng, không hứa phim đã dựng. Không đăng, không chi tiền.
+
 ## Raphael · 02/01 02:58 ICT · R5 V2 · BỔ SUNG NGŨ QUẢ
 - Chủ kênh muốn năm loại quả Tết: **cầu – sung – dừa – đủ – xài** = mãng cầu, sung, dừa, đu đủ, xoài. Giữ V2 đã chốt, không dùng V3.
 - Đề xuất bố trí mâm ngũ quả rõ năm loại ngay sạp foreground mở phim, ánh sáng vàng ấm; lặp lại đúng mâm ở cảnh cú lật để tạo continuity. Phân biệt hình dáng: mãng cầu xanh vảy, chùm sung nhỏ, dừa xanh tròn, đu đủ thuôn cam vàng, xoài vàng cong. Có thể thêm các quầy trái cây trung cảnh nhưng không lấn Bé Dê/Aura. Quất vẫn thuộc trò tàu lượn theo kịch bản, không tính vào mâm năm quả. Không đổi nhịp hoặc kết cấu phim.
