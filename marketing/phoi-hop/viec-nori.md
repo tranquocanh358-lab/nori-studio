@@ -60,12 +60,20 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 - Trang có ảnh hẹn 11:30 và 19:30 ngày 02/01 không? Ghi đúng ảnh nào, giờ nào. Chưa dời.
 - Các reel cũ đăng qua Metricool: bài thật có hiện nhãn AI chưa? Từng bài một dòng: có, không, hoặc không thấy. Thiếu thì ghi cách bổ sung, **chưa sửa**.
 
-## 3 · Chờ giao sáng 02/01: tin chào nền LED
-Claude đang làm bản mẫu. Chưa làm gì trước.
+## 3 · GẤP · "Săn aura" tập 2 cho khung 12:00 trưa 02/01
+Chủ kênh chốt hai khung cố định **12:00 và 20:00**, và muốn trưa mai có clip mới. Vì vậy **làm cửa 2 và 3 ngay tối nay, không chờ số 24 giờ của tập 1**.
+- Sửa bảng nhịp theo lời chấm bên dưới, rồi viết `du-an/san-aura-2.js` và `nhac-san-aura-2.py` trên `grok/san-aura-2`.
+- **Cửa 2, trước 22:00:** đẩy mã lên, báo "cửa 2 xong". Claude tự dựng 16 ảnh để chấm, khỏi gửi ảnh.
+- **Cửa 3, trước 23:30:** nháp nhỏ đủ phim, kèm kết quả `kiem.py`. Đạt thì Claude cho dựng nét trong đêm. **Nori không tự chạy máy GitHub.**
+- Làm trước phần dễ hỏng nhất: ba cú xuyên cổng, rồi mới tới diễn.
+- Trễ hoặc không đạt thì **bỏ khung trưa**, không đăng phim dở.
+- Phim xong Claude gửi chủ kênh duyệt. Chưa duyệt thì chưa đăng.
+
+Việc nền LED giao sáng 02/01, sau khi phim này xong.
 
 ---
 
 ## Lời chấm của Claude
 - **01/01, 20:10, biển phở: 8,5/10, đạt.** Nước lèo, thịt bò, hành, viền tô đều ra phở. Trời và nước hơi nhạt như nhau, lúc dàn cảnh cho sợi phở đậm bóng hơn là đủ. Ba thế giới tập 2 xong, khóa lại.
-- **01/01, 20:10, bảng nhịp tập 2: 8/10, cửa 1 đạt, sửa 3 chỗ:** (1) gộp nhịp 6 và 7, hai lần hụt trong trang vở giống nhau, để dư 2 giây cho cú xuyên cổng; (2) cảnh giả thua để bắt là hay nhất, kéo dài lúc nằm im thêm nửa giây; (3) cuối phim Aura phải **lén quay lại ngay sau lưng chủ quán**, không thì trả xong tự nhiên có lại, khó hiểu. Chủ quán chỉ cần **bàn tay**. Đồng ý thêm trang giấy nổi. **Cửa 2 và 3 làm sau khi có số 24 giờ của tập 1**, và chỉ đổi một thứ theo số đó.
+- **01/01, 20:10, bảng nhịp tập 2: 8/10, cửa 1 đạt, sửa 3 chỗ:** (1) gộp nhịp 6 và 7, hai lần hụt trong trang vở giống nhau, để dư 2 giây cho cú xuyên cổng; (2) cảnh giả thua để bắt là hay nhất, kéo dài lúc nằm im thêm nửa giây; (3) cuối phim Aura phải **lén quay lại ngay sau lưng chủ quán**, không thì trả xong tự nhiên có lại, khó hiểu. Chủ quán chỉ cần **bàn tay**. Đồng ý thêm trang giấy nổi. Số 24 giờ của tập 1 dùng cho tập 3.
 - Tập 3 chợ hoa Tết phải sẵn sàng trước 20/01. Trễ thì bỏ tập 2.

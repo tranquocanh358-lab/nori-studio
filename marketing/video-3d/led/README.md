@@ -10,6 +10,9 @@ Phim nền ngang 1920×1080, 30 khung/giây, 12 giây, nối vòng, không tiế
 | `logo-mau-abc.png` | Logo giả tự vẽ, dùng cho bản thử |
 
 ## Làm một đơn (đứng trong `marketing/video-3d/src`)
+**Cách nhanh, một lệnh:** `bash don-led.sh "CÔNG TY ..." logo.png /thư-mục-ngoài-kho` ra bản xem thử, bản chính, ảnh và kết quả kiểm. Không có logo thì gõ `-`.
+
+Từng bước:
 ```
 python3 ghep-led.py --ten "CÔNG TY ..." --logo logo.png --mau --ra xem-thu.mp4   # gửi khách xem
 python3 ghep-led.py --ten "CÔNG TY ..." --logo logo.png --ra ban-chinh.mp4       # bản giao
