@@ -1,7 +1,9 @@
 name: Dựng phim Bé Dê
-# Sửa marketing/video-3d/src/dung-phim.json rồi đẩy nhánh lên là 20 máy GitHub chia nhau dựng. Phim ra nhánh dung-tam/<dự án>.
-# Có máy hỏng: thêm "bu":"72-144,432-504" và "tu_luot":<số lượt cũ> vào file json để chỉ dựng đoạn thiếu rồi ghép với lượt cũ. Dựng phim mới thì bỏ hai mục đó.
-# Thêm "loai":"mac","may":4 để dựng bằng máy Mac có card đồ họa (tối đa 5 máy). Một phim chỉ dùng MỘT loại máy, kể cả lúc dựng bù: màu hai loại lệch nhẹ, trộn khung là chớp.
+# Sửa marketing/video-3d/src/dung-phim.json rồi đẩy nhánh lên là các máy GitHub chia nhau dựng. Phim ra nhánh dung-tam/<dự án> (có kiem.txt).
+# Máy nào vào trước làm trước: giành từng đoạn 30 khung, máy vào trễ thấy hết việc thì tự nghỉ. Máy ghép chuẩn bị sẵn từ đầu và ghép ngay khi đủ khung, KHÔNG chờ máy còn xếp hàng.
+# Nên xem phim đã ra chưa ở nhánh dung-tam/<dự án>, đừng chờ cả lượt báo xong.
+# Thiếu khung: thêm "bu":"72-144,432-504" và "tu_luot":<số lượt cũ> vào file json để chỉ dựng đoạn thiếu rồi ghép với lượt cũ. Dựng phim mới thì bỏ hai mục đó.
+# "loai":"mac","may":5 dựng bằng máy Mac có card đồ họa (GitHub cho tối đa 5 máy). Một phim chỉ dùng MỘT loại máy: màu Mac và máy thường lệch nhẹ, trộn khung là chớp. Hai đời máy Mac thì ra hình giống nhau (đã đo), trộn được.
 # Dựa trên ý của Nori (nhánh grok/render-mo-v2).
 on:
   push:
@@ -16,53 +18,84 @@ jobs:
     outputs: {viec: "${{ steps.a.outputs.viec }}", may: "${{ steps.a.outputs.may }}"}
     steps:
       - uses: actions/checkout@v4
+        with: {sparse-checkout: /marketing/video-3d/src/, sparse-checkout-cone-mode: false, filter: "blob:none"}
       - id: a
         run: |
           echo "viec=$(jq -c . dung-phim.json)" >> "$GITHUB_OUTPUT"
-          echo "may=$(jq -c '[range(.may)]' dung-phim.json)" >> "$GITHUB_OUTPUT"
+          echo "may=$(jq -c '. as $v|[range(.may)|{i:.,os:(if $v.loai=="mac" then (if .%2==0 then "macos-15" else "macos-26" end) else "ubuntu-24.04" end)}]' dung-phim.json)" >> "$GITHUB_OUTPUT"
   khung:
     needs: chia
-    runs-on: ${{ fromJson(needs.chia.outputs.viec).loai == 'mac' && 'macos-latest' || 'ubuntu-24.04' }}
+    runs-on: ${{ matrix.m.os }}
+    permissions: {contents: write}
     timeout-minutes: 180
-    strategy: {fail-fast: false, matrix: {i: "${{ fromJson(needs.chia.outputs.may) }}"}}
+    strategy: {fail-fast: false, matrix: {m: "${{ fromJson(needs.chia.outputs.may) }}"}}
     env:
       DA: ${{ fromJson(needs.chia.outputs.viec).du_an }}
       K: ${{ fromJson(needs.chia.outputs.viec).khung }}
-      MAY: ${{ fromJson(needs.chia.outputs.viec).may }}
-      I: ${{ matrix.i }}
+      MAY: ${{ matrix.m.i }}/${{ fromJson(needs.chia.outputs.viec).may }}
       BU: ${{ fromJson(needs.chia.outputs.viec).bu }}
       NODE_PATH: /tmp/nm/node_modules
       LOAI: ${{ fromJson(needs.chia.outputs.viec).loai }}
+      NHAN: ${{ github.run_id }}-${{ github.run_attempt }}
+      T_KHOA: ${{ github.token }}
     steps:
+      - name: Còn việc không
+        id: con
+        working-directory: /
+        run: |
+          n=$(curl -fsS -H "authorization: Bearer $T_KHOA" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/git/matching-refs/khoa/$NHAN/?per_page=100" | grep -c '"ref"' || true)
+          if [ -z "$BU" ] && [ "${n:-0}" -ge $(( (K+29)/30 )) ]; then echo "hết việc, nghỉ"; else echo "viec=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
+        if: steps.con.outputs.viec
+        with: {sparse-checkout: /marketing/video-3d/src/, sparse-checkout-cone-mode: false, filter: "blob:none"}
       - uses: actions/setup-node@v4
+        if: steps.con.outputs.viec
         with: {node-version: 22}
       - name: Cài
+        if: steps.con.outputs.viec
         run: |
-          mkdir -p /tmp/nm phong && npm i --silent --prefix /tmp/nm three@0.170.0 @dimforge/rapier3d-compat@0.21.0 esbuild@0.28.2 playwright@1.56.1
-          if [ "$LOAI" = mac ]; then /tmp/nm/node_modules/.bin/playwright install chromium; else /tmp/nm/node_modules/.bin/playwright install --with-deps --only-shell chromium; fi
-          curl -fsSL --retry 4 https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf -o phong/dela.ttf
+          mkdir -p /tmp/nm phong
+          curl -fsSL --retry 4 https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf -o phong/dela.ttf &
+          npm i --silent --no-audit --no-fund --prefix /tmp/nm three@0.170.0 @dimforge/rapier3d-compat@0.21.0 esbuild@0.28.2 playwright@1.56.1
+          if [ "$LOAI" = mac ]; then /tmp/nm/node_modules/.bin/playwright install --no-shell chromium; else /tmp/nm/node_modules/.bin/playwright install --with-deps --only-shell chromium; fi
+          wait; [ -s phong/dela.ttf ]
       - name: Dựng
+        id: d
+        if: steps.con.outputs.viec
         run: |
           sh goi.sh "$DA" /tmp/nm
-          if [ "$LOAI" = mac ]; then export CARD=metal T=2; else T=4; fi
-          CHIA="$I/$MAY" VAR="$DA" TAB=$T node dung.js /tmp/k 0 "$K"
-          if [ "$I" = 0 ]; then VAR="$DA" NHO=1 TAB=1 node dung.js /tmp/k --e; fi
+          if [ "$LOAI" = mac ]; then export CARD=metal T=1; else T=4; fi
+          r=0; VAR="$DA" TAB=$T node dung.js /tmp/k 0 "$K" || r=$?
+          echo "n=$(ls /tmp/k | grep -c '^[0-9]*\.jpg$' || true)" >> "$GITHUB_OUTPUT"; exit $r
       - uses: actions/upload-artifact@v4
-        if: always()
-        with: {name: "k-${{ matrix.i }}", path: /tmp/k, retention-days: 3, compression-level: 0}
+        if: always() && steps.d.outputs.n > 0
+        with: {name: "k-${{ matrix.m.i }}-${{ steps.d.outputs.n }}", path: /tmp/k, retention-days: 3, compression-level: 0}
   ghep:
-    needs: [chia, khung]
+    needs: chia
     runs-on: ubuntu-24.04
     permissions: {contents: write, actions: read}
-    timeout-minutes: 25
+    timeout-minutes: 200
     env:
       DA: ${{ fromJson(needs.chia.outputs.viec).du_an }}
       K: ${{ fromJson(needs.chia.outputs.viec).khung }}
       NHAC: ${{ fromJson(needs.chia.outputs.viec).nhac }}
+      BU: ${{ fromJson(needs.chia.outputs.viec).bu }}
+      NHAN: ${{ github.run_id }}-${{ github.run_attempt }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with: {sparse-checkout: /marketing/video-3d/src/, sparse-checkout-cone-mode: false, filter: "blob:none"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q --break-system-packages numpy scipy pillow opencv-python-headless
+      - name: Chờ đủ khung
+        run: |
+          can=$(python3 -c "import os;b=os.environ.get('BU');k=int(os.environ['K']);print(sum(min(k,int(x.split('-')[1]))-int(x.split('-')[0]) for x in b.split(',')) if b else k)")
+          for v in $(seq 2200); do
+            co=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" -q '[.artifacts[].name|select(startswith("k-"))|split("-")[2]|tonumber]|add//0' || echo 0)
+            [ "$co" -ge "$can" ] && echo "đủ $co khung" && exit 0
+            con=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs?per_page=100" -q '[.jobs[]|select(.name|startswith("khung"))|select(.status!="completed")]|length' || echo 1)
+            if [ "$con" = 0 ]; then xong=$((${xong:-0}+1)); [ $xong -ge 3 ] && echo "mọi máy đã nghỉ mà mới có $co trên $can khung" && exit 1; fi
+            sleep 5
+          done; exit 1
       - uses: actions/download-artifact@v4
         with: {path: /tmp/k, pattern: k-*, merge-multiple: true}
       - if: fromJson(needs.chia.outputs.viec).tu_luot
@@ -73,6 +106,10 @@ jobs:
           [ "$(ls /tmp/k/*.jpg | wc -l)" = "$K" ]
           sh ghep.sh "$DA" /tmp/k /tmp/k "$NHAC"
           mkdir /tmp/ra && (bash kiem-het.sh "$PWD/../$DA.mp4" "$K" || true) | tee /tmp/ra/kiem.txt
-          mv "../$DA.mp4" /tmp/ra/ && cd /tmp/ra && git init -q && git add . && git -c user.name=may-dung -c user.email=may-dung@users.noreply.github.com commit -qm "Phim $DA, dựng tự động từ ${GITHUB_SHA::7}"
+          mv "../$DA.mp4" /tmp/ra/ && cd /tmp/ra && git init -q && git add . && git -c user.name=may-dung -c user.email=may-dung@users.noreply.github.com commit -qm "Phim $DA, lượt $GITHUB_RUN_ID, dựng tự động từ ${GITHUB_SHA::7}"
           git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY" HEAD:"refs/heads/dung-tam/$DA"
         env: {T: "${{ github.token }}"}
+      - name: Dọn mốc chia việc của lượt này
+        if: always()
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/git/matching-refs/khoa/$NHAN/?per_page=100" -q '.[].ref' | sed 's|^refs/||' | xargs -P 6 -I{} gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/{}" --silent || true

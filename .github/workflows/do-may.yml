@@ -13,6 +13,7 @@ jobs:
     outputs: {viec: "${{ steps.a.outputs.viec }}"}
     steps:
       - uses: actions/checkout@v4
+        with: {sparse-checkout: /marketing/video-3d/src/, sparse-checkout-cone-mode: false, filter: "blob:none"}
       - id: a
         run: echo "viec=$(jq -c . dung-phim.json >/dev/null; jq -c . do-may.json)" >> "$GITHUB_OUTPUT"
   do:
@@ -23,6 +24,7 @@ jobs:
     env: {DA: "${{ fromJson(needs.chia.outputs.viec).du_an }}", NODE_PATH: /tmp/nm/node_modules}
     steps:
       - uses: actions/checkout@v4
+        with: {sparse-checkout: /marketing/video-3d/src/, sparse-checkout-cone-mode: false, filter: "blob:none"}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - name: Cài
