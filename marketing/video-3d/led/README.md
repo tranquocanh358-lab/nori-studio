@@ -58,6 +58,7 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 
 ## Đoạn mở đầu và nhạc (chủ kênh yêu cầu 02/01)
 - Mở đầu 7,2 giây, dùng chung cho mọi mẫu: 2027 bay vào đá văng 2026, rồi cầm dây kéo từ từ tấm chào mừng vào. Cảnh ở `src/du-an/led-mo.js`, khách mới **không phải dựng lại**, chỉ ghép.
-- Ghép: trong `src/`, `python3 ghep-mo.py --mo <thư mục khung> --lap <bản ghep-genz đã có tên> --vong 4 --nhac <nhạc> --ra <ngoài kho>/day-du.mp4`. `--vong 0` chỉ ra đoạn mở.
+- Đoạn mở đã dựng nằm ở `led/mo-dau-2027.mp4` (hàng bán nên không đưa lên kho công khai; mất thì dựng lại: `VAR=led-mo TAB=4 PHU=20 node dung-led.js <thư mục> 0 216`).
+- Ghép: trong `src/`, `python3 ghep-mo.py --mo ../led/mo-dau-2027.mp4 --lap <bản ghep-genz đã có tên> --vong 4 --nhac <nhạc> --ra <ngoài kho>/day-du.mp4`. `--vong 0` chỉ ra đoạn mở.
 - Nhạc: `python3 nhac-tet.py mo.wav` (có đoạn mở) và `--lap lap.wav` (48 giây, nối vòng). Trống lân, chập chõa, pháo, đàn tranh, sáo, **giai điệu tự soạn**. Không dùng bài Tết có sẵn khi chưa mua quyền.
 - Giao khách 3 file: đoạn mở chạy một lần, phim lặp, bản đầy đủ có nhạc.
