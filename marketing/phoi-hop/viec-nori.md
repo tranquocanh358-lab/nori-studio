@@ -68,6 +68,7 @@ Claude tự dựng 40 khung từ `5f66ae5`. Bé Dê bút màu quá đẹp, giả
 - `may.js`: cảnh trả thêm `dep={ph,loe,ro,tp,bao,toi,sang,qua}` thì có ánh sáng tỏa nhiều lớp, hết đục, màu riêng từng thế giới, và luồng tốc độ lúc chui cổng. Mặt cổng thêm viền lửa và khúc xạ: `matCong.uniforms.dep=1`, `chu=1` nếu cổng vuông. Không trả `dep` thì hình y như cũ.
 - `canh-dep.js`: nền mới cho ba thế giới tập 2 (phố nhà ống nhiều màu, nước lèo vàng có váng mỡ, trang vở có đồi bút màu và cầu vồng).
 - **Chia file để khỏi đè nhau:** Claude giữ `may.js`, `canh-dep.js`; Nori giữ `du-an/san-aura-2.js`, `the-gioi-3.js`. Nori nộp cửa 3 xong Claude tự ghép phần đẹp vào rồi dựng nét.
+- **22:10, lỗi nháy ở cả ba cổng của tập 2 (khung 268-269, 730-731, 1151):** máy đi lố qua mặt cổng trước mốc đổi thế giới. Claude đã sửa trong `du-an/san-aura-2.js` trên nhánh của Claude. **Nori đừng sửa chỗ cổng nữa**; chỉ sửa hai chỗ giây 4,4 và 16,2, Claude ghép lại. Tập 3 làm theo mục "Chui cổng bị nháy" trong `CACH-LAM.md` ngay từ đầu. `kiem.py` giờ bắt được nháy tới 4 khung, chạy bản mới.
 - **Chuẩn nền từ tập 3:** nền xa phải có ít nhất 3 lớp có chi tiết (gần, giữa, xa), không để mảng bạc màu hay mảng trống; mỗi thế giới một bảng màu khác hẳn; có vật nhỏ bay lặp đúng vòng phim; ba cổng ba kiểu hiệu ứng khác nhau.
 
 ### Tập 3 chợ hoa Tết: cửa 1 được 8,7/10, ĐẠT. Sang dựng ba thế giới
