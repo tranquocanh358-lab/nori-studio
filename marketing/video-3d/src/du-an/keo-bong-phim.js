@@ -230,7 +230,7 @@ const NH='float h3(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.
    return{...may0,vi:[k.x+p,k.y+q,k.z],nhin:[k.nx+p,k.ny+q,0],fov:k.f,nang:{huong:[-6,10,8],mem:.10,dich:[0,3,0]},aomau:'#b0527c',dep:dep(.05)}}
   if(c==1){
    const k=C_2(u),l=L2(u),j=J2(u),p=song(D2(u),t,[.45,1.95,4.0,4.95]);d.root.scale.setScalar(1);d.root.position.set(-1.12,.05,-.05);d.dat(p);d.root.updateMatrixWorld(true);
-   const B0=d.dau.localToWorld(MIENG.clone()),L=[[l.a,[[.14,-.06,.60],[.32,.04,1.35],[.44,.16+.16*l.va,1.85],[.58,.30+.34*l.va,1.95]]],[l.b,[[.26,.08,.50],[.52,.30+.1*l.vb,.82],[.72,.50+.22*l.vb,.98],[.80,.66+.46*l.vb,.92]]],[l.c,[[.42,.16,1.10],[.90,.34+.06*l.vc,1.98],[1.38,.26+.20*l.vc,2.36],[1.66,.12+.52*l.vc,2.34]]]].sort((a,b)=>b[0]-a[0])[0];
+   const B0=d.dau.localToWorld(MIENG.clone()),L=[[l.a,[[.14,-.06,.60],[.32,.04,1.35],[.44,.16+.16*l.va,1.85],[.58,.30+.34*l.va,1.95]]],[l.b,[[.26,.08,.50],[.52,.30+.1*l.vb,.82],[.72,.50+.22*l.vb,.98],[.80,.66+.46*l.vb,.92]]],[l.c,[[.36,.10,1.55],[.84,.30+.06*l.vc,2.62],[1.34,.30+.20*l.vc,2.72],[1.64,.16+.52*l.vc,2.44]]]].sort((a,b)=>b[0]-a[0])[0];
    LD.dat([B0,...L[1].map(a=>V(-.30+a[0],2.56+a[1],1.15+a[2]))],L[0],[-.25,.55,1],.8);
    const dd=em((u-5.5)/1.2),[a,b]=rung(u,.10*dd,2.6);TO.position.set(a*.5,1.5+Math.max(0,b)*.5,0);TO.scale.set(1-j.y*.35,1+j.y,1-j.y*.35);TO.rotation.z=j.r*.5;TO.children.forEach(o=>{if(o.y1===undefined){o.y1=1;o.position.y-=1.5}});
    const w=Math.max(0,u-5.05);NAU.position.set(1.62+2.6*w,.78+9.2*w-4.2*w*w,2.72);NAU.rotation.set(.04,-.16-.25*em((u-3.4)/.3)*(u<5?1:0),-.05-1.6*w);NAU.visible=w<1.2;NON_.position.y=.80+j.n;NON_.rotation.z=j.nr;au.dat(t*2,AURA2(u));
