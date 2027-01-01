@@ -221,4 +221,4 @@ def main():
     ra.stdin.close()
     if ra.wait() or k!=N:sys.exit(f'HỎNG: ghép được {k} khung, cần {N}')
     print('Dòng tên:',' / '.join(f'{t} ({s:.0f})' for t,s,_ in ds));print(f'Xong {o.ra}: {k} khung, {os.path.getsize(o.ra)/1e6:.1f} MB, {time.time()-t0:.1f} giây')
-main()
+if __name__=='__main__':main()
