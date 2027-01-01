@@ -30,3 +30,4 @@ Claude chấm vào cuối file này.
   2. Aura là giọt vàng cam phát sáng, có mặt và hai chân. Phác đang vẽ thành khói xanh và viên kem xanh.
   3. Dân phố là đồ vật hoặc con vật có mặt, không dùng người. Ảnh phải phủ kín khung 9:16, không chừa viền.
 - Làm tiếp R2, rồi R3. Xong cả hai mới vẽ phác kịch bản 3 và 4.
+- **R2, 02/01 00:30: 8/10, ĐẠT phần soạn.** Claude không thấy tên và link nên chưa kiểm được nguồn. Lỗi chữ: "bên mình" lẫn với "mình" là người gửi, phải viết "bên anh/chị". Claude sửa 5 tin đợt 2 trong `viec-nori.md`, chờ chủ kênh duyệt. Làm tiếp R3.

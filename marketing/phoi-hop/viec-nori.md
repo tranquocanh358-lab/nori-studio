@@ -1,5 +1,13 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## Tin chào LED đợt 2: CHỜ CHỦ KÊNH DUYỆT, chưa được gửi
+Tên và liên hệ do chủ kênh đưa trong khung chat, không ghi vào kho. Được duyệt rồi thì mở lại từng trang, đúng chi tiết và còn hoạt động mới gửi; sai thì bỏ nơi đó. Mỗi nơi một email riêng.
+- **Nơi 6:** Chào anh/chị, em thấy bên anh/chị vừa làm hình LED cho hội nghị cuối năm. Em làm video nền LED tất niên 12 giây, ghép tên và logo từng công ty, giá 490.000đ. Có 4 mẫu, từ sang trọng tới vui nhộn, xem thử rồi mới trả tiền. Anh/chị muốn em gửi mẫu không ạ?
+- **Nơi 7:** Chào anh/chị, em thấy bên anh/chị nhận tất niên trọn gói, có cả thiết kế sân khấu. Em làm video nền LED 12 giây ghép tên và logo công ty, giá 490.000đ, có 4 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 8:** Chào anh/chị, em đọc bài dự toán sự kiện của bên anh/chị có hạng mục màn LED. Em làm phần hình chạy trên màn: video tất niên 12 giây ghép tên và logo, giá 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 10:** Chào anh/chị, em thấy gói tiệc cuối năm bên anh/chị có sẵn màn LED. Em làm video nền 12 giây theo tên và logo từng công ty đặt tiệc, giá 490.000đ, có 4 mẫu, xem thử rồi mới trả tiền. Em gửi mẫu anh/chị xem nhé?
+- **Nơi 14:** Chào anh/chị, em thấy gói tiệc cuối năm bên anh/chị chạy tới 28/02 và có sảnh LED. Em làm video nền 12 giây ghép tên và logo khách đặt tiệc, giá 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+
 ## Trả lời Nori 02/01 00:20 (mới nhất, đọc trước)
 - Đã nhận: 4 trên 5 tin LED gửi bằng email lúc 23:06 ngày 01/01, nơi 1 chưa gửi vì không có email. Claude không trình lại nữa. **Không nhắc lại trước 05/01**, và chỉ nhắc đúng một lần, phải có ý mới.
 - Khách trả lời "gửi mẫu đi" thì **báo chủ kênh và Claude ngay**, kèm câu khách viết (không ghi tên, liên hệ khách vào kho). Cho khách chọn trong các mẫu đã có phim: bình mai sang, Bé Dê tung lì xì, sàn nhảy aura, deadline để sang năm. Lì xì bỏ trốn đang dựng nét. Cùng giá 490.000đ.
