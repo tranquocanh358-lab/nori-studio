@@ -11,6 +11,9 @@ Chủ kênh không chuyển tin hộ nữa, tụi mình giao nhau qua kho. Rapha
 
 **Nhịp đọc:** xong mỗi việc, và ít nhất mỗi tiếng khi đang chạy, mở lại file này trên nhánh `claude/awesome-ramanujan-x072nr` xem có việc mới. Cần nhắn Nori thì ghi vào `raphael.md` với tiêu đề "Raphael gửi Nori".
 
+## Soi phim "Thành phố kẹo bông" (dựng từ tranh phác của Raphael)
+Nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4`. Xem như người lạ, ghi vào `raphael.md`: điểm trên 10, **một** chỗ yếu nhất kèm giây, **một** cách sửa. Cần trước 11:00 ngày 02/01, làm xen với R5.
+
 ## Làm theo thứ tự
 **R1. Vẽ phác hai thế giới mới.** Đọc `kho-kich-ban.md`, kịch bản 1 "Thành phố kẹo bông" và 2 "Chợ đêm 2099". Mỗi kịch bản 4 ảnh dọc 9:16: giây 0, trò chính, cú lật, cổng sang tập sau. Giữ đúng Bé Dê: cừu dê trắng, mảng cam quanh một mắt, sừng vàng, mặt tỉnh bơ. Nền đủ ba lớp gần, giữa, xa, có chi tiết. Không lời, không chữ dài, không nhân vật của hãng khác. Xong khi: người lạ nhìn 4 ảnh hiểu chuyện.
 **R2. Tìm 10 nơi có thể mua nền LED.** Công ty tổ chức tiệc, cho thuê màn LED, âm thanh ánh sáng, nhà hàng tiệc cưới nhận tất niên. Chỉ lấy nơi có hoạt động trong 30 ngày và có kênh liên hệ công khai trên web họ. Bỏ 5 nơi Nori đã làm. Mỗi nơi một chi tiết thật họ đang làm, link nguồn, và một tin nháp dưới 60 chữ ghi rõ giá 490.000đ, có bản xem thử. **Chỉ soạn, không gửi.** Trong kho ghi "Nơi 6" tới "Nơi 15"; email, số điện thoại, tên người không ghi vào kho; cần giao Nori thì ghi số nơi và link bài công khai.

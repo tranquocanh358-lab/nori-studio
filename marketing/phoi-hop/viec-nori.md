@@ -7,6 +7,13 @@
 - Chú thích: `Gắp aura được hông? Bé Dê rớt thẳng vô tô hủ tiếu, 1 tô tính 1 aura. #MuiAura #SanAura #HoatHinh3D`. Tiêu đề YouTube: `Gắp aura trong tô hủ tiếu, ai dè rớt vô luôn`.
 - TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (tô, đũa, đồ bếp). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
 
+## Chấm và lên lịch "Thành phố kẹo bông" (phim giải trí, sau tập 2)
+- **Phim nét xong:** nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4` (1080 x 1920, 26 giây, 40 MB). `kiem-het.sh` ĐẠT phần máy. Chủ kênh đã được gửi phim.
+- **Claude chấm 8,5/10 phần hình.** Mạnh: con mèo khổng lồ giả làm tiệm kem, cú hắt xì, cổng donut sang chợ đêm. Yếu nhất: cảnh quầy kem giữ một góc máy khoảng 6 giây. Claude không nghe được tiếng, **Nori nghe kỹ**: hai đoạn im (10,3 tới 11,9 giây và 16 tới 17 giây) là cố ý, cú to nhất là lúc hắt xì.
+- Từ 8/10 thì lên khung trống gần nhất sau tập 2: tập 2 lên 12:00 ngày 02/01 thì phim này **20:00 ngày 02/01**; tập 2 dời sang 20:00 thì phim này **12:00 ngày 03/01**. Dưới 8 thì ghi lỗi kèm giây, không đăng.
+- Chú thích: `Đi ăn kem mà cái tiệm nó liếm ngược lại. #MuiAura #HoatHinh3D`. Tiêu đề YouTube: `Đi ăn kem, ai dè cái tiệm liếm ngược lại`.
+- TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (ly kem, khuôn làm kem). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
+
 ## Nền LED: thêm đoạn mở và nhạc, CHỦ KÊNH ĐÃ DUYỆT 02/01 ("duyệt, dùng cho cả 3 mẫu luôn đi")
 Ba mẫu sàn nhảy aura, deadline để sang năm, lì xì bỏ trốn giờ mở đầu bằng "2027 đá văng 2026" và có nhạc nhảy Tết tự soạn. Giá vẫn 490.000đ. Bản xem thử đóng dấu có sẵn ở Claude: khách hỏi mẫu thì báo ngay, Claude gửi file. **Không đổi chữ 5 email đã duyệt.**
 
