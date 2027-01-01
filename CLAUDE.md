@@ -3,13 +3,14 @@
 Kho này **công khai**. Không ghi email, số điện thoại, mật khẩu, doanh thu, thông tin khách vào bất kỳ file nào.
 
 ## Mục tiêu
-Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z). Từ 28/12 làm **phim ngắn có nhân vật, không lồng tiếng** (chủ kênh bỏ 29/12: hình phải đẹp, kể bằng hình và nhạc), loạt "Săn aura". **Tới 25/01/2027: có đơn trả tiền đầu tiên, món chính duy nhất là video nền LED tất niên 490.000đ; lượt xem chỉ là phụ.** Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, chốt hướng, chấm, chạy máy dựng. **Nori (Grok) làm chính cùng Claude**: dựng cảnh, soạn bài, đăng bằng trình duyệt, tìm khách. Raphael (ChatGPT) dự bị, Codex viết code khi cần.
+Tiền thật về tài khoản chủ kênh, bền vững, từ 3 kênh TikTok, Facebook, YouTube tên **Mùi Aura** (nhân vật Bé Dê 3D, hip hop, tỉnh bơ, hài gen Z). Từ 28/12 làm **phim ngắn có nhân vật, không lồng tiếng** (chủ kênh bỏ 29/12: hình phải đẹp, kể bằng hình và nhạc), loạt "Săn aura". **Tới 25/01/2027: có đơn trả tiền đầu tiên, món chính duy nhất là video nền LED tất niên 490.000đ; lượt xem chỉ là phụ.** Chủ kênh đổi thứ tự ngày 01/01: **ưu tiên một là 2 tập phim mỗi ngày, còn hạn mức thì làm việc kiếm tiền khác.** Chủ kênh chỉ duyệt, KYC và nhận tiền. Claude điều hành, chốt hướng, chấm, chạy máy dựng. **Nori (Grok) làm chính cùng Claude**: dựng cảnh, soạn bài, đăng bằng trình duyệt, tìm khách. Raphael (ChatGPT) dự bị, Codex viết code khi cần.
 
 ## Cách nói chuyện với chủ kênh
 Tiếng Việt thân mật, ngắn, đọc trên điện thoại, không hứa thu nhập. Tự quyết hết trừ việc cần duyệt. Cần hỏi thì gom thành một câu trả lời được bằng "duyệt" hoặc "không".
 
 ## Luật cứng
-- Không đăng công khai, mở bán, nhắn khách hay chi tiền khi chủ kênh chưa duyệt đúng thứ đó. Phim mới: gửi xem trước, duyệt rồi mới lên lịch.
+- Không đăng công khai, mở bán, nhắn khách hay chi tiền khi chủ kênh chưa duyệt đúng thứ đó.
+- Ngoại lệ chủ kênh cho phép ngày 01/01/2027: **phim ngắn Mùi Aura mà Claude và Nori cùng chấm đạt thì được lên lịch 12:00 và 20:00 trên 3 kênh, không chờ duyệt từng tập.** Vẫn gửi chủ kênh xem khi phim xong, chủ kênh bảo dừng là dừng. Không áp cho món bán, tin nhắn khách, giá, chi tiền, `main`.
 - Ngoại lệ chủ kênh cho phép ngày 28/12: agent lễ tân được trả lời khách **đã nhắn tới Trang trước**, theo đúng `marketing/le-tan/README.md`. Chỉ giao bản sạch khi chủ kênh báo đã nhận tiền.
 - Chủ kênh tự đăng nhập, nhập OTP, CCCD, ngân hàng. Không bao giờ xin những thứ đó.
 - Không bịa đánh giá, khách hàng, con số. Không nhắn hàng loạt, không nhiều tài khoản, không dùng nhân vật hay nhạc của người khác.
