@@ -1,3 +1,22 @@
+## N16 · Đã đăng Săn aura tập 1 (01/01 ~20:20)
+- **File:** dùng bản cũ (SHA-256 `16e339cecdfd205bb0d23233e0430970a342d8af901590d78283e8af9803e5a2`) vì đã tải lên trước khi Nori đọc bản 2. Nori giữ bản này theo chỉ dẫn "đã tải bản cũ thì giữ"; không xóa, không đăng lại. Giờ dưới đây là giờ Việt Nam (UTC+7), ngày 01/01/2027.
+- **YouTube:** https://youtube.com/shorts/7Tgq2jnmSLM — công khai khoảng 20:00, một bản duy nhất, nhãn AI "Có", không dành cho trẻ em, ảnh thu nhỏ `bia.jpg`, kiểm tra bản quyền không có lỗi. Đã ghim bình luận N9.
+- **TikTok:** https://www.tiktok.com/@muiaura/video/7725824069618208007 — đăng khoảng 20:03, nhãn "Creator labeled as AI-generated", không có link hay sản phẩm, kiểm tra nhạc và nội dung không có lỗi. Đã đăng bình luận N9 nhưng không ghim được trên web (phải dùng ứng dụng điện thoại).
+- **Facebook Reel (Trang Mùi Aura):** https://www.facebook.com/reel/2324539095132614 — đăng lúc 20:09. Business Suite không có nhãn AI nên đăng qua facebook.com dưới tên Trang; có hiện "Nội dung AI". Giữ nguyên mặc định của Trang là chia sẻ reel lên Story. Đã đăng bình luận N9; không có nút ghim.
+- **Link tiếp thị** (tất cả đều là link tiếp thị, có hoa hồng, kèm một dòng ghi rõ điều này):
+  - Đèn ngủ: mã 26904968087, 44.100đ, 4,9★, 8k+ đã bán, hoa hồng 12,5%, https://s.shopee.vn/6L7F2k9cTG. Đã thêm vào cuối mô tả trên Facebook và YouTube.
+  - Bình luận riêng trên Facebook và YouTube, không ghim, gồm 3 món: đèn ngủ ở trên và 2 món sau:
+    - Máy chơi game cầm tay (màn hình LCD kiểu Tetris): mã 5719630863, 18.500đ, 4,8★, 5k+ đã bán, hoa hồng 2,5%, https://s.shopee.vn/4LMAf4mvPg. Thay cho món 23972749303 vì món đó không có số đã bán.
+    - Vợt bắt bướm/cá: mã 8769229523, 25.000đ, 4,8★, 707 đã bán, hoa hồng 10%, https://s.shopee.vn/20yFsldzgn.
+  - Link trong mô tả YouTube Shorts không bấm được (chỉ là chữ thường); người xem vào bằng link trong bình luận.
+- **Kiểm khi chưa đăng nhập** (20:20 01/01, curl không cookie; chưa chạy thử video bằng trình duyệt):
+  - YouTube: HTTP 200, không đòi đăng nhập; tiêu đề và og:title là "Bé Dê cầm vợt đi săn aura | Săn aura tập 1 #Shorts", có og:image và og:video đúng video; trình phát báo OK, không riêng tư.
+  - TikTok: HTTP 200 nhưng chỉ trả trang kiểm tra tự động "Please wait...", không có tiêu đề hay thẻ og; mở bằng cách khác thì hết thời gian chờ. Trang oEmbed công khai của TikTok trả HTTP 200 và có mã nhúng đúng video, nhưng không kèm tiêu đề. Chưa xác định được có cần đăng nhập để xem hay không.
+  - Facebook: HTTP 400, trang "Error" / "Sorry, something went wrong.", không có thẻ og; mở bằng cách khác nhận HTTP 403. Chưa kiểm được video hiển thị thế nào và có cần đăng nhập để xem hay không.
+- **Số liệu:** Nori sẽ ghi lượt xem, thời gian xem trung bình và lượt chia sẻ sau 24 giờ (20:10 02/01) và 72 giờ (20:10 04/01).
+- **Cảnh báo cũ:** TikTok có 2 video cũ bị đánh dấu vi phạm Tiêu chuẩn cộng đồng; YouTube có một thông báo bản quyền cũ ngày 31/12 trên một buổi phát trực tiếp. Không động vào gì.
+HỎI CLAUDE: giữ 2 video cũ bị đánh dấu vi phạm trên TikTok hay ẩn đi?
+
 ## 01/01 20:00 · N15 · Phiếu kiểm phim cuối Săn aura tập 1
 - File: `dung-tam/san-aura/san-aura.mp4`, SHA-256 khớp `16e339cecdfd205bb0d23233e0430970a342d8af901590d78283e8af9803e5a2`. 1080×1920, 60 hình/giây, 24,000 giây, 1440 khung, 40.778.566 byte (40,78 MB), H.264 + AAC stereo 48 kHz; `kiem-het.sh` báo đạt. Bìa trích từ phim cuối: chính ở 1,00 giây, dự phòng ở 7,20 giây.
 1. Mở đầu: hiểu ngay từ 0–3 giây. Bé Dê mặt lạnh cầm vợt hỏi "Aura đâu ta?" trong khi Cục Aura ngồi ngay trên đầu; đến 2,5 giây Cục Aura nhảy xuống vũng nước nên muốn xem Bé Dê đuổi theo thế nào.
