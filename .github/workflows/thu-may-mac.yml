@@ -5,13 +5,13 @@ on:
     branches: [claude/awesome-ramanujan-x072nr]
     paths: [.github/workflows/thu-may-mac.yml]
 permissions: {contents: read}
-concurrency: {group: thu-may-mac, cancel-in-progress: true}
+concurrency: {group: "thu-may-mac-${{ github.sha }}", cancel-in-progress: false}
 defaults: {run: {working-directory: marketing/video-3d/src}}
 jobs:
   do:
     runs-on: ${{ matrix.may }}
     timeout-minutes: 25
-    strategy: {fail-fast: false, matrix: {may: [macos-15, macos-14]}}
+    strategy: {fail-fast: false, matrix: {may: [macos-26, macos-latest]}}
     env: {NODE_PATH: /tmp/nm/node_modules}
     steps:
       - uses: actions/checkout@v4
