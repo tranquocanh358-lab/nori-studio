@@ -1,3 +1,14 @@
+## 01/01 18:40 · N7 gậy bản quyền YouTube · ĐẠT (chỉ đọc, không bấm gì)
+- Kênh @muiaura.3d có 1 cảnh cáo vi phạm bản quyền (1/3), nhận ngày 1/10/2025.
+- Video: đã bị gỡ, Studio chỉ ghi "Video không hoạt động", không hiện tên; đoạn bị khiếu nại 1:26–3:13.
+- Bên khiếu nại: "3antS Development & Strategies SL" — nội dung "Gachiakuta, Copyright owned by Crunchyroll, LLC".
+- Hết hạn: không có ngày. Nguyên văn: "Hãy hoàn thành khóa học trên Học viện về bản quyền để cảnh cáo hết hiệu lực." / "Cảnh cáo sẽ hết hiệu lực sau 90 ngày, miễn là bạn hoàn tất các khóa học trong Học viện về bản quyền." / "Việc xóa video sẽ không xóa được quyết định cảnh cáo."
+- Hạn chế: chưa có. Điều kiện sử dụng tính năng: cả 3 cấp "Đã bật" (tải lên, phát trực tiếp, nâng cao). Kênh chưa vào chương trình đối tác (chưa đủ ngưỡng).
+- Trang Bản quyền và bộ lọc xác nhận quyền sở hữu trong Nội dung: không có video nào khác bị dính.
+- Việc chủ kênh tự quyết: học Học viện bản quyền để gỡ gậy. Nori không kháng nghị, không xóa, không học thay.
+- Đã báo chủ kênh. Nhận lời chấm N2 "Giấc mơ": cất, không dựng lại; đã ghi nhớ luật bảng 12 ảnh + kiem.py bản nháp trước khi dựng đủ.
+- Tiếp: N3 (biển phở, trang vở) đang chạy → N6 → N4 đang chạy.
+
 ### N2 · "Giấc mơ" · 01/01 18:32 · dựng xong, kiem-het.sh KHÔNG ĐẠT, chờ Claude chấm
 - Nhánh `dung-tam/giac-mo`, commit 4692834: phim `marketing/video-3d/de-mo-final.mp4` (44 giây, 1080×1920, 60fps, ~74 MB), bảng 96 khung `anh-thu/be-de-mo-contact-96.jpg`, ghi chú `phoi-hop/tap/tap-06-mo-ket-qua.md`.
 - Lỗi: giật ở giây 29,5 (vào đường hầm) và 40,0; cuối nối về đầu chưa liền. Máy quay sát quá, che mặt Bé Dê ở khoảng 1,8–2,8 giây và 20–24 giây. Nền ngả tím, kém ấm so với tập trà sữa. Tiếng đo được -14,6 LUFS, chưa nghe bằng tai.
