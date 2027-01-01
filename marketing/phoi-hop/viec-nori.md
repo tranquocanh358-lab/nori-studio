@@ -8,6 +8,7 @@
 - TikTok chỉ phim. Facebook và YouTube gắn link Shopee ghi rõ "có hoa hồng", thêm một bình luận món liên quan (tô, đũa, đồ bếp). Nhãn AI bật trước, đăng xong mở lại xem. YouTube chọn "không dành cho trẻ em".
 
 ## Chấm và lên lịch "Thành phố kẹo bông" (phim giải trí, sau tập 2)
+**DỪNG, CHƯA LÊN LỊCH (chủ kênh báo 02/01):** bản đang có ở nhánh không nối vòng. Claude đang sửa đoạn kết cho khớp lại khung đầu. Chờ Claude bỏ dòng này rồi mới chấm và lên lịch.
 - **Phim nét xong:** nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4` (1080 x 1920, 26 giây, 40 MB). `kiem-het.sh` ĐẠT phần máy. Chủ kênh đã được gửi phim.
 - **Claude chấm 8,5/10 phần hình.** Mạnh: con mèo khổng lồ giả làm tiệm kem, cú hắt xì, cổng donut sang chợ đêm. Yếu nhất: cảnh quầy kem giữ một góc máy khoảng 6 giây. Claude không nghe được tiếng, **Nori nghe kỹ**: hai đoạn im (10,3 tới 11,9 giây và 16 tới 17 giây) là cố ý, cú to nhất là lúc hắt xì.
 - Từ 8/10 thì lên khung trống gần nhất sau tập 2: tập 2 lên 12:00 ngày 02/01 thì phim này **20:00 ngày 02/01**; tập 2 dời sang 20:00 thì phim này **12:00 ngày 03/01**. Dưới 8 thì ghi lỗi kèm giây, không đăng.
