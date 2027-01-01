@@ -1,0 +1,69 @@
+name: Dựng phim Bé Dê
+# Sửa marketing/video-3d/src/dung-phim.json rồi đẩy nhánh lên là 20 máy GitHub chia nhau dựng. Phim ra nhánh dung-tam/<dự án>.
+# Dựa trên ý của Nori (nhánh grok/render-mo-v2).
+on:
+  push:
+    branches: [claude/awesome-ramanujan-x072nr]
+    paths: [marketing/video-3d/src/dung-phim.json]
+permissions: {contents: read}
+concurrency: {group: dung-phim, cancel-in-progress: true}
+defaults: {run: {working-directory: marketing/video-3d/src}}
+jobs:
+  chia:
+    runs-on: ubuntu-latest
+    outputs: {viec: "${{ steps.a.outputs.viec }}", may: "${{ steps.a.outputs.may }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: a
+        run: |
+          echo "viec=$(jq -c . dung-phim.json)" >> "$GITHUB_OUTPUT"
+          echo "may=$(jq -c '[range(.may)]' dung-phim.json)" >> "$GITHUB_OUTPUT"
+  khung:
+    needs: chia
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy: {fail-fast: false, matrix: {i: "${{ fromJson(needs.chia.outputs.may) }}"}}
+    env:
+      DA: ${{ fromJson(needs.chia.outputs.viec).du_an }}
+      K: ${{ fromJson(needs.chia.outputs.viec).khung }}
+      MAY: ${{ fromJson(needs.chia.outputs.viec).may }}
+      I: ${{ matrix.i }}
+      NODE_PATH: /tmp/nm/node_modules
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Cài
+        run: |
+          mkdir -p /tmp/nm phong && npm i --silent --prefix /tmp/nm three@0.170.0 @dimforge/rapier3d-compat@0.21.0 esbuild@0.28.2 playwright@1.56.1
+          /tmp/nm/node_modules/.bin/playwright install --with-deps --only-shell chromium
+          curl -fsSL --retry 4 https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf -o phong/dela.ttf
+      - name: Dựng
+        run: |
+          sh goi.sh "$DA" /tmp/nm
+          VAR="$DA" TAB=4 node dung.js /tmp/k $((K*I/MAY)) $((K*(I+1)/MAY))
+          if [ "$I" = 0 ]; then VAR="$DA" NHO=1 TAB=1 node dung.js /tmp/k --e; fi
+      - uses: actions/upload-artifact@v4
+        with: {name: "k-${{ matrix.i }}", path: /tmp/k, retention-days: 3, compression-level: 0}
+  ghep:
+    needs: [chia, khung]
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    timeout-minutes: 25
+    env:
+      DA: ${{ fromJson(needs.chia.outputs.viec).du_an }}
+      K: ${{ fromJson(needs.chia.outputs.viec).khung }}
+      NHAC: ${{ fromJson(needs.chia.outputs.viec).nhac }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q --break-system-packages numpy scipy pillow opencv-python-headless
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/k, pattern: k-*, merge-multiple: true}
+      - name: Ghép, kiểm, đưa lên nhánh tạm
+        run: |
+          [ "$(ls /tmp/k/*.jpg | wc -l)" = "$K" ]
+          sh ghep.sh "$DA" /tmp/k /tmp/k "$NHAC"
+          mkdir /tmp/ra && (bash kiem-het.sh "$PWD/../$DA.mp4" "$K" || true) | tee /tmp/ra/kiem.txt
+          mv "../$DA.mp4" /tmp/ra/ && cd /tmp/ra && git init -q && git add . && git -c user.name=may-dung -c user.email=may-dung@users.noreply.github.com commit -qm "Phim $DA, dựng tự động từ ${GITHUB_SHA::7}"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY" HEAD:"refs/heads/dung-tam/$DA"
+        env: {T: "${{ github.token }}"}

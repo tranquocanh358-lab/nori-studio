@@ -37,6 +37,15 @@ Tập 2 hơn tập 1, tập 3 hơn tập 2, tập 100 hơn tập 99. Cách làm:
 - Chữ thay được theo đơn: `chup(...,hai)` trong `may.js` vẽ thêm lượt thứ hai cho vật ở lớp 1. Cách làm đơn ở `../goi-ten/README.md`.
 - Vật nhỏ sáng ở nền xa (sao) bị xóa phông thành chùm chấm: làm đốm mềm to hơn độ nhòe.
 - Giấy vụn bay ngoài khung vẫn đổ bóng thành vệt bẩn: tắt `castShadow`.
+- File `du-an/goi-*.js` bị `.gitignore` bỏ qua: phải `git add -f`.
+- Hai kênh trùng tên trong `kenh`/`KV`: cái sau đè cái trước mà không báo lỗi (tập 5 từng làm Bé Dê quay lưng vì trùng `ry`). Đặt tên kênh khác nhau.
+- `dung.js` bỏ qua khung đã có: sửa cảnh xong phải dựng vào thư mục mới, không thì phim lẫn khung cũ.
+- Phòng kín có trần: chặn độ cao máy quay dưới trần, nếu không lùi máy là chui lên trên, ra mảng đen.
+- Vật nhân vật cưỡi mà xoay vòng: trừ góc xoay khỏi nhân vật để mặt luôn về máy, và cho máy quay đi theo nửa quãng.
+- Vật che kín ống kính: tối đa 0,2 giây rồi phải lộ mặt. Lỗ, hố tối màu nhìn nghiêng thành đĩa dẹt: thêm mép vụn thòng ra.
+- Hàm lún, sóng va chạm phải bắt đầu từ 0 (nhân `em(e/.075)`), không thì cả mặt nệm và nhân vật tụt trong một khung, máy báo giật.
+- Lộn nhào thì quay quanh trục nhìn của máy (`rz`), đừng lộn về trước (`rx`): lộn về trước là mất mặt, nhất là khi đầu đang đội gì đó.
+- Tay với xa: truyền `voi` lớn hơn 1.2 cho `dat`, tay tự cong và lộ lông.
 - Giữ dưới khoảng 0,5 giây cho một khung phụ ở bản nhỏ: dùng InstancedMesh khi có trên 40 vật giống nhau.
 - Phim nối vòng: vật rời cảnh bằng lò xo phải ra **hẳn** ngoài khung trước mối nối. Máy kiểm vẫn báo ĐẠT, phải nhìn các khung quanh mối nối mới thấy.
 - Tiếng sau khi nén AAC có thể nhô thêm tới 0,6 dB. `kiem-het.sh` chê đỉnh thì **không ghép lại hình**: `ffmpeg -i phim.mp4 -i b.wav -map 0:v -map 1:a -c:v copy -af volume=-0.6dB -c:a aac -b:a 224k -shortest`, vài giây là xong.
@@ -58,3 +67,30 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Mối nối: mọi **con số trên màn hình** ở khung cuối phải bằng khung 0, không chỉ hình. Tập 1 bị +800 nhảy về +100.
 - Khung 0: mặt nhân vật phải nét. Đặt cú động mạnh sau khung 0, không đặt đúng khung 0.
 - Tiếng: tập 1 có thể có tiếng tách nhỏ ở mối nối vì bộ chặn đỉnh trễ 2 ms. `am.sh` đã sửa; đừng tự gọi `alimiter` chỗ khác.
+
+## Bài học nháp tập 5 "siêu chuyển động" (28/12)
+- Chủ kênh chê: chuyển động ổn nhưng rối, chuyện quá đơn giản, hình chưa chi tiết. Số `nang-luong.py` cao (22,7) không cứu được phim: chuyện và chi tiết hình phải chốt trước, chuyển động chỉ phục vụ chuyện.
+- Máy quay bám đường chạy phải chặn trong phòng (cả trước, sau, hai bên). Ra ngoài tường là đồ treo tường thành tấm che kín khung.
+- Nối hai thế máy là đi thẳng giữa hai điểm: xem điểm giữa có chui vào người nhân vật không, có thì thêm một thế đi vòng.
+- Vật chạy cùng nhân vật (đồng hồ) phải nằm khác phía với máy quay lúc máy đổi bên, không thì lướt qua che mặt.
+- Chữ nổ phải ép trọn trong khung và né mặt bằng tọa độ màn hình (`datNo` trong `du-an/baothuc-do.js`), đừng canh bằng tay.
+- Tiếng nổ nhiều âm cao làm AAC vượt đỉnh sau khi nén: cắt trên 14,5 kHz trước khi chặn đỉnh, rồi đo lại trên file đã nén.
+- Dựng lại vài đoạn: dựng vào thư mục mới rồi ghép với khung cũ, khỏi phải xóa.
+- **Cú nhún theo phách không viết `exp(-(b%1)*k)` trần:** đúng phách nó nhảy từ 0 lên đỉnh trong một khung, mắt thấy giật, `kiem-het.sh` báo hỏng. Dùng `phach(co,k)` trong `du-an/de-5phut.js`: đi xuống trong 4 khung cuối trước phách, chạm đáy đúng tiếng.
+- **Điều kiện hai nửa vòng phải kín mép:** `b>40` với `b<40` bỏ sót đúng nhịp 40, chữ "6:00" lóe một khung giữa phim. Viết `>=` với `<`, rồi soi bảng ảnh cả khung đúng phách.
+- **Giữ dáng phải đo, không ước bằng mắt:** `VAR=<dự án> node do-giu-dang.js <từ> <tới>`. Lần đầu đo tập 5, sáu động tác chỉ một cái đủ 6 khung vì cú nhún theo phách chạy suốt. Cách sửa: bỏ bớt một động tác, cho riêng nhân vật chậm gần như đứng rồi đuổi kịp nhạc (`giu(b)` trong `du-an/de-5phut.js`), tắt nhún quanh đó. Đồ vật xung quanh vẫn nhảy nên phim không đứng hình.
+- **Muốn nới một đoạn mà không dời cả bảng mốc:** uốn giờ bằng bảng `UON` do file nhạc xuất ra, hình và tiếng đọc chung (`T(b)` trong nhạc, `kb(r)` trong hình). Nới đoạn này thì rút đoạn khác bù lại, tổng nhịp giữ nguyên.
+- **Đồ là cú lật thì phải kiểm nó không lộ trước:** lịch CHỦ NHẬT từng hiện từ giây 3. Treo ra mảng tường mà mọi thế máy trước đó không quay tới, rồi dựng thử từng nửa giây để soi.
+- **Ghép phòng đẹp vào phim đã diễn xong:** viết lớp nối giữ đúng tên và tâm xoay cũ (`du-an/5phut-dep.js`), không sửa diễn xuất theo phòng.
+- **Xem lại ảnh thử:** thư mục thử trùng tên cũ thì `ls | head -1` lấy nhầm bản cũ. Dùng đường dẫn lệnh vừa in ra.
+- **Đổi ánh nền thì trộn hai tấm thành một, đừng chọn tấm theo từng khung phụ:** ít khung phụ thì cả khung hình tối sáng nhảy nấc, `kiem-het.sh` báo giật. Dùng `tronNen` trong `du-an/5phut-dep.js`. Đèn bật đúng phách cũng phải lên dần trong 3 khung trước phách.
+- **Vải nhìn như chiếu cói là do sợi to:** `vai(mau,{min:4,noi:...})` thu nhỏ sợi mà hoa văn in giữ nguyên cỡ.
+- **Dựng nền tách rời (`setsid nohup`) vẫn đứt khi phiên ngủ:** 29/12 lượt dựng tắt ở khung 1427, chỉ khoảng 47 khung sau khi lệnh canh hết giờ, và máy khởi động lại lúc phiên thức dậy. Luôn có một lệnh canh nền còn sống, lệnh này hết giờ thì mở ngay lệnh kế; cứ khoảng 500 khung thì nén khúc và đẩy lên nhánh một lần (mẫu: `../khung-5phut/DOC-TRUOC.md`).
+
+## Loạt "Săn aura" (từ 01/01): cổng không gian, dựng bằng máy GitHub
+- **Dựng cả phim không tốn hạn mức:** sửa `dung-phim.json` (dự án, số khung, file nhạc, số máy) rồi đẩy nhánh. 20 máy GitHub chia nhau dựng, tự ghép nhạc, tự chạy `kiem-het.sh`, phim ra nhánh `dung-tam/<dự án>`. Ý này của Nori.
+- **Cổng thật:** trả `hai:{M,ct,vao,ra,cat}` từ `dat`. Máy vẽ thế giới bên kia bằng đúng ống kính đó (đổi hệ tọa độ bằng `M`), mặt cổng dùng `m.matCong`. Máy quay chui qua đúng lúc thì đổi `TG(b)`, mắt không thấy vết cắt. Ba kiểu mẫu: lật trọng lực (vũng nước), rơi thẳng (lỗ giữa đĩa), phóng to (màn hình máy game).
+- **Thế giới mới** chép khuôn một hàm trong `the-gioi.js`: vòm trời, đèn, sương, `dat(b)`. Nhân vật, cục Aura, vợt dùng chung. Thứ nhìn thấy qua cổng phải có chi tiết: vũng nước soi trời trống thì trông như vũng sơn.
+- Hạt bắn ra phải có bán kính đầu `r`, không thì khung đầu chụm thành một cục.
+- `ct` của thế giới bên kia phải có `nhin`, thiếu là lỗi "reading '0'".
+- Quầng sáng chạm sàn bị cắt ngang một đường: tắt `depthTest`.
