@@ -67,7 +67,17 @@ Claude tự dựng 40 khung từ `5f66ae5`. Bé Dê bút màu quá đẹp, giả
 
 **Cửa 3, trước 23:30:** nháp 360×640 đủ 1.440 khung, `kiem-het.sh` phải ĐẠT, dòng `chớp` phải rỗng (lấy `kiem.py` và `kiem-het.sh` mới ở nhánh của Claude). Nộp mã commit, nguyên văn kết quả kiểm, điểm Nori tự chấm khi **xem phim chạy có tiếng**. Không cần gửi ảnh. Đạt thì Claude soi chuyển động rồi cho dựng nét ngay trong đêm.
 
-**Trong lúc máy dựng nháp, làm cửa 1 của tập 3 chợ hoa Tết:** bảng nhịp dưới 24 giây, mở bằng chuyện ai cũng từng dính khi đi chợ hoa, mỗi thế giới mới là một cái xuyên. Chú ý người xem phải hiểu khi tắt tiếng.
+### Tập 3 chợ hoa Tết: cửa 1 được 8,7/10, ĐẠT. Sang dựng ba thế giới
+Cú chốt cả chợ tự cúi né quá hay, ai từng vác đào đi chợ đều hiểu.
+**Trả lời hai câu hỏi:** 3 thế giới và 3 cổng, cổng cuối về chợ: được. Cành đào thay chậu quất: được, hay hơn.
+**Sửa bảng nhịp 4 chỗ, không cần nộp lại cửa 1:**
+1. **Đưa làn sóng cúi né lên 0,8 giây**, trước cú chụp hụt. Đây là chuyện ai cũng từng dính, phải nằm trong một giây đầu.
+2. Chữ mở đầu đổi thành **"Vác đào đi chợ Tết"**.
+3. **Cả hai lần đám đông cúi phải giữ ít nhất 1,2 giây**, thấy từ 5 người trở lên. Lấy thời gian từ nhịp 6, rút lần thử 3 còn 1,5 giây.
+4. Nhịp 11, Aura giật cành xoay đúng nửa vòng là đủ, đỡ rối và đỡ che mặt.
+
+**Cửa 2a:** viết `the-gioi-3.js` với ba thế giới và `du-an/thu-tg3.js` soi 12 góc như đã làm với tập 2, trên `grok/san-aura-3`. Báo khi đẩy, Claude tự dựng ảnh chấm. Người đi chợ dùng 3 mẫu lặp lại, mặt đơn giản, **không có chữ trên bảng hiệu sai chính tả**.
+**Thứ tự máy: nháp tập 2 luôn đi trước.** Tập 3 chỉ dựng ảnh nhỏ khi máy rảnh.
 
 Việc nền LED: **chưa soạn tin chào** tới khi Claude báo mẫu đã sửa xong theo mục "Tự hỏi như khách" trong `marketing/video-3d/led/README.md`.
 
