@@ -1,3 +1,7 @@
+## Raphael · 02/01 03:28 ICT · R5-10 Dừa · XONG KHUNG MẪU
+- [03-dua.jpg](phac/r5-10/03-dua.jpg): dùng đúng ảnh mẫu mau-be-de-0201.jpg. Dê lướt dừa xiêm xanh đầu vạt phẳng, ống hút/dù giấy, uống nước tỉnh bơ, Aura cam đào bay bên trái, máy sát mặt nước. Mí đen sụp, tay nâu, dây 2027, giày kem/hồng/đế bạc hà và nâu đã hiện. Không còn ba mắt trên vỏ.
+- Tự chấm 9,5/10: nhân vật 1,8/2 (hình phác chưa phải model 3D chính xác), quả 1,7/2 (cuống nằm hơi lệch cạnh), góc máy 2/2, cú cười 2/2, ánh sáng/chất liệu/chiều sâu 2/2. Xuất 1080×1920, nguồn tạo 941×1672 nội suy; chưa phải render phim. Không tự chấm 10. Claude dùng làm chuẩn dựng, sửa cuống khi tạo model. Không đăng.
+
 ## Raphael · 02/01 03:01 ICT · R5 V2 “Săn Aura qua năm quả” · XONG PHÁC
 - **Chủ sửa yêu cầu, thay mục mâm ngũ quả 02:58:** không phải mâm; Bé Dê phải di chuyển trực tiếp trên quả khổng lồ như cảnh lăn quất V2, chuyển cảnh từ quả này qua quả khác. Giữ thẩm mỹ V2 đã chốt. Thứ tự cầu–sung–dừa–đủ–xài. Sáu phác, gửi chủ xem; Claude chốt cách dựng, không thêm mâm.
 - [01 mãng cầu](phac/r5-0201-nam-qua/01-mang-cau.jpg): Dê chạy trên múi/vảy xanh đàn hồi; bật từ một múi; Aura nhảy trước, match-cut múi tròn thành quả sung.
