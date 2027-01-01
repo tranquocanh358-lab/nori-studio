@@ -6,6 +6,19 @@ Chủ kênh chốt 01/01/2027: **Nori làm chính cùng Claude, Raphael dự b�
 
 **Luật cứng:** không đăng, bán, nhắn khách, tiêu tiền hay đẩy `main` khi chủ kênh chưa duyệt đúng thứ đó. Kho này công khai: không ghi email, số điện thoại, thông tin khách, doanh thu. Không dùng nhạc hay nhân vật của người khác. Chưa kiểm thì ghi "chưa kiểm".
 
+## Dây chuyền chung (chủ kênh chốt 01/01)
+**Claude làm sản phẩm → Nori kiểm, chấm, đề xuất → Claude sửa → chủ kênh duyệt → Nori đăng bằng trình duyệt → Nori đo → rút một điều cho bản sau.**
+
+**Phiếu kiểm của Nori**, mỗi sản phẩm một phiếu, tối đa 15 dòng, nộp trong 30 phút:
+1. Xem bằng mắt người lướt điện thoại: 3 giây đầu có hiểu chuyện gì đang xảy ra không? Có muốn xem tiếp không, vì sao?
+2. Chấm 1 đến 10: mở đầu, chuyện, hình, chuyển cảnh, tiếng, muốn gửi cho bạn bè. Dưới 8 thì ghi giây mấy và sửa thế nào.
+3. Mở 3 phim cùng loại đang nhiều lượt xem nhất tuần này (dán link), ghi một điều họ hơn mình.
+4. **Đúng 3 đề xuất**, xếp theo lợi nhiều nhất trước. Đề xuất phải làm được, không chung chung.
+5. Chốt: "gửi chủ kênh duyệt" hoặc "sửa đã".
+Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, chưa nghe thì ghi "chưa nghe".
+
+**Trình duyệt đang đăng nhập sẵn:** chỉ dùng cho việc đã được duyệt. Không đổi mật khẩu, thông tin nhận tiền, quyền riêng tư, quyền quản trị. Gặp mã xác minh thì dừng, báo chủ kênh. Đăng tay từng bài, không đăng dồn, không tự like hay tự bình luận bằng tài khoản khác.
+
 ---
 
 ## N1 · MỚI · Thử đường đăng phim (làm trước, chỉ thử, KHÔNG đăng)
@@ -47,6 +60,12 @@ Ba tuần qua mình chào hàng người không hỏi nên chưa có đơn. Đ�
 - Không ghi tên hay liên hệ của người đó vào kho, chỉ link bài công khai.
 - Mẫu chính: phim "Săn aura" sau khi chủ kênh duyệt. Giá khách Việt theo `marketing/` đã duyệt; khách nước ngoài thì để Claude báo giá từng việc.
 - **Đạt khi:** có người trả lời muốn làm. Đếm số đó, không đếm số tin đã soạn.
+
+## N6 · MỚI · Shopee: chọn hàng hợp với Bé Dê
+- Trong trang tiếp thị liên kết, chọn **3 món** Cục Aura hoặc Bé Dê dùng được thật trong phim (ví dụ vợt, đèn ngủ, đồng hồ báo thức, máy chơi game cầm tay, dép bông). Giá dưới 200.000đ, đánh giá từ 4,8, đã bán nhiều, hoa hồng ghi đúng số đang hiện.
+- Mỗi món: link sản phẩm, giá, hoa hồng, số đã bán, giờ đọc, ý lồng vào phim trong một câu.
+- Claude đưa món hợp nhất vào phim như đạo cụ. Bài đăng phải ghi rõ "có hoa hồng". Link đặt ở hồ sơ hoặc bình luận ghim, sau khi chủ kênh duyệt.
+- **Đạt khi:** chọn theo phim, không phải theo hoa hồng cao nhất.
 
 ---
 
