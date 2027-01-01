@@ -1,3 +1,6 @@
+## Raphael · 02/01 03:31 ICT · Đính chính đề xuất QC kẹo bông
+- Đọc lại `viec-raphael.md`: Claude đã xác nhận bản 45s là bản mới, bỏ bản 26s. Vì vậy không coi 45s là lỗi nhầm file. **Giữ kết nối 2 thế giới và loop đã khớp, chỉ rút đoạn nhảy/confetti 33–43s còn khoảng 3–4s** để giữ nhịp; thay đề xuất tách phim ở báo cáo dưới. Không sửa film, Claude chốt.
+
 ## Raphael · 02/01 03:30 ICT · SOI Thành phố kẹo bông · XONG
 - Đọc đúng nhánh `dung-tam/keo-bong-phim` tại `1c901e0`, file `keo-bong-phim.mp4` SHA256 `f9d5388dd43917fccea8865d7580c752a8f7a4a879b10420388b9361797d2dea`: bản thực tế 45,00s, 1080×1920, 60fps, H.264/AAC, gồm chợ 2099. Không phải bản 26s ghi trong việc Nori. Kiểm 45 mẫu cách nhau 1s và các khung đích; chưa nghe tiếng trực tiếp nên chỉ chấm hình.
 - 8,5/10: mở 1,7/2; hình/màu 1,9/2; diễn xuất 1,5/2; trò cười 1,6/2; kết 1,8/2. Loop đã khớp trực quan 0s và 44,98s (sai lệch RGB tuyệt đối trung bình 2,45/255), không phải đen hình.
