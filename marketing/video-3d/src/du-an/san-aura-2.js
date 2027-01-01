@@ -90,8 +90,11 @@ const CB=qua([
   [15.2,0.5,4.6,12.2,-12,-2,40,10.5],
   [17.2,1.2,4.4,12.8,-13,-4,41,9.5],
   [18.8,0.8,4.2,11.8,-10,-2,40,9.5],
-  [20.4,0.2,4.6,8.2,-8,0,40,10],
-  [21.4,4.6,4.4,4.2,-8,42,42,9.0],
+  [19.6,0.3,5.0,12.4,-12,0,42,11.5],
+  [20.4,0.2,5.4,13.6,-14,0,44,12.5],  // 10,2s: lùi máy để thấy cả người
+  [21.0,2.0,5.6,14.8,-10,4,48,14.5],
+  [21.4,4.4,5.4,13.8,-10,12,50,14.0],
+  [22.0,8.8,5.0,9.2,-8,40,50,12.5],
   [22.4,10.4,4.6,-1.8,-10,74,48,10.4],  // 11.2s: bên hông, lùi để đủ sừng và giày
   [23.0,4.0,4.4,-1.2,-8,32,42,6.8],
   [23.2,0,4.3,-1.8,-6,0,42,6.5],   // 11.6s: Bé Dê đã xuyên trang giấy, máy cách cổng 5.7 đơn vị
@@ -173,7 +176,7 @@ const CC_CU=qua([
   [39.0,0,3.4,-8.1,-7,0,35,6.0]
 ]);
 function cuaMay(b){
-  const w=TG(b),c=(b<M_.qua1?CA:w==1?(nh(b,9,10.9)?CB:CB_CU):w==2?(nh(b,29.8,34.8)?CC:CC_CU):CD)(b);
+  const w=TG(b),c=(b<M_.qua1?CA:w==1?CB:w==2?CC:CD)(b);
   let sh=0;for(const[q,mag]of RUNG){const x=e0(b,q);if(x>0&&x<.65)sh+=mag*Math.exp(-x*9)*Math.min(1,x*60)*Math.sin(x*48)}
   const p=c[3]*DO,y=c[4]*DO;
   const d=[-Math.sin(y)*Math.cos(p),Math.sin(p),-Math.cos(y)*Math.cos(p)];
@@ -236,7 +239,7 @@ const D2=qua([
 function choDe(b){
   if(b<6.6)return{c:[0,3.55,2.15],r:[0,0,0],s:.85};
   if(b<M_.qua1){const q=D0(b);return{c:[q[0],q[1],q[2]],r:[q[3],0,0],s:.85}}
-  if(b<M_.qua2){const q=D1(b);const ry=b>20.2?PI:b>14.5?.35:0;return{c:[q[0],q[1],q[2]],r:[q[3],ry,0],s:.88}}
+  if(b<M_.qua2){const q=D1(b);const ry=b>20.2?mix(.35,PI,em((b-20.2)/1.0)):b>14.5?.35:0;return{c:[q[0],q[1],q[2]],r:[q[3],ry,0],s:.88}}
   if(b<M_.qua3){const q=D2(b);const ry=b>36.8?PI:b<28.6?-.45:0;return{c:[q[0],q[1],q[2]],r:[q[3],ry,0],s:.80,chi:1}}
   // trở về quán phở từ cổng 3: đáp thẳng sau bàn (z=2.15)
   if(b<M_.veGhe){const u=cl((b-M_.qua3)/(M_.veGhe-M_.qua3));return{c:[0,mix(4.4,3.55,em(u))+.35*Math.sin(u*PI),2.15],r:[0,0,0],s:.85}}
@@ -612,9 +615,18 @@ function datDe(b){
     const om_=nh(b,M_.om,M_.qua3);
     DE_CHI.cheDo(nam?'nam':om_?'om':'dung', !nam && Math.abs(g.r[1])>1.6);
     if(nam){
-      DE_CHI.position.set(g.c[0],.05,g.c[2]);
-      DE_CHI.rotation.set(0,0,0,'YXZ');
-      DE_CHI.scale.setScalar(.86);
+      // 15,7s: đổ ngửa dần, giữ nguyên hình đứng cho tới khi gần nằm phẳng
+      const nga=em((b-M_.namIm)/.8);
+      if(nga<.82){
+        DE_CHI.cheDo('dung',false);
+        DE_CHI.position.set(g.c[0],Math.max(.02,g.c[1]-HS*.82),g.c[2]);
+        DE_CHI.rotation.set(0,g.r[1],nga*PI/2,'YXZ');
+        DE_CHI.scale.setScalar(g.s);
+      }else{
+        DE_CHI.position.set(g.c[0],.05,g.c[2]);
+        DE_CHI.rotation.set(0,0,0,'YXZ');
+        DE_CHI.scale.setScalar(.86);
+      }
     }else{
       DE_CHI.position.set(g.c[0],Math.max(.02,g.c[1]-HS*.82),g.c[2]);
       const nghieng=nh(b,25.0,28.3)?.06*Math.sin(b*V2*2):0;
@@ -655,6 +667,7 @@ function datAura(b,g){
     s=.62;ry=.8;ha=1;
   }else if(b<31.4){
     p1.set(-3.2,1.45+.2*Math.sin(b*V2),2.8);s=.62;ry=.9;ty=[[-2.1,.7],[-2.1,.7]];ha=1;
+    if(b>30.9){const u=em((b-30.9)/.5);p1.set(-3.2,mix(p1.y,.85,u),mix(2.8,2.6,u));s=mix(.62,.52,u);ry=mix(.9,-.6,u);}
   }else if(b<M_.om){
     // Tò mò lại gần Bé Dê đang nằm dài giả thua ở (-0.4, 0, 3.2)
     const u=cl((b-32.0)/(M_.om-32.0));
@@ -695,6 +708,11 @@ function datTayChuQuan(b){
   const hienTay=b>=M_.hoaDon&&b<46.0;
   TAY_CQ.visible=hienTay;
   if(!hienTay)return;
+  const giay=TAY_CQ.toGiay;
+  if(giay.userData.y0===undefined)giay.userData.y0=giay.position.y;
+  // 21,25–21,5s: hạ phiếu xuống khỏi khung hình
+  const haGiay=b<43.4?em((b-42.5)/.5):1;
+  giay.position.y=giay.userData.y0-2.2*haGiay;
   TAY_CQ.toGiay.visible=b>=M_.hoaDon&&b<43.0;
   if(b<43.0){
     // SỬA #8: hạ phiếu xuống thấp (y=2.45) & dời nhẹ sang phải (x=1.18) để lộ rõ mặt Bé Dê xịu ở trên-trái!
@@ -703,8 +721,8 @@ function datTayChuQuan(b){
     TAY_CQ.rotation.set(0,.06,0);
   }else if(b<M_.rutTay){
     const u=em((b-43.0)/.4);
-    TAY_CQ.position.set(mix(1.18,.95,u),2.65,3.85);
-    TAY_CQ.rotation.set(.15,.06,0);
+    TAY_CQ.position.set(mix(1.02,.95,u),mix(2.38,2.65,u),mix(4.85,3.85,u));
+    TAY_CQ.rotation.set(mix(0,.15,u),.06,0);
   }else{
     const u=vao(cl((b-M_.rutTay)/1.1));
     TAY_CQ.position.set(mix(.95,3.4,u),2.75,3.85);
@@ -740,6 +758,10 @@ const MAT1=new T.Plane(V(0,-1,0),22.05),MAT2=new T.Plane(V(0,0,-1),12.05),MAT3=n
 
 function dat(t){
   const b=vong(t)/B,w=TG(b),c=cuaMay(b);
+  // Sát cổng, giảm mặt cắt gần để thấy cổng thay vì cảnh phía sau
+  const satCong=nh(b,M_.qua1-.15,M_.qua1)||nh(b,M_.qua2-.15,M_.qua2)||nh(b,M_.qua3-.15,M_.qua3);
+  const near=satCong?.015:.28;
+  if(m.cam.near!==near){m.cam.near=near;m.cam.updateProjectionMatrix();}
   lechLong();DI.matrix.identity();DI.updateMatrixWorld(true);
   W[w].dat(b);
   const g=datDe(b);datAura(b,g);datTayChuQuan(b);datFX(b);hien(w);
