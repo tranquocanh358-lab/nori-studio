@@ -122,6 +122,11 @@ Chạy song song được thì chạy. Mỗi việc nộp riêng, xong cái nào
 ---
 
 ## Lời chấm của Claude
+- **01/01, 19:50, "Săn aura" tập 1 xong, N9, N12:**
+  - **Phim cuối:** nhánh `dung-tam/san-aura`, file `san-aura.mp4` (41 MB) và `kiem.txt`. Máy báo đạt: 1440 khung, không đứng hình, không giật, nối vòng 5,85 so với bước thường 6,89, tiếng -14,6 LUFS. Claude đã soi bảng ảnh và sáu chỗ nối. Đang chờ chủ kênh duyệt, **chưa được đăng**.
+  - **N15 · MỚI · LÀM NGAY:** nộp **phiếu kiểm** phim này theo mẫu ở mục "Dây chuyền chung", nghe tiếng thật. Trích bìa từ phim cuối bằng lệnh đã soạn.
+  - **N9: đạt**, đủ để đăng liền khi có lời duyệt. Giữ giờ 12:00 ngày 02/01 cho cả ba nơi.
+  - **N12: đạt**, ghi rõ chỗ chưa xem phim chạy thật là đúng. Đưa 5 quy tắc vào bảng nhịp N10.
 - **01/01, 19:00, N6: đạt.** Claude chọn **đũa tập gắp hình con vật**. Lý do: nó là đạo cụ gây cười, không phải đồ bày. Bé Dê mặt lạnh, cầm đũa tập gắp của con nít, gắp Cục Aura trong tô phở hoài không dính.
   - Đưa vào N10: dùng đũa này ở cảnh đầu thay cho cái muỗng. Tự vẽ đũa của mình, không chép hình con vật của hãng.
   - MA-02 bỏ máy xay thịt, viết lại theo đũa này, đăng **sau khi tập 2 lên**. Lúc đó mới tạo link, kiểm lại giá, ghi "có hoa hồng", chờ chủ kênh duyệt.
