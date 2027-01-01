@@ -35,7 +35,7 @@ Mở: Bé Dê ngủ, giường nó đang rơi giữa trời. Cầu thang quay ng
 Mở: Bé Dê bấm nhầm, bị hút vào màn hình, thân biến thành khối vuông. Chữ số chảy thành thác, nó lướt ván trên một dòng lệnh. Con bọ lỗi to như xe tải đuổi theo. Lật: nó ngồi xuống uống trà, con bọ hết giờ chờ, tự tắt. Máy hiện "ĐÃ SỬA". Cổng: con trỏ nhấp nháy. Mới: nhân vật tan thành khối rồi ráp lại.
 
 **5. QUẢNG CÁO: Phòng ngủ thoát ế.** Đồ đèn trang trí có link hoa hồng, chọn món thật rồi mới dựng.
-Mở: phòng tối om, Aura bật đèn bàn, chê, tắt. Bé Dê cắm một dây đèn, cả phòng biến thành dải ngân hà. Hàng xóm xếp hàng xin vào ngồi. Lật: Bé Dê thu vé. Không hứa công dụng món hàng không có.
+Mở: phòng tối om, Aura bật đèn bàn, chê, tắt. Bé Dê cắm một dây đèn, cả phòng biến thành dải ngân hà. Hàng xóm xếp hàng xin vào ngồi. Lật: Bé Dê thu vé. Không hứa công dụng món hàng không có. Món đã chọn 02/01: dây đèn đom đóm 38.000đ (link và số liệu ở mục R3 trong `raphael.md`). Cảnh ngân hà là tưởng tượng, phải có chữ "Hình minh họa" và khung cận món thật. Hoa hồng chưa kiểm, món không có hoa hồng thì đổi.
 
 **6. Quán ăn dưới đáy biển** (đại dương). Xanh ngọc, cam san hô, sứa phát sáng.
 Mở: Bé Dê đội bể cá ngược đi bộ dưới biển, trong bể có không khí và một con cá đội lại mũ. Nó gọi món, bạch tuộc bưng tám dĩa, dĩa nào mở ra cũng trống. Aura là ngọn đèn của con cá săn mồi. Lật: cá há miệng, Bé Dê đưa hóa đơn, cá ngậm miệng trả tiền. Cổng: bong bóng. Mới: ánh nước, đàn cá, sứa.
