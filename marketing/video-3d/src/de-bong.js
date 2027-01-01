@@ -1,5 +1,5 @@
 // Bé Dê: nhân vật dê bông mini. Lông nhiều lớp mỏng, mỗi khung phụ lệch một chút nên gộp lại thành lông mềm.
-import {T,cl,mix,rnd,nhua,bong,hop,ong} from './may.js';import {giayAura,matSo} from './giay-aura.js';
+import {T,cl,mix,rnd,nhua,bong,hop,ong,longHaiLuot} from './may.js';import {giayAura,matSo} from './giay-aura.js';
 const LOP=11,U={lech:{value:0}};let dem=0;export const lechLong=()=>{dem=(dem+.61803)%1;U.lech.value=dem};
 // GON: lông cừu chải gọn (deBong({gon:1})): ngắn, đều, mịn, rủ xuôi, lọn xoăn nhỏ. Không bật thì y như cũ.
 let GON=0;
@@ -12,7 +12,7 @@ function longGon(o){const lop=Math.max(o.lop||LOP,14),m=new T.MeshStandardMateri
    s.fragmentShader='varying vec3 vG;varying float vH;uniform float day;float hs(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
     vec3 w=vG*9.5;w+=.9*sin(w.yzx*.8+1.3);float lon=.5+.5*sin(w.x+1.2*sin(w.y))*sin(w.y+1.2*sin(w.z+w.x));
     vec3 c=vG*day;c+=.55*sin(c.yzx*.5)+.30*vH*sin(w.zxy*2.);vec3 id=floor(c),f=fract(c)-.5;float h0=hs(id),len=(.80+.20*h0)*mix(.72,1.,lon);if(vH>.03&&(vH>len||length(f)>.62*sqrt(max(0.,1.-vH/len))+.16))discard;diffuseColor.rgb*=mix(.74,1.06,pow(vH,.7))*mix(.90,1.04,lon)*(.97+.06*h0);`)};return m}
-export function phuLong(mesh,vat){const g=mesh.geometry;if(!g.attributes.goc)g.setAttribute('goc',g.attributes.position.clone());if(!g.attributes.ngan)g.setAttribute('ngan',new T.BufferAttribute(new Float32Array(g.attributes.position.count).fill(1),1));const i=new T.InstancedMesh(g,vat,vat.lop||LOP),e=new T.Matrix4;for(let k=0;k<i.count;k++)i.setMatrixAt(k,e);i.receiveShadow=true;i.frustumCulled=false;mesh.add(i);mesh.long=vat;return mesh}
+export function phuLong(mesh,vat){const g=mesh.geometry;if(!g.attributes.goc)g.setAttribute('goc',g.attributes.position.clone());if(!g.attributes.ngan)g.setAttribute('ngan',new T.BufferAttribute(new Float32Array(g.attributes.position.count).fill(1),1));const i=new T.InstancedMesh(g,vat,vat.lop||LOP),e=new T.Matrix4;for(let k=0;k<i.count;k++)i.setMatrixAt(k,e);i.receiveShadow=true;i.frustumCulled=false;mesh.add(i);longHaiLuot(i);mesh.long=vat;return mesh}
 const khoi=(rx,ry,rz,to)=>{const g=new T.SphereGeometry(1,56,40),p=g.attributes.position,c=new Float32Array(p.count*3),ng=new Float32Array(p.count).fill(1),m=new T.Color;for(let i=0;i<p.count;i++){let v=[p.getX(i),p.getY(i),p.getZ(i)];to&&to.nan&&(v=to.nan(...v));p.setXYZ(i,v[0]*rx,v[1]*ry,v[2]*rz);m.set('#fff');if(to&&to.mau)to.mau(m,...v);if(to&&to.ngan)ng[i]=to.ngan(v[0]*rx,v[1]*ry,v[2]*rz);m.toArray(c,i*3)}g.setAttribute('color',new T.BufferAttribute(c,3));g.setAttribute('ngan',new T.BufferAttribute(ng,1));g.computeVertexNormals();return g};
 const ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
 // Ống vải theo đường cong, bán kính đổi theo chiều dài, có nếp dồn

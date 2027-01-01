@@ -89,6 +89,7 @@ export function san(o){const R=new T.WebGLRenderer({antialias:false,preserveDraw
      // hai={lop,doi}: vẽ đè riêng các vật ở lớp hai.lop sau khi doi(1) đổi màu, cùng mẫu khung phụ, ra nền thứ hai để ghép chữ
      if(hai){hai.doi(1);R.shadowMap.autoUpdate=false;cam.layers.set(hai.lop);R.setRenderTarget(r1);R.render(sc,cam);cam.layers.set(0);R.shadowMap.autoUpdate=true;hai.doi(0);R.setRenderTarget(r3);R.render(qs,qc)}R.autoClear=true}
    ve=k=>{lt.needsUpdate=true;if(ct.dep){veDep(k?r3:r2,ct.dep,ct.toi||0,so,t);return}q.material=cuoi;cuoi.uniforms.m.value=(k?r3:r2).texture;cuoi.uniforms.f.value=so%64;cuoi.uniforms.toi.value=ct.toi||0;R.setRenderTarget(null);R.render(qs,qc)};ve(0)}let ve=()=>{};
+  R.setOpaqueSort((a,b)=>a.groupOrder-b.groupOrder||a.renderOrder-b.renderOrder||a.z-b.z||a.id-b.id); // gần vẽ trước, xa bị che thì máy bỏ qua
   return{R,sc,cam,chinh,troi,vien,sangnen,nen,matCong,chup,veHai:()=>ve(1),U,lop:lop.getContext('2d')}}
 
 export const bong=m=>{m.castShadow=m.receiveShadow=true;return m};
@@ -107,3 +108,10 @@ export function tinNhan(chu,nen,mau,duoi=1,cao=1.12){const k=[chu,mau,duoi].join
 export async function taiPhong(u,ten){const b=await(await fetch(u)).arrayBuffer();const f=new FontFace(ten,b.slice(0));document.fonts.add(await f.load());return new Font(new TTFLoader().parse(b))}
 // Chữ khối, từng chữ cái nảy riêng
 export function chuKhoi(font,dong,{rong=6.4,cao=1.5,day=.34,mau='#fff',canh='#ddd',gian=1.56,sit=-.02}){const G=new T.Group,D=font.data,ms=[nhua(mau,{roughness:.42}),nhua(canh,{roughness:.5})];let mx=0;const L=dong.map(s=>{let x=0;const a=[...s].map(c=>{const g=D.glyphs[c]||D.glyphs['?'],r={c,x};x+=c==' '?.42:g.ha/D.resolution+sit;return r});mx=Math.max(mx,x);return{a,x}});const sz=Math.min(cao,rong/mx);G.chu=[];L.forEach((l,i)=>l.a.forEach(q=>{if(q.c==' ')return;const g=new TextGeometry(q.c,{font,size:sz,depth:day,curveSegments:6,bevelEnabled:true,bevelThickness:.035,bevelSize:.022,bevelSegments:2}),w=D.glyphs[q.c].ha/D.resolution*sz;g.translate(-w/2,0,0);const m=bong(new T.Mesh(g,ms));m.goc=[(q.x-l.x/2)*sz+w/2,-i*sz*gian,0];m.dong=i;m.tt=G.chu.length;G.add(m);G.chu.push(m)}));G.co=sz;return G}
+
+// Lông hai lượt: lượt đầu chỉ ghi chiều sâu của sợi lông (rẻ), lượt sau tính ánh sáng đúng lớp nhìn thấy, mỗi điểm một lần. Hình ra y như cũ, nhanh gấp mấy lần.
+const CAT=/if\(vH>[\s\S]*?discard;/;
+export function longHaiLuot(i){const m=i.material;if(!m.truoc){const f=m.onBeforeCompile,khoa=m.customProgramCacheKey(),p=m.truoc=new T.MeshStandardMaterial({colorWrite:false});
+  p.customProgramCacheKey=()=>'truoc'+khoa;p.onBeforeCompile=s=>{f(s);const a=s.fragmentShader,d=a.slice(0,a.indexOf('#define STANDARD')),b=a.slice(a.indexOf('#include <color_fragment>')+25),t=b.slice(0,b.match(CAT).index+b.match(CAT)[0].length);s.vertexShader='invariant gl_Position;\n'+s.vertexShader;s.fragmentShader=d+'\n#include <common>\n#include <clipping_planes_pars_fragment>\nvoid main(){\n#include <clipping_planes_fragment>\n'+t+'gl_FragColor=vec4(1.);}'};
+  m.customProgramCacheKey=()=>'sau'+khoa;m.onBeforeCompile=s=>{f(s);s.vertexShader='invariant gl_Position;\n'+s.vertexShader;s.fragmentShader=s.fragmentShader.replace(CAT,'')};m.depthFunc=T.EqualDepth;m.depthWrite=false}
+ const t=new T.InstancedMesh(i.geometry,m.truoc,i.count);t.instanceMatrix=i.instanceMatrix;t.frustumCulled=false;t.renderOrder=-1;t.layers=i.layers;i.add(t);return i}

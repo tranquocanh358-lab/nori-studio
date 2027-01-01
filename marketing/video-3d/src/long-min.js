@@ -1,5 +1,5 @@
 // Lông chải mượt cho con vật to, nhìn gần không lộ ô lưới. Cần thuộc tính ngan (dài ngắn) và ru (hướng chải) theo đỉnh; gọi lechLongMin() mỗi khung phụ.
-import {T,cl,bong} from './may.js';
+import {T,cl,bong,longHaiLuot} from './may.js';
 const LECH={value:0};let dem=0;export const lechLongMin=()=>{dem=(dem+.61803)%1;LECH.value=dem};
 const ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},V=(x,y,z)=>new T.Vector3(x,y,z);
 const TIENG=`float hs(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}float ns(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z);}`;
@@ -12,4 +12,4 @@ export function longMin(mesh,{lop=16,dai=.13,day=34}={}){const g=mesh.geometry,n
    s.fragmentShader=`varying vec3 vG,vR;varying float vH;uniform float day;${TIENG}\n`+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
      vec3 h=normalize(vR+vec3(1e-4)),c=vG-h*dot(vG,h)*.86;float lon=ns(c*9.)*.6+ns(c*21.)*.4;c=c*day+.5*sin(vG.yzx*day*.35);vec3 id=floor(c),f=fract(c)-.5;float h0=hs(id),len=(.55+.45*h0)*mix(.55,1.1,lon);
      if(vH>.05&&(vH>len||length(f)>.66*sqrt(max(0.,1.-vH/len))+.10))discard;float net=ns(vec3(dot(vG,h)*2.4,0.,0.)+(vG-h*dot(vG,h))*17.);diffuseColor.rgb*=mix(.70,1.05,pow(vH,.55))*mix(.86,1.06,lon)*(.94+.12*h0)*(.93+.14*net);`).replace('#include <opaque_fragment>',ANH()+'\n#include <opaque_fragment>')};
-  const i=new T.InstancedMesh(g,m,lop),e=new T.Matrix4;for(let k=0;k<lop;k++)i.setMatrixAt(k,e);i.receiveShadow=true;i.frustumCulled=false;mesh.add(i);mesh.long=u;return mesh}
+  const i=new T.InstancedMesh(g,m,lop),e=new T.Matrix4;for(let k=0;k<lop;k++)i.setMatrixAt(k,e);i.receiveShadow=true;i.frustumCulled=false;mesh.add(i);longHaiLuot(i);mesh.long=u;return mesh}
