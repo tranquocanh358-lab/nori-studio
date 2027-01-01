@@ -31,7 +31,7 @@ Gói nguồn là HTML Nori tự viết, không phải file xuất từ LadiPage,
 ## 2. Gói 0đ (Starter) giới hạn gì
 | Mục | Đã xác nhận | Ảnh hưởng tới khách |
 |---|---|---|
-| Lượt xem | 1.000 mỗi tháng [Đọc], tính chung cả tài khoản [Trích] | Chạy quảng cáo là dễ hết |
+| Lượt xem | 500 mỗi tháng [Đọc], tính chung cả tài khoản [Trích] | Chạy quảng cáo là dễ hết |
 | Số trang | 10 | Đủ |
 | Tên miền riêng | 1 | Đủ cho một khách, không đủ để Nori giữ hộ nhiều khách |
 | SSL (ổ khóa, `https`) cho tên miền riêng | **Không có** [Đọc bảng giá], [Trích] [Bật SSL](https://helpv3.ladipage.vn/ten-mien/bat-ssl) | Trình duyệt có thể báo "Không bảo mật". Đây là lý do lớn nhất phải lên gói |
@@ -50,7 +50,7 @@ Nguồn chung: [Đọc] [bảng giá](https://ladipage.vn/banggia).
 - **SSL:** [một bài blog](https://ladipage.vn/p/huong-dan-chuyen-doi-html-code-thanh-landing-page-hoan-chinh-voi-html-to-ladipage) nói HTML To LadiPage "tự động tích hợp SSL miễn phí", không nêu gói. Bảng giá và trang trợ giúp nói Starter không có. **Coi như không có** tới khi thử được.
 
 **Chưa rõ:**
-- **Vượt 1.000 lượt thì trang bị gì.** Không tìm thấy tài liệu nào nói. Cách kiểm: T2. Trong lúc chờ, nói với khách là "chưa có câu trả lời chính thức", không nói "không sao".
+- **Vượt 500 lượt thì trang bị gì.** Không tìm thấy tài liệu nào nói. Cách kiểm: T2. Trong lúc chờ, nói với khách là "chưa có câu trả lời chính thức", không nói "không sao".
 - **Có chữ hay logo của hãng trên trang 0đ không.** Bảng giá không nhắc. Trang trợ giúp chỉ nói logo hiện khi đem file xuất từ LadiPage sang hosting khác [Trích]. Cách kiểm: T1, kéo xuống cuối trang.
 
 **Link miễn phí không phải chỗ bán hàng.** Điều khoản ghi: "Không sử dụng tên miền miễn phí cho các marketing, quảng cáo và bán hàng" [Đọc]. Link xem thử chỉ sống 10 phút.
@@ -151,7 +151,7 @@ Cả ba đều cần chủ kênh duyệt. Chưa làm cái nào.
 
 - **T1, trên iPhone chủ kênh, dùng trang mẫu bánh chưng:** mở HTML To LadiPage trong Safari, nhập bằng file `.zip`, rồi thử lại bằng cách dán link. Ghi lại: gói 0đ có cho không, có trừ credit không, đặt được nơi nhận form trên điện thoại không, cuối trang có logo hãng không, nút tải lên tệp `.ladipage` có mở cho gói 0đ không. Tốn 1 tới 2 trong 10 trang.
 - **T2, hỏi hỗ trợ của hãng, chép nguyên:**
-  > Chào LadiPage, mình làm dịch vụ dựng landing page. Cho mình hỏi: (1) Tài khoản Starter vượt 1.000 lượt một tháng thì trang bị khóa, hiện cảnh báo, hay vẫn chạy? (2) Starter gắn 1 tên miền riêng thì có HTTPS không? (3) Trên trang Starter có hiện logo LadiPage không? (4) Starter có dùng được HTML To LadiPage không? (5) Còn dùng thử gói Max 14 ngày không, hết hạn thì trang đã xuất bản ra sao? (6) Mình là affiliate, khách thuê mình dựng trang rồi tự mua gói qua link của mình thì có được tính hoa hồng không? (7) Mình dựng trang rồi chuyển sang tài khoản riêng của khách thì cách nào đúng quy định?
+  > Chào LadiPage, mình làm dịch vụ dựng landing page. Cho mình hỏi: (1) Tài khoản Starter vượt 500 lượt một tháng thì trang bị khóa, hiện cảnh báo, hay vẫn chạy? (2) Starter gắn 1 tên miền riêng thì có HTTPS không? (3) Trên trang Starter có hiện logo LadiPage không? (4) Starter có dùng được HTML To LadiPage không? (5) Còn dùng thử gói Max 14 ngày không, hết hạn thì trang đã xuất bản ra sao? (6) Mình là affiliate, khách thuê mình dựng trang rồi tự mua gói qua link của mình thì có được tính hoa hồng không? (7) Mình dựng trang rồi chuyển sang tài khoản riêng của khách thì cách nào đúng quy định?
 - **T3:** tìm chỗ để ảnh khách không công khai mà LadiPage vẫn lấy được. Có công cụ tải ảnh lên LadiPage nhưng chưa thử cho landing page.
 
 T1 hỏng thì đường dự phòng là khách nhập trên máy tính, dùng file `.ladipage` từ Website Builder, hoặc khách mua Grow rồi mời Nori. Không quay về cách mượn mật khẩu.

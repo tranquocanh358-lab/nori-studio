@@ -1,5 +1,8 @@
 # Câu lệnh dán vào HyperFrames để có bản có giọng đọc
 
+> **Cảnh báo 01/01/2027:** đã sửa số lượt gói 0đ thành 500 mỗi tháng. Video đã dựng chưa kiểm lại; phải kiểm và dựng lại nếu còn số cũ.
+
+
 Mở một đoạn chat mới trên claude.ai (không phải Claude Code), bật HyperFrames, rồi dán nguyên khối dưới. Bản dựng có thể tính vào gói HeyGen của mày, nên làm một bản, nghe thử giọng rồi mới làm tiếp.
 
 ```
@@ -23,7 +26,7 @@ Giọng: "Bạn chọn mẫu, kéo thả từng khối. Không cần biết code
 Cảnh 4 (15-20s): bức tường nhiều mẫu trang nhiều màu, rồi số rất lớn "200+" và "mẫu trong gói 0đ".
 Giọng: "Gói không đồng có hơn hai trăm mẫu, chọn theo ngành của bạn."
 
-Cảnh 5 (20-25s): "0đ" rất lớn, hai dòng "Số trang được tạo: 10" và "Lượt truy cập mỗi tháng: 1.000", chữ nhỏ "Gói Starter, giá trên ladipage.vn ngày 27/12/2026".
+Cảnh 5 (20-25s): "0đ" rất lớn, hai dòng "Số trang được tạo: 10" và "Lượt truy cập mỗi tháng: 500", chữ nhỏ "Gói Starter, giá trên ladipage.vn ngày 01/01/2027".
 Giọng: "Gói không đồng được mười trang, một nghìn lượt truy cập mỗi tháng. Quán ít khách hỏi thì vậy là đủ."
 
 Cảnh 6 (25-30s): chữ trắng "LadiPage", "Dựng thử trang của bạn, 0đ", nút cam "Link ở trang cá nhân", dòng nhỏ đọc được "Quảng cáo. Mình nhận hoa hồng khi bạn mua gói qua link này."

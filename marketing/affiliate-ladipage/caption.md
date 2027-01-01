@@ -1,5 +1,8 @@
 # Bộ 5 video affiliate LadiPage
 
+> **Cảnh báo 01/01/2027:** gói 0đ chỉ có 500 lượt truy cập mỗi tháng. Chữ trong file này đã sửa; video cũ và lời đọc cần kiểm lại trước khi dùng, không đăng lại số 1.000.
+
+
 Năm video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-spa.mp4`, `ladipage-shop.mp4`, `ladipage-lop.mp4`, `ladipage-home.mp4`. Dọc 1080 × 1920, 29,5 giây.
 Ảnh bìa: `bia-cafe.jpg`, `bia-spa.jpg`, `bia-shop.jpg`, `bia-lop.jpg`, `bia-home.jpg`.
 
@@ -8,7 +11,7 @@ Năm video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-
 1. Đăng ký tại ladipage.vn/affiliate, chờ duyệt 24 đến 48 giờ, lấy link của mày.
 2. Tự làm một trang bằng gói 0đ. Video nói "Dựng thử trang của bạn", nên mày phải tự dùng rồi mới giới thiệu.
 3. Dán link vào phần giới thiệu trang cá nhân. Đừng đặt chữ "LadiPage" vào tên trang, tên group hay tên miền, chính sách của họ cấm.
-4. Mở lại ladipage.vn/banggia. Nếu gói 0đ không còn 10 trang và 1.000 lượt mỗi tháng thì đừng đăng, phải sửa video.
+4. Mở lại ladipage.vn/banggia. Nếu gói 0đ không còn 10 trang và 500 lượt mỗi tháng thì đừng đăng, phải sửa video.
 5. Bật nhãn "Nội dung quảng cáo" hoặc "Hợp tác trả phí" của nền tảng khi đăng.
 
 ## Caption
@@ -16,7 +19,7 @@ Năm video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-
 **Cafe**
 > Quảng cáo, mình nhận hoa hồng nếu bạn mua gói qua link.
 > Quán đóng cửa rồi mà khách vẫn hỏi menu, hỏi giá, hỏi còn bàn không. Một trang web nhỏ trả lời được hết mấy câu đó.
-> LadiPage có gói 0đ: 10 trang, 1.000 lượt truy cập mỗi tháng. Quán ít người hỏi thì gói này đủ dùng, khỏi mua thêm.
+> LadiPage có gói 0đ: 10 trang, 500 lượt truy cập mỗi tháng. Quán ít người hỏi thì gói này đủ dùng, khỏi mua thêm.
 > Quán bạn hay bị hỏi câu gì nhất?
 > #quancafe #moquan #banhangonline #lamweb
 
@@ -44,7 +47,7 @@ Năm video cùng nội dung, khác người xem: `ladipage-cafe.mp4`, `ladipage-
 **Homestay, đăng trước Tết (mùng 1 là 6/2/2027)**
 > Quảng cáo, mình nhận hoa hồng nếu bạn mua gói qua link.
 > "Mùng 3 còn phòng không ạ?" Câu này sắp dồn dập rồi. Để ảnh phòng, giá Tết và chỗ giữ phòng lên một trang, khách tự xem.
-> Làm thử bằng gói 0đ của LadiPage. Gói này có 1.000 lượt truy cập mỗi tháng, mùa cao điểm nhớ để ý số lượt.
+> Làm thử bằng gói 0đ của LadiPage. Gói này có 500 lượt truy cập mỗi tháng, mùa cao điểm nhớ để ý số lượt.
 > Homestay của bạn ở đâu?
 > #homestay #dulichtet #chuhomestay #lamweb
 

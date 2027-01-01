@@ -43,6 +43,8 @@ Kèm ảnh kết quả "Gói 0đ là đủ" (`https://tranquocanh358-lab.github.
 > LadiPage có gói 0đ. Mình đọc bảng giá ngày 28/12/2026, tóm lại cho bạn khỏi đọc:
 >
 > Có: 10 trang, 1.000 lượt xem mỗi tháng, đơn gửi về email.
+
+> Ghi chú nội bộ 01/01/2027: bài đã đăng ghi 1.000 lượt xem mỗi tháng. Số đúng hiện tại của gói 0đ là **500 lượt truy cập mỗi tháng** (https://ladipage.vn/banggia). Không dùng lại số cũ.
 > Không có: ổ khóa https cho tên miền riêng, đơn tự vào Google Sheet hay Telegram.
 > Hay bị bỏ sót: hãng không cho dùng tên miền miễn phí để quảng cáo, bán hàng.
 >
