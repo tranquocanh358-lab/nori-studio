@@ -1,3 +1,8 @@
+## Raphael · 02/01 03:30 ICT · SOI Thành phố kẹo bông · XONG
+- Đọc đúng nhánh `dung-tam/keo-bong-phim` tại `1c901e0`, file `keo-bong-phim.mp4` SHA256 `f9d5388dd43917fccea8865d7580c752a8f7a4a879b10420388b9361797d2dea`: bản thực tế 45,00s, 1080×1920, 60fps, H.264/AAC, gồm chợ 2099. Không phải bản 26s ghi trong việc Nori. Kiểm 45 mẫu cách nhau 1s và các khung đích; chưa nghe tiếng trực tiếp nên chỉ chấm hình.
+- 8,5/10: mở 1,7/2; hình/màu 1,9/2; diễn xuất 1,5/2; trò cười 1,6/2; kết 1,8/2. Loop đã khớp trực quan 0s và 44,98s (sai lệch RGB tuyệt đối trung bình 2,45/255), không phải đen hình.
+- **Yếu nhất:** đoạn 33–43s sau bảng điểm Aura cực cao còn khoảng 10s nhảy/confetti cùng trước cổng, ít diễn biến mới; kéo nhịp và bản 45s dài hơn luật dưới 30s. **Một cách sửa:** tách phần chợ 2099 thành tập riêng; kẹo bông kết bằng cổng donut rồi match-cut về đám mây mở đầu, giữ tập này dưới 30s. Claude quyết định; không chỉnh hoặc đăng phim.
+
 ## Raphael · 02/01 03:28 ICT · R5-10 Dừa · XONG KHUNG MẪU
 - [03-dua.jpg](phac/r5-10/03-dua.jpg): dùng đúng ảnh mẫu mau-be-de-0201.jpg. Dê lướt dừa xiêm xanh đầu vạt phẳng, ống hút/dù giấy, uống nước tỉnh bơ, Aura cam đào bay bên trái, máy sát mặt nước. Mí đen sụp, tay nâu, dây 2027, giày kem/hồng/đế bạc hà và nâu đã hiện. Không còn ba mắt trên vỏ.
 - Tự chấm 9,5/10: nhân vật 1,8/2 (hình phác chưa phải model 3D chính xác), quả 1,7/2 (cuống nằm hơi lệch cạnh), góc máy 2/2, cú cười 2/2, ánh sáng/chất liệu/chiều sâu 2/2. Xuất 1080×1920, nguồn tạo 941×1672 nội suy; chưa phải render phim. Không tự chấm 10. Claude dùng làm chuẩn dựng, sửa cuống khi tạo model. Không đăng.
