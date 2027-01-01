@@ -53,5 +53,11 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 - **Gen Z 1 Sàn nhảy aura, 2 Deadline để sang năm, 3 Lì xì bỏ trốn** (`src/du-an/led-genz.js`, `VAR=led-gz1|2|3`): MỚI LÀ ẢNH ĐÍCH, chờ chủ kênh duyệt, chưa diễn hoạt, **chưa được chào khách**.
 - Khi diễn hoạt: tên khách ghép sau bằng `ghep-led.py` (cần kiểu chữ khối tròn vui, màu theo mẫu), không dựng lại 3D cho từng đơn.
 - **Bài học 01/01 (bản ảnh đầu bị chủ kênh chê):** mỗi mẫu phải có bối cảnh và bố cục riêng, không dùng chung nền tia quạt; luôn có đủ logo, tên, dòng "Tất niên · Xuân Đinh Mùi"; không vật gì được che chữ; chữ có chuyển màu, vệt bóng, viền dày; mỗi mẫu ít nhất 3 trò đùa đọc được từ xa; mặt phẳng tự tạo phải gọi `computeVertexNormals`, thiếu là đen và lóa trắng cả hình.
-- **Đơn mẫu Gen Z** (mẫu 1 đạt 01/01, mẫu 2 và 3 đang làm): trong `src/`, `python3 ghep-genz.py --mau-so 1 --ten "CÔNG TY CỔ PHẦN|SAO MAI" --logo <logo> --mau --ra <ngoài kho>/xem-thu.mp4`, xong `python3 kiem-led.py <file>`. Bỏ `--mau` là bản sạch. Dấu `|` tách dòng nhỏ và tên lớn.
+- **Đơn mẫu Gen Z** (cả 3 mẫu đạt 02/01): trong `src/`, `python3 ghep-genz.py --mau-so 1 --ten "CÔNG TY CỔ PHẦN|SAO MAI" --logo <logo> --mau --ra <ngoài kho>/xem-thu.mp4`, xong `python3 kiem-led.py <file>`. Bỏ `--mau` là bản sạch. Dấu `|` tách dòng nhỏ và tên lớn.
 - Nền sạch `led/nen-genz-N.mp4` **không nằm trong kho** (kho công khai). Mất thì dựng lại: `sh goi.sh led-gzN <thư mục có node_modules>`, `LOP=1 VAR=led-gzN TAB=4 PHU=12 node dung-led.js <thư mục> 0 360`, khoảng 20 phút.
+
+## Đoạn mở đầu và nhạc (chủ kênh yêu cầu 02/01)
+- Mở đầu 7,2 giây, dùng chung cho mọi mẫu: 2027 bay vào đá văng 2026, rồi cầm dây kéo từ từ tấm chào mừng vào. Cảnh ở `src/du-an/led-mo.js`, khách mới **không phải dựng lại**, chỉ ghép.
+- Ghép: trong `src/`, `python3 ghep-mo.py --mo <thư mục khung> --lap <bản ghep-genz đã có tên> --vong 4 --nhac <nhạc> --ra <ngoài kho>/day-du.mp4`. `--vong 0` chỉ ra đoạn mở.
+- Nhạc: `python3 nhac-tet.py mo.wav` (có đoạn mở) và `--lap lap.wav` (48 giây, nối vòng). Trống lân, chập chõa, pháo, đàn tranh, sáo, **giai điệu tự soạn**. Không dùng bài Tết có sẵn khi chưa mua quyền.
+- Giao khách 3 file: đoạn mở chạy một lần, phim lặp, bản đầy đủ có nhạc.
