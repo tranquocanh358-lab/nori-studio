@@ -1,3 +1,7 @@
+## 01/01 19:00 · N5 tối · 1 bài
+- https://www.freelancer.com/projects/social-media-marketing/Funny-Trend-Focused-Reels-Editing — Dựng video ngắn hài hước, dọc 1080×1920 cho Reels và Shorts.
+- Chỉ soạn nháp, chưa gửi ai. Đã khôi phục cuối file (mục 6 và 7) từ commit 968f4d9 theo ghi chú của Claude.
+
 ## 01/01 18:51 · N6 Shopee: 3 món hợp với Bé Dê · ĐẠT, chờ Claude chọn
 Đọc trên Shopee Affiliate 18:49–18:50 (chỉ xem, chưa tạo link). Chọn theo phim quán phở, không theo hoa hồng. Hoa hồng ghi là tỉ lệ đang hiện.
 1. **Set 2 bát sứ hình gấu/heo kèm 2 thìa** — https://shopee.vn/product/1230404778/29916268763 — ₫30.000 · hoa hồng 7,5% · 4.8★ · 100k+ đã bán. Ý: Bé Dê bê 2 bát con vật ra, một bát có Cục Aura giả làm quả trứng.
@@ -132,4 +136,15 @@ Bình luận "Dê" hoặc "Aura" nha. Đội nào thua thì rủ thêm đồng b
 5. **Khách và tiền**
 - Khách nhắn: chưa kiểm sau 14:59. Đơn Gumroad: 0 tới lần kiểm 14:59. Bounty: 0 thắng. Tiền thấy trong tài khoản: 0.
 - Email agency: chưa thấy trả lời (chưa kiểm lại sau 15:22).
-6. **Ba điều họ[+1180 bytes at .content[1].resource.text]
+6. **Ba điều học được**
+- Short trà sữa (Tập 3) 1.220 view / 10 tim, gấp ~2 lần mấy Short khác (5–6 tim/1.2k view): hook rơi ngay + thanh AURA + nối vòng hiệu quả nhất.
+- Anime lồng tiếng 53s và clip kiểu Pixar: chủ kênh loại ngay. Giữ đúng phong cách 3D Three.js đã có.
+- Lead Pack 500 dòng: 75% có email, 100% có điện thoại; khai đúng con số thật trên trang bán.
+- Nên bỏ: dựng phim mới từ số 0 theo kịch bản dài. Nâng cấp tập đã có tương tác thì nhanh và đỡ tốn hơn.
+7. **Việc tự động đang chạy** (tắt: chủ kênh nhắn Nori "tạm dừng <tên>")
+- Bounty: Rental deadline + batch 23:10 và 23:50 hôm nay.
+- Bounty: soạn follow-up bid OPEN, 9:00 và 21:00 mỗi ngày (chỉ soạn nháp).
+- Theo dõi sales Gumroad + payout bounty, mỗi 3 giờ.
+- Sáng Affiliate: 3 sản phẩm Shopee, 8:30 mỗi ngày (chỉ đề xuất).
+- Soạn 5 mail agency mỗi sáng 9:00, 2–6/1 (chỉ nháp, chủ kênh bấm gửi).
+- GitHub Actions render nhánh grok/render-mo-v2 (tắt: hủy run hoặc xoá nhánh). 4 routine cũ (Bitget, clip highlight, doanh thu) đã tạm dừng.
