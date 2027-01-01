@@ -54,19 +54,15 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 - Chỉ áp cho phim Mùi Aura. Tin nhắn khách, món bán, giá, chi tiền, `main` vẫn phải hỏi.
 - **Nối đuôi:** phim này chờ Claude chấm hoặc đang dựng nét thì Nori làm cửa 1 của phim kế luôn. Phim kế là tập 3 chợ hoa Tết.
 
-### Tập 2: cửa 2 được 6,5/10, CHƯA ĐẠT. Dừng dựng nháp đủ phim, sửa xong rồi dựng
-Claude tự dựng 31 khung. Phần quán phở mở đầu rất đẹp, tô xuyên xuống biển phở tốt, phiếu tính tiền buồn cười. Sửa theo thứ tự:
-1. **Giây 11,6 và 12,0, hỏng nặng:** máy quay chui vào trong người Bé Dê, một khung toàn màu cam, một khung đen chỉ còn mặt dây chuyền. Cho Bé Dê nhảy qua trang giấy trước, máy theo sau cách ít nhất 3,5 đơn vị, lệch lên trên.
-2. **Giây 19,0, hỏng nặng:** Bé Dê biến mất nhưng đôi mắt mờ vẫn lơ lửng giữa trời. Ẩn cả mắt, hoặc đừng để trống lúc đó.
-3. **Giây 3,9:** mông và đuôi choán hết khung. Kéo máy lùi cho thấy cả người đang chúi xuống.
-4. **Bé Dê nét bút chì, yếu nhất:** hai tay là hai miếng đen rời khỏi người, chân mất, mặt cười hiền nên không ra Bé Dê. Cần mắt lờ đờ, lông mày, mảng cam quanh mắt, sừng vàng, dây chuyền, tay chân nối liền, nét tô bút màu. Thấy đủ người trong khung.
-5. **Giây 16,2, giả thua không đọc ra:** đang đứng mà bị cắt ngang. Phải **nằm dài trên trang giấy**, lưỡi thè, máy nhìn từ trên chéo xuống.
-6. **Giây 17,5 và 18,1:** Aura che kín Bé Dê. Ôm Aura bên hông hoặc trước bụng, mặt Bé Dê phải thấy rõ.
-7. **Giây 2,2:** nước phở đổi đột ngột từ nâu sang xám. Cho đổi dần.
-8. **Giây 20 đến 21:** phiếu che mất mặt. Hạ phiếu hoặc dời sang phải, để thấy mặt Bé Dê xịu xuống, vì cú cười nằm ở mặt.
-9. Chữ mở đầu khó hiểu. Đổi thành **"Gắp aura được hông?"**
+### Tập 2: cửa 2 được 8,2/10, ĐẠT. Sửa 3 chỗ rồi dựng nháp đủ phim luôn
+Claude tự dựng 40 khung từ `5f66ae5`. Bé Dê bút màu quá đẹp, giả thua đọc ra ngay, phiếu tính tiền và mặt xịu ăn nhau.
+1. **Giây 4,6 tới 5,0:** Bé Dê vẫn bay xuyên qua máy, khung chỉ còn đuôi áo và lông gáy. Cho máy né sang bên hoặc đi trước, khoảng cách tối thiểu 3,5 đơn vị.
+2. **Giây 18,7:** chữ GOAT trên áo bút màu bị **ngược gương**. Lúc quay lưng thì dùng mặt sau riêng, không chữ hoặc "2027" đọc xuôi.
+3. **Giây 21,9:** lúc trả Aura, Aura che mất mắt Bé Dê. Hạ xuống ngang ngực, chừa mặt buồn.
 
-**Nộp lại cửa 2** với ảnh tự soi ở giây 3,9 · 11,2 · 11,6 · 12,0 · 12,4 · 14 · 16,2 · 17,5 · 18,1 · 19,0 · 20,5. Tự chấm dưới 8 thì sửa tiếp, đừng nộp. Dựng nháp đủ phim sau khi Claude gật. Lỡ 12:00 ngày 02/01 thì dời sang 20:00, không đăng phim dở.
+**Cửa 3, trước 23:30:** nháp 360×640 đủ 1.440 khung, `kiem-het.sh` phải ĐẠT, dòng `chớp` phải rỗng (lấy `kiem.py` và `kiem-het.sh` mới ở nhánh của Claude). Nộp mã commit, nguyên văn kết quả kiểm, điểm Nori tự chấm khi **xem phim chạy có tiếng**. Không cần gửi ảnh. Đạt thì Claude soi chuyển động rồi cho dựng nét ngay trong đêm.
+
+**Trong lúc máy dựng nháp, làm cửa 1 của tập 3 chợ hoa Tết:** bảng nhịp dưới 24 giây, mở bằng chuyện ai cũng từng dính khi đi chợ hoa, mỗi thế giới mới là một cái xuyên. Chú ý người xem phải hiểu khi tắt tiếng.
 
 Việc nền LED: **chưa soạn tin chào** tới khi Claude báo mẫu đã sửa xong theo mục "Tự hỏi như khách" trong `marketing/video-3d/led/README.md`.
 
