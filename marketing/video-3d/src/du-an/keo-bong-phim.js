@@ -1,5 +1,5 @@
 // Phim "Thành phố kẹo bông", 26 giây, 4 cảnh một mạch. Cảnh vật lấy từ du-an/keo-bong.js (ảnh đích đã duyệt), phần diễn ở cuối file.
-import {hop,T,san,cl,rnd,nhua,bong,taiPhong,kenh,em,vao,ra,mix} from '../may.js';import {deBong,lechLong} from '../de-bong.js';import {taoAura} from '../the-gioi.js';import {longMin,lechLongMin} from '../long-min.js';
+import {hop,T,san,cl,rnd,nhua,bong,taiPhong,kenh,em,vao,ra,mix,gopTinh} from '../may.js';import {deBong,lechLong} from '../de-bong.js';import {taoAura} from '../the-gioi.js';import {longMin,lechLongMin} from '../long-min.js';
 window.ready=(async()=>{let sc;const FO=await taiPhong('phong/dela.ttf','Dela'),may=san({...(window.NHO?{w:540,h:960}:{w:1080,h:1920}),sau:1}),R=may.sc,d=deBong({gon:1,matdep:1,do:{ao:'#1b1722',in:'#ffd23a',quan:'#6f9fe6',aura27:{},so:{font:FO,chu:'2027'}}});sc=R;R.add(d.root);sc.traverse(q=>{if(q.isMesh&&q.material.isMeshLambertMaterial)q.visible=false});
  {const t=new T.Mesh(new T.SphereGeometry(60,48,32),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,vertexShader:'varying vec3 v;void main(){v=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec3 v;void main(){float k=clamp(v.y*2.6+.25,0.,1.);vec3 c=mix(vec3(1.,.72,.66),vec3(.98,.62,.80),smoothstep(0.,.35,k));c=mix(c,vec3(.42,.66,.95),smoothstep(.35,1.,k));gl_FragColor=vec4(c,1.);}'}));t.frustumCulled=false;sc.add(t)}
  const V=(x,y,z)=>new T.Vector3(x,y,z),them=(g,m,x,y,z,cha=sc)=>{const q=bong(new T.Mesh(g,m));q.position.set(x,y,z);cha.add(q);return q};
@@ -232,7 +232,7 @@ const NH='float h3(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.
    const k=C_2(u),l=L2(u),j=J2(u),p=song(D2(u),t,[.45,1.95,4.0,4.95]);d.root.scale.setScalar(1);d.root.position.set(-1.12,.05,-.05);d.dat(p);d.root.updateMatrixWorld(true);
    const B0=d.dau.localToWorld(MIENG.clone()),L=[[l.a,[[.14,-.06,.60],[.32,.04,1.35],[.44,.16+.16*l.va,1.85],[.58,.30+.34*l.va,1.95]]],[l.b,[[.26,.08,.50],[.52,.30+.1*l.vb,.82],[.72,.50+.22*l.vb,.98],[.80,.66+.46*l.vb,.92]]],[l.c,[[.36,.10,1.55],[.84,.30+.06*l.vc,2.62],[1.34,.30+.20*l.vc,2.72],[1.64,.16+.52*l.vc,2.44]]]].sort((a,b)=>b[0]-a[0])[0];
    LD.dat([B0,...L[1].map(a=>V(-.30+a[0],2.56+a[1],1.15+a[2]))],L[0],[-.25,.55,1],.8);
-   const dd=em((u-5.5)/1.2),[a,b]=rung(u,.10*dd,2.6);TO.position.set(a*.5,1.5+Math.max(0,b)*.5,0);TO.scale.set(1-j.y*.35,1+j.y,1-j.y*.35);TO.rotation.z=j.r*.5;TO.children.forEach(o=>{if(o.y1===undefined){o.y1=1;o.position.y-=1.5}});
+   const dd=em((u-5.5)/1.2),[a,b]=rung(u,.10*dd,2.6);TO.position.set(a*.5,1.5+Math.max(0,b)*.5,0);TO.scale.set(1-j.y*.35,1+j.y,1-j.y*.35);TO.rotation.z=j.r*.5;if(!TO.xong){TO.xong=1;TO.children.forEach(o=>o.position.y-=1.5)}
    const w=Math.max(0,u-5.05);NAU.position.set(1.62+2.6*w,.78+9.2*w-4.2*w*w,2.72);NAU.rotation.set(.04,-.16-.25*em((u-3.4)/.3)*(u<5?1:0),-.05-1.6*w);NAU.visible=w<1.2;NON_.position.y=.80+j.n;NON_.rotation.z=j.nr;au.dat(t*2,AURA2(u));
    KHACH.forEach((o,i)=>{if(!o.p1)o.p1=o.position.clone(),o.r1=o.rotation.clone();const n=Math.abs(Math.sin(u*6.283+i*.9)),chay_=vao((u-5.95-i*.07)/.4);o.position.set(o.p1.x,o.p1.y+.07*n-2.6*chay_+.25*Math.sin(Math.min(1,Math.max(0,(u-5.6-i*.05)/.3))*3.14),o.p1.z);o.rotation.set(o.r1.x-.35*em((u-5.55)/.2),o.r1.y,o.r1.z+.05*Math.sin(u*6.283+i))});
    mayRa(u,k.z,k.x,k.y);const lk=em((u-6.38)/.56);if(u>6.36){const y=mix(k.y-3.4,k.y+2.3,lk),z=k.z-4.6;LG.dat([V(k.x,k.y-6,z),V(k.x,k.y-3.5,z+.15),V(k.x+.05,y-.8,z+.1),V(k.x+.08,y,z-.15)],1,[0,0,1])}
@@ -261,6 +261,7 @@ const NH='float h3(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.
    KB.position.set(cx,cy+.05,cz-3.6);KB.rotation.x=.04;if(u<.60)kemBan(1,vao((u+.06)/.60)*1.05);
    const kc=cz-DZ;FD.near=Math.max(2.5,kc+3.5);FD.far=FD.near+38;const sh=(u>1?.07*Math.exp(-(u-1)*7):0)+(u>5.02?.05*Math.exp(-(u-5.02)*7):0),[p,q]=rung(u,sh,3),o={...may0,vi:[cx+p,cy+q,cz],nhin:[mix(.26,.40,gz)+p,mix(2.86,mix(2.2,1.95,gz),gz)+q,mix(0,-9,gz)],fov,nang:NG,dep:dep(.065)};
    if(trong){TREN.forEach(e=>e.visible=false);C4.visible=false;KB.visible=false;C5.visible=true;R.fog=FD;dem_(1);o.tia=undefined;o.ao=.3;o.aomau='#120630';o.nang={huong:[-3,8,6],mem:.1,dich:[0,2,-5]};o.khau=.02}else o.hai=neo;return o}};
+ if(!/khonggop/.test(location.search)){const moc=[];for(let t=0;t<DAI;t+=.05)moc.push(t);window.gop=gopTinh(R,dat,moc)}
  window.suKien={dai:DAI,T:[0,T1,T2,T3],trung:TRUNG};
  const NHANH=[[1.35,1.6],[3.0,3.4],[5.15,6.65],[11.0,11.5],[12.2,13.55],[17.9,19.75],[19.9,20.15],[21.6,23.2]];
  window.soPhu=t=>NHANH.some(([a,b])=>t>=a&&t<b)?24:14;window.seek=(t,n=9,so=0)=>may.chup(t,n,dat,.55/60,so);seek(0,2)})();

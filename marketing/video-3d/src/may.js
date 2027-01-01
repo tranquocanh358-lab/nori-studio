@@ -2,7 +2,7 @@
 // Mọi thứ là hàm của thời gian t. Không dùng Math.random, Date.now.
 import * as T from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
-import {mergeVertices} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import {mergeVertices,mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {TTFLoader} from 'three/examples/jsm/loaders/TTFLoader.js';
 import {Font} from 'three/examples/jsm/loaders/FontLoader.js';
 import {TextGeometry} from 'three/examples/jsm/geometries/TextGeometry.js';
@@ -115,3 +115,19 @@ export function longHaiLuot(i){const m=i.material;if(!m.truoc){const f=m.onBefor
   p.customProgramCacheKey=()=>'truoc'+khoa;p.onBeforeCompile=s=>{f(s);const a=s.fragmentShader,d=a.slice(0,a.indexOf('#define STANDARD')),b=a.slice(a.indexOf('#include <color_fragment>')+25),t=b.slice(0,b.match(CAT).index+b.match(CAT)[0].length);s.vertexShader='invariant gl_Position;\n'+s.vertexShader;s.fragmentShader=d+'\n#include <common>\n#include <clipping_planes_pars_fragment>\nvoid main(){\n#include <clipping_planes_fragment>\n'+t+'gl_FragColor=vec4(1.);}'};
   m.customProgramCacheKey=()=>'sau'+khoa;m.onBeforeCompile=s=>{f(s);s.vertexShader='invariant gl_Position;\n'+s.vertexShader;s.fragmentShader=s.fragmentShader.replace(CAT,'')};m.depthFunc=T.EqualDepth;m.depthWrite=false}
  const t=new T.InstancedMesh(i.geometry,m.truoc,i.count);t.instanceMatrix=i.instanceMatrix;t.frustumCulled=false;t.renderOrder=-1;t.layers=i.layers;i.add(t);return i}
+// Gộp món đứng yên: gopTinh(sc, dat, [mốc giây dày]) chạy thử cả phim, món nào không nhúc nhích so với cụm chứa nó, cùng chất liệu, thì gộp thành một khối.
+// Hình giữ nguyên, số lệnh vẽ giảm mấy lần. Gọi một lần sau khi dựng xong cảnh. Chất liệu tự viết mã bóng (onBeforeCompile) và vật trong suốt thì để yên.
+export function gopTinh(sc,dat,moc){const X=[];sc.traverse(o=>{if(o!==sc)X.push({o,m:null,v:null,tinh:true,hien:true})});// dấu của chất liệu: hai món khác chất liệu nhưng giống hệt thông số thì vẫn gộp chung được
+ const BO=new Set(['uuid','id','_id','name','version','userData','_listeners','needsUpdate','onBeforeCompile','customProgramCacheKey','onBuild','onBeforeRender']),DM=new Map,dau=m=>{let d='';for(const k in m){if(BO.has(k))continue;const v=m[k];if(typeof v==='function')continue;d+=k+':'+(v&&v.isColor?[v.r,v.g,v.b]:v&&v.isTexture?v.uuid:v&&v.toArray?v.toArray():v&&typeof v==='object'?JSON.stringify(v):v)+';'}return d};
+ sc.traverse(o=>{const m=o.material;if(o.isMesh&&m&&!Array.isArray(m))DM.set(m,dau(m))});
+ const gan=(a,b)=>{for(let i=0;i<16;i++)if(Math.abs(a[i]-b[i])>1e-7)return false;return true};
+ moc.forEach((t,k)=>{if(k%8)return;dat(t,k);for(const[m,d]of DM)if(d&&dau(m)!==d)DM.set(m,'')});moc.forEach((t,k)=>{dat(t,k);for(const x of X){const o=x.o;if(o.matrixAutoUpdate)o.updateMatrix();if(!o.visible)x.hien=false;const g=o.geometry&&o.geometry.attributes.position;if(!x.m){x.m=o.matrix.elements.slice();x.v=g&&g.version}else if(x.tinh&&(!gan(x.m,o.matrix.elements)||(g&&g.version!==x.v)))x.tinh=false}});
+ const TT=new Map(X.map(x=>[x.o,x])),goc=new T.Material().onBeforeCompile,C=new Map;let bo=0;
+ for(const{o}of X){const x=TT.get(o),m=o.material;if(!o.isMesh||o.isInstancedMesh||o.isSkinnedMesh||o.children.length||!x.tinh||!x.hien||Array.isArray(m)||m.transparent||m.isShaderMaterial||m.onBeforeCompile!==goc||o.customDepthMaterial||o.userData.khongGop||!DM.get(m))continue;
+  const M=o.matrix.clone();let c=o.parent,ok=true;while(c&&c.parent&&c.parent!==sc){const y=TT.get(c);if(!y||!y.tinh||!y.hien)break;M.premultiply(c.matrix);c=c.parent}if(!c||c===sc||M.determinant()<=0)continue;
+  const A=o.geometry.attributes,uv=!!(m.map||m.bumpMap||m.normalMap||m.emissiveMap||m.roughnessMap||m.alphaMap||m.aoMap||m.metalnessMap);if(!A.normal||(uv&&!A.uv)||(m.vertexColors&&!A.color)||A.position.isInterleavedBufferAttribute||(o.geometry.morphAttributes.position))continue;
+  const k=[c.uuid,DM.get(m),o.castShadow,o.receiveShadow,o.renderOrder,o.layers.mask,m.vertexColors?A.color.itemSize:0].join();C.has(k)||C.set(k,{c,m,uv,L:[]});C.get(k).L.push([o,M])}
+ for(const{c,m,uv,L}of C.values()){if(L.length<2)continue;const P=[];for(const[o,M]of L){const g=new T.BufferGeometry,A=o.geometry.attributes,F=n=>g.setAttribute(n,new T.BufferAttribute(Float32Array.from({length:A[n].count*A[n].itemSize},(_,i)=>A[n].getComponent(Math.floor(i/A[n].itemSize),i%A[n].itemSize)),A[n].itemSize));F('position');F('normal');uv&&F('uv');m.vertexColors&&F('color');const d=o.geometry.index,r=o.geometry.drawRange,n=A.position.count;g.setIndex(d?Array.from(d.array).slice(r.start,r.count===Infinity?undefined:r.start+r.count):Array.from({length:n},(_,i)=>i));g.applyMatrix4(M);P.push(g)}
+  const g=mergeGeometries(P,false);if(!g)continue;const o0=L[0][0],q=new T.Mesh(g,m);q.castShadow=o0.castShadow;q.receiveShadow=o0.receiveShadow;q.renderOrder=o0.renderOrder;q.layers.mask=o0.layers.mask;q.matrixAutoUpdate=false;q.userData.gop=L.length;c.add(q);for(const[o]of L)o.parent.remove(o);bo+=L.length-1}
+ for(const{o,tinh}of X)if(tinh&&o.parent&&o.parent!==sc&&!o.isLight&&!o.isCamera)o.matrixAutoUpdate=false; // đèn và đích đèn nằm ngay dưới sc, máy tự dời mỗi lớp: không được khóa
+ return bo}

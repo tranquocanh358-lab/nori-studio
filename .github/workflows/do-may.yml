@@ -1,0 +1,34 @@
+name: Đo máy dựng phim
+# Sửa marketing/video-3d/src/do-may.json rồi đẩy nhánh lên: đo thời gian từng phần của một khung trên các loại máy. Chỉ đo, không ra phim.
+on:
+  push:
+    branches: [claude/awesome-ramanujan-x072nr]
+    paths: [marketing/video-3d/src/do-may.json]
+permissions: {contents: read}
+concurrency: {group: do-may, cancel-in-progress: true}
+defaults: {run: {working-directory: marketing/video-3d/src}}
+jobs:
+  chia:
+    runs-on: ubuntu-24.04
+    outputs: {viec: "${{ steps.a.outputs.viec }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: a
+        run: echo "viec=$(jq -c . dung-phim.json >/dev/null; jq -c . do-may.json)" >> "$GITHUB_OUTPUT"
+  do:
+    needs: chia
+    runs-on: ${{ matrix.may }}
+    timeout-minutes: 20
+    strategy: {fail-fast: false, matrix: {may: "${{ fromJson(needs.chia.outputs.viec).may }}"}}
+    env: {DA: "${{ fromJson(needs.chia.outputs.viec).du_an }}", NODE_PATH: /tmp/nm/node_modules}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Cài
+        run: |
+          mkdir -p /tmp/nm phong && npm i --silent --prefix /tmp/nm three@0.170.0 @dimforge/rapier3d-compat@0.21.0 esbuild@0.28.2 playwright@1.56.1
+          case "$RUNNER_OS" in macOS) /tmp/nm/node_modules/.bin/playwright install chromium; sysctl -n machdep.cpu.brand_string hw.ncpu hw.memsize;; *) /tmp/nm/node_modules/.bin/playwright install --with-deps --only-shell chromium; lscpu | grep "Model name\|^CPU(s)";; esac
+          curl -fsSL --retry 4 https://github.com/google/fonts/raw/main/ofl/delagothicone/DelaGothicOne-Regular.ttf -o phong/dela.ttf
+      - name: Đo
+        run: sh goi.sh "$DA" /tmp/nm && VAR="$DA" node do-may.js
