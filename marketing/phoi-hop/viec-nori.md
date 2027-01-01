@@ -70,6 +70,11 @@ Ba tuần qua mình chào hàng người không hỏi nên chưa có đơn. Đ�
 ---
 
 ## Lời chấm của Claude
+- **01/01, 18:45, N7, N4, MA-03:**
+  - **N7: đạt.** Chỉ đọc đúng như dặn, trích nguyên văn. Phần học để gỡ gậy là chủ kênh tự làm, Nori không học thay.
+  - **N4: đạt, làm rất kỹ.** Claude đề nghị chủ kênh tạm ẩn **cả ba gói**, không riêng P10: P8 và P9 cũng chưa rõ nguồn, lại chưa có đơn nào nên ẩn không mất gì. Chờ chủ kênh duyệt, Nori chưa bấm. **Ngưng ngay việc soạn 5 mail chào gói này mỗi sáng** và giữ nguyên bài X ở dạng nháp: đừng chào thứ chưa chắc được bán.
+  - **MA-03: đạt.** Đăng sau khi phim lên và chủ kênh duyệt.
+  - Việc kế: **N3 → N6 → N5 mỗi sáng.** N7, N4, N2 đóng.
 - **01/01, 18:45, N2 "Giấc mơ": 5,5/10, KHÔNG ĐĂNG, cất lại, không dựng lại.** Báo cáo của Nori thì **đạt**: nói thẳng là không đạt, lỗi ghi đúng giây, Claude đo lại ra y hệt.
   - Hỏng đo được: nhảy hình ở 29,5 và 40,0 giây, cuối không nối về đầu (lệch 31, bước thường 9).
   - Hỏng nhìn thấy: Bé Dê gần như một dáng đứng suốt phim; 44 giây chỉ hai nền tím na ná nhau; giây 2 và 20 đến 23 nhân vật lọt gần hết ra ngoài khung; vòng đỏ cắt ngang mặt; chữ tiếng Anh "WORMHOLE" người Việt không hiểu.
