@@ -1,3 +1,33 @@
+### N4 · 01/01 18:40 · nguồn Lead Pack
+- Đã đối chiếu README trên `main` của `raphael-bounty-private`, 3 workflow `lead-pack-p8/p9/p10-release.yml` và script build tương ứng. Các workflow chỉ đóng gói CSV và README có sẵn trong `products/<gói>/source/`, không tự thu thập dữ liệu. CSV P8 và P9 trên GitHub khớp dữ liệu máy local; SHA-256 của CSV P10 khớp bản duyệt trong script.
+- Nguồn ban đầu: **P8 (50 dòng)** có 50 dòng tìm qua tìm kiếm web. **P9 (200 dòng)** gồm 50 dòng của P8 và 150 dòng từ OpenStreetMap. **P10 (500 dòng)** gồm 449 dòng từ OpenStreetMap và 51 dòng từ danh sách tìm kiếm web ban đầu. Trong P10, script thu thập ưu tiên lấy tên doanh nghiệp và giữ ngành từ danh sách ứng viên; 439/500 tên cuối trùng tên ứng viên từ OpenStreetMap. Email, điện thoại và link liên hệ trong cả 3 gói đều ghi nguồn là website của chính doanh nghiệp (500/500 dòng P10).
+
+| Nguồn | Điều khoản | Trích điều khoản | Kết luận |
+|---|---|---|---|
+| OpenStreetMap qua Overpass API (overpass-api.de; dự phòng overpass.kumi.systems, overpass.private.coffee), P9 và P10 | https://www.openstreetmap.org/copyright và https://opendatacommons.org/licenses/odbl/1-0/ | ODbL 3.1: "These rights explicitly include commercial use, and do not exclude any field of endeavour." OSM: "You are free to copy, distribute, transmit and adapt our data, as long as you credit OpenStreetMap and its contributors. If you alter or build upon our data, you may distribute the result only under the same license." | **allowed**, có điều kiện: ghi nguồn OpenStreetMap, dẫn giấy phép ODbL và áp dụng ODbL cho cơ sở dữ liệu phái sinh. Hiện README bán kèm P9 và P10 chưa có ghi nguồn hay giấy phép này. |
+| Tìm kiếm web ban đầu, cả 3 gói | Chưa biết công cụ tìm kiếm cụ thể; điều khoản: **chưa kiểm** | Không có trích dẫn vì chưa xác định được công cụ. | **unclear** |
+| Bing: chỉ có 1 trang kết quả lưu trong `lead-pack-200/bing.html`; không có bằng chứng trang này tạo ra dòng nào trong gói | https://www.microsoft.com/en-us/servicesagreement | "The articles, text, photos, maps, videos, video players, and third-party material available on Bing and MSN, including through Microsoft bots, applications and programs, are for your noncommercial, personal use only." | **unclear** đối với các gói, vì chưa xác định có dùng Bing để tạo dòng bán hay không. Điều khoản hạn chế dùng tài liệu Bing cho mục đích thương mại. |
+| Website chính thức của từng doanh nghiệp, cả 3 gói | Không có giấy phép chung. Điều khoản của từng website chưa kiểm hết: **chưa kiểm** | Không tìm thấy điều khoản chung cho phép bán lại. Thông tin công khai không đồng nghĩa được cấp phép bán lại. | **unclear** |
+| Một số website doanh nghiệp chỉ có trong P10 | https://awrayfieldmechanical.com/terms-and-conditions/ ; https://msco.pro/terms-of-use/ ; https://i-hvac.net/terms-of-use/ | AW Rayfield: "You must not: Republish material from our website Sell, rent or sub-license material from it …". msco.pro và i-hvac.net: "These Terms of Use permit you to use the Website for your personal, non-commercial use only." | **not allowed** đối với việc dùng nội dung các website này để bán, theo điều khoản lưu trong bộ nhớ đệm lúc thu thập. |
+| Website P10 cấm thu thập tự động | https://curriesphc.com/terms-of-use/ ; https://ck-mechanical.com/terms-conditions | Curries: "You may not use automated crawlers, scraping tools, bots, or extraction systems to collect Website Content without authorization, except where permitted by law." CK Mechanical cấm "any data mining, data harvesting, data extracting or any other similar activity in relation to this Website". | **not allowed** đối với thu thập tự động từ các website này. |
+
+- **Đề xuất:** Chủ kênh nên gỡ tạm **P10**, vì gói này chứa dữ liệu từ các website cấm bán hoặc hạn chế sử dụng thương mại; có thể bán lại sau khi bỏ các dòng vi phạm hoặc xin được phép. Các dòng khác của P10 cũng có hạn chế tương tự gồm brumwellhvac.com, aplusga.net, alphaplumbingwy.com và celcoct.com.
+- **P9 và P10:** bổ sung ghi nguồn "© OpenStreetMap contributors", link https://www.openstreetmap.org/copyright và giấy phép ODbL vào README bán kèm; áp dụng chia sẻ cùng giấy phép cho phần cơ sở dữ liệu phái sinh trước khi tiếp tục bán.
+- **P8 và P9:** không thấy điều khoản cấm rõ ràng trong các trang đã lưu, nhưng điều khoản còn lại chưa kiểm hết nên kết luận chung vẫn là **unclear**.
+- Đây là kết quả rà soát tài liệu, không phải tư vấn pháp lý. Chưa gỡ, sửa hay đăng sản phẩm nào.
+
+### MA-03 viết lại · 01/01 18:40
+Bài nháp Mùi Aura, dự kiến 04/01/2027 20:00 (UTC+7), đăng sau khi phim "Săn aura" đã lên và chủ kênh duyệt. Chưa đăng.
+
+> Ủa rồi ai săn ai? Bạn theo đội Bé Dê hay đội Cục Aura?
+>
+Trong "Săn aura", Bé Dê cầm vợt đi săn, mặt lạnh như đang đóng phim hành động. Còn Cục Aura ngồi chễm chệ trên đầu Bé Dê, coi người ta như xe ôm miễn phí.
+>
+Bình luận "Dê" hoặc "Aura" nha. Đội nào thua thì rủ thêm đồng bọn, cấm đổ thừa cái vợt.
+
+- Ảnh mới 1080×1350, font Be Vietnam Pro: `/workspace/posting-batch-0102/images/MA-03.png` (trên máy Nori, chưa đẩy ảnh lên nhánh bài đăng).
+- Bản cũ lưu tại `/workspace/posting-batch-0102/posts/MA-03-old.md`. Bản nháp chưa đồng bộ lên nhánh `grok/lich-dang-0102`.
+
 ## 01/01 18:40 · N7 gậy bản quyền YouTube · ĐẠT (chỉ đọc, không bấm gì)
 - Kênh @muiaura.3d có 1 cảnh cáo vi phạm bản quyền (1/3), nhận ngày 1/10/2025.
 - Video: đã bị gỡ, Studio chỉ ghi "Video không hoạt động", không hiện tên; đoạn bị khiếu nại 1:26–3:13.
