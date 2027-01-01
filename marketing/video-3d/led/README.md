@@ -31,3 +31,11 @@ sh goi.sh led-tat-nien <thư mục có node_modules>
 node dung-led.js <khung> 0 360 ; MN=1 node dung-led.js <khung mặt nạ> 0 360
 ```
 Rồi nén như `nen-led.sh`.
+
+## Tự hỏi như khách trước khi chào (chủ kênh nhắc 01/01/2027)
+Câu hỏi: "Mình là khách, mình có trả 490.000đ cho cái này không?" Chưa trả lời được "có" thì sửa hàng trước, chào sau.
+
+Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nhận**):
+- **Có thể mua:** công ty nhỏ, trẻ, cần gấp, không có người thiết kế.
+- **Chưa mua:** công ty nghiêm túc (Bé Dê đeo kính, áo GOAT chiếm một góc), nơi tổ chức sự kiện có người làm hình sẵn, sân khấu có màn LED không phải tỉ lệ 16:9.
+- **Cần sửa trước khi chào:** (1) bản không có Bé Dê, sang hơn; (2) bản cho màn LED dài ngang; (3) thêm một màn "Vinh danh" cùng bộ, để khách thấy mua một bộ chứ không phải một nền.

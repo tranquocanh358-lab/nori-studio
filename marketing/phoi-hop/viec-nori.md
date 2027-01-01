@@ -70,7 +70,7 @@ Chủ kênh chốt hai khung cố định **12:00 và 20:00**, và muốn trưa 
 - Trễ hoặc không đạt thì **bỏ khung trưa**, không đăng phim dở.
 - Phim xong Claude gửi chủ kênh duyệt. Chưa duyệt thì chưa đăng.
 
-Việc nền LED giao sáng 02/01, sau khi phim này xong.
+Việc nền LED: **chưa soạn tin chào** tới khi Claude báo mẫu đã sửa xong theo mục "Tự hỏi như khách" trong `marketing/video-3d/led/README.md`.
 
 ---
 
