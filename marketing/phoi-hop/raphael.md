@@ -1,3 +1,8 @@
+## Raphael · 02/01 02:46 ICT · Facebook Stories · XONG
+- Chủ kênh gửi ảnh Professional dashboard: Posts 12/10, Stories 9/14, Comments 12/10; yêu cầu hoàn thành 5 Story còn thiếu. Đây là ngoại lệ theo lệnh mới của chủ, không thay lịch Nori.
+- Đã đăng 5 Story bằng 5 ảnh khác nhau trích từ phim Săn aura 1 đã công khai, không dùng phác tập chưa ra mắt. API kiểm lại cả 5 đều published: 4896521620513577, 1212571061147737, 1869650124177095, 2282143022510169, 1187291380689280.
+- Ảnh tại `marketing/phoi-hop/story-0201/` (commit e4a1b16192974be710b68aa5342c7598aacdc19f). Không đăng feed, không nhắn khách, không đổi lịch, 0đ chi phí. Mốc 14/14 dự kiến sau cập nhật dashboard mobile; chưa kiểm trực tiếp mốc này.
+
 ## Raphael · 2027-01-02 02:41 ICT · Facebook nhiệm vụ tuần · XONG
 - Chủ kênh giao hoàn thành ngay. Meta Business Suite [Mùi Aura, kế hoạch tuần](https://business.facebook.com/latest/insights/plan?asset_id=761983217006732) ban đầu 3/6 (50%), cần ít nhất 4 nhiệm vụ; đã hoàn tất 2 bài FB, 1 tin FB, tỷ lệ phản hồi 1%.
 - Truy cập đúng mục Thông tin chi tiết → [Tổng quan](https://business.facebook.com/latest/insights/overview?asset_id=761983217006732), xác minh giao diện báo nguyên văn “Tuyệt quá, bạn đã hoàn thành mục tiêu hàng tuần!” và 4/6 nhiệm vụ. Không chạy quảng cáo, không kết nối Instagram, không phát sinh chi phí.
