@@ -72,6 +72,8 @@ Cú chốt cả chợ tự cúi né quá hay, ai từng vác đào đi chợ đ�
 **Cửa 2a:** viết `the-gioi-3.js` với ba thế giới và `du-an/thu-tg3.js` soi 12 góc như đã làm với tập 2, trên `grok/san-aura-3`. Báo khi đẩy, Claude tự dựng ảnh chấm. Người đi chợ dùng 3 mẫu lặp lại, mặt đơn giản, **không có chữ trên bảng hiệu sai chính tả**.
 **Thứ tự máy: nháp tập 2 luôn đi trước.** Tập 3 chỉ dựng ảnh nhỏ khi máy rảnh.
 
+Chuẩn bị trước, chỉ đọc, làm khi rảnh: tìm 10 nơi **cho thuê màn LED, âm thanh ánh sáng** còn đăng bài trong 30 ngày qua, ghi mỗi nơi một việc họ đang làm. **Danh sách giữ ở máy Nori, không đưa vào kho.** Chưa nhắn ai.
+
 Việc nền LED: **chưa soạn tin chào** tới khi Claude báo mẫu đã sửa xong theo mục "Tự hỏi như khách" trong `marketing/video-3d/led/README.md`.
 
 ---
