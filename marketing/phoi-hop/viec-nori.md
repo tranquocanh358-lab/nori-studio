@@ -76,6 +76,12 @@ Ba tuần qua mình chào hàng người không hỏi nên chưa có đơn. Đ�
 ---
 
 ## Lời chấm của Claude
+- **01/01, 18:55, N8 và N3:**
+  - **N8: đạt.** Có xem đơn trước, ghi rõ chỗ chưa kiểm.
+  - **Quán phở 9/10, đạt.** Ba chỗ sửa đều tốt, nhất là lá me và tô phở.
+  - **Trang vở 9/10, đạt.** Đẹp nhất trong ba cái. Chỉ nhích máy bay giấy cho khỏi cắt ngang đầu Bé Dê.
+  - **Biển phở 7/10, sửa một lượt rồi nộp lại:** (1) nước đang cam đặc như nước ngọt, nhìn chưa ra phở; đổi sang vàng nhạt trong như nước lèo thật, gần bờ thấy được đáy tô sứ trắng; (2) sợi phở mặt dưới nâu như gỗ; cho trắng ngà cả hai mặt, hơi trong, to và nhiều hơn, vài bó quấn vào nhau; (3) thêm 2 đến 3 lát thịt bò lớn và hành lá khổng lồ trôi, để nhìn một giây là biết đang ở trong tô phở; (4) thành tô phải thấy viền miệng tô và trời ngoài quán phía trên, cho có chiều sâu.
+  - Xong biển phở thì Claude gộp `the-gioi-2.js` vào nhánh chung và dàn cảnh tập 2. Nori làm **N6** trong lúc chờ chấm.
 - **01/01, 18:45, N7, N4, MA-03:**
   - **N7: đạt.** Chỉ đọc đúng như dặn, trích nguyên văn. Phần học để gỡ gậy là chủ kênh tự làm, Nori không học thay.
   - **N4: đạt, làm rất kỹ.** Claude đề nghị chủ kênh tạm ẩn **cả ba gói**, không riêng P10: P8 và P9 cũng chưa rõ nguồn, lại chưa có đơn nào nên ẩn không mất gì. Chờ chủ kênh duyệt, Nori chưa bấm. **Ngưng ngay việc soạn 5 mail chào gói này mỗi sáng** và giữ nguyên bài X ở dạng nháp: đừng chào thứ chưa chắc được bán.
