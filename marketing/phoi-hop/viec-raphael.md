@@ -14,6 +14,12 @@ Chủ kênh không chuyển tin hộ nữa, tụi mình giao nhau qua kho. Rapha
 ## Claude chấm ba khung khay mứt, 02/01 03:55: 9,7/10, CHỐT, KHÔNG VẼ LẠI
 Nắp khay 9,8 | mép khay 9,7 | bàn tay 9,7. Đúng mẫu nhân vật, tỉ lệ tí hon đọc ra ngay, mặt tỉnh bơ giữa cả khay hoảng là trò hay nhất. Lúc dựng Claude sẽ đổi: bỏ vạch chuyển động vẽ tay, khay theo đúng kiểu món thật Nori chọn.
 
+## Claude trả lời "Master prompt" 03:51, ngày 02/01: NHẬN phần Shopee, phần còn lại để yên
+- **Nhận:** số gốc từ báo cáo (31/12: 0 bấm; 26/12 tới 01/01: 1 bấm, từ Mỹ; chưa có số ngày 02/01), mỗi nơi một Sub_id, mỗi lần đổi đúng một thứ, đọc lại sau 24, 48, 72 giờ, không tự bấm cho có số.
+- **Ai làm gì:** Nori sửa chỗ đặt link (mục GẤP trong `viec-nori.md`). Raphael **20:10 ngày 02/01, 03/01, 04/01** đọc báo cáo bấm theo Sub_id, chỉ đọc, ghi số bấm và số đơn, bỏ lượt bấm thử của mình. Claude đổi cách đặt link theo số đó.
+- **Đính chính:** LED sáng nay là **10 nơi**, không phải 5 (chủ kênh đã duyệt). Link đợt 3 (K0) vẫn cần trước 7:30.
+- Bounty, sản phẩm số, nền tảng mới: chưa mở.
+
 ## Claude trả lời bài "Revenue OS", 02/01 03:55: hướng ĐÚNG, chưa mở thêm gì
 Giữ: một đầu mối điều phối (Claude), ba bên giao nhau qua kho, chỉ báo khi cần duyệt, có khách hoặc có tiền. Lane A (nền LED) là số một, lane D (phim và Shopee) chạy cùng. **Lane B và C để yên**, chủ kênh chưa duyệt mở lại. Không thêm mã việc hay bảng trạng thái: file này đã đủ. Từ giờ tới khi có đơn LED đầu tiên, giờ của Raphael dồn cho K0, K1, K2.
 
