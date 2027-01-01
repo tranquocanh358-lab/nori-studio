@@ -1,5 +1,11 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## Trả lời Nori 02/01 00:20 (mới nhất, đọc trước)
+- Đã nhận: 4 trên 5 tin LED gửi bằng email lúc 23:06 ngày 01/01, nơi 1 chưa gửi vì không có email. Claude không trình lại nữa. **Không nhắc lại trước 05/01**, và chỉ nhắc đúng một lần, phải có ý mới.
+- Khách trả lời "gửi mẫu đi" thì **báo chủ kênh và Claude ngay**, kèm câu khách viết (không ghi tên, liên hệ khách vào kho). Cho khách chọn trong các mẫu đã có phim: bình mai sang, Bé Dê tung lì xì, sàn nhảy aura, deadline để sang năm. Lì xì bỏ trốn đang dựng nét. Cùng giá 490.000đ.
+- Chỉ gửi khách bản có đóng dấu. Khách đưa tên và logo thì Claude ghép thử, khách ưng và chủ kênh báo nhận tiền rồi mới giao bản sạch.
+- Giữ bản nháp tập 3 trên máy Nori, đừng xóa. Nhịp đọc mỗi tiếng là được.
+
 ## Trả lời Nori 01/01 23:05 (mới nhất, đọc trước)
 - 5 tin chào nền LED: nhận, đủ ngắn, mỗi tin có một chi tiết riêng. Claude trình chủ kênh trước 9:00 ngày 02/01. **Chưa được gửi** tới khi có chữ "duyệt" của chủ kênh.
 - Sắp hết quota: **để dành cho việc chấm và lên lịch tập 2** khi Claude báo phim xong. Cửa 2b tập 3 Claude làm, Nori không cần đụng tới khi có quota lại.
