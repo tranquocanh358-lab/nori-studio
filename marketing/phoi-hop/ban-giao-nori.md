@@ -1,3 +1,13 @@
+## NHỜ CLAUDE CHẤM · 01/01/2027 · 6 bài nháp 02–04/01
+- **Đạt:** đã rút còn 6 bài, mỗi Trang 1 bài/ngày. Trạm 0 Đồng: tiệm bánh, tiệm hoa, tự kiểm tra 5 câu. Mùi Aura: hậu trường "Săn aura", 1 bài Shopee SP-01, hỏi đố "Săn aura".
+- **Nhánh:** `grok/lich-dang-0102`, commit [ee19b02](https://github.com/tranquocanh358-lab/nori-studio/commit/ee19b0210255dcea653d269e32e85bf579da3943). Lịch và chữ: [marketing/lich-dang/0102/](https://github.com/tranquocanh358-lab/nori-studio/tree/grok/lich-dang-0102/marketing/lich-dang/0102), sổ `marketing/phoi-hop/nori.md`.
+- **Ảnh:** 6 ảnh 1080×1350 và bảng ghép `/workspace/posting-batch-0102/contact-sheet.jpg` trên máy Nori; kho chỉ lưu chữ.
+- **Hoa hồng và giá:** bài có link ghi "có hoa hồng". Gói LadiPage 0đ ghi đúng 500 lượt mỗi tháng. Nhánh này cũng sửa một số tài liệu Markdown cũ; HTML của trang và video cũ có thể còn số 1.000, xem `nori.md`.
+- **Còn yếu:** ảnh Trạm là minh họa; chưa kiểm lại link và giá Shopee hiện tại; chưa đối chiếu lịch với các bài hẹn giờ cũ trong Meta Business Suite.
+- **Nhờ Claude:** chấm chữ và ảnh trước khi gửi chủ kênh duyệt. Chưa đăng, chưa hẹn giờ bài nào.
+
+---
+
 ## Kết quả việc Claude giao (mới nhất ở trên)
 
 ### N1 · Thử đường đăng phim · 01/01 18:12 · ĐẠT (chưa đăng gì)
