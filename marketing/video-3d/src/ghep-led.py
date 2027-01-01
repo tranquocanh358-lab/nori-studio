@@ -8,6 +8,7 @@
 --dong   dòng dưới tên, mặc định "TẤT NIÊN 2026 · CHÀO XUÂN ĐINH MÙI 2027"
 --mau    thêm dấu BẢN XEM THỬ
 --giu-chu  giữ nguyên chữ hoa chữ thường của tên
+--ti-le 16:9|2:1|4:3  cỡ màn của khách (chỉ với --kieu sang): 2:1 cho màn 6x3 mét, ra 1920x960; 4:3 cho màn 4x3 mét, ra 1440x1080
 --anh S  chỉ xuất một ảnh tại giây S để xem nhanh
 """
 import argparse,os,re,subprocess,sys,time,unicodedata
@@ -161,14 +162,22 @@ def dau_mau():
 def sao(r):
     y,x=np.mgrid[-r:r+1,-r:r+1].astype(np.float32)/r;q=np.hypot(x,y);s=np.exp(-np.abs(x)*26)*np.exp(-np.abs(y)*4.2)+np.exp(-np.abs(y)*26)*np.exp(-np.abs(x)*4.2)+np.exp(-q*q*60);return s*np.clip(1-q,0,1)
 def ong(f,dang,cn):
-    p=subprocess.Popen(['ffmpeg','-v','error','-i',f,'-vf','scale=in_color_matrix=bt709:in_range=tv:out_range=pc','-pix_fmt',dang,'-f','rawvideo','-'],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,bufsize=W*H*cn)
+    w=W
+    p=subprocess.Popen(['ffmpeg','-v','error','-i',f,'-vf','scale=in_color_matrix=bt709:in_range=tv:out_range=pc','-pix_fmt',dang,'-f','rawvideo','-'],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,bufsize=w*H*cn)
     def doc():
-        b=p.stdout.read(W*H*cn);return np.frombuffer(b,np.uint8).reshape((H,W,3) if cn==3 else (H,W)) if len(b)==W*H*cn else None
+        b=p.stdout.read(w*H*cn);return np.frombuffer(b,np.uint8).reshape((H,w,3) if cn==3 else (H,w)) if len(b)==w*H*cn else None
     return doc
 def main():
-    global TAM,RONG
-    P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--ten',required=True);A('--logo');A('--nen-logo',choices=['co','khong']);A('--dong',default='TẤT NIÊN 2026 · CHÀO XUÂN ĐINH MÙI 2027');A('--mau',action='store_true');A('--giu-chu',action='store_true');A('--ra',default='led-ra.mp4');A('--anh',type=float);A('--kieu',choices=['de','sang'],default='de',help='de: có Bé Dê; sang: bình mai hai bên, không nhân vật');A('--nen');A('--mat-na');A('--crf',default='13');o=P.parse_args();t0=time.time()
-    if o.kieu=='sang':TAM,RONG=960,900                # bình hoa hai bên, chữ hẹp hơn một chút
+    global TAM,RONG,W
+    P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--ti-le',choices=['16:9','2:1','4:3'],default='16:9');A('--ten',required=True);A('--logo');A('--nen-logo',choices=['co','khong']);A('--dong',default='TẤT NIÊN 2026 · CHÀO XUÂN ĐINH MÙI 2027');A('--mau',action='store_true');A('--giu-chu',action='store_true');A('--ra',default='led-ra.mp4');A('--anh',type=float);A('--kieu',choices=['de','sang'],default='de',help='de: có Bé Dê; sang: bình mai hai bên, không nhân vật');A('--nen');A('--mat-na');A('--crf',default='13');o=P.parse_args();t0=time.time()
+    # đổi cỡ màn: giữ nguyên hai bên (bình mai, cột vàng), chỉ giãn hoặc dồn khoảng rèm đỏ ở giữa; cot[x] là cột ảnh gốc của cột x
+    cot=None;W0=W
+    if o.ti_le!='16:9':
+        if o.kieu!='sang':sys.exit('Cỡ 2:1 và 4:3 mới có cho --kieu sang.')
+        W,bo,a0=(2160,0,620) if o.ti_le=='2:1' else (1440,80,600)
+        y=np.array([0,a0-bo,W-(a0-bo),W],np.float64);z=np.array([bo,a0,W0-a0,W0-bo],np.float64);cot=np.interp(np.arange(W)+.5,y,z);k_=np.hanning(161);k_/=k_.sum()
+        cot=np.convolve(np.pad(cot,80,mode='reflect',reflect_type='odd'),k_,'valid')-.5
+    if o.kieu=='sang':TAM,RONG=W//2,{'16:9':900,'2:1':1130,'4:3':650}[o.ti_le]                # bình hoa hai bên, chữ hẹp hơn một chút
     o.nen=o.nen or os.path.join(LED,'nen-sang.mp4' if o.kieu=='sang' else 'nen-tat-nien.mp4')
     if o.kieu=='de':o.mat_na=o.mat_na or os.path.join(LED,'mat-na-be-de.mp4')
     for f in(o.nen,o.mat_na,o.logo):
@@ -186,13 +195,15 @@ def main():
         if len(ch)>=7 or not len(py):break
         i=r.integers(len(py));q=(int(py[i]),int(px[i]))
         if all(abs(q[1]-w[1])>110 for w in ch):ch.append(q)
-    doc,docm=ong(o.nen,'rgb24',3),ong(o.mat_na,'gray',1) if o.mat_na else (lambda z=np.zeros((H,W),np.uint8):z);R=54;ngs=sao(R)[...,None]*np.array([255,240,205],np.float32);ra=None
-    if o.anh is None:ra=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','medium',*(['-tune','grain'] if o.kieu=='sang' else []),'-crf',o.crf,'-maxrate','45M','-bufsize','60M','-profile:v','high','-level','4.2','-g','30','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-an','-movflags','+faststart',o.ra],stdin=subprocess.PIPE)
+    w_=W;W=W0;doc,docm=ong(o.nen,'rgb24',3),ong(o.mat_na,'gray',1) if o.mat_na else (lambda z=np.zeros((H,w_),np.uint8):z);W=w_;R=54;ngs=sao(R)[...,None]*np.array([255,240,205],np.float32);ra=None
+    if o.anh is None:ra=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf',('scale=1920:960:flags=lanczos:' if o.ti_le=='2:1' else 'scale=')+'out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','medium',*(['-tune','grain'] if o.kieu=='sang' else []),'-crf',o.crf,'-maxrate','45M','-bufsize','60M','-profile:v','high','-level','4.2','-g','30','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-an','-movflags','+faststart',o.ra],stdin=subprocess.PIPE)
     k=0
     while True:
         f,g=doc(),docm()
         if f is None or g is None:break
         if o.anh is not None and k!=int(round(o.anh*FPS)):k+=1;continue
+        if cot is not None:
+            i0=np.clip(np.floor(cot).astype(int),0,W0-2);t_=np.clip(cot-i0,0,1).astype(np.float32)[None,:,None];f=(f[:,i0]*(1-t_)+f[:,i0+1]*t_+.5).astype(np.uint8)
         f=f.copy();ho=1-g[S].astype(np.float32)[...,None]/255;q=f[S].astype(np.float32);e=np.zeros_like(q)
         # hai vệt sáng mỗi vòng 12 giây, bắt đầu và kết thúc ngoài chữ nên khớp mối nối
         ph=(k/N*2)%1;v=-.35+2.1*min(1,ph/.62);u=U-v;e+=chu*(np.exp(-(u/.055)**2)*.95+np.exp(-((u+.10)/.022)**2)*.45)[...,None]

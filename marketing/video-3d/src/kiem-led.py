@@ -11,7 +11,7 @@ def kiem(f):
     # vận tốc qua mối nối: hiệu bậc hai, bắt được cú khựng mà hiệu bậc một không thấy
     d2=np.array([np.abs(a[(i+1)%n]-2*a[i]+a[i-1]).mean() for i in range(n)])
     loi=[];T=lambda c,t:None if c else loi.append(t)
-    T(n==360,f'{n} khung, cần 360');T((v['width'],v['height'])==(1920,1080),'sai cỡ');T(v['r_frame_rate']=='30/1','sai nhịp khung');T(not tieng,'có tiếng');T((d>.02).all(),f'đứng hình {int((d<=.02).sum())} khung');T(not((d>med*3)&(d>2)).any(),f'giật ở khung {np.where((d>med*3)&(d>2))[0].tolist()}')
+    T(n==360,f'{n} khung, cần 360');T((v['width'],v['height']) in((1920,1080),(1920,960),(1440,1080)),'sai cỡ');T(v['r_frame_rate']=='30/1','sai nhịp khung');T(not tieng,'có tiếng');T((d>.02).all(),f'đứng hình {int((d<=.02).sum())} khung');T(not((d>med*3)&(d>2)).any(),f'giật ở khung {np.where((d>med*3)&(d>2))[0].tolist()}')
     # khung 0 luôn là khung khóa: nén làm mọi khung khóa nhích nhẹ, nên so mối nối với các khung khóa khác; đèn nháy mỗi 45 khung nên gia tốc so với các nhịp cùng pha. Thử 01/01/2027: vòng lệch 1 hoặc 2 khung vẫn bị bắt, nén hay chưa nén
     kh=[int(x) for x in khoa if 0<int(x)<n];buoc=max(d[x-1] for x in kh) if kh else 0;gt=lambda x:max(d2[x-1],d2[x]);pha=max([gt(x) for x in kh+list(range(45,n-1,45))] or [0])
     T(noi<=max(np.percentile(thuong,95),1.1*buoc),f'mối nối {noi:.2f}, 95% bước thường {np.percentile(thuong,95):.2f}, khung khóa khác {buoc:.2f}');T(max(d2[0],d2[-1])<=max(np.percentile(d2[1:-1],99),1.15*pha),f'mối nối khựng {max(d2[0],d2[-1]):.2f}, nhịp khác {pha:.2f}')
