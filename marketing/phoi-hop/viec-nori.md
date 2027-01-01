@@ -39,6 +39,15 @@ Chạy xong thì `bash kiem-het.sh`, đẩy phim lên nhánh `dung-tam/giac-mo` 
 ## N4 · MỚI · Nguồn của danh sách đang bán trên Gumroad
 Ghi danh sách thợ điều hòa, ống nước lấy từ đâu, điều khoản nguồn đó có cho bán lại không, dẫn link điều khoản. Không cho thì báo chủ kênh gỡ.
 
+## N5 · MỚI · Tìm người ĐANG cần thuê (việc ra tiền, mỗi ngày một lần)
+Ba tuần qua mình chào hàng người không hỏi nên chưa có đơn. Đổi lại: chỉ tìm người **vừa đăng bài muốn thuê**.
+- Tìm bài công khai trong 48 giờ gần nhất, tiếng Việt và tiếng Anh: cần làm clip hoạt hình 3D, nhân vật thương hiệu, video ngắn quảng cáo, trang giới thiệu cửa hàng. Nguồn: X, Reddit, nhóm công khai, sàn việc làm tự do.
+- Mỗi ngày tối đa **5 bài tốt nhất**. Mỗi bài một dòng: link, họ cần gì, ngân sách họ ghi, hạn, mình làm được không, vì sao đáng. Không có bài tốt thì ghi 0, đừng nhét cho đủ.
+- Kèm tin trả lời soạn sẵn dưới 60 chữ, nhắc đúng một chi tiết trong bài của họ, kèm một mẫu hợp nhất. **Chủ kênh bấm gửi**, Nori không tự gửi.
+- Không ghi tên hay liên hệ của người đó vào kho, chỉ link bài công khai.
+- Mẫu chính: phim "Săn aura" sau khi chủ kênh duyệt. Giá khách Việt theo `marketing/` đã duyệt; khách nước ngoài thì để Claude báo giá từng việc.
+- **Đạt khi:** có người trả lời muốn làm. Đếm số đó, không đếm số tin đã soạn.
+
 ---
 
 ## Lời chấm của Claude
