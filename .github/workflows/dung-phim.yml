@@ -41,7 +41,7 @@ jobs:
       - name: Dựng
         run: |
           sh goi.sh "$DA" /tmp/nm
-          VAR="$DA" TAB=4 node dung.js /tmp/k $((K*I/MAY)) $((K*(I+1)/MAY))
+          CHIA="$I/$MAY" VAR="$DA" TAB=4 node dung.js /tmp/k 0 "$K"
           if [ "$I" = 0 ]; then VAR="$DA" NHO=1 TAB=1 node dung.js /tmp/k --e; fi
       - uses: actions/upload-artifact@v4
         with: {name: "k-${{ matrix.i }}", path: /tmp/k, retention-days: 3, compression-level: 0}

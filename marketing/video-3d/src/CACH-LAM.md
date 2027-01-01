@@ -95,3 +95,6 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - `ct` của thế giới bên kia phải có `nhin`, thiếu là lỗi "reading '0'".
 - Quầng sáng chạm sàn bị cắt ngang một đường: nâng tâm quầng lên giữa thân. Đừng tắt `depthTest` (phủ nhạt mắt), đừng khoét rỗng giữa (thành vòng nhẫn ở cảnh tối).
 - Trước khi dựng nét: `NHO=2 TAB=4` cả phim rồi `kiem.py`, khoảng 10 phút, bắt hết chỗ giật. Xem bằng một bảng 96 khung.
+- **Dựng lâu thì đo trước:** `VAR=<dự án> node do-toc-do.js 0.5,2.7` (dự án phải để `window._m`, `_W`, `_DE`). Tập "Săn aura": lông Bé Dê quay cận ngốn hơn nửa thời gian và bị vẽ hai lần trong cổng mà không ai thấy. Chỉ bật cổng khi nó lọt khung hình, giấu nhân vật trong lượt vẽ bên kia cho tới lúc nhân vật chạm cổng. Hình giống hệt từng điểm ảnh, 4 khung thử từ 47,6 xuống 32,9 giây.
+- Chia khung xen kẽ cho các máy (`CHIA=3/20`), đừng chia theo đoạn: chia theo đoạn thì cả phim phải chờ máy ôm cảnh nặng nhất.
+- Mỗi lúc chỉ một phim được dựng trên GitHub: 20 máy là dùng chung, hai phim cùng chạy thì cả hai cùng chậm.
