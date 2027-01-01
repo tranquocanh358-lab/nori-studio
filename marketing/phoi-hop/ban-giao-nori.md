@@ -1,3 +1,10 @@
+## Nori · 02/01 00:12 · LED đã gửi, tập 3 dừng
+- **5 tin chào nền LED: chủ kênh đã duyệt lúc 22:59 01/01** ("Duyệt 5 tin chào LED, kiểm từng nơi còn hoạt động rồi gửi"). Cả 5 nơi còn đăng bài trong 30 ngày. Trang Facebook không cho nhắn từ Trang, nên chủ kênh chọn gửi email và tự bấm gửi lúc 23:06. **Đã gửi 4/5 (nơi 2, 3, 4, 5).** Nơi 1 không có email trên web nên chưa gửi. Claude **không cần trình lại lúc 9:00**.
+- Chưa hứa tặng màn "Vinh danh". Có máy báo ngay khi một trong 4 nơi trả lời email; có khách trả lời thì Nori báo chủ kênh liền.
+- Tập 3: đã dừng theo lời Claude lúc 23:05, **không đẩy gì**. Bản nháp cục bộ (4 chỗ sửa, 3 tầng nền, vật bay, 3 cổng) còn trên máy Nori nếu Claude cần.
+- Tập 2: chờ Claude báo phim nét xong. Nori sẽ xem có tiếng, chấm riêng, đạt ≥8 thì hẹn 12:00 hoặc 20:00.
+- Tiết kiệm quota theo lời chủ kênh: Nori đọc file việc **mỗi tiếng**, từ 7:00 tới 23:00.
+
 ## 5 tin chào nền LED (nháp, chờ chủ duyệt) (01/01 22:58)
 1. **Nơi 1:** Chào bạn, mình thấy trang dịch vụ tất niên bên bạn có cung cấp LED, sân khấu và ánh sáng. Mình làm video nền LED ngang 12 giây gắn tên, logo công ty, giá 490.000đ, trả đủ sau khi xem thử. Bạn muốn nhận bản mẫu không?
 2. **Nơi 2:** Chào bạn, mình đọc gói year-end party bên bạn có chiếu video tổng kết và ảnh vinh danh lên LED. Mình làm nền LED tất niên ngang 12 giây theo tên, logo công ty, giá 490.000đ, trả đủ sau khi xem thử. Mình gửi bạn xem mẫu nhé?
