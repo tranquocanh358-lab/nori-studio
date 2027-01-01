@@ -808,8 +808,8 @@ function veChu(t){
   ve('Gắp aura được hông?',290,aMo,74,'#fff6e0');
 }
 
-// máy lia nhanh thì lấy thêm mẫu để vệt nhòe mịn, không thành sọc
-window.soPhu=t=>nh(t,3.3,4.9)||nh(t,10.6,12.3)||nh(t,18.3,19.4)?24:12;
+// số khung phụ theo quãng lia của máy trên màn hình: khoảng 2,5 điểm ảnh một mẫu, để vệt nhòe mịn chứ không thành sọc
+window.soPhu=t=>{const A=cuaMay(vong(t)/B),Z=cuaMay(vong(t+.55/60)/B),a=V(...A.d),z=V(...Z.d),g=a.angleTo(z),l=V(...A.vi).distanceTo(V(...Z.vi))/7;const px=(l>3?0:g+l)/((A.fov||35)*DO)*1920;return Math.round(cl(px/2.5,12,32))};
 window.seek=(t,n=8,so=0)=>{veChu(t);m.chup(t,n,dat,.55/60,so)};
 window.ready=(async()=>{
   m=san({...(window.NHO?(/nho2/.test(location.search)?{w:360,h:640}:{w:540,h:960}):{w:1080,h:1920}),sau:1,gan:.28,xa:240});
@@ -818,7 +818,7 @@ window.ready=(async()=>{
   W=[G2.taoQuanPho(m,f),G2.taoBienPho(m),G2.taoTrangVo(m)];
   CDEP.dep1(W[0]);CDEP.dep2(W[1]);CDEP.dep3(W[2]);CTI.ct1(W[0]);CTI.ct2(W[1]);CTI.ct3(W[2]);
   if(W[1].pho)W[1].pho.forEach(o=>o.traverse(c=>{if(c.isMesh&&c.material&&c.material.color){c.material.roughness=.52;c.castShadow=c.receiveShadow=true}}));
-  DE=deBong({matdep:1,do:{ao:'#1b1722',in:'#fff6e6',quan:'#6f9fe6'}});
+  DE=deBong({matdep:1,gon:1,do:{ao:'#1b1722',in:'#fff6e6',quan:'#6f9fe6'}});
   DE_CHI=taoDeChi();
   AU=G1.taoAura();
   DUA=taoDuaDe();

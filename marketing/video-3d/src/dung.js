@@ -1,4 +1,4 @@
-// VAR=<dự án> node dung.js <thư mục> --s 0.5,1.2        xem nhanh (8 khung phụ)
+// VAR=<dự án> node dung.js <thư mục> --s 0.5,1.2        xem nhanh (8 khung phụ; THAT=1: đúng số khung phụ của bản nét)
 // VAR=<dự án> node dung.js <thư mục> <từ> <đến>          dựng đủ 60 khung/giây (CHIA=3/20: chỉ các khung chia 20 dư 3, để máy nào cũng nặng như nhau; BU=72-144,432-504: chỉ dựng bù mấy đoạn này)
 // VAR=<dự án> node dung.js <thư mục> --e                xuất sự kiện cho nhạc
 const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');const [,,dir,a,b]=process.argv;fs.mkdirSync(dir,{recursive:true});
@@ -10,5 +10,5 @@ const sv=http.createServer((q,r)=>{const f=path.join(__dirname,path.normalize(de
   if(ev)fs.writeFileSync(dir+'/su-kien.json',JSON.stringify(await p.evaluate(()=>window.suKien)));
   if(ev&&await p.evaluate(()=>!!window.luoi))fs.writeFileSync(dir+'/luoi.json',JSON.stringify(await p.evaluate(()=>luoi())));
   if(!w)console.log('sẵn sàng',((Date.now()-t0)/1000).toFixed(1)+'s');
-  while(next<L.length){const i=next++,f=pv?`${dir}/b${String(i).padStart(3,'0')}.jpg`:`${dir}/${String(L[i]).padStart(5,'0')}.jpg`;if(!pv&&fs.existsSync(f))continue;const d=await p.evaluate(([t,n,s])=>{seek(t,n||(NHO?3:soPhu(t)),s);return document.querySelector('canvas').toDataURL('image/jpeg',.96)},[pv?L[i]:L[i]/60,pv?8:0,L[i]*(pv?60:1)]);const g=await p.evaluate(()=>window.coHai&&coHai()?(veHai(),document.querySelector('canvas').toDataURL('image/jpeg',.96)):0);if(g)fs.writeFileSync(f.replace('.jpg','g.jpg'),Buffer.from(g.slice(23),'base64'));fs.writeFileSync(f+'.tam',Buffer.from(d.slice(23),'base64'));fs.renameSync(f+'.tam',f)}
+  while(next<L.length){const i=next++,f=pv?`${dir}/b${String(i).padStart(3,'0')}.jpg`:`${dir}/${String(L[i]).padStart(5,'0')}.jpg`;if(!pv&&fs.existsSync(f))continue;const d=await p.evaluate(([t,n,s])=>{seek(t,n||(NHO?3:soPhu(t)),s);return document.querySelector('canvas').toDataURL('image/jpeg',.96)},[pv?L[i]:L[i]/60,pv&&!process.env.THAT?8:0,L[i]*(pv?60:1)]);const g=await p.evaluate(()=>window.coHai&&coHai()?(veHai(),document.querySelector('canvas').toDataURL('image/jpeg',.96)):0);if(g)fs.writeFileSync(f.replace('.jpg','g.jpg'),Buffer.from(g.slice(23),'base64'));fs.writeFileSync(f+'.tam',Buffer.from(d.slice(23),'base64'));fs.renameSync(f+'.tam',f)}
   await br.close()}));console.log('xong',L.length,((Date.now()-t0)/1000).toFixed(1)+'s');sv.close();process.exit(0)});
