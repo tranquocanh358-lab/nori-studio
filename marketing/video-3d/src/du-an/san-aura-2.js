@@ -84,10 +84,10 @@ const CB=qua([
   [10.8,0,7.3,11.7,-18,0,44,12],
   [11.4,0,4.8,11.6,-13,0,40,11.5],
   [13.4,0,4.5,11.2,-11,0,39,11],
-  [15.2,0.5,4.6,12.2,-12,-2,40,10.5],
-  [17.2,1.2,4.4,12.8,-13,-4,41,9.5],
-  [18.8,0.8,4.2,11.8,-10,-2,40,9.5],
-  [20.4,0.2,4.6,8.2,-8,0,40,10],
+  [15.2,0.5,4.6,12.4,-12,-1,40,10.5],
+  [17.2,1.5,4.8,15.0,-12,0,41,10],
+  [18.8,1.9,5.0,15.2,-14,0,41,9.6],
+  [20.4,1.8,4.9,11.6,-10,4,41,9.6],
   [21.4,4.6,4.4,4.2,-8,42,42,9.0],
   [22.4,10.4,4.6,-1.8,-10,74,48,10.4],  // 11.2s: bên hông, lùi để đủ sừng và giày
   [23.0,4.0,4.4,-1.2,-8,32,42,6.8],
@@ -190,8 +190,8 @@ const D2=qua([
 function choDe(b){
   if(b<6.6)return{c:[0,3.55,2.15],r:[0,0,0],s:.85};
   if(b<M_.qua1){const q=D0(b);return{c:[q[0],q[1],q[2]],r:[q[3],0,0],s:.85}}
-  if(b<M_.qua2){const q=D1(b);const ry=b>20.2?PI:b>14.5?.35:0;return{c:[q[0],q[1],q[2]],r:[q[3],ry,0],s:.88}}
-  if(b<M_.qua3){const q=D2(b);const ry=b>36.8?PI:b<28.6?-.45:0;return{c:[q[0],q[1],q[2]],r:[q[3],ry,0],s:.80,chi:1}}
+  if(b<M_.qua2){const q=D1(b);const ry=.35*em((b-14.1)/.9)+(PI-.35)*em((b-19.7)/.9);return{c:[q[0],q[1],q[2]],r:[q[3],ry,0],s:.88}}
+  if(b<M_.qua3){const q=D2(b);const ry=-.45*(1-em((b-28.4)/.6))+PI*em((b-36.3)/.8);return{c:[q[0],q[1],q[2]],r:[q[3],ry,0],s:.80,chi:1}}
   // trở về quán phở từ cổng 3: đáp thẳng sau bàn (z=2.15)
   if(b<M_.veGhe){const u=cl((b-M_.qua3)/(M_.veGhe-M_.qua3));return{c:[0,mix(4.4,3.55,em(u))+.35*Math.sin(u*PI),2.15],r:[0,0,0],s:.85}}
   return{c:[0,3.55,2.15],r:[0,0,0],s:.85};
@@ -573,6 +573,9 @@ function datDe(b){
       DE_CHI.position.set(g.c[0],Math.max(.02,g.c[1]-HS*.82),g.c[2]);
       const nghieng=nh(b,25.0,28.3)?.06*Math.sin(b*V2*2):0;
       DE_CHI.rotation.set(g.r[0],g.r[1],nghieng,'YXZ');
+      // đổ cái rầm như tấm bìa, rồi bật dậy: không nhảy dáng
+      const nga=b<M_.namIm?vao((b-30.85)/.55):b>=34.6?1-ra((b-34.6)/.4):0;
+      if(nga>0){DE_CHI.rotation.set(-PI/2*nga,0,PI/2*nga,'XYZ');DE_CHI.position.x+=1.5*nga;DE_CHI.position.y=mix(DE_CHI.position.y,.06,nga)}
       DE_CHI.scale.setScalar(g.s);
     }
   }
@@ -649,7 +652,7 @@ function datTayChuQuan(b){
   const hienTay=b>=M_.hoaDon&&b<46.0;
   TAY_CQ.visible=hienTay;
   if(!hienTay)return;
-  TAY_CQ.toGiay.visible=b>=M_.hoaDon&&b<43.0;
+  const cat=em((b-42.35)/.6);TAY_CQ.toGiay.visible=b>=M_.hoaDon&&cat<.99;TAY_CQ.toGiay.position.set(-.64+.5*cat,.30-1.5*cat,.16);TAY_CQ.toGiay.rotation.set(-.05,-.06,.02-.7*cat);TAY_CQ.toGiay.scale.setScalar(1-.45*cat);
   if(b<43.0){
     // SỬA #8: hạ phiếu xuống thấp (y=2.45) & dời nhẹ sang phải (x=1.18) để lộ rõ mặt Bé Dê xịu ở trên-trái!
     const u=em((b-M_.hoaDon)/.55);
@@ -657,8 +660,8 @@ function datTayChuQuan(b){
     TAY_CQ.rotation.set(0,.06,0);
   }else if(b<M_.rutTay){
     const u=em((b-43.0)/.4);
-    TAY_CQ.position.set(mix(1.18,.95,u),2.65,3.85);
-    TAY_CQ.rotation.set(.15,.06,0);
+    TAY_CQ.position.set(mix(1.02,.95,u),mix(2.38,2.65,u),mix(4.85,3.85,u));
+    TAY_CQ.rotation.set(.15*u,.06,0);
   }else{
     const u=vao(cl((b-M_.rutTay)/1.1));
     TAY_CQ.position.set(mix(.95,3.4,u),2.75,3.85);
