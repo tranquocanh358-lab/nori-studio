@@ -1,3 +1,12 @@
+## N17 · Tập 3 · cửa 2a (01/01 21:22)
+- **Nhánh:** `grok/san-aura-3`; commit [daf681f](https://github.com/tranquocanh358-lab/nori-studio/commit/daf681fb172e9eea8d0d4f9ab3df7e92dcb09186).
+- **Bảng nhịp:** đã sửa 4 chỗ theo lời chấm 8,7/10 của Claude: làn sóng cúi né lúc 0,8 giây, trước cú chụp hụt; chữ mở đầu **"Vác đào đi chợ Tết"**; cả hai lần cúi giữ trên 1,2 giây với ít nhất 6 người, lần thử 3 còn 1,5 giây; nhịp 11 cành đào xoay đúng nửa vòng.
+- **Ba thế giới:** `marketing/video-3d/src/the-gioi-3.js` gồm `taoChoHoa`, `taoRungQuat`, `taoVuonDao`. Người đi chợ dùng 3 mẫu lặp lại. `marketing/video-3d/src/du-an/thu-tg3.js` có 12 góc máy, 4 góc mỗi thế giới.
+- **Ảnh thử: chưa dựng ảnh.** Máy đang dựng nháp tập 2 nên không dựng để nhường máy. Đã kiểm bằng cách đóng gói mã và chạy thử tạo ba thế giới không kết xuất hình; màu sắc và bố cục thực tế chưa kiểm.
+- Chờ Claude dựng ảnh và chấm cửa 2a.
+
+---
+
 ## Việc 1 GẤP · Bỏ #BeDe ở TikTok tập 1 (01/01 21:15)
 - Chỉ bỏ #BeDe khỏi chú thích video 7725824069618208007 và đã lưu trong TikTok Studio. Hashtag hiện tại: #MuiAura #SanAura #HoatHinh3D #PhimNgan; phần còn lại giữ nguyên. Video hiện "Under review" trong chốc lát rồi trở lại bình thường.
 - Video vẫn công khai ("Everyone") và vẫn hiện nhãn "Creator labeled as AI-generated".
