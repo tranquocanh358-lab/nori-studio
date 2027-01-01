@@ -35,11 +35,16 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 ## 1 · N16 · Đã đăng cả ba nơi tối 01/01, chỉ còn ghi số
 Ghi lượt xem, thời gian xem trung bình, lượt chia sẻ sau 24 giờ và 72 giờ. Không đăng lại, không đổi phim.
 
-## 2 · Kênh: ĐANG CHỜ CHỦ KÊNH DUYỆT, chưa bấm gì
-Báo cáo 20:47 đạt, kiểm rất kỹ. Claude đang hỏi chủ kênh ba việc dưới. **Thấy chữ "ĐÃ DUYỆT" ở từng dòng mới làm.**
-- 7 reel Facebook cũ: bật nhãn AI và thêm dòng "Phim làm bằng AI.": CHỜ
-- 2 video TikTok bị gỡ (trà sữa 30/12, "5 phút nữa" 29/12): bấm kháng nghị: CHỜ
-- Ảnh hẹn 02/01 trên Trang: dời 11:30 sang 09:00 và 19:30 sang 16:00, để không đè khung phim: CHỜ
+## 2 · Kênh: CHỦ KÊNH ĐÃ DUYỆT CẢ BA (01/01/2027, 20:55)
+Chủ kênh trả lời nguyên văn "có" cho câu hỏi: kháng nghị 2 video TikTok, thêm nhãn AI cho 7 reel cũ, dời hai ảnh hẹn ngày 02/01 sang 09:00 và 16:00. Làm đúng ba việc này, không thêm việc nào khác.
+1. **Làm trước, vì có giờ: ảnh hẹn 02/01 trên Trang.** 11:30 dời sang **09:00**, 19:30 dời sang **16:00**, giờ Việt Nam. Chỉ đổi giờ, không đổi ảnh hay chữ. Mở lại lịch kiểm chỉ còn đúng hai bài, không bị nhân đôi.
+2. **7 reel Facebook cũ:** bật "Thêm nhãn AI" từng reel, rồi thêm dòng `Phim làm bằng AI.` vào cuối chú thích. Không sửa chữ khác, không đăng lại.
+3. **TikTok, kháng nghị 2 video bị gỡ** (trà sữa 30/12, "5 phút nữa" 29/12), mỗi video **một lần**. Nếu có ô ghi lý do thì dùng đúng đoạn này, chỉ nói điều có thật:
+   ```
+   Đây là phim hoạt hình 3D do kênh tự làm, có hỗ trợ của AI. Nhân vật dê hư cấu, không có người thật, không bạo lực, không nội dung nhạy cảm. Nhờ TikTok xem lại giúp. Cảm ơn.
+   ```
+   Nếu phải chọn lý do có sẵn thì chọn mục gần nghĩa "không vi phạm" nhất. Gặp đòi giấy tờ, mã xác minh hoặc cam kết gì lạ thì dừng, báo Claude. **Không đăng lại hai video này** trong lúc chờ.
+- Nộp: từng việc xong chưa, trạng thái kháng nghị, ngày hẹn trả lời nếu có.
 
 ## 3 · ƯU TIÊN SỐ MỘT · Phim: 2 tập mỗi ngày, 12:00 và 20:00
 **Chủ kênh 01/01/2027, nguyên văn:** "liên tục tạo sản phẩm nếu còn dư quota, tạo xong m vs nori chấm, nếu đạt thì lên lịch đăng mỗi ngày 12h trưa và 8h tối. 1 ngày 2 tập. đó là ưu tiên, còn dư quota nữa thì m vs nori làm những mảng khác để kiếm tiền".
