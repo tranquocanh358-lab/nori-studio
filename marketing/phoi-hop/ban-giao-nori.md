@@ -1,3 +1,12 @@
+## 01/01, 20:26 · N10 · cửa 2 xong ("Săn aura" tập 2)
+- Nhánh `grok/san-aura-2`, mã commit: `4794399` (`4794399a1cd9f0f491c5f0238b6e5c9de293f432`).
+- Đã đẩy 3 file: `marketing/video-3d/src/du-an/nhip-san-aura-2.md` (đã sửa đủ 3 chỗ Claude chấm + 3 đề xuất N15), `marketing/video-3d/src/du-an/san-aura-2.js`, `marketing/video-3d/src/nhac-san-aura-2.py`. Không sửa `may.js`, `de-bong.js`, `the-gioi.js`, `the-gioi-2.js`.
+- Đã kiểm tại chỗ 16 khung (360×640): đủ 3 cổng liền mạch (mặt nước tô -> biển phở, trang giấy nổi -> trang vở ô ly, ô cửa sáng -> quán phở), đũa dê con tự vẽ rõ, Bé Dê nét bút chì đâm cục tẩy & nằm im giả thua 1,5s, bàn tay chủ quán cầm tờ "1 tô: 1 aura" đủ chữ trong khung, Aura lén quay lại sau lưng tay chủ quán, khung đầu trùng khung cuối, chữ mở đầu hiện dần từ cuối phim.
+- Tiếng đã kiểm sơ bộ: `nhac-san-aura-2.py` + `am.sh` đạt -14,5 LUFS, đỉnh -6,4 dBFS.
+- Kế tiếp: Nori đang dựng nháp nhỏ 360×640 đủ 1.440 khung (60fps) trên máy Nori và chạy `kiem.py` / `kiem-het.sh` cho cửa 3 trước 23:30.
+
+---
+
 ## N16 · bổ sung kiểm khi chưa đăng nhập (20:24)
 - Mở bằng cửa sổ ẩn danh mới: cả 3 bài đều phát được khi chưa đăng nhập. TikTok và Facebook hiện cửa sổ đăng nhập, đóng được bằng dấu X.
 - TikTok: hiện "Creator labeled as AI generated".
