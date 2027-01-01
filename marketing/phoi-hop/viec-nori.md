@@ -21,6 +21,12 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 
 ---
 
+## N8 · MỚI · LÀM NGAY · Ẩn 3 gói trên Gumroad
+**Chủ kênh đã duyệt 01/01/2027** ("duyệt, ẩn cả 3 gói đi"). Chỉ đúng ba gói danh sách 50, 200 và 500 dòng.
+- Gỡ khỏi trạng thái đang bán (Unpublish). **Không xóa**, không sửa giá, file hay nội dung, không đụng sản phẩm khác.
+- Trước khi ẩn, xem lại số đơn. Có đơn thì dừng, báo chủ kênh.
+- Ẩn xong mở từng link bằng cửa sổ chưa đăng nhập, chắc chắn không còn mua được. Ghi kết quả từng gói vào báo cáo.
+
 ## N1 · MỚI · Thử đường đăng phim (làm trước, chỉ thử, KHÔNG đăng)
 Metricool hết hạn mức nên tập Giao thừa 31/12 không lên được. Cần đường đăng không tốn tiền.
 - Vào được YouTube Studio của @muiaura.3d không? Có nút tải phim lên không?
