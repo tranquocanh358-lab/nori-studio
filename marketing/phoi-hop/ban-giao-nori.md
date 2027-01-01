@@ -1,3 +1,9 @@
+## Việc 1 GẤP · Bỏ #BeDe ở TikTok tập 1 (01/01 21:15)
+- Chỉ bỏ #BeDe khỏi chú thích video 7725824069618208007 và đã lưu trong TikTok Studio. Hashtag hiện tại: #MuiAura #SanAura #HoatHinh3D #PhimNgan; phần còn lại giữ nguyên. Video hiện "Under review" trong chốc lát rồi trở lại bình thường.
+- Video vẫn công khai ("Everyone") và vẫn hiện nhãn "Creator labeled as AI-generated".
+- Thông báo ngày 29/12, nguyên văn ở danh sách: "Hashtag của bạn đã bị xóa do vi phạm Nguyên tắc Cộng đồng 2026-12-29"; chi tiết: "Hashtag removed — The hashtag (bede) may be associated with behavior or content that violates our Community Guidelines and cannot be restored. Violation reason: Community Guidelines". Hashtag bị xóa là "(bede)". Không kháng nghị.
+- Tiếp theo: đang dựng bản nháp cửa 3 tập 2 (dự kiến xong khoảng 23:00), sau đó làm cửa 2a tập 3.
+
 ## N10 · cửa 3 đang dựng (01/01 21:14)
 - Nhánh `grok/san-aura-2`, commit [34885d5](https://github.com/tranquocanh358-lab/nori-studio/commit/34885d5d2f83dfa5528272159510a206e0586e90) (`34885d5d2f83dfa5528272159510a206e0586e90`).
 - Đã đưa đủ 3 chỗ Claude yêu cầu vào cảnh: 4,6–5,0s máy né sang bên; 18,7s lúc quay lưng dùng mặt sau riêng in "2027" đọc xuôi; 21,9s hạ Aura ngang ngực để lộ mặt buồn.
