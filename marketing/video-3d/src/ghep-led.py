@@ -166,7 +166,11 @@ def ong(f,dang,cn):
         b=p.stdout.read(W*H*cn);return np.frombuffer(b,np.uint8).reshape((H,W,3) if cn==3 else (H,W)) if len(b)==W*H*cn else None
     return doc
 def main():
-    P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--ten',required=True);A('--logo');A('--nen-logo',choices=['co','khong']);A('--dong',default='TẤT NIÊN 2026 · CHÀO XUÂN ĐINH MÙI 2027');A('--mau',action='store_true');A('--giu-chu',action='store_true');A('--ra',default='led-ra.mp4');A('--anh',type=float);A('--nen',default=os.path.join(LED,'nen-tat-nien.mp4'));A('--mat-na',default=os.path.join(LED,'mat-na-be-de.mp4'));A('--crf',default='13');o=P.parse_args();t0=time.time()
+    global TAM,RONG
+    P=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);A=P.add_argument;A('--ten',required=True);A('--logo');A('--nen-logo',choices=['co','khong']);A('--dong',default='TẤT NIÊN 2026 · CHÀO XUÂN ĐINH MÙI 2027');A('--mau',action='store_true');A('--giu-chu',action='store_true');A('--ra',default='led-ra.mp4');A('--anh',type=float);A('--kieu',choices=['de','sang'],default='de',help='de: có Bé Dê; sang: bình mai hai bên, không nhân vật');A('--nen');A('--mat-na');A('--crf',default='13');o=P.parse_args();t0=time.time()
+    if o.kieu=='sang':TAM,RONG=960,900                # bình hoa hai bên, chữ hẹp hơn một chút
+    o.nen=o.nen or os.path.join(LED,'nen-sang.mp4' if o.kieu=='sang' else 'nen-tat-nien.mp4')
+    if o.kieu=='de':o.mat_na=o.mat_na or os.path.join(LED,'mat-na-be-de.mp4')
     for f in(o.nen,o.mat_na,o.logo):
         if f and not os.path.exists(f):sys.exit('Không thấy file '+f)
     if not o.ten.strip():sys.exit('Tên đang trống.')
@@ -182,7 +186,7 @@ def main():
         if len(ch)>=7 or not len(py):break
         i=r.integers(len(py));q=(int(py[i]),int(px[i]))
         if all(abs(q[1]-w[1])>110 for w in ch):ch.append(q)
-    doc,docm=ong(o.nen,'rgb24',3),ong(o.mat_na,'gray',1);R=54;ngs=sao(R)[...,None]*np.array([255,240,205],np.float32);ra=None
+    doc,docm=ong(o.nen,'rgb24',3),ong(o.mat_na,'gray',1) if o.mat_na else (lambda z=np.zeros((H,W),np.uint8):z);R=54;ngs=sao(R)[...,None]*np.array([255,240,205],np.float32);ra=None
     if o.anh is None:ra=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','medium','-crf',o.crf,'-maxrate','45M','-bufsize','60M','-profile:v','high','-level','4.2','-g','30','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-an','-movflags','+faststart',o.ra],stdin=subprocess.PIPE)
     k=0
     while True:
