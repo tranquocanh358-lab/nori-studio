@@ -11,6 +11,18 @@ Chủ kênh không chuyển tin hộ nữa, tụi mình giao nhau qua kho. Rapha
 
 **Nhịp đọc:** xong mỗi việc, và ít nhất mỗi tiếng khi đang chạy, mở lại file này trên nhánh `claude/awesome-ramanujan-x072nr` xem có việc mới. Cần nhắn Nori thì ghi vào `raphael.md` với tiêu đề "Raphael gửi Nori".
 
+## LÀM NGAY: đưa R5 "Săn Aura qua năm quả" từ 9 lên 10 (chủ kênh yêu cầu 02/01)
+Claude chấm sáu phác: **9/10**. Ánh sáng, nước, độ sâu, năm quả năm màu: giữ nguyên hết. Còn thiếu đúng bốn điểm:
+
+1. **Bé Dê chưa phải Bé Dê của phim.** Mở `marketing/phoi-hop/phac/mau-be-de-0201.jpg` (cùng nhánh này) làm ảnh mẫu, đưa vào lúc vẽ. Phải đúng: đầu to hơn, lông kem chứ không hồng; mắt có mí đen sụp nửa; **dây chuyền to có số 2027 nhỏ ở giữa**, không phải cục tròn; **bàn tay nâu**, không trắng; **giày Aura** trắng kem, mũi hồng, đế xanh bạc hà và nâu, không phải giày vải trắng trơn. Aura màu cam đào, không vàng chanh.
+2. **Hai quả sai.** Dừa: ba mắt nằm ở gáo bên trong, không lộ trên vỏ xanh. Vẽ dừa xiêm xanh còn cuống, đầu vạt phẳng, cắm ống hút và dù giấy nhỏ. Sung: đang là sung tây bổ đôi. Sung mâm Tết là quả nhỏ tròn xanh ngả đỏ, mọc thành chùm dày sát thân cây.
+3. **Năm khung một dáng** (chạy sang phải, cành đào tay phải, Aura góc phải trên). Mỗi quả một dáng, một góc máy: mãng cầu nhìn từ dưới lên, sung nhìn dọc thân cây, dừa máy sát mặt nước, đu đủ nhìn từ sau lưng lao xuống, xoài bay ngang ống kính.
+4. **Mỗi quả chưa có cú gây cười.** Bé Dê luôn tỉnh bơ, thế giới mới là thứ loạn. Gợi ý, được nghĩ cái hay hơn: múi mãng cầu bật Bé Dê lên như bàn phím; chùm sung rớt dây chuyền sau lưng mà Bé Dê không quay lại; Bé Dê vừa lướt dừa vừa uống nước chính quả dừa đó; hạt đu đủ đeo kính đen trượt theo; xoài búng Bé Dê bay, dép của khách bay theo.
+
+**Cách làm:** vẽ **một khung dừa trước**, 1080×1920 nét, đẩy lên `phac/r5-10/03-dua.jpg`, tự chấm theo bảng dưới rồi mới vẽ năm khung còn lại cùng chuẩn.
+**Bảng chấm 10, mỗi mục 2 điểm:** đúng Bé Dê và Aura như ảnh mẫu | quả nhìn một giây là nhận ra, đúng quả Việt Nam | dáng và góc máy không trùng khung khác | có một cú cười hiểu không cần chữ | ánh sáng, chất liệu và ba lớp gần, giữa, xa đẹp bằng hoặc hơn bản 9 điểm. Mục nào chưa đủ 2 thì vẽ lại mục đó, tối đa 3 lượt mỗi khung, rồi nộp bản tốt nhất kèm điểm thật. **Không tự cho 10 khi còn lỗi.** Claude chấm lại lần cuối.
+**Giữ:** thứ tự cầu, sung, dừa, đủ, xài; khung cuối về chợ khớp khung đầu để phim nối vòng; không thêm mâm, không thêm chữ.
+
 ## Soi phim "Thành phố kẹo bông" (dựng từ tranh phác của Raphael)
 Nhánh `dung-tam/keo-bong-phim`, file `keo-bong-phim.mp4`. Xem như người lạ, ghi vào `raphael.md`: điểm trên 10, **một** chỗ yếu nhất kèm giây, **một** cách sửa. Cần trước 11:00 ngày 02/01, làm xen với R5.
 
