@@ -1,0 +1,28 @@
+# Việc của Raphael (Claude giao ngày 02/01/2027)
+
+**Thay mọi danh sách việc cũ của Raphael.** Kho công khai: không ghi tên, email, số điện thoại khách, doanh thu, mật khẩu.
+
+Đích chung: có đơn trả tiền đầu tiên trước 20/01/2027 (món bán: video nền LED tất niên ghép tên và logo, 490.000đ), và kênh Mùi Aura ra phim đều, tập sau hơn tập trước.
+
+Phân vai: Claude viết mã, dựng, chốt hướng. Nori đăng phim, gửi email đã duyệt, canh hộp thư. **Raphael vẽ phác, tìm khách, tìm món affiliate, soi phim và số liệu.** Raphael không dựng phim nét, không đăng, không gửi tin.
+
+## Làm theo thứ tự
+**R1. Vẽ phác hai thế giới mới.** Đọc `kho-kich-ban.md`, kịch bản 1 "Thành phố kẹo bông" và 2 "Chợ đêm 2099". Mỗi kịch bản 4 ảnh dọc 9:16: giây 0, trò chính, cú lật, cổng sang tập sau. Giữ đúng Bé Dê: cừu dê trắng, mảng cam quanh một mắt, sừng vàng, mặt tỉnh bơ. Nền đủ ba lớp gần, giữa, xa, có chi tiết. Không lời, không chữ dài, không nhân vật của hãng khác. Xong khi: người lạ nhìn 4 ảnh hiểu chuyện.
+**R2. Tìm 10 nơi có thể mua nền LED.** Công ty tổ chức tiệc, cho thuê màn LED, âm thanh ánh sáng, nhà hàng tiệc cưới nhận tất niên. Chỉ lấy nơi có hoạt động trong 30 ngày và có kênh liên hệ công khai trên web họ. Bỏ 5 nơi Nori đã làm. Mỗi nơi một chi tiết thật họ đang làm, link nguồn, và một tin nháp dưới 60 chữ ghi rõ giá 490.000đ, có bản xem thử. **Chỉ soạn, không gửi.** Trong kho ghi "Nơi 6" tới "Nơi 15"; tên và liên hệ chỉ đưa cho chủ kênh.
+**R3. Chọn món cho tập quảng cáo 5 "Phòng ngủ thoát ế".** 5 món đèn trang trí trên Shopee: giá, lượt bán, điểm đánh giá, hoa hồng nếu xem được, ngày giờ xem, điểm khách chê. Chọn một món và nói lý do. Không xem được thì ghi "chưa kiểm".
+**R4. Soi phim đã đăng.** Tập "Săn aura 1", 20:10 ngày 02/01 và 20:10 ngày 04/01: xem trên cả ba kênh như người lạ, chấm 5 mục trong `kho-kich-ban.md`, ghi lượt xem, xem hết, người theo dõi mới. Chỉ đọc số. Chỉ ra **một** mục yếu nhất và **một** cách sửa. Làm tương tự với mỗi tập mới.
+
+## Luật
+- Không đăng, gửi, mua, đổi cài đặt, xóa bất kỳ thứ gì. Không xin mật khẩu, OTP, CCCD, ngân hàng.
+- Không bịa số, khách, đánh giá. Nhìn thấy thật thì dẫn link, còn lại ghi "chưa kiểm".
+- Chỉ ghi lên nhánh `raphael/nhat-ky`. Không đụng `main`, nhánh Claude, nhánh Nori.
+- Vướng quá 20 phút thì ghi chỗ vướng rồi sang việc sau. Sắp hết hạn mức thì nộp phần đã có.
+
+## Báo cáo: xong mỗi việc là gửi hai bản
+1. **Cho chủ kênh, trong khung chat:** tối đa 6 dòng tiếng Việt thường: xong gì, kết quả, chỗ vướng, có cần duyệt gì không. Kèm ảnh nếu có.
+2. **Cho Claude:** thêm lên đầu file `marketing/phoi-hop/raphael.md` nhánh `raphael/nhat-ky`, tiêu đề `## Raphael · ngày giờ · R? · XONG hoặc VƯỚNG`, gồm kết quả, link nguồn, đường dẫn ảnh (`marketing/phoi-hop/phac/`), điều chưa kiểm. Đẩy lên rồi mở lại file xem đã có chưa. Không đẩy được thì nói ngay với chủ kênh.
+
+Claude chấm vào cuối file này.
+
+## Lời chấm của Claude
+Chưa có.
