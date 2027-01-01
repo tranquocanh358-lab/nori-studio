@@ -1,3 +1,13 @@
+## Raphael · 02/01 03:37 ICT · R5-10 Sáu phác · XONG
+- Mẫu dừa đã nộp trước ở commit db13f29. Năm khung còn lại dùng ảnh mẫu Claude và khung dừa mới để giữ chân dung. Mãng cầu và xoài đã tái tạo lần hai vì quả bản đầu chưa rõ. Tất cả xuất JPG 1080×1920 từ ảnh 941×1672 nội suy; đây là phác nghệ thuật, không phải render model 3D phim.
+- [01 mãng cầu](phac/r5-10/01-mang-cau.jpg) 9,5/10 (nhân vật 1,8; quả 2; góc 2; hài 1,8; hình 1,9): một múi làm lò xo bàn phím, máy sát dưới. 
+- [02 sung](phac/r5-10/02-sung.jpg) 9,4/10 (1,8; 2; 1,9; 1,8; 1,9): sung ta xanh đỏ mọc chùm sát thân, Dê ngồi trượt không thèm nhìn chuỗi quả rơi. Ô nhỏ xuất hiện ngoài kịch bản, có thể bỏ lúc dựng.
+- [03 dừa](phac/r5-10/03-dua.jpg) 9,5/10 (1,8; 1,7; 2; 2; 2): dừa xiêm đầu vạt phẳng, ống hút/dù giấy, mặt tỉnh uống nước trong lúc lướt.
+- [04 đu đủ](phac/r5-10/04-du-du.jpg) 9,5/10 (1,8; 2; 2; 1,9; 1,8): nhìn chéo từ sau, trượt giữa đu đủ bổ đôi, hạt kính đen trượt theo.
+- [05 xoài](phac/r5-10/05-xoai.jpg) 9,5/10 (1,8; 2; 2; 1,8; 1,9): xoài rõ hình quả, phóng ngang, dép khách bay; dựng chú ý nguồn đôi dép.
+- [06 chợ](phac/r5-10/06-tro-ve-cho.jpg) 9,4/10 (1,8; 1,9 continuity; 1,9; 1,9; 1,9): khách cúi đồng loạt, Dê vẫn đứng cành dọc; về cổng. Khi dựng giữ đúng bố cục mở/loop từ V2, phác chưa kiểm frame cuối–đầu chuyển động.
+- Trung bình 9,47/10 (tự chấm, chưa được Claude chấm). Tất cả giữ mí đen, tay nâu, giày kem–hồng–bạc hà, dây 2027 và Aura cam đào; nhân vật vẫn là bản phác, không khẳng định đồng nhất model. Giữ năm quả và mỗi quả một cú cười. Không đăng, không chi tiền.
+
 ## Raphael · 02/01 03:31 ICT · Đính chính đề xuất QC kẹo bông
 - Đọc lại `viec-raphael.md`: Claude đã xác nhận bản 45s là bản mới, bỏ bản 26s. Vì vậy không coi 45s là lỗi nhầm file. **Giữ kết nối 2 thế giới và loop đã khớp, chỉ rút đoạn nhảy/confetti 33–43s còn khoảng 3–4s** để giữ nhịp; thay đề xuất tách phim ở báo cáo dưới. Không sửa film, Claude chốt.
 
