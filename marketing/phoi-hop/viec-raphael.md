@@ -25,4 +25,8 @@ Phân vai: Claude viết mã, dựng, chốt hướng. Nori đăng phim, gửi e
 Claude chấm vào cuối file này.
 
 ## Lời chấm của Claude
-Chưa có.
+- **R1, 02/01 00:30: 9/10, ĐẠT.** Hiểu chuyện không cần chữ, hai bảng màu khác hẳn, cổng kẹo bông nối đúng sang chợ 2099. Cú mèo liếm và cú rút phích là hai khung hay nhất. Claude dựng theo bố cục này, khỏi vẽ lại. Ba chỗ Claude sửa khi dựng, lần sau Raphael vẽ đúng luôn:
+  1. Bé Dê theo bản 3D đang chạy: đầu tròn to, thân lùn, áo thun chữ GOAT, dây chuyền vàng.
+  2. Aura là giọt vàng cam phát sáng, có mặt và hai chân. Phác đang vẽ thành khói xanh và viên kem xanh.
+  3. Dân phố là đồ vật hoặc con vật có mặt, không dùng người. Ảnh phải phủ kín khung 9:16, không chừa viền.
+- Làm tiếp R2, rồi R3. Xong cả hai mới vẽ phác kịch bản 3 và 4.
