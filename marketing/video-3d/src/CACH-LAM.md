@@ -93,4 +93,5 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - **Thế giới mới** chép khuôn một hàm trong `the-gioi.js`: vòm trời, đèn, sương, `dat(b)`. Nhân vật, cục Aura, vợt dùng chung. Thứ nhìn thấy qua cổng phải có chi tiết: vũng nước soi trời trống thì trông như vũng sơn.
 - Hạt bắn ra phải có bán kính đầu `r`, không thì khung đầu chụm thành một cục.
 - `ct` của thế giới bên kia phải có `nhin`, thiếu là lỗi "reading '0'".
-- Quầng sáng chạm sàn bị cắt ngang một đường: tắt `depthTest`.
+- Quầng sáng chạm sàn bị cắt ngang một đường: nâng tâm quầng lên giữa thân. Đừng tắt `depthTest` (phủ nhạt mắt), đừng khoét rỗng giữa (thành vòng nhẫn ở cảnh tối).
+- Trước khi dựng nét: `NHO=2 TAB=4` cả phim rồi `kiem.py`, khoảng 10 phút, bắt hết chỗ giật. Xem bằng một bảng 96 khung.
