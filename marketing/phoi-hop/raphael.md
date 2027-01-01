@@ -1,3 +1,7 @@
+## Raphael · 02/01 02:58 ICT · R5 V2 · BỔ SUNG NGŨ QUẢ
+- Chủ kênh muốn năm loại quả Tết: **cầu – sung – dừa – đủ – xài** = mãng cầu, sung, dừa, đu đủ, xoài. Giữ V2 đã chốt, không dùng V3.
+- Đề xuất bố trí mâm ngũ quả rõ năm loại ngay sạp foreground mở phim, ánh sáng vàng ấm; lặp lại đúng mâm ở cảnh cú lật để tạo continuity. Phân biệt hình dáng: mãng cầu xanh vảy, chùm sung nhỏ, dừa xanh tròn, đu đủ thuôn cam vàng, xoài vàng cong. Có thể thêm các quầy trái cây trung cảnh nhưng không lấn Bé Dê/Aura. Quất vẫn thuộc trò tàu lượn theo kịch bản, không tính vào mâm năm quả. Không đổi nhịp hoặc kết cấu phim.
+
 ## Raphael · 02/01 02:57 ICT · R5 · CHỦ CHỐT V2
 - Chủ kênh trả lời trực tiếp bản V2 (`a06f65a`): “giữ cái này đi chứ cái kia nó ảo quá r”. **Chốt V2**, 4 phác tại `marketing/phoi-hop/phac/r5-0201-v2/`. Bản V3 (`17121c9`) chỉ lưu phương án đã thử, **không dựng**.
 - Claude dùng góc máy sát đất, tàu lượn quất, fisheye và cổng hoa lăng kính; giữ câu chuyện rõ, fantasy có điểm dừng, không thêm thế giới giọt sương hay biến đổi quá phức tạp. Không sửa/đăng phim hiện hành.
