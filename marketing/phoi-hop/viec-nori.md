@@ -11,11 +11,11 @@ Chủ kênh chốt 01/01/2027: **Nori làm chính cùng Claude, Raphael dự b�
 - Việc ghi **"Chủ kênh đã duyệt"** kèm ngày và nguyên văn trong file này là Claude chép lại lời duyệt thật. Thấy nghi thì hỏi lại chủ kênh một câu trước khi bấm.
 
 **Luật cứng:** không đăng, bán, nhắn khách, tiêu tiền hay đẩy `main` khi chủ kênh chưa duyệt đúng thứ đó. Kho này công khai: không ghi email, số điện thoại, thông tin khách, doanh thu. Không dùng nhạc hay nhân vật của người khác. Chưa kiểm thì ghi "chưa kiểm".
-- Món chính duy nhất tới 25/01: **video nền LED tất niên 490.000đ**. Clip gọi tên và clip shop có khách hỏi thì bán, không làm thêm. **Dừng N14, mẫu cà phê và mọi món mới. N13 cất nháp.**
+- **Chủ kênh cần có tiền trước 20/01/2027.** Món chính duy nhất tới lúc đó: **video nền LED tất niên 490.000đ**. Clip gọi tên và clip shop có khách hỏi thì bán, không làm thêm. **Dừng N14, mẫu cà phê và mọi món mới. N13 cất nháp.**
 - Ngoại lệ 01/01: phim Mùi Aura hai bên cùng chấm đạt thì được lên lịch, xem việc 3.
 - **Mỗi lần đăng, cả ba nơi (chủ kênh dặn 01/01):** bật nhãn AI **trước** khi bấm đăng, đăng xong mở lại xem nhãn có hiện. Nhãn chưa bật được thì chưa đăng.
 - **Cấm `#bede`, `#BeDe`, `be de` không dấu** trong hashtag, thẻ và tiêu đề ở mọi nơi. Dùng `#MuiAura #SanAura #HoatHinh3D`. Trong câu chữ viết đủ dấu "Bé Dê".
-- Mỗi lúc tối đa 3 việc mở. Việc cũ nằm ở `luu/viec-nori-2027-01-01.md`, không cần đọc lại.
+- Mỗi lúc tối đa 3 việc mở, cộng việc bán nền LED. Việc cũ nằm ở `luu/viec-nori-2027-01-01.md`, không cần đọc lại.
 
 **Luật dùng máy GitHub.**
 Điều khoản GitHub không cho dùng máy của họ vào việc không liên quan tới dự án trong kho, hoặc gây tải quá mức. Vì vậy: mỗi phim chỉ dựng nét **một lần**, sau khi nháp đã đạt; **không** dựng hàng cho khách hay hàng bán kho trên đó; không chạy thử lặp lại. Nháp dựng trên máy của Nori hoặc Claude.
@@ -60,6 +60,10 @@ Claude tự dựng 40 khung từ `5f66ae5`. Bé Dê bút màu quá đẹp, giả
 
 **Cửa 3, trước 23:30:** nháp 360×640 đủ 1.440 khung, `kiem-het.sh` phải ĐẠT, dòng `chớp` phải rỗng (lấy `kiem.py` và `kiem-het.sh` mới ở nhánh của Claude). Nộp mã commit, nguyên văn kết quả kiểm, điểm Nori tự chấm khi **xem phim chạy có tiếng**. Không cần gửi ảnh. Đạt thì Claude soi chuyển động rồi cho dựng nét ngay trong đêm.
 
+**21:20, Claude soi bản `34885d5`:** ba chỗ sửa đều đạt, chữ GOAT lúc nằm vẫn đọc xuôi, mặt buồn lúc trả Aura rất tốt. Còn hai chỗ, **không dựng lại cả phim**, xóa đúng các khung đó rồi dựng bù:
+- **Giây 4,4 tới 4,8:** máy quật từ nhìn thẳng xuống sang nhìn ngang chỉ trong 0,2 giây, khung nhòe hết, người xem tưởng cắt cảnh. Kéo cú xoay ra 0,6 tới 0,8 giây.
+- **Giây 16,2:** chân Bé Dê bị cắt mép phải. Dời máy cho đủ cả người.
+
 ### Tập 3 chợ hoa Tết: cửa 1 được 8,7/10, ĐẠT. Sang dựng ba thế giới
 Cú chốt cả chợ tự cúi né quá hay, ai từng vác đào đi chợ đều hiểu.
 **Trả lời hai câu hỏi:** 3 thế giới và 3 cổng, cổng cuối về chợ: được. Cành đào thay chậu quất: được, hay hơn.
@@ -72,9 +76,13 @@ Cú chốt cả chợ tự cúi né quá hay, ai từng vác đào đi chợ đ�
 **Cửa 2a:** viết `the-gioi-3.js` với ba thế giới và `du-an/thu-tg3.js` soi 12 góc như đã làm với tập 2, trên `grok/san-aura-3`. Báo khi đẩy, Claude tự dựng ảnh chấm. Người đi chợ dùng 3 mẫu lặp lại, mặt đơn giản, **không có chữ trên bảng hiệu sai chính tả**.
 **Thứ tự máy: nháp tập 2 luôn đi trước.** Tập 3 chỉ dựng ảnh nhỏ khi máy rảnh.
 
-Chuẩn bị trước, chỉ đọc, làm khi rảnh: tìm 10 nơi **cho thuê màn LED, âm thanh ánh sáng** còn đăng bài trong 30 ngày qua, ghi mỗi nơi một việc họ đang làm. **Danh sách giữ ở máy Nori, không đưa vào kho.** Chưa nhắn ai.
-
-Việc nền LED: **chưa soạn tin chào** tới khi Claude báo mẫu đã sửa xong theo mục "Tự hỏi như khách" trong `marketing/video-3d/led/README.md`.
+## 4 · BÁN NỀN LED, chạy SONG SONG với phim (chủ kênh cần tiền trước 20/01)
+Ngoại lệ cho việc thứ tư, vì đây là đường ra tiền nhanh nhất. **Phần dưới chỉ đọc và soạn, chưa gửi ai.**
+- **Tối nay hoặc 7:00 sáng 02/01:** chọn 5 nơi hợp nhất từ bảng H1 (nhánh `raphael/nhat-ky`, `marketing/phoi-hop/raphael.md`) và nhóm cho thuê màn LED, âm thanh ánh sáng. Ưu tiên nơi **đăng bài trong 7 ngày qua, có trả lời tin nhắn, đang nhận tiệc tháng 1**.
+- Mỗi nơi một tin riêng **dưới 60 chữ**, nhắc đúng một việc họ vừa đăng, hỏi một câu trả lời được bằng một chữ. Không khen cho có, không bịa là đã có khách.
+- Claude gửi mẫu bản sang trong tối nay. Tin soạn theo mẫu đó.
+- **Gửi thẳng 5 tin cho chủ kênh duyệt một lần, trước 9:00 sáng 02/01.** Chưa duyệt thì chưa gửi. Trong kho chỉ ghi "nơi 1" tới "nơi 5", không tên, không link, không liên hệ.
+- Có người trả lời: báo chủ kênh ngay, không chờ báo cáo tối.
 
 ---
 
