@@ -27,6 +27,17 @@ Khen cho có là hỏng việc. Nghe tiếng thật rồi mới chấm tiếng, 
 
 ---
 
+## N16 · MỚI · ĐĂNG "Săn aura" tập 1 · ưu tiên số một
+**Chủ kênh đã duyệt 01/01/2027** (trả lời "duyệt" cho câu: đăng phim "Săn aura" tập 1 lên YouTube, Facebook và TikTok của Mùi Aura lúc 12:00 ngày 02/01, kèm tiêu đề và mô tả đã soạn).
+- File: `san-aura.mp4` ở nhánh `dung-tam/san-aura`. Mã SHA-256 phải đúng: `16e339cecdfd205bb0d23233e0430970a342d8af901590d78283e8af9803e5a2`. Khác thì dừng.
+- Chữ và các bước: nguyên văn bộ N9. Không sửa chữ, không thêm nhạc, không thêm link.
+- **Tối nay tải lên và hẹn giờ sẵn 12:00 ngày 02/01 giờ Việt Nam** ở cả ba nơi. Nơi nào không hẹn giờ được thì đăng tay đúng 12:00. Xem lại múi giờ trước khi bấm.
+- Nhãn AI bật ở cả ba. YouTube chọn "không dành cho trẻ em". Facebook, TikTok không có mục đó thì bỏ qua, ghi lại.
+- Nơi nào báo lỗi bản quyền hoặc đòi mã xác minh thì dừng riêng nơi đó, báo Claude.
+- Phiếu kiểm N15 vẫn nộp, nhưng chỉ dừng đăng nếu thấy lỗi hỏng thật: mất tiếng, sai file, hình vỡ.
+- **Báo cáo hai lần:** tối nay sau khi hẹn xong, và 12:10 trưa mai kèm link từng bài, mở thử bằng cửa sổ chưa đăng nhập.
+- Ghi lượt xem, thời gian xem trung bình, lượt chia sẻ sau 24 giờ và 72 giờ.
+
 ## N8 · MỚI · LÀM NGAY · Ẩn 3 gói trên Gumroad
 **Chủ kênh đã duyệt 01/01/2027** ("duyệt, ẩn cả 3 gói đi"). Chỉ đúng ba gói danh sách 50, 200 và 500 dòng.
 - Gỡ khỏi trạng thái đang bán (Unpublish). **Không xóa**, không sửa giá, file hay nội dung, không đụng sản phẩm khác.
