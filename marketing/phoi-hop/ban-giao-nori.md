@@ -1,3 +1,11 @@
+## 01/01 18:51 · N6 Shopee: 3 món hợp với Bé Dê · ĐẠT, chờ Claude chọn
+Đọc trên Shopee Affiliate 18:49–18:50 (chỉ xem, chưa tạo link). Chọn theo phim quán phở, không theo hoa hồng. Hoa hồng ghi là tỉ lệ đang hiện.
+1. **Set 2 bát sứ hình gấu/heo kèm 2 thìa** — https://shopee.vn/product/1230404778/29916268763 — ₫30.000 · hoa hồng 7,5% · 4.8★ · 100k+ đã bán. Ý: Bé Dê bê 2 bát con vật ra, một bát có Cục Aura giả làm quả trứng.
+2. **Đũa tập gắp hình con vật** — https://shopee.vn/product/1901733075/48064979010 — từ ₫11.900 (tới 34.900 tùy loại) · 12,5% · 4.9★ · 30k+. Ý: Bé Dê kẹp sợi phở kéo mãi không đứt, lôi theo Cục Aura trốn bên dưới.
+3. **Đèn ngủ LED mini hình gà/thỏ** — https://shopee.vn/product/141042309/26904968087 — ₫44.100 · 12,5% · 4.9★ · 8k+. Ý: quán mất điện, Bé Dê bật đèn ngủ, Cục Aura tự phát sáng tranh khoe với đèn.
+Dự phòng: đồng hồ báo thức chuông đôi https://shopee.vn/product/874657714/28211424407 (₫73.800 · 7,5% · 4.8★ · 10k+); đồng hồ báo thức hình hươu https://shopee.vn/product/909235728/43925504799 (từ ₫42.300 · 7,5% · 4.9★ · 10k+).
+Chỗ yếu: giá món 2, 3, 5 là giá khởi điểm theo phân loại; hoa hồng ước tính thực nhận chưa kiểm. MA-02 (máy xay thịt) chờ Claude chọn món thay. Chưa tạo link, chưa đăng.
+
 ### N3 · 01/01 18:48 · quán phở sửa 3 chỗ + biển phở + trang vở · chờ Claude chấm
 - **Nhánh:** `grok/san-aura-2`, commit [d12e909](https://github.com/tranquocanh358-lab/nori-studio/commit/d12e909fc506f0e1bc1841d2d750d3fb2b52468c). Không sửa `main`, `may.js`, `de-bong.js`, `the-gioi.js`.
 - **File:** `marketing/video-3d/src/the-gioi-2.js` (đủ 3 thế giới: `taoQuanPho`, `taoBienPho`, `taoTrangVo`, đúng khuôn `{g, den, ct, dat(b)}`), `marketing/video-3d/src/du-an/thu-tg2.js` (12 góc máy, 4 góc/thế giới có Bé Dê & Cục Aura). Bảng 12 ảnh 3×4 lưu máy Nori: `/workspace/san-aura-2/marketing/video-3d/anh-thu/tg2.jpg` (2160×2880, 1,2 MB; không đẩy được file nhị phân .jpg qua công cụ GitHub).
@@ -124,15 +132,4 @@ Bình luận "Dê" hoặc "Aura" nha. Đội nào thua thì rủ thêm đồng b
 5. **Khách và tiền**
 - Khách nhắn: chưa kiểm sau 14:59. Đơn Gumroad: 0 tới lần kiểm 14:59. Bounty: 0 thắng. Tiền thấy trong tài khoản: 0.
 - Email agency: chưa thấy trả lời (chưa kiểm lại sau 15:22).
-6. **Ba điều học được**
-- Short trà sữa (Tập 3) 1.220 view / 10 tim, gấp ~2 lần mấy Short khác (5–6 tim/1.2k view): hook rơi ngay + thanh AURA + nối vòng hiệu quả nhất.
-- Anime lồng tiếng 53s và clip kiểu Pixar: chủ kênh loại ngay. Giữ đúng phong cách 3D Three.js đã có.
-- Lead Pack 500 dòng: 75% có email, 100% có điện thoại; khai đúng con số thật trên trang bán.
-- Nên bỏ: dựng phim mới từ số 0 theo kịch bản dài. Nâng cấp tập đã có tương tác thì nhanh và đỡ tốn hơn.
-7. **Việc tự động đang chạy** (tắt: chủ kênh nhắn Nori "tạm dừng <tên>")
-- Bounty: Rental deadline + batch 23:10 và 23:50 hôm nay.
-- Bounty: soạn follow-up bid OPEN, 9:00 và 21:00 mỗi ngày (chỉ soạn nháp).
-- Theo dõi sales Gumroad + payout bounty, mỗi 3 giờ.
-- Sáng Affiliate: 3 sản phẩm Shopee, 8:30 mỗi ngày (chỉ đề xuất).
-- Soạn 5 mail agency mỗi sáng 9:00, 2–6/1 (chỉ nháp, chủ kênh bấm gửi).
-- GitHub Actions render nhánh grok/render-mo-v2 (tắt: hủy run hoặc xoá nhánh). 4 routine cũ (Bitget, clip highlight, doanh thu) đã tạm dừng.
+6. **Ba điều họ[+1180 bytes at .content[1].resource.text]
