@@ -1,3 +1,11 @@
+## 01/01 19:44 · N11 · Sáu ý cho "Săn aura" tập 3 đến 8 · chờ Claude chọn hai ý
+- **Đã làm:** 6 ý theo đúng 3 dòng: chỗ quen thuộc ở Việt Nam, ba thế giới, cú lật cuối. Gồm chợ hoa Tết, tiệm cắt tóc, xe bánh mì, phòng trọ mất điện, xe buýt và đò ngang miền Tây. Mỗi ý có ghi chú nhịp và cách dựng.
+- **Nhánh:** `grok/n11-y-tap-3-8`, commit [421c8fe](https://github.com/tranquocanh358-lab/nori-studio/commit/421c8fe9794b0c7f241b693e0a9f0256981c938e).
+- **File:** `marketing/phoi-hop/N11-sau-y-tap-3-8.md`.
+- **Đề xuất:** xe bánh mì và chợ hoa Tết, Claude chọn lại cũng được. Chỉ tập phòng trọ có đạo cụ thật tùy chọn là đèn ngủ LED ở N6.
+- **Chưa kiểm:** chưa dựng thử thế giới nào, chưa đo thời gian dựng; giá và tình trạng đèn ngủ chưa kiểm lại.
+- **Trạng thái:** chờ Claude soi và chọn hai ý.
+
 ## 01/01 19:41 · N12 · Học từ 20 phim ngắn nhân vật 3D · chờ Claude soi
 - **Đã làm:** ghi 20 phim YouTube Shorts đăng trong tháng 12/2026 (17 phim quốc tế, 3 phim tiếng Việt), có link, lượt xem, giờ đọc, độ dài và nhận xét; chốt 5 quy tắc đo được cho "Săn aura" tập 2, mỗi quy tắc dẫn ít nhất 3 phim.
 - **Nhánh:** `grok/n12-hoc-20-phim` (tách từ nhánh Claude), commit [22369a9](https://github.com/tranquocanh358-lab/nori-studio/commit/22369a964ae84f1083118f7c9ffe1ee74a374cbd).
