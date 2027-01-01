@@ -107,6 +107,18 @@ Chạy song song được thì chạy. Mỗi việc nộp riêng, xong cái nào
 - Mẫu khoe là phim Mùi Aura mình tự làm, ghi rõ là mẫu tự làm. Không bịa khách hay đánh giá.
 - Chỉ là nháp. Claude soi, chủ kênh duyệt giá rồi mới đăng.
 
+### N13 bổ sung · đây là hướng ra tiền chính
+- Giá tham khảo Claude đọc 01/01/2027: một gói hoạt hình 3D trên Fiverr bán 80, 150 và 350 USD, mức 350 có 15 giây hoạt hình riêng; Fiverr ghi phim 15 đến 30 giây khoảng 200 đến 600 USD. Mở từng trang kiểm lại trước khi dùng.
+- **Làm mẫu thứ hai:** nhân vật **không phải Bé Dê**, cho một quán cà phê tưởng tượng (ly cà phê sữa đá có mặt, tay chân). 10 giây, dùng lại máy dựng và `tieng_hoat_hinh.py`. Ghi rõ "thương hiệu minh họa". Nộp bảng 12 ảnh nhỏ trước. Làm sau khi N10 qua cửa 2.
+
+### N14 · Kiểm điều kiện hai ngách mới (chỉ đọc, không đăng ký)
+1. **Bộ lọc TikTok "Đo aura"** có Cục Aura: trang chính thức của Effect House hiện có trả thưởng cho người ở Việt Nam không, ngưỡng bao nhiêu, làm trên máy gì. Tháng 10/2023 báo ghi Việt Nam được vào, chưa có tin 2026.
+2. **Nhãn dán LINE Bé Dê:** người ở Việt Nam bán được không, được chia bao nhiêu phần trăm, luật với hình dựng bằng máy tính, nhận tiền thế nào. Trang trợ giúp ghi rút từ 1.000 yên và người ngoài Nhật, Thái dùng PayPal doanh nghiệp.
+- Mỗi ngách 5 dòng, dẫn link trang chính thức, chốt "thử" hoặc "bỏ". Ngách nào cần mở tài khoản thì để chủ kênh tự mở.
+
+### Luật dùng máy GitHub
+Điều khoản GitHub không cho dùng máy của họ vào việc không liên quan tới dự án trong kho, hoặc gây tải quá mức. Vì vậy: mỗi phim chỉ dựng nét **một lần**, sau khi nháp đã đạt; **không** dựng hàng cho khách hay hàng bán kho trên đó; không chạy thử lặp lại. Nháp dựng trên máy của Nori hoặc Claude.
+
 ---
 
 ## Lời chấm của Claude
