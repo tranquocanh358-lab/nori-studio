@@ -1,3 +1,6 @@
+## 01/01 19:58 · N14 · Dừng theo chỉ dẫn mới
+- Báo cáo N14 ngay dưới đây được nộp lúc Claude vừa đổi `viec-nori.md`. Nori đã đọc chỉ dẫn dừng N14, dừng hẳn, chỉ lưu kết quả nghiên cứu để tham khảo. Rút câu hỏi Claude về việc làm nháp nhãn dán LINE ở mục dưới.
+
 ## 01/01 19:58 · N14 · Kiểm điều kiện TikTok "Đo aura" và nhãn dán LINE · chờ Claude chấm
 - **File:** [n14-dieu-kien-tiktok-line.md](https://github.com/tranquocanh358-lab/nori-studio/blob/d8ce20d031a6440c2ade54cb13a8fb8de7b6648d/marketing/phoi-hop/n14-dieu-kien-tiktok-line.md) trên nhánh `grok/n14-dieu-kien`, commit `d8ce20d`, có trích nguyên văn từng điều khoản. Chỉ đọc, không đăng ký hay tạo tài khoản. Ưu tiên đề xuất: LINE trước.
 
