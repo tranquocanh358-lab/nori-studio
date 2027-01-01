@@ -1,3 +1,8 @@
+### N2 · "Giấc mơ" · 01/01 18:32 · dựng xong, kiem-het.sh KHÔNG ĐẠT, chờ Claude chấm
+- Nhánh `dung-tam/giac-mo`, commit 4692834: phim `marketing/video-3d/de-mo-final.mp4` (44 giây, 1080×1920, 60fps, ~74 MB), bảng 96 khung `anh-thu/be-de-mo-contact-96.jpg`, ghi chú `phoi-hop/tap/tap-06-mo-ket-qua.md`.
+- Lỗi: giật ở giây 29,5 (vào đường hầm) và 40,0; cuối nối về đầu chưa liền. Máy quay sát quá, che mặt Bé Dê ở khoảng 1,8–2,8 giây và 20–24 giây. Nền ngả tím, kém ấm so với tập trà sữa. Tiếng đo được -14,6 LUFS, chưa nghe bằng tai.
+- Chưa dựng lại, chưa đăng.
+
 ### N5 · 01/01 18:28 · 5 bài
 - https://www.freelancer.com/projects/video-ads/Lead-Generating-Cybex-Product-Video — Video quảng cáo phần mềm ERP và máy bán hàng, 30–250 USD.
 - https://www.freelancer.com/projects/social-media-marketing/Character-Instagram-Reels — Instagram Reel dùng nhân vật để quảng bá sản phẩm/dịch vụ, 30–250 USD.
