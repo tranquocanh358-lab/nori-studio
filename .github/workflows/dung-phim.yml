@@ -1,5 +1,6 @@
 name: Dựng phim Bé Dê
 # Sửa marketing/video-3d/src/dung-phim.json rồi đẩy nhánh lên là 20 máy GitHub chia nhau dựng. Phim ra nhánh dung-tam/<dự án>.
+# Có máy hỏng: thêm "bu":"72-144,432-504" và "tu_luot":<số lượt cũ> vào file json để chỉ dựng đoạn thiếu rồi ghép với lượt cũ. Dựng phim mới thì bỏ hai mục đó.
 # Dựa trên ý của Nori (nhánh grok/render-mo-v2).
 on:
   push:
@@ -21,13 +22,14 @@ jobs:
   khung:
     needs: chia
     runs-on: ubuntu-24.04
-    timeout-minutes: 80
+    timeout-minutes: 180
     strategy: {fail-fast: false, matrix: {i: "${{ fromJson(needs.chia.outputs.may) }}"}}
     env:
       DA: ${{ fromJson(needs.chia.outputs.viec).du_an }}
       K: ${{ fromJson(needs.chia.outputs.viec).khung }}
       MAY: ${{ fromJson(needs.chia.outputs.viec).may }}
       I: ${{ matrix.i }}
+      BU: ${{ fromJson(needs.chia.outputs.viec).bu }}
       NODE_PATH: /tmp/nm/node_modules
     steps:
       - uses: actions/checkout@v4
@@ -44,11 +46,12 @@ jobs:
           CHIA="$I/$MAY" VAR="$DA" TAB=4 node dung.js /tmp/k 0 "$K"
           if [ "$I" = 0 ]; then VAR="$DA" NHO=1 TAB=1 node dung.js /tmp/k --e; fi
       - uses: actions/upload-artifact@v4
+        if: always()
         with: {name: "k-${{ matrix.i }}", path: /tmp/k, retention-days: 3, compression-level: 0}
   ghep:
     needs: [chia, khung]
     runs-on: ubuntu-24.04
-    permissions: {contents: write}
+    permissions: {contents: write, actions: read}
     timeout-minutes: 25
     env:
       DA: ${{ fromJson(needs.chia.outputs.viec).du_an }}
@@ -59,6 +62,9 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q --break-system-packages numpy scipy pillow opencv-python-headless
       - uses: actions/download-artifact@v4
         with: {path: /tmp/k, pattern: k-*, merge-multiple: true}
+      - if: fromJson(needs.chia.outputs.viec).tu_luot
+        uses: actions/download-artifact@v4
+        with: {path: /tmp/k, pattern: k-*, merge-multiple: true, run-id: "${{ fromJson(needs.chia.outputs.viec).tu_luot }}", github-token: "${{ github.token }}"}
       - name: Ghép, kiểm, đưa lên nhánh tạm
         run: |
           [ "$(ls /tmp/k/*.jpg | wc -l)" = "$K" ]

@@ -98,3 +98,4 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - **Dựng lâu thì đo trước:** `VAR=<dự án> node do-toc-do.js 0.5,2.7` (dự án phải để `window._m`, `_W`, `_DE`). Tập "Săn aura": lông Bé Dê quay cận ngốn hơn nửa thời gian và bị vẽ hai lần trong cổng mà không ai thấy. Chỉ bật cổng khi nó lọt khung hình, giấu nhân vật trong lượt vẽ bên kia cho tới lúc nhân vật chạm cổng. Hình giống hệt từng điểm ảnh, 4 khung thử từ 47,6 xuống 32,9 giây.
 - Chia khung xen kẽ cho các máy (`CHIA=3/20`), đừng chia theo đoạn: chia theo đoạn thì cả phim phải chờ máy ôm cảnh nặng nhất.
 - Mỗi lúc chỉ một phim được dựng trên GitHub: 20 máy là dùng chung, hai phim cùng chạy thì cả hai cùng chậm.
+- Giới hạn mỗi máy từng đặt 80 phút nên 3 máy ôm cảnh nặng bị ngắt, mất trắng. Nay 180 phút, máy bị ngắt vẫn nộp phần đã dựng, và có chế độ dựng bù (`bu`, `tu_luot` trong `dung-phim.json`).

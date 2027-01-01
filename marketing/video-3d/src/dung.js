@@ -1,10 +1,10 @@
 // VAR=<dự án> node dung.js <thư mục> --s 0.5,1.2        xem nhanh (8 khung phụ)
-// VAR=<dự án> node dung.js <thư mục> <từ> <đến>          dựng đủ 60 khung/giây (CHIA=3/20: chỉ các khung chia 20 dư 3, để máy nào cũng nặng như nhau)
+// VAR=<dự án> node dung.js <thư mục> <từ> <đến>          dựng đủ 60 khung/giây (CHIA=3/20: chỉ các khung chia 20 dư 3, để máy nào cũng nặng như nhau; BU=72-144,432-504: chỉ dựng bù mấy đoạn này)
 // VAR=<dự án> node dung.js <thư mục> --e                xuất sự kiện cho nhạc
 const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');const [,,dir,a,b]=process.argv;fs.mkdirSync(dir,{recursive:true});
 const KI={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.jpg':'image/jpeg','.png':'image/png','.ttf':'font/ttf'};
 const sv=http.createServer((q,r)=>{const f=path.join(__dirname,path.normalize(decodeURIComponent(q.url.split('?')[0])));if(!f.startsWith(__dirname)||!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':KI[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)}).listen(0,'127.0.0.1',async()=>{
- const pv=a=='--s',ev=a=='--e',L=ev?[]:pv?b.split(',').map(Number):[...Array(b-a).keys()].map(i=>i+ +a).filter(i=>!process.env.CHIA||i%+process.env.CHIA.split('/')[1]==+process.env.CHIA.split('/')[0]);let next=0;const t0=Date.now();
+ const pv=a=='--s',ev=a=='--e',L=ev?[]:pv?b.split(',').map(Number):[...Array(b-a).keys()].map(i=>i+ +a).filter(i=>!process.env.CHIA||i%+process.env.CHIA.split('/')[1]==+process.env.CHIA.split('/')[0]).filter(i=>!process.env.BU||process.env.BU.split(',').some(k=>{const [x,y]=k.split('-');return i>=+x&&i<+y}));let next=0;const t0=Date.now();
  await Promise.all([...Array(+process.env.TAB||(pv?Math.min(3,L.length):ev?1:4)).keys()].map(async w=>{const br=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await br.newPage({viewport:{width:1080,height:1920}});p.setDefaultTimeout(300000);
   p.on('pageerror',e=>{console.error('ERR',e.message,(e.stack||'').slice(0,600));process.exit(1)});p.on('console',m=>m.type()=='error'&&console.error('C',m.text().slice(0,900)));await p.goto(`http://127.0.0.1:${sv.address().port}/khung.html?da=${process.env.VAR||'tet-lay2'}${process.env.NHO?(process.env.NHO=='2'?'&nho2':'&nho'):''}`);await p.evaluate(()=>window.ready);
   if(ev)fs.writeFileSync(dir+'/su-kien.json',JSON.stringify(await p.evaluate(()=>window.suKien)));
