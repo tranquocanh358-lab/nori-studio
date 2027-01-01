@@ -1,0 +1,129 @@
+name: Render Bé Dê 3D — Lucid Dream (Parallel Matrix)
+
+permissions:
+  contents: write
+
+on:
+  push:
+    branches: [grok/render-mo-v2]
+
+jobs:
+  render-chunks:
+    if: github.ref == 'refs/heads/grok/render-mo-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install render dependencies & Playwright Chromium
+        run: |
+          mkdir -p /tmp/nm
+          npm install --prefix /tmp/nm three@0.170.0 @dimforge/rapier3d-compat@0.21.0 esbuild@0.28.2 playwright
+          /tmp/nm/node_modules/.bin/playwright install --with-deps chromium
+
+      - name: Bundle & render frame chunk
+        env:
+          PROJECT: de-mo
+          TOTAL: "2640"
+          CHUNK: ${{ matrix.chunk }}
+          NODE_PATH: /tmp/nm/node_modules
+        run: |
+          set -e
+          cd marketing/video-3d/src
+          sh goi.sh "$PROJECT" /tmp/nm
+          PER_JOB=$(( (TOTAL + 19) / 20 ))
+          START=$(( CHUNK * PER_JOB ))
+          END=$(( START + PER_JOB ))
+          if [ "$END" -gt "$TOTAL" ]; then END=$TOTAL; fi
+          echo "Rendering chunk $CHUNK: frames $START..$END (TAB=4)"
+          mkdir -p /tmp/frames
+          VAR="$PROJECT" TAB=4 node dung.js /tmp/frames "$START" "$END"
+          if [ "$CHUNK" -eq 0 ]; then
+            mkdir -p /tmp/events
+            VAR="$PROJECT" NHO=1 TAB=1 node dung.js /tmp/events --e
+          fi
+
+      - name: Upload frame chunk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-chunk-${{ matrix.chunk }}
+          path: /tmp/frames/*.jpg
+          retention-days: 3
+
+      - name: Upload events artifact (chunk 0)
+        if: matrix.chunk == 0
+        uses: actions/upload-artifact@v4
+        with:
+          name: events-json
+          path: /tmp/events/su-kien.json
+          retention-days: 3
+
+  mux-and-qc:
+    if: github.ref == 'refs/heads/grok/render-mo-v2'
+    needs: render-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg & Python audio/QC deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-venv
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install -q numpy scipy pillow
+          echo /tmp/venv/bin >> "$GITHUB_PATH"
+
+      - name: Download all frame chunks & events
+        uses: actions/download-artifact@v4
+        with:
+          path: /tmp/artifacts
+
+      - name: Assemble frames, synthesize audio, mux MP4 & run kiem-het.sh
+        env:
+          PROJECT: de-mo
+          MUSIC: nhac-de-mo.py
+          TOTAL: "2640"
+        run: |
+          set -e
+          mkdir -p /tmp/all-frames /tmp/events
+          find /tmp/artifacts/frames-chunk-* -name '*.jpg' -exec mv {} /tmp/all-frames/ \;
+          mv /tmp/artifacts/events-json/su-kien.json /tmp/events/su-kien.json
+          COUNT=$(ls /tmp/all-frames/*.jpg | wc -l)
+          echo "Assembled $COUNT / $TOTAL frames"
+          test "$COUNT" -eq "$TOTAL"
+          for ((i=0; i<TOTAL; i++)); do
+            printf -v frame '%05d.jpg' "$i"
+            test -s "/tmp/all-frames/$frame"
+          done
+          cd marketing/video-3d/src
+          sh ghep.sh "$PROJECT" /tmp/all-frames /tmp/events "$MUSIC"
+          bash kiem-het.sh "../$PROJECT.mp4" "$TOTAL"
+
+      - name: Upload final 1080x1920 MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-de-mo-mp4
+          path: marketing/video-3d/de-mo.mp4
+          retention-days: 7
+
+      - name: Publish prerelease asset for direct download
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="render-mo-${{ github.run_number }}"
+          gh release create "$TAG" marketing/video-3d/de-mo.mp4 \
+            --target grok/render-mo-v2 \
+            --prerelease \
+            --title "Render de-mo #${{ github.run_number }}" \
+            --notes "Parallel 1080x1920 60fps render artifact for QC"
