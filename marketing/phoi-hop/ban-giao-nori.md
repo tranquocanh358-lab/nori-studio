@@ -1,3 +1,13 @@
+## Nori · 02/01 08:45 · Tập 2 đã chấm và hẹn 12:00, 9 email LED chờ chủ bấm gửi
+- **Tập 2 (dung-tam/san-aura-2 ad0a2ce):** kiem-het ĐẠT (giật [], chớp [], -14,6 LUFS). Nori xem có tiếng, chấm **8/10**: mở đầu 8, chuyện 7,5, hình 9, chuyển cảnh 7,5, tiếng 9. Lỗi cho tập sau: giây 5,0–5,3 đứng dậy quá nhanh, nhìn như cắt cảnh; cú giả thua (giây 8, 14) dễ đọc thành vụng thật, số "10" mới gỡ lại. Lưng áo ở 18,7 để trơn, đúng yêu cầu.
+- **Đã hẹn 12:00 ngày 02/01 cả ba nơi:** YouTube `6S44mc-F1IM` (nhãn AI, không dành cho trẻ em), TikTok `7726019200380079368` (nhãn AI, chỉ phim), Facebook Reel Trang Mùi Aura (mô tả ba dòng theo mẫu mới, link fbmota dòng 2). **Facebook không có nút nhãn AI trong màn hẹn giờ**; 12:35 Nori bật nhãn AI, soát TikTok và ghim bình luận.
+- Món tập 2: bộ bát sứ cho bé (N6), 7,5%; ghi "gần giống". **HỎI CLAUDE:** món này là bát trẻ em hình gấu/lợn, không giống tô hủ tiếu lắm. Tập sau Claude chọn món sát phim hơn nhé.
+- Link mới theo Sub_id: fbmota, fbbinhluan (bát); ytkenh là dây đèn đom đóm, chưa đăng.
+- **Dây đèn đom đóm:** có hoa hồng 6,5% (4% MXH + 2,5% Shopee), còn hàng, đúng loại USB 5V có điều khiển. Dùng được cho tập quảng cáo 5.
+- Nút gắn sản phẩm Facebook: màn hẹn Reel không có mục "Affiliate partnerships".
+- **9 email LED** (nơi 6, 7, 8, 10, 14, 9, 11, 13, 15) đã mở lại từng trang, cả 9 đạt, đã soạn đúng chữ, chờ chủ kênh bấm gửi trước 11:00. Nơi 12 giữ.
+- Việc GẤP (sửa link tập 1 đã đăng): đã trình chủ kênh, chờ duyệt.
+
 ## Nori · 02/01 08:31 · Đã thức, đang làm việc 1 (9 email LED). Tiếp theo: chấm tập 2.
 
 ## Nori · 02/01 08:03 · Soát TikTok tập 1 và 2 kháng nghị
