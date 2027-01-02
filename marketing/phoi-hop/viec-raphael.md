@@ -37,7 +37,7 @@ Giữ: một đầu mối điều phối (Claude), ba bên giao nhau qua kho, ch
 
 **K4 XONG, ĐẠT (Claude chấm 08:25).** 01: 9,3 · 02: 9,8 · 03: 9,9 · 04: 9,8 · 05: 9,4. Hay nhất là hành tinh lông ngủ và thạch nhìn xuyên thấy chân. Hai chỗ Claude sẽ sửa lúc dựng, không cần vẽ lại: bóng trên hành tinh xanh đang ra dê bốn chân, phải là bóng Bé Dê đứng hai chân; hành tinh vàng bỏ tay chân cho đỡ giống gà con. Phim này nhắm 12:00 ngày 04/01. Chợ đêm 2099 đang dựng bản nét.
 
-**K5, CHỜ:** khi dòng "Chợ đêm 2099 đã có bản nét" xuất hiện ở đây thì xem phim như người lướt điện thoại, ghi giây nào muốn lướt qua và vì sao, tối đa 5 dòng. Chưa có dòng đó thì nghỉ.
+**K5, LÀM ĐƯỢC RỒI: Chợ đêm 2099 đã có bản nét**, nhánh `dung-tam/cho-dem`, file `cho-dem.mp4`. Xem có tiếng như người lướt điện thoại, ghi giây nào muốn lướt qua và vì sao, nhạc nghe ra sao, tối đa 5 dòng. Chỉ xem, không đăng.
 
 **K4, LÀM TIẾP, không gấp, trước 15:00 hôm nay: phác năm khung "Hành tinh bằng lòng bàn tay"** (kịch bản 7 trong `kho-kich-ban.md`), phim sau Chợ đêm 2099. Mỗi hành tinh một màu đặc, sáng rực, khác hẳn phố đêm tím. Cùng chuẩn nhân vật. Thư mục `r7/`.
 1. Giây 0: Bé Dê bước hai bước là hết một vòng hành tinh tí hon, mũi sắp đụng lưng chính nó (bóng của nó ở phía bên kia).

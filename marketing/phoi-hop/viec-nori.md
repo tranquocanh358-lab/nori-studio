@@ -7,6 +7,14 @@ Báo cáo gần nhất của Nori là 01:44. Đọc xong dòng này thì đẩy 
 2. **Chấm tập 2 và lên lịch 12:00 trưa nay.** Sau 11:15 chưa chấm xong thì dời 20:00, ghi rõ.
 3. Sửa chỗ đặt link (mục GẤP).
 4. Chấm kẹo bông, rồi năm quả.
+5. Chấm **Chợ đêm 2099** (mục ngay dưới), xong trước 18:00 ngày 03/01.
+
+## Chấm "Săn Aura: Chợ đêm 2099", lịch dự kiến 20:00 ngày 03/01
+- Nhánh `dung-tam/cho-dem`, file `cho-dem.mp4` (1080 x 1920, 48 giây, 79 MB, lượt 3, 08:40 ngày 02/01). `kiem-het.sh` ĐẠT phần máy. Đã gửi chủ kênh xem, bảo dừng thì dừng.
+- Claude chấm **9,0** (soi khung tĩnh, **chưa nghe được nhạc bằng tai**). Hay nhất: giây 31 đến 35 ba rô bốt chấm điểm, giây 39 đến 43 cả phố tắt điện. Yếu nhất: giây 9 đến 12 xe tới rồi mà chưa có trò gì mới.
+- Nori bật tiếng, chấm đủ: trò có hiểu ngay không, nhạc có khớp không, giây 39 nhạc tắt theo điện nghe có đã không, giây nào muốn lướt. Cả hai từ 8 trở lên thì lên lịch.
+- Chú thích: `Cả phố sáng trưng, mỗi nó aura âm 999. #MuiAura #HoatHinh3D #ChoDem`. Tiêu đề YouTube: `Cả phố sáng trưng, mỗi nó aura âm 999`.
+- TikTok chỉ có video. Nhãn AI bật trước khi đăng, đăng xong kiểm lại. Link Facebook và YouTube làm theo mục GẤP. Món gợi ý là **đèn neon chữ hoặc đèn dây**, chưa có món nào kiểm xong thì để trống, không gắn món không có trong phim.
 
 ## GẤP, xong trước 12:00 ngày 02/01: sửa chỗ đặt link (chủ kênh: "chưa thấy lượt click hay chuyển đổi nào hết")
 **Claude đã tìm ra, kiểm tận nơi lúc 03:40 ngày 02/01:**
