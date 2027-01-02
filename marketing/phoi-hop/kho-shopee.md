@@ -10,6 +10,9 @@ Claude soạn 02/01/2027 theo lệnh chủ kênh. Đọc cùng `kho-kich-ban.md`
 - **Chữ cuối phim phải đúng với từng nơi (02/01):** YouTube ghi "bấm tên Mùi Aura", Facebook ghi "link bên dưới". Dựng hai bản bằng `loi-yt.js`, đừng dùng chung một file.
 - **Giá nhiều cỡ (02/01):** mở trang món đọc đủ các phân loại. Giá hiện ngoài thường là cỡ nhỏ nhất, không được ghép với hình của cỡ to.
 - **Điểm nghẽn thật đo 02/01:** không phải ít phim, mà là gần như không ai đứng trước link bấm được: cả tuần chỉ 149 lượt xem Reel có link.
+- **Điều khoản Shopee, đọc bản đăng 02/11/2026 (help.shopee.vn bài 208515):** ghi nhận người bấm trong 7 ngày; tự mua qua link mình không được trả; không gửi link bằng email hay SMS khi chưa được đồng ý; link chỉ đặt ở kênh đã đăng ký; không dùng chữ hay logo Shopee trong quảng cáo; không quảng bá món của sàn đối thủ cùng chương trình. Câu "chỉ fan page, không trang cá nhân" nằm ở mục loại Short-tail, không phải mục KOC.
+- **Chưa dùng được:** gắn sản phẩm trên Instagram cần hơn 1.000 người theo dõi; gắn sản phẩm YouTube đa số nguồn ghi trên 10.000 người đăng ký; Pinterest chưa thấy xác nhận cho Việt Nam.
+- **Đáng thử nhất:** video dài YouTube. Link trong mô tả video thường bấm được khi kênh có tính năng nâng cao, khác với Shorts.
 - **Cách thử sau, chưa làm:** phim dài hơn 3 phút không tính là Shorts, link trong mô tả bấm được. Ghép các tập cũ thành một "tuyển tập" là có chỗ đặt link thật.
 - **Chỗ nghẽn thứ hai là lượt xem.** Reel Facebook cũ của kênh được 101 tới 235 lượt, xem trung bình 3 giây. Giả định 1 tới 2% bấm, 2 tới 5% mua thì 1.000 lượt xem ra 0,2 tới 1 đơn. Vì vậy **phim phải đáng xem kể cả khi bỏ món hàng đi**.
 - Món thật phải xuất hiện trong phim và trùng với link. Không bịa công dụng, không đóng giả khách khen, có chữ "Quảng cáo, có hoa hồng". TikTok không đăng phim quảng cáo.

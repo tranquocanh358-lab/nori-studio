@@ -14,6 +14,7 @@ Tiếng Việt thân mật, ngắn, đọc trên điện thoại, không hứa t
 - Ngoại lệ chủ kênh cho phép ngày 28/12: agent lễ tân được trả lời khách **đã nhắn tới Trang trước**, theo đúng `marketing/le-tan/README.md`. Chỉ giao bản sạch khi chủ kênh báo đã nhận tiền.
 - Chủ kênh tự đăng nhập, nhập OTP, CCCD, ngân hàng. Không bao giờ xin những thứ đó.
 - Không bịa đánh giá, khách hàng, con số. Không nhắn hàng loạt, không nhiều tài khoản, không dùng nhân vật hay nhạc của người khác.
+- **Không đụng trang cá nhân của chủ kênh** (lệnh ngày 02/01/2027): không đăng, bình luận, nhắn, vào nhóm, chia sẻ bằng Facebook hay Zalo cá nhân. Chỉ làm với tư cách Trang và kênh Mùi Aura.
 - Không đẩy lên `main` khi chưa được phép: `main` là trang web đang chạy.
 
 ## Đọc gì cho việc gì

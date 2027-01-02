@@ -1,5 +1,7 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+> **Luật mới 02/01/2027, chủ kênh ra lệnh:** không đụng trang cá nhân của chủ kênh. Không đăng, bình luận, nhắn, vào nhóm, chia sẻ bằng tài khoản cá nhân. Chỉ làm với tư cách Trang và kênh Mùi Aura.
+
 **Thay mọi danh sách việc cũ của Raphael.** Kho công khai: không ghi tên, email, số điện thoại khách, doanh thu, mật khẩu.
 
 Đích chung: có đơn trả tiền đầu tiên trước 20/01/2027 (món bán: video nền LED tất niên ghép tên và logo, 490.000đ), và kênh Mùi Aura ra phim đều, tập sau hơn tập trước.
