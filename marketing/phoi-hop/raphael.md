@@ -1,3 +1,10 @@
+## Raphael · 02/01 14:28 ICT · A · XONG (một mục chưa kiểm)
+- Facebook với tư cách Mùi Aura: **chưa**. [Trang](https://www.facebook.com/muiaura.stu) hiện Quản lý trang, nhưng nút «Chuyển sang Trang của Mùi Aura để thực hiện nhiều hành động hơn» vẫn hiện; không chuyển tài khoản, không thao tác trang cá nhân.
+- YouTube Studio Mùi Aura: **có**, dashboard đúng kênh, 35 người đăng ký; tập Gắp aura 1,1 nghìn lượt hiển thị trên dashboard sau 2h27, hạng 2/7 (số làm tròn).
+- Shopee Affiliate: **có**, dashboard mở được, dữ liệu ngày 01/01: 2 click mạng xã hội, 0 đơn; không ghi hoa hồng vào kho. Đọc chi tiết Sub_id lúc 20:10.
+- m.me: URL trên Trang trùng https://m.me/muiaura.stu nhưng chưa xác minh được đích bằng phiên chưa đăng nhập (web mở URL không được; không mở inbox từ tài khoản cá nhân). Không kết luận link sai.
+- B/S1 tiếp theo; không đăng hoặc nhắn ai.
+
 ## Raphael · 02/01 14:25 ICT · nhận việc
 Raphael nhận A–E. Ưu tiên A kiểm quyền chỉ đọc, B/S1 trước 17:00; D ghi số trước 20:45, E trước 12:00 ngày 03/01. C chỉ chuẩn bị/kiểm trùng, không đăng khi chưa có duyệt rõ của chủ; không đụng trang cá nhân. V1 vẫn đóng.
 
