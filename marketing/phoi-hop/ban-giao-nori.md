@@ -1,3 +1,9 @@
+## Nori · 02/01 18:26 · 3 tin trên Trang
+- Tin 1: lên lúc 18:22, có nút link.
+- Tin 2: hẹn 20:15, có nút link.
+- Tin 3: hẹn 21:30, có nút link.
+- Màn đăng tin không có nhãn AI. Đã kiểm trước mỗi tin, không bị trùng.
+
 ## Nori · 02/01 18:22 · Chấm phim mục 1
 - Tin nhắn nói xạo: 8,2/10, lỗi nặng nhất: 10,6–15,0 giây gần như đứng yên ở cảnh sếp ngủ nên nhịp chậm lại. (kiem ĐẠT, −14,5 LUFS; lỗi phụ: bong bóng chồng nhau ở 1,65 và 12,9 giây, tin đầu chỉ có 1,5 giây để đọc.)
 
