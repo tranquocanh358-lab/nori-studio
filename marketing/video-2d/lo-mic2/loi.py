@@ -1,4 +1,0 @@
-L=[('ga','Đứng yên nha, tao khui sim xíu!'),('mic','Á! Lỗ tai tao!'),('vit','Trời ơi, lỗ sim bên hông mà má!'),('ga','Ủa chứ cái lỗ này để chi? Để thở hả?'),('de','Ngáo hả? Chui vô coi nè!'),('mic','Tao là tai sau. Nghề của tao là hóng!'),
-('de','Nghe nè! Giọng mày là phở, tiếng ồn là hành.'),('de','Tai dưới sát miệng, hốt nguyên tô!'),('de','Tai sau ở xa, hốt toàn hành. Khổ ghê!'),('chip','Hành nào giống nhau, tao vớt sạch!'),('de','Còn lại phở không. Giọng mày đó, dở mà rõ!'),('vit','Xạo quá ba! Thử coi!'),
-('me','Alo, con đang ở đâu đó?'),('ga','Dạ, con đang học bài!'),('me','Ừ, im ru. Nay ngoan dữ ta!'),('vit','Ê Gà, tới lượt mày hát nè!'),('me','Học bài gì mà hát hò vậy hả?'),('ga','Bạn bè vậy đó hả? Đổi sim liền!')]
-G={'ga':['Adam','Thái Sơn'],'mic':['Mỹ Duyên'],'vit':['Thục Đoan','Thùy Dung'],'de':['Đức Trí'],'chip':['Minh Triết'],'me':['Kim Thanh']}

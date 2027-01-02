@@ -1,9 +1,9 @@
 # python3 lo-mic2-tieng.py <thư mục có 00.wav..17.wav đã chỉnh> <ra.wav>   xếp giờ, sinh lo-mic2/thoai.js
 import sys,json,os,re,wave,numpy as np
 V,RA=sys.argv[1:3];R=48000;G=os.path.dirname(os.path.abspath(__file__))
-D=[('ga','Đứng yên nha,|tao khui sim xíu!',.06),('mic','Á!|Lỗ tai tao!',.42),('vit','Trời ơi, lỗ sim|bên hông mà má!',.2),('ga','Ủa chứ cái lỗ này|để chi?|Để thở hả?',.22),('de','Ngáo hả?|Chui vô coi nè!',.3),('mic','Tao là tai sau.|Nghề của tao là hóng!',1.55),
-('de','Nghe nè!|Giọng mày là phở,|tiếng ồn là hành.',.3),('de','Tai dưới sát miệng,|hốt nguyên tô!',.28),('de','Tai sau ở xa,|hốt toàn hành.|Khổ ghê!',.28),('chip','Hành nào giống nhau,|tao vớt sạch!',.4),('de','Còn lại phở không.|Giọng mày đó,|dở mà rõ!',.55),('vit','Xạo quá ba!|Thử coi!',.25),
-('me','Alo, con đang|ở đâu đó?',.6),('ga','Dạ,|con đang học bài!',.22),('me','Ừ, im ru.|Nay ngoan dữ ta!',.25),('vit','Ê Gà,|tới lượt mày hát nè!',.28),('me','Học bài gì|mà hát hò vậy hả?',.38),('ga','Bạn bè vậy đó hả?|Đổi sim liền!',.5)]
+D=[('ga','Đứng yên nghen,|tao khui sim chút xíu!',.06),('mic','Á!|Lỗ tai tao!',.42),('vit','Mèn đét ơi, lỗ sim|bên hông mà má!',.2),('ga','Ủa chớ cái lỗ này|để chi?|Để thở hả?',.22),('de','Khờ quá hà!|Chui dô coi nè!',.3),('mic','Tao là tai sau.|Nghề của tao là hóng!',1.55),
+('de','Nghe nè!|Giọng mày là hủ tiếu,|tiếng ồn là hành.',.3),('de','Tai dưới sát miệng,|hốt nguyên tô!',.28),('de','Tai sau ở xa,|hốt gần như|toàn hành.|Khổ dữ hen!',.28),('chip','Hành nào giống nhau,|tao vớt bớt nghen!',.4),('de','Còn lại hủ tiếu đó.|Giọng mày dở,|mà rõ!',.55),('vit','Xạo quá cha nội!|Thử coi!',.25),
+('me','Alo, con đang|ở đâu đó con?',.6),('ga','Dạ, con đang|học bài nè má!',.22),('me','Ừ, im ru hà.|Bữa nay ngoan dữ hen!',.25),('vit','Ê Gà,|tới lượt mày ca nè!',.28),('me','Học bài gì mà|ca hát um sùm dậy hả?',.38),('ga','Bạn bè dậy đó hả?|Đổi sim liền!',.5)]
 def doc(f):w=wave.open(f);assert w.getframerate()==R;return np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,w.getnchannels()).mean(1)/32768
 T=0;ra=[];mix=np.zeros(R*90)
 for k,(n,s,g) in enumerate(D):

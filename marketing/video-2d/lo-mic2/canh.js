@@ -1,4 +1,4 @@
-// Tập "Cái lỗ cạnh camera", bản tô phở, dựng theo phác Raphael. Mọi mốc bám giờ thoại trong thoai.js
+// Tập "Cái lỗ cạnh camera", bản tô hủ tiếu, dựng theo phác Raphael. Mọi mốc bám giờ thoại trong thoai.js
 const W=1080,H=1920,M=TH.map(x=>x.t),Z=TH.map(x=>x.t+x.d),tuG=(k,chu)=>{const w=TH[k].tu.find(w=>w[0].toLowerCase().startsWith(chu));return w?w[1]:M[k]};
 const lx=(t,ds,w=13,z=.52)=>{let v=ds[0][1];for(let i=1;i<ds.length;i++){const u=t-ds[i][0];if(u<=0)break;const d=w*Math.sqrt(1-z*z);v+=(ds[i][1]-ds[i-1][1])*(1-Math.exp(-z*w*u)*(Math.cos(d*u)+z*w/d*Math.sin(d*u)))}return v};
 const e_=(k,t)=>{const a=TH[k].e,f=(t-M[k])*60+1.5;if(f<0||f>=a.length-1)return 0;const i=Math.floor(f);return tron(a[i],a[i+1],f-i)};
@@ -114,7 +114,7 @@ function F(t){const t0=M[5]-.62,tc=M[5]-.1,hg=tuG(5,'hóng'),z=lx(t,[[t0,1.02],[
  const u=(t-t0)/.34;if(u<1){const p=new Path2D();p.rect(0,0,W,H);p.addPath(E(540,760,Math.max(0,u)**1.15*1500));c.fillStyle='#120b18';c.fill(p,'evenodd')}toi(.45)}
 // P: giọng mày là phở, tiếng ồn là hành
 const nen=(a,b,tt,y=760,d='rgba(255,255,255,.15)')=>{c.fillStyle=doc(0,1920,a,b);c.fillRect(-600,-600,2300,3200);tia(540,y,d,20,tt)};
-function Pp(t){const a=M[6],p=tuG(6,'phở')-.08,h=tuG(6,'hành')-.08,gi=tuG(6,'giọng'),on=tuG(6,'tiếng');
+function Pp(t){const a=M[6],p=tuG(6,'hủ')-.08,h=tuG(6,'hành')-.08,gi=tuG(6,'giọng'),on=tuG(6,'tiếng');
  cam(lx(t,[[a-.2,540],[gi,470],[on,610],[h+.25,540]],10,.85),lx(t,[[a-.2,1010],[a,960]],9,.8),lx(t,[[a-.2,1.3],[a-.15,1.02],[gi,1.12],[h+.25,1.0]],9,.8),0,()=>{nen('#7b55e0','#3d2691',t*.05,800);c.fillStyle='#2c1a70';const g=P('M-600,1300 Q540,1230 1700,1300 V2600 H-600Z');c.fill(g);net(g,12);
   de({x:540,y:1330,s:1.02,nen:tho(t,3)+lx(t,[[a,0],[p,.08],[p+.1,0],[h,.08],[h+.1,0]],20,.4),dau:lx(t,[[a,0],[gi,-.08],[on,.08],[h+.2,0]]),mieng:noi('de',t),mat:{mi:M2(t,3,.38),x:lx(t,[[a,0],[gi,-.8],[on,.8],[h+.3,0]]),y:.2},may:{cao:lx(t,[[a,.5],[gi,.1]])},mayP:{cao:lx(t,[[a,.5],[h,1.1]])},tt:[lx(t,[[a,-150],[p-.15,-215]]),lx(t,[[a,-160],[p-.15,-300],[p+.25,-250]]),-24],tp:[lx(t,[[a,150],[h-.15,215]]),lx(t,[[a,-160],[h-.15,-300],[h+.25,-250]]),24]});
   if(t>p)to(225,1235,nay(t,p,.4)*.98,t,{ph:1,ha:0,r:Math.sin(t*5)*.02});no_(225,1130,t,p,12,230,'#ffe14d');if(t>h){const s=nay(t,h,.4);hanh(760,1230,1.25*s,-.16+Math.sin(t*9)*.05);hanh(940,1230,1.25*s,.18+Math.sin(t*8)*.05);hanh(850,1210,1.75*s,Math.sin(t*12)*.06,1)}no_(850,1120,t,h,12,230,'#8ff0a4')});
