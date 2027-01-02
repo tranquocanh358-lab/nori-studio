@@ -1,8 +1,9 @@
-{"lung":[40,230,"Kính lưng","cho sóng sạc chui qua","#9fd4ff",[470,372]],
-"sac":[1040,600,"Cuộn sạc","hút điện từ đế","#ffb27a",[690,800]],
-"mic":[40,500,"Mic sau","hóng tiếng ồn","#ffe14d"],
-"mach":[1040,950,"Bo mạch","bộ não","#8ff0c0",[838,905]],
-"pin":[40,1010,"Pin","nuôi cả xóm","#ffffff",[330,1110]],
-"khung":[1040,1330,"Khung máy","giữ cả nhà lại","#cfe0f5"],
-"loa":[30,1210,"Mic dưới","hốt giọng mày","#ff9fb0",[322,1388]],
-"man":[40,1640,"Màn hình","ngó hoài hông chán","#d8c4ff",[262,1590]]}
+[["Kính lưng","cho sóng sạc chui qua",36,250,[330,470]],
+["Cái lỗ nhỏ xíu","để thở hả? hông phải!",36,700,[524,574],1],
+["Cuộn sạc","hút điện từ đế",-36,620,[742,742]],
+["Mic dưới","hốt giọng mày",-36,790,[775,935]],
+["Pin","nuôi cả xóm",-36,985,[790,1105]],
+["Bo mạch","bộ não, lọc tiếng ồn",36,850,[372,1030]],
+["Mic sau","chuyên hóng tiếng ồn",36,1715,[458,1226],1],
+["Khung máy","giữ cả nhà lại",-36,1480,[905,1180]],
+["Màn hình","ngó hoài hông chán",-36,1700,[560,1690]]]

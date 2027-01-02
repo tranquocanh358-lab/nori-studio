@@ -15,12 +15,13 @@ for i in range(n+1):
     V+=[(-120,y,z),(120,y,z)]
 F=[(2*i,2*i+1,2*i+3,2*i+2) for i in range(n)];g=bpy.data.meshes.new('phong');g.from_pydata(V,[],F);g.shade_smooth();o=bpy.data.objects.new('phong',g);them(o,None,b)
 if CANH=='tach':
-    Z={'man':0,'khung':2.9,'loa':5.3,'pin':7.6,'mach':10.4,'camera':13.4,'sac':13.4,'lung':20.2}
+    Z={'man':0,'khung':2.9,'loa':5.6,'pin':5.9,'mach':6.5,'camera':6.9,'sac':11.6,'lung':17.2}
     for k,z in Z.items():L[k].location.z=z
-    L['lung'].location.y=1.6;L['camera'].location=(-3.9,-6.6,13.0);L['lung'].rotation_euler=(math.radians(20),0,0)
-    goc.rotation_euler=(0,0,math.radians(-27));o.location.z=-4
-    mayquay((0,-46,44),(-.4,.3,10.0),62,61,5);s.view_settings.exposure=.55
-    den('chinh',(-16,-10,36),(0,0,10),7500,16,12,(1,.96,.9));den('vien',(20,14,18),(0,0,9),8000,6,24,(.6,.78,1));den('truoc',(16,-34,20),(0,0,8),5200,20,18,(1,.93,.86));den('trai',(-24,-4,8),(0,0,8),5200,7,22,(1,.74,.5));den('phong',(0,30,26),(0,48,14),9000,40,14,(.25,.5,.9))
+    L['sac'].location.y=-1.7;L['lung'].location.y=-2.0;L['lung'].rotation_euler=(math.radians(-10),0,0)
+    goc.rotation_euler=(0,0,math.radians(150));o.location.z=-3.2
+    SANG=os.environ.get('PHONG')=='sang';bb=bsdf(b);bb.inputs['Base Color'].default_value=(.42,.42,.42,1) if SANG else (.012,.017,.026,1);bb.inputs['Roughness'].default_value=.5 if SANG else .22
+    mayquay((0,-38,35),(-.1,.5,8.7),57,50,2.8);s.view_settings.exposure=.2 if SANG else .35
+    den('chinh',(-14,-4,34),(0,0,9),6500,9,20,(1,.97,.93));den('vien',(19,14,20),(0,0,8),8500,4,24,(.62,.8,1));den('truoc',(18,-30,16),(0,0,8),2600,14,18,(1,.93,.86));den('trai',(-22,2,9),(0,0,8),6500,4,24,(1,.72,.46));den('hao',(0,26,7),(0,60,12),16000 if not SANG else 11000,16,12,(.1,.42,.75));den('tren',(-3,20,40),(0,3,12),2600,1.6,26);den('tren2',(7,17,40),(0,3,12),900,.7,22)
 else:
     goc.rotation_euler=(math.radians(0),0,math.radians(-20));o.location.z=-1.2
     for k,z in Z0.items():L[k].location.z=z

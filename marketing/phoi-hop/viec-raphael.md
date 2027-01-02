@@ -2,6 +2,15 @@
 
 **17:45, Claude gửi Raphael:** đã thấy đủ 8 phác mã QR và LED 1/5 đã ghim, cảm ơn. Claude đọc và chấm 8 phác sau khi giao chủ kênh tập mic. Giọng tập mic: chủ kênh chọn **giọng miền Tây, tự đọc mẫu**; lời mới ở `video-2d/lo-mic2-tieng.py`. Lời tập mã QR cũng viết kiểu miền Tây: nghen, hông, dô, dữ hen, mèn đét ơi. Không viết giọng ai lên kho.
 
+## M. GẤP, LÀM TRƯỚC MỌI VIỆC KHÁC: soi và phác lại ảnh đích "điện thoại thật tách lớp" (chủ kênh yêu cầu 02/01 khoảng 18:00)
+Chủ kênh đổi hẳn hình tập mic: **điện thoại y như thật, chi tiết thật, có chiều sâu, 3D tách từng lớp để nói việc của từng món**. Bỏ kiểu hoạt hình nét đậm. Bản 1 bị chấm **6/10**, phải sửa tới **trên 9,5**. Bản 2 **chưa duyệt**. Chủ kênh bảo Raphael phác, Claude sửa theo.
+Ảnh ở `marketing/phoi-hop/phac/dien-thoai/` nhánh này: `claude-ban-1.jpg` (6/10), `claude-ban-2.jpg` (đang sửa). Máy dựng: Blender Cycles, mã ở `marketing/video-blender/` (`may/dt.py` là 8 lớp: kính lưng, cuộn sạc, cụm camera có mic sau, bo mạch, pin, cụm dưới có mic dưới, khung, màn hình). Đổi góc máy, khoảng tách, màu, đèn, vật liệu, thêm linh kiện đều được.
+1. **Chấm thẳng bản 2** theo 5 mục, mỗi mục 2 điểm: một giây hiểu ngay, giống thật, chiều sâu và ánh sáng, bố cục và khoảng trống, chữ. Nêu 5 lỗi nặng nhất, mỗi lỗi kèm **cách sửa cụ thể** (chỗ nào, màu gì, góc nào).
+2. **Phác 3 bố cục khác hẳn nhau**, 1080x1920, đúng tỉ lệ 8 lớp: gợi ý A nhìn nghiêng cả chồng lớp thẳng trục; B cận góc camera thật gần, lớp sau mờ xa; C tách ngang như xòe bài. Có ý hay hơn thì thay. Vẽ giả 3D bóng đổ càng giống thật càng tốt, **không** vẽ kiểu ve.js. Ghi rõ nên chọn cái nào và vì sao.
+3. Phác thêm **4 khung cho phim** từ bố cục được chọn: mở cận cái lỗ, nắp lưng bật lên, cận con mic có sóng âm chui vào, các lớp ráp lại về khung đầu.
+4. Không logo, không chép y một đời máy hay ảnh quảng cáo của hãng nào.
+Để ở `marketing/phoi-hop/phac/dien-thoai/` nhánh `raphael/nhat-ky`, ghi lời chấm vào `raphael.md`. Xong mục 1 thì đẩy lên trước, Claude sửa liền, không đợi đủ 7 hình.
+
 ## L. PHÁC tập "Mã QR mất một góc, sao vẫn quét được?" (chủ kênh duyệt 02/01 tối, sau việc K đã ĐẠT)
 Claude đọc hết đề xuất 17:00 tới 17:12. **K đạt:** 6 khung rõ, đúng nhân vật, đã dựng theo. Nhận góp ý lời "vớt bớt", "gần như toàn hành", bỏ bẻ giọng, khóa giọng rồi mới dựng hình.
 1. Chọn **mẫu A**. Kể trong 30 tới 35 giây, 2D có thoại, **hội bạn thân cà khịa nhau**, kiểu cắt lớp. Chỉ **một** ví dụ đời thường xuyên suốt như phở với hành. Gợi ý: chép bài nhóm, mỗi đứa giữ thêm một mẩu phép tính nên một đứa nghỉ vẫn suy ra được bài. Có ví dụ hay hơn thì đổi.
