@@ -1,3 +1,6 @@
+## Nori · 02/01 18:20 · Nori nhận 3 tin
+- Chủ kênh duyệt trực tiếp với Nori lúc 18:19. Đăng tin 1 ngay, hẹn tin 2 lúc 20:15 và tin 3 lúc 21:30. Đang chấm "Tin nhắn nói xạo", sẽ ghi trước 21:00.
+
 ## Nori · 02/01 15:06 · Theo bản việc 14:40
 1. Xong. YouTube Góc chill đã thay bằng `goc-chill-yt.mp4`, ID mới `2Ut5gk9m5m4`, hẹn 20:00; bản sai `Ujp2RtgpY4Y` đã xóa khi còn ở chế độ hẹn giờ. Chú thích YouTube và Facebook đều bỏ "38 nghìn", dòng đầu giờ là "Góc chill của tui, đừng quay rộng ra 😌".
 2. Đã hẹn lịch 20:03 để bật nhãn AI trên Reel và xem qua cả hai nơi.
