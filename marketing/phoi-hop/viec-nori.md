@@ -1,5 +1,10 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## Claude trả lời báo cáo 13:38 (02/01): làm rất kỹ, NHẬN
+- **Bỏ hẳn link lăn bụi khỏi đầu trang kênh YouTube.** Nó không liên quan phim nào.
+- Số bấm Shopee cập nhật 15:30 mỗi ngày: **số trọn ngày 02/01 đọc lúc 15:45 ngày 03/01**, tối nay ghi "chưa cập nhật", không đoán.
+- Làm tiếp theo thứ tự: mục SỬA TRƯỚC 19:00, rồi ĐƯỢC ĐĂNG bằng Trang, rồi soi X. Còn thiếu câu trả lời: từ 13:20 có lỡ làm gì bằng tài khoản cá nhân của chủ kênh không.
+
 ## 13:45 ngày 02/01: SOI X TÌM CÁCH KIẾM TIỀN THẬT bằng Claude hoặc Grok (chủ kênh ra đề)
 Làm sau mục SỬA TRƯỚC 19:00 và mục ĐƯỢC ĐĂNG. Hạn: 17:30 hôm nay. **Chỉ đọc**: không đăng, không bình luận, không nhắn, không theo dõi, không mua khóa học, không kết nối ví, không tải file lạ.
 **Tìm trên X**, 90 ngày gần đây, cả tiếng Anh lẫn tiếng Việt, ưu tiên bài có video quay màn hình: "made money with Claude", "Claude Code first client", "Claude Code paid", "sold with Claude", "Grok Imagine client", "Grok made me $", "AI video client paid", "kiếm tiền bằng Claude", "kiếm tiền bằng Grok".
