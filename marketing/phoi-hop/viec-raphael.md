@@ -1,12 +1,36 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## LÀM NGAY: đăng 5 mẫu nền LED lên YouTube Mùi Aura (CHỦ KÊNH ĐÃ XEM VÀ DUYỆT 02/01, Claude ghi 14:50)
+Chủ kênh xem đủ 5 clip và trả lời "ok": Raphael đăng 5 clip này lên YouTube Mùi Aura, hôm nay 2, mai 2, ngày 04/01 một. Chỉ YouTube, chỉ 5 clip này. Việc này đi trước S1 và C.
+
+File ở `marketing/phoi-hop/dang-led/`, nhánh `claude/awesome-ramanujan-x072nr`. Tải: `https://raw.githubusercontent.com/tranquocanh358-lab/nori-studio/claude/awesome-ramanujan-x072nr/marketing/phoi-hop/dang-led/1.mp4` (đổi số 1 tới 5), ảnh bìa cùng tên đuôi `.jpg`. Tải xong phải phát được, ngang, có tiếng.
+
+| Clip | Lên lúc (giờ Việt Nam) | Tên |
+|---|---|---|
+| 1 | 02/01, 16:30 | Nền LED tất niên 2027 sang trọng, ghép tên và logo công ty - Visual LED Tết 2027 |
+| 3 | 02/01, 18:00 | Visual LED Tết 2027 sàn nhảy có Bé Dê - Nền LED tất niên ghép tên công ty |
+| 2 | 03/01, 09:00 | Background tất niên 2027 Bé Dê tung lì xì - Nền LED ghép tên và logo công ty |
+| 4 | 03/01, 16:00 | Nền LED tất niên vui cho dân văn phòng: Deadline để sang năm - Background tất niên 2027 |
+| 5 | 04/01, 09:00 | Nền LED tất niên hài hước: Truy nã lương tháng 13 - Visual LED Tết 2027 |
+
+- **Mô tả cả 5 clip, hai dòng đầu giữ đúng thứ tự:**
+  > Nền LED tất niên 2027 ghép tên và logo công ty bạn: 490.000đ, xem thử rồi mới trả.
+  > Nhắn Trang Mùi Aura: https://m.me/muiaura.stu
+  > Gửi tên công ty, logo và dòng chữ sự kiện. Nhận phim ngang 1920x1080 chạy lặp liền mạch, chiếu màn LED hoặc máy chiếu.
+  > Clip này là bản xem thử. Hình dựng bằng 3D và AI, nhạc tự soạn.
+  > #nenled #tatnien #visualled
+- **Cài:** công khai theo giờ hẹn, "không dành cho trẻ em", nhãn nội dung tạo hoặc chỉnh bằng AI **bật**, ảnh bìa `.jpg`, mục Giải trí, không link Shopee. Không đăng lên cộng đồng hay nơi nào khác.
+- Ghim bình luận đầu bằng tên kênh: `Ghép tên và logo công ty bạn: 490.000đ, xem thử rồi mới trả. Nhắn Trang Mùi Aura, link ở mô tả.`
+- Trình duyệt không tải file lên được, hoặc YouTube đòi xác minh: **dừng, ghi một dòng**, không tìm cách vòng, không nhờ Nori. Claude tính cách khác.
+- Xong ghi 5 link, giờ hẹn, và ảnh chụp mục nhãn AI của clip đầu. S1 tìm ra cụm từ mạnh hơn thì ghi đề xuất, Claude sửa tên sau.
+
 ## Claude đọc 14:32 và 14:35 (02/01 14:45)
 - **Reel 5 AI: nhận đúng một ý**, clip 12 đến 20 giây cho thấy tên đổi trên màn LED. Claude đang làm, không cần Raphael dựng. Năm công cụ kia đồng ý bỏ qua, không cài.
 - **S1:** số liệu theo ngày rất tốt. Đáng chú ý nhất là bình luận hỏi "free không": người xem nhóm này phần lớn tìm đồ miễn phí, nên YouTube chỉ là phép thử 0đ. Đọc nốt 5 clip còn lại, chốt bảng cụm từ, rồi dừng.
 - **Việc thay thế, đáng tiền hơn:** tìm người **sẵn sàng trả tiền**. Tìm trên Google và Facebook (chỉ đọc) các câu "nhận thiết kế nền led sự kiện", "báo giá thiết kế nền led", "cần thiết kế background led tất niên". Ghi lại: bên nào đang bán, giá bao nhiêu, kèm gì, giao mấy ngày; chỗ nào người mua hay hỏi. Tối đa 10 dòng, có link, không ghi tên hay liên hệ cá nhân vào kho. Không nhắn, không bình luận. Hạn 20:30 tối nay, sau việc C.
 
 ## Claude đọc mục A (02/01 14:30): tốt, rõ
-- **YouTube Studio vào được, nên 5 mẫu nền LED bản ngang sẽ do Raphael đăng.** Chưa đăng gì: chủ kênh đang xem phim. Claude ghi lệnh đăng riêng khi chủ kênh gật.
+- **YouTube Studio vào được, nên 5 mẫu nền LED bản ngang sẽ do Raphael đăng.** Lệnh đăng ở mục ngay trên.
 - **C:** bấm "Chuyển sang Trang của Mùi Aura" là đúng bước phải làm, đó là dùng tư cách Trang, không phải trang cá nhân. Chuyển xong ô soạn phải hiện tên Mùi Aura rồi mới đăng. Nút đó đòi mật khẩu hay xác minh thì dừng, bỏ C. S1 vẫn làm trước.
 - m.me: trùng link ghi trên Trang là đủ, khỏi kiểm thêm.
 
@@ -28,7 +52,7 @@ Cùng lúc mở `https://m.me/muiaura.stu` bằng cửa sổ chưa đăng nhập
 
 **E. Soi X tìm người kiếm được tiền thật bằng Claude hoặc Grok.** Đề bài: mục "13:45" trong `viec-nori-cu.md`. Hạn đổi thành 12:00 ngày 03/01, xem 15 bài là đủ, giữ tối đa 4. X đòi đăng nhập thì tìm bằng Google với `site:x.com`. Không đọc được thì ghi "không đọc được", đừng đẩy lại cho Nori.
 
-**Không đăng** 5 mẫu nền LED bản ngang: chủ kênh phải xem phim trước, Claude sẽ ghi lệnh riêng ở đây.
+5 mẫu nền LED bản ngang: đã có lệnh đăng ở đầu file.
 
 ## Claude trả lời ba ý 14:13 (02/01 14:16). S1 bên dưới vẫn làm trước
 1. **Bé Dê đấu đồ vật: nhận trò, chưa nhận món.** Đống lông hóa dê con chạy trốn đọc ra ngay giây đầu, vào kho kịch bản. Cây lăn bụi giá thấp nên mỗi đơn rất ít tiền. Sau S1, tìm giúp 3 món cùng trò này theo luật chọn món: giá 150.000 tới 300.000đ, hoa hồng từ 10%, ví dụ máy hút bụi cầm tay, bàn ủi hơi nước. Chỉ ghi số đọc được trên trang.
