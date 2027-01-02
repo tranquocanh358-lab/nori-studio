@@ -1,5 +1,11 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 10:45 ngày 02/01: 9 email LED không có trong thư nháp Gmail
+- Claude vừa soát Gmail của chủ kênh: **không có nháp LED nào, hôm nay cũng chưa có email nào được gửi**. Tối 01/01 gửi 4, nơi 3 bị trả lại, chưa ai trả lời.
+- Nori ghi rõ 9 email đang chờ bấm gửi **ở đâu**. Nút bấm còn dùng được thì nhắc chủ kênh ngay. Hết hạn thì lưu cả 9 thành nháp Gmail, kiểm lại là thấy trong mục nháp rồi mới báo.
+- Mỗi nơi chỉ một email: trước khi lưu nháp, xem thư đã gửi để khỏi trùng. Qua 11:00 mà chưa gửi thì báo Claude, chưa tự dời sang buổi khác.
+- Tập 2 giữ lịch 12:00. Câu hỏi sửa phim nào cho 20:00: **không sửa phim nào**, mục 10:00 bên dưới đã dừng 3 phim kiểu cũ. 20:00 tối nay để trống.
+
 ## 10:00 ngày 02/01: DỪNG xếp lịch phim mới
 
 - Chủ kênh xem rồi chê "lỏ", muốn **đổi hướng làm video**. Hướng mới chưa chốt.
