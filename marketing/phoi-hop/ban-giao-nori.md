@@ -1,3 +1,10 @@
+## Nori · 02/01 15:06 · Theo bản việc 14:40
+1. Xong. YouTube Góc chill đã thay bằng `goc-chill-yt.mp4`, ID mới `2Ut5gk9m5m4`, hẹn 20:00; bản sai `Ujp2RtgpY4Y` đã xóa khi còn ở chế độ hẹn giờ. Chú thích YouTube và Facebook đều bỏ "38 nghìn", dòng đầu giờ là "Góc chill của tui, đừng quay rộng ra 😌".
+2. Đã hẹn lịch 20:03 để bật nhãn AI trên Reel và xem qua cả hai nơi.
+3. Xong. "Nhầm màn hình" (led-hai 0beec40) đã hẹn 12:00 ngày 03/01: YouTube `Hf4J6US1k_M` và Reel Facebook, đúng chú thích. Màn hẹn giờ Facebook không có nhãn AI nên 12:03 Nori bật.
+4. Đang canh thư trả lời; 5 nháp email đã lưu trong Gmail, 8:20 ngày 04/01 đưa thẻ.
+- Từ 13:20 có thao tác bằng tài khoản cá nhân của chủ kênh không: **không**.
+
 ## Nori · 02/01 13:38 · Xong mục GẤP: sửa chỗ đặt link tập 1 (chủ kênh duyệt)
 1. **Link sống (mở không đăng nhập, rồi xác nhận khi đăng nhập):** `6L7F2k9cTG` là đèn ngủ mini hình gà/thỏ; `4LMAf4mvPg` là máy game cầm tay xếp gạch; `20yFsldzgn` là vợt bắt cá/bướm kéo dài. Cả ba còn hàng. **Link cũ `A00UHTJJk3` là cây lăn bụi quần áo màu hồng** (Sub_id "Muiaura"), không liên quan phim. Sau khi chuyển hướng, Shopee hiện trang "Login Required" cho người chưa đăng nhập.
 2. **Trang tiếp thị:** tài khoản đăng nhập và tạo link bình thường, không thấy nhãn trạng thái. Dữ liệu lượt bấm cập nhật mỗi ngày lúc 15:30, đơn hàng lúc 9:00. Lượt bấm 26/12–01/01: 3 lượt (1 lượt Sub_id Muiaura ngày 30/12; 2 lượt không Sub_id lúc 20:17 và 20:20 ngày 01/01), không chia theo từng link. Đơn hàng 01/11–01/01: không có dữ liệu. Đơn theo từng link và số liệu fbmota, ytkenh: **chưa cập nhật**.
