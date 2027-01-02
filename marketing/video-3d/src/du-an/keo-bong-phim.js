@@ -313,6 +313,8 @@ const NH='float h3(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.
     if(uk>7.45){const e=em((uk-7.50)/.44),l=em((uk-7.90)/.18),[ra_,rb]=rung(u,.05*e*(1-l),3);M.visible=true;M.position.set(cx+mix(-.5,-.206,e)+ra_,cy+.10+.043*e+4.6*(1-e)+rb,cz-4.0);M.scale.setScalar(1.55);M.rotation.z=.35*(1-e)+.05*Math.sin(-1.4*1.9)*e;
      dem_(1-l);FD.near+=12*l;FD.far+=12*l;o.ao=mix(.3,.62,l);o.aomau='#'+new T.Color('#120630').lerp(new T.Color('#b0527c'),l).getHexString();o.nang={huong:[mix(-3,-6,l),mix(8,10,l),mix(6,8,l)],mem:.1,dich:[mix(0,cx,l),2,mix(-5,cz-4,l)]};o.dep=dep(mix(.065,.05,l))}}else o.hai=neo;return o}};
  if(!/khonggop/.test(location.search)){const moc=[];for(let t=0;t<DAI;t+=.05)moc.push(t);window.gop=gopTinh(R,dat,moc)}
- window.suKien={dai:DAI,T:[0,T1,T2,T3],trung:TRUNG};
+ // giờ phim -> giờ truyện: đoạn máy quét (24,6 tới 27,6) chạy gấp đôi cho đỡ dài, cả phim còn 43,5 giây
+ const DP=43.5,W=s=>{s=((s%DP)+DP)%DP;return s<24.6?s:s<26.1?24.6+(s-24.6)*2:s+1.5};
+ window.suKien={dai:DP,T:[0,T1,T2,T3],trung:TRUNG};
  const NHANH=[[1.35,1.6],[3.0,3.4],[5.15,6.65],[11.0,11.5],[12.2,13.55],[17.9,19.75],[19.9,20.15],[21.6,23.2],[29.5,30.1],[31.9,32.5],[36.1,37.9],[42.9,44.65]];
- window.soPhu=t=>NHANH.some(([a,b])=>t>=a&&t<b)?24:14;window.seek=(t,n=9,so=0)=>may.chup(t,n,dat,.55/60,so);seek(0,2)})();
+ window.soPhu=s=>{const t=W(s);return NHANH.some(([a,b])=>t>=a&&t<b)?24:14};window.seek=(t,n=9,so=0)=>may.chup(t,n,s=>dat(W(s)),.55/60,so);seek(0,2)})();

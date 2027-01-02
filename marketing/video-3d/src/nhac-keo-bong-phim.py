@@ -8,7 +8,12 @@ D = E['dai']; T0, T2, T3, T4 = E['T']
 N = int(R * D); NN = N + 2 * R
 BUS = {q: np.zeros((2, NN)) for q in ('nhac', 'tram', 'trong', 'le')}
 
+# giờ truyện -> giờ phim: đoạn máy quét 24,6 tới 27,6 chạy gấp đôi (xem W trong cảnh)
+GP = lambda t: t if t < 24.6 else 24.6 + (t - 24.6) / 2 if t < 27.6 else t - 1.5
+GT = lambda s: np.where(s < 24.6, s, np.where(s < 26.1, 24.6 + (s - 24.6) * 2, s + 1.5))
+
 def add(s, t, g=1.0, pan=0.0, bus='le'):
+    t = GP(t)
     i = int(round(t * R))
     if i < 0 or i >= NN: return
     s = s[:NN - i] * g; q = BUS[bus]
@@ -76,6 +81,10 @@ add(nl((0, nut(430)), (.02, sao(420, 1900, .42))), 11.05, .95, .15); add(cuoi_(1
 add(rung_(1.35, 55), 11.48, .75); add(kick(38, 3, .3), 11.52, .6); add(gam_(1.1), 11.65, .42)   # cả tiệm rung
 for i in range(3): add(nut(600 + 120 * i), 11.58 + .05 * i, .28, .3 * (i - 1))
 add(ngap_(.7), 11.95, .28); add(tron(khit(.75), slide(140, 430, .75, 1, (1, .5)) * .55), 12.30, .95)
+# tiếng nền tiệm kem: luôn có chút rì rầm và lanh canh, lúc nhạc dừng không im như hỏng máy
+b_ = loc(rng.standard_normal(int(R * 12.2)), 220, 1100) * np.minimum(1, tt(12.2) / .5) * np.minimum(1, (12.2 - tt(12.2)) / .5) * (.8 + .2 * np.sin(tt(12.2) * 2.3)); add(b_, 6.0, .10)
+for i in range(22): add(tone(1700 + 1300 * rn(i * 5 + 1), .22, 14, (1, .3)), 6.5 + .5 * i + .12 * rn(i), .035 + .03 * rn(i + 2), 1.4 * rn(i * 9) - .7)
+add(hop_(76, .9), 10.5, .10, -.3); add(hop_(72, .9), 11.0, .10, .3); add(hop_(79, .9), 11.5, .09, -.2)
 # ---------- CẢNH 3
 add(liem(.60, 200, 520), 13.05, .85, .05); add(nut(520), 13.90, .6, .05)
 add(sao(900, 380, .30), 13.94, .26, -.1); add(nl((0, phich(1.2)), (.01, bong_(110)), (.03, tone(1500, .2, 20) * .12)), 14.24, 1.0, -.1)
@@ -95,9 +104,11 @@ add(movit(620, .16), 20.24, .40, .2)
 for i, t in enumerate((20.5, 21.0, 21.5)): add(cuoi_(1100 + 60 * i, 3), t, .30, .25)
 add(bing(150, .4), 21.52, .55); add(sao(300, 900, .42), 21.96, .40); add(dep(1), 22.45, .6)
 add(sao(420, 1300, .45), 22.46, .40); add(nl((0, hut(.5)), (.48, choe(.9) * .5)), 22.16, .75)      # xuyên cổng
+add(loc(rng.standard_normal(int(R * 1.1)), 500, 6000) * (tt(1.1) / 1.1) ** 2.2, 21.9, .34)                       # gió hút qua cổng
+add(sao(260, 1500, 1.0) * (tt(1.0) ** 1.5), 22.0, .30); add(nl((0, kick(36, 3, .8)), (0, choe(1.2) * .5), (.02, bong_(60))), 23.0, .85)
 add(nl((0, dep(0)), (0, phich(1.1)), (.03, thuy() * .6)), 23.02, .95)
-t = tt(20.0); add(loc(np.sign(np.sin(2 * np.pi * 100 * t)) * .5, 90, 1800) * np.minimum(1, t / .2) * np.minimum(1, (20.0 - t) / .3), 22.95, .045)   # đèn nê ông rè
-add(loc(rng.standard_normal(int(R * 20.4)), 1800, 9000) * np.minimum(1, tt(20.4) / .4) * np.minimum(1, (20.4 - tt(20.4)) / .4), 22.75, .035)                # mưa
+t = tt(18.5); add(loc(np.sign(np.sin(2 * np.pi * 100 * t)) * .5, 90, 1800) * np.minimum(1, t / .2) * np.minimum(1, (18.5 - t) / .3), 22.95, .045)   # đèn nê ông rè
+add(loc(rng.standard_normal(int(R * 19.6)), 1800, 9000) * np.minimum(1, tt(19.6) / .4) * np.minimum(1, (19.6 - tt(19.6)) / .4), 22.75, .035)                # mưa
 add(vut(.3, 500, 2500), 23.50, .35)
 for i in range(3): add(nl((0, cong_tac(1)), (.02, tone(1250 + 200 * i, .12, 20, (1, .3)))), 23.10 + .16 * i, .30, .5 * (i - 1))  # robot quay lại nhìn
 
@@ -143,6 +154,7 @@ for i in range(4): add(vo(), 44.5 + i * .125, .18 + .07 * i, -.08, 'trong')
 # ---------- TRỘN: nhạc nhường chỗ cho sấm, lúc im, hắt xì, lúc rơi
 bt = np.arange(NN) / R
 mo = lambda *p: np.interp(bt, [x for x, _ in p], [y for _, y in p])
+bt = GT(bt)
 im = mo((0,1),(2.95,1),(3.02,.05),(3.45,.1),(3.5,1),(5.2,1),(5.8,.3),(6.5,1),(10.28,1),(10.31,0),(11.9,0),(13.4,1),(15.95,1),(16.02,0),(19.9,0),(20.0,1),(22.1,1),(22.45,.35),(23.0,1),(26.9,.9),(27.0,0),(29.95,0),(30.1,.6),(31.9,.9),(32,1.1),(41.9,1.1),(42.6,.8),(43.4,.3),(43.9,.5),(44,1),(50,1))
 for q in ('nhac', 'tram', 'trong'): BUS[q] *= im
 def vang(x, s, w):

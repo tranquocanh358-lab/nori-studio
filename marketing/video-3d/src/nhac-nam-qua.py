@@ -16,7 +16,7 @@ def add(s, t, g=1.0, pan=0.0):
 nl = lambda *a: tron(*[np.concatenate([np.zeros(int(R * t)), s]) for t, s in a])
 im = np.ones(N); tt_ = np.arange(N) / R
 def nhuong(a, b, k):                       # nhạc nhường chỗ cho trò cười
-    global im; im = np.minimum(im, 1 - (1 - k) * np.clip((tt_ - a) / .06, 0, 1) * np.clip((b - tt_) / .06, 0, 1))
+    global im; im = np.minimum(im, 1 - (1 - k) * np.clip((tt_ - a + .15) / .30, 0, 1) * np.clip((b + .15 - tt_) / .30, 0, 1))
 # bay lên, treo, rơi xuống ở mọi mối nối
 for i in range(5):
     a, b = M[i], M[i + 1]
@@ -28,7 +28,7 @@ cham = lambda t, f=110, g=.95: add(nl((0, phich(1.2)), (.01, bong_(f)), (.03, lo
 cham(m1 + .62, 105)
 for i, t in enumerate((1.5, 2.5, 3.5)): add(nl((0, loxo(230 + 60 * i, .35) * .6), (0, sao(380, 900 + 260 * i, .32))), m1 + t, .55, -.1)
 for i, t in enumerate((2.5, 3.5, 5)): cham(m1 + t, 120 + 15 * i, .8)
-add(sao(700, 1700, .6), m1 + 3.9, .18); nhuong(m1 + 6.2, m1 + 9.35, .22)
+add(sao(700, 1700, .6), m1 + 3.9, .18); nhuong(m1 + 6.2, m1 + 9.35, .40)
 add(miu(81, .2), m1 + 6.45, .6, .2); add(nut(900), m1 + 6.8, .5, .2)
 for i, t in enumerate((6.9, 7.6, 8.3)): add(nl((0, rit(420 - 70 * i, 250 - 40 * i, .4) * .6), (0, tic(i % 2))), m1 + t, .75, -.05)
 add(tic(0), m1 + 8.9, .5)
@@ -42,7 +42,7 @@ add(cuoi_(1050, 4), m2 + 4.95, .35, -.4); nhuong(m2 + 5.6, m2 + 6.5, .35); add(r
 nuoc = lambda d, g, t: add(loc(rng.standard_normal(int(R * d)), 500, 7500) * np.minimum(1, tt(d) / .05) * np.exp(-tt(d) * 2.6 / d), t, g)
 cham(m3 + .62, 80); nuoc(1.1, .55, m3 + .62)
 add(loc(rng.standard_normal(int(R * 9)), 300, 2200) * (.6 + .4 * np.sin(tt(9) * 3.1)) * np.minimum(1, tt(9) / .5) * np.minimum(1, (9 - tt(9)) / .6), m3 + .7, .07)
-nhuong(m3 + 4.4, m3 + 7.0, .45)
+nhuong(m3 + 4.4, m3 + 7.0, .55)
 for i, t in enumerate((2.3, 3.0, 3.7, 4.6, 5.1, 5.6)): add(tron(slide(260, 520 + 40 * i, .28, 1, (1, .5)) * .5, hut(.3) * .6), m3 + t, .5, .15)
 add(gam_(.35), m3 + 6.45, .55); add(cuoi_(1100, 3), m3 + 6.9, .3, -.4)                  # ợ một cái
 for t in (7.0, 7.5): add(rit(260, 420, .3), m3 + t, .3); nuoc(.5, .25, m3 + t)
@@ -60,7 +60,7 @@ nhuong(m5 + 3.75, m5 + 5.4, .45); add(miu(74, .25), m5 + 3.95, .4, .2); add(tic(
 for i, t in enumerate((5.6, 6.1)): add(rit(300 - 60 * i, 200 - 40 * i, .4), m5 + t, .5)
 add(nl((0, loxo(160, .6)), (0, vut(.7, 300, 5000) * .8)), m5 + 6.5, .95, .1)
 add(nl((0, hut(.35)), (.3, tron(thuy(), phich(1), choe(.8) * .4))), m5 + 7.1, .9, .35)
-nhuong(m5 + 7.55, m5 + 9.25, .0)
+nhuong(m5 + 7.6, m5 + 9.1, .34)
 add(tic(0), m5 + 7.95, .45, -.1); add(tic(1), m5 + 8.35, .45, .1); add(miu(78, .3), m5 + 8.6, .55)      # Aura nhìn quanh, im
 add(tron(thuy(), phich(1.1)), m5 + 9.3, .8, .3)
 y = x * .62 * im[:, None]; le = np.stack([loc(c, 40, 15000) for c in le.T]).T
