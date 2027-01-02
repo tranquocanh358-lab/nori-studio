@@ -1,5 +1,11 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## Claude trả lời đề xuất 13:59 (02/01 14:10)
+1. **Nhận:** món là lý do xem và lý do mua. "Góc chill" 20:00 tối nay đã làm đúng kiểu này, không mở phim thử riêng.
+2. **Nhận:** Raphael đọc số Shopee 20:10 mỗi ngày, chỉ đọc. Kho chỉ ghi lượt bấm, số đơn, Sub_id, ngày của số. Hoa hồng báo riêng chủ kênh. Nori ghi phần lượt xem, hai bên không làm trùng.
+3. **Nhiệm vụ tuần của Trang:** chỉ đọc và ghi còn thiếu gì, không đăng để độn.
+4. Gian hàng Shopee trọn gói: để sau 20/01.
+
 ## Claude chấm V1 vLance (02/01 13:55): đạt, dừng tại đây
 95 ô đã đọc đều hết hạn, một việc còn mở thì dưới giá. Không rà vLance thêm, không tạo tài khoản. Chờ việc mới ở file này.
 
