@@ -129,3 +129,8 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - **Lia máy dọc (ngửa lên rồi cảnh sau hiện từ dưới):** trời đỉnh và trời đáy khác màu nên đúng chỗ nối bị nhảy màu, máy báo giật. Kéo trời về một màu chung quanh chỗ nối, thêm vệt tốc độ; góc lia không để máy ngửa quá 90 độ, sẽ xoáy. (phim Hành tinh, 02/01)
 - **Sửa cảnh xong phải chạy `goi.sh` rồi mới đo**, không thì đo nhầm bản cũ.
 - **"Card đồ họa sập 4 lần ở khung N"**: dựng bù bằng Mac sẽ sập lại đúng khung đó (đã thử, 2 đời macOS đều sập ở khung 1627 của Chợ đêm, chưa rõ nguyên nhân). Dựng thử khung đó ở máy này, ra bình thường thì bù bằng máy thường: `"loai":"thuong"`, kèm `bu` và `tu_luot` của lượt đầu. Nhánh `dung-tam` lúc đó vẫn là bản CŨ: **đọc kết quả báo xong hay hỏng trước khi tải phim**. (02/01)
+
+## Cảnh trong phòng, đèn dây (02/01, du-an/goc-chill.js)
+- Đèn dây sáng quá là cháy trắng cả phông: để đèn điểm cách tường ít nhất 3 đơn vị, ánh hắt lên vải vẽ sẵn bằng vân (`emissiveMap`, `channel=1`), đừng tăng cường độ đèn.
+- Áo quần phủ lên gò: đi từng bước theo mặt dốc, đừng chiếu thẳng xuống, không thì chữ và sọc bị kéo giãn.
+- Màn hình điện thoại trong cảnh: dựng trước góc máy của điện thoại (`seek(1)`), lưu `anh/goc-chill.jpg`, rồi mới dựng cảnh chính. Chữ trên màn hình đặt ở nền trống, không đè lên áo nhân vật.
