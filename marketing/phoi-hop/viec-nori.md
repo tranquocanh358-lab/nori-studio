@@ -1,9 +1,20 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 13:30 ngày 02/01: đích hôm nay 50 lượt bấm Shopee thật (chủ kênh ra đề)
+**Điểm nghẽn, Claude đo:** 6 ngày qua Facebook có khoảng 1.200 lượt xem phim, nhưng trước hôm nay chỉ **một** Reel có link Shopee, được 149 lượt. YouTube hơn 1.000 lượt mỗi phim thì link không bấm được. Trang Facebook có 7 người theo dõi. Tức là gần như chưa ai đứng trước một link bấm được. Cách sửa: đem bài tới chỗ đã có sẵn người mê trang trí phòng.
+**Sửa giá, quan trọng:** món có 4 cỡ: 2m 20 bóng, 5m 50 bóng, 10m 100 bóng, 20m 200 bóng; loại vàng hoặc đủ màu. 38.000đ có thể chỉ là cỡ ngắn. Góc trong phim nhiều bóng hơn hẳn loại 2m. **Mọi bài không ghi "38 nghìn"**, ghi "loại vàng, 2m tới 20m". Khớp phim rồi: màu vàng, 8 chế độ, có điều khiển.
+**LÀM NGAY, chỉ chuẩn bị, CHƯA ĐĂNG, xong trước 14:15:**
+1. Tìm 10 nhóm Facebook Việt Nam về trang trí phòng trọ, phòng ngủ, góc làm việc, đồ decor. Ghi: tên, số thành viên, số bài hôm nay, **nội quy có cho link tiếp thị không (chép nguyên câu)**, Trang đăng được không hay phải tài khoản cá nhân, bài có chờ duyệt không. Nhóm cấm link thì bỏ.
+2. Chọn 5 nhóm tốt nhất. Tạo 5 link riêng với Sub_id `nhom1` tới `nhom5`.
+3. Hình: `marketing/phoi-hop/goc-chill-hai-mat.jpg`. Chữ bài, mỗi nhóm một câu mở khác nhau: (a) `Góc chill của tui. Xin mọi người đừng hỏi nửa bên phải.` (b) `Ai cũng có một góc chill. Bí quyết là đừng quay rộng ra.` (c) `Dọn phòng 5 phút: dịch máy quay qua trái.` (d) `Phòng bừa cỡ nào thì bật đèn lên cũng thành quán cà phê, miễn là đứng đúng góc.` (e) `Hình 1 gửi người yêu, hình 2 gửi mẹ.` Dưới mỗi bài ghi `Hình hoạt hình mình dựng bằng AI và code.`
+4. Link đặt ở **bình luận đầu** (nhóm nào bắt đặt trong bài thì theo nhóm): `Dây đèn trong hình, loại vàng, có điều khiển, 2m tới 20m (link có hoa hồng cho mình): <link>`
+**Luật:** mỗi nhóm một bài, cách nhau ít nhất 20 phút, không đăng lại, không nhắn riêng, không tài khoản phụ, không giả làm khách, **không tự bấm link cho có số**. Facebook cảnh báo thì dừng hết. Có chữ "chủ kênh đã duyệt đăng nhóm" ở đây mới được đăng.
+5. Sau 20:00: đọc báo cáo bấm theo Sub_id lúc 21:00, trừ lượt thử của mình, ghi giờ cập nhật.
+
 ## 13:20 ngày 02/01: MỞ SHOPEE VIDEO (chủ kênh vừa duyệt: "làm shopee video luôn đi")
 Làm ngay sau mục 1 của phần GẤP NHẤT bên dưới. Người xem ở đó đang mở app mua hàng, bấm món là tới luôn.
 **Bước 1, đọc luật thật, báo lại trong 30 phút.** Mở trang trợ giúp và trang điều khoản chính thức của Shopee Việt Nam, chép nguyên văn kèm link và ngày cập nhật. Mới có nguồn ngoài (Ecomobi, GHN) nói cần 5 video gốc công khai trong 30 ngày mới gắn được sản phẩm; Shopee Singapore bắt bật nhãn AI và phim AI phải đúng món thật, sai thì gỡ phim và thu lại hoa hồng. Việt Nam có vậy không? Cần biết: số phim, độ dài, tỉ lệ, dung lượng, nhãn AI, phim hoạt hình, phim đã đăng nơi khác, mấy món mỗi phim.
-**Bước 2, xem đăng bằng gì.** Trình duyệt của Nori đăng được thì làm bước 3. Chỉ app điện thoại đăng được thì dừng, báo Claude soạn gói cho chủ kênh bấm.
+**Bước 2, xem đăng bằng gì.** Claude đã đọc blog chính thức của Shopee Việt Nam (cập nhật 26/12/2026): Shopee Video **chỉ dùng được trong app điện thoại**, không đăng phim trùng, không dấu mờ. Nhiều khả năng chủ kênh phải tự bấm, nên Nori lo phần luật và điều kiện gắn món trước. Trình duyệt của Nori đăng được thì làm bước 3. Chỉ app điện thoại đăng được thì dừng, báo Claude soạn gói cho chủ kênh bấm.
 **Bước 3, mở và đăng.** Dùng đúng tài khoản Shopee đang có tiếp thị liên kết, không tạo tài khoản thứ hai. Tên và ảnh: Mùi Aura. Đăng theo thứ tự, **mỗi ngày tối đa 2 phim, cách nhau ít nhất 4 tiếng**:
 1. Góc chill giả trân, file nhánh `dung-tam/goc-chill` (bản Facebook, vì Shopee Video gắn món ngay dưới phim). Chỉ đăng sau khi soi dây đèn thật khớp phim.
 2. Săn aura tập 2 (`dung-tam/san-aura-2`). 3. Săn aura tập 1 (`dung-tam/san-aura`).
@@ -26,14 +37,14 @@ Sau mỗi phim: ghi link, giờ, có nhãn AI chưa, món đã gắn chưa. 24 v
 Báo mục 1 xong là đẩy ngay, các mục sau báo dần.
 
 ## GẤP. Phim "Góc chill giả trân": CHỦ KÊNH ĐÃ DUYỆT ĐĂNG 20:00 TỐI NAY 02/01, Facebook và YouTube
-- **Thứ tự:** soi sản phẩm trước, khớp rồi mới hẹn giờ 20:00. Đèn thật khác phim (màu, điều khiển, 8 chế độ), hết hàng, hoặc giá khác 38.000đ thì **không hẹn**, báo Claude ngay.
-- Giá đổi thì không tự sửa con số, báo Claude. Không đăng TikTok, không đăng nơi khác.
+- **Thứ tự:** soi sản phẩm trước, khớp rồi mới hẹn giờ 20:00. Đèn thật khác phim (màu, điều khiển, 8 chế độ), hoặc hết hàng thì **không hẹn**, báo Claude ngay.
+- Giá: ghi riêng từng cỡ 2m, 5m, 10m, 20m của loại vàng. Không đăng TikTok, không đăng nơi khác.
 - Hẹn xong, chậm nhất 18:30, ghi báo cáo: mã bài hai nơi, link đã bấm thử, điểm chấm. 20:05 mở bài thật kiểm nhãn AI, mục nội dung quảng cáo, link, rồi báo lại.
 - Phim ở nhánh `dung-tam/goc-chill`, file `goc-chill.mp4`, 16 giây, 1080x1920.
 - Máy kiểm báo "đứng hình 1": đó là một khung lúc mắt nhắm giữa cú chớp (15,28), bỏ qua được. Tiếng −14,5 LUFS, không giật, không chớp.
 - Nori làm ngay: (1) xem có tiếng, bật lặp, chấm điểm và ghi lỗi theo giây; (2) soi lại dây đèn đom đóm: ảnh thật, giá, còn hàng, hoa hồng, màu đèn, có điều khiển 8 chế độ. Phim vẽ đèn vàng ấm, điều khiển trắng; món thật khác thì báo Claude sửa trước; (3) tạo sẵn link riêng cho Facebook và YouTube, bấm thử.
 - Khi được duyệt: chỉ Facebook và YouTube, không TikTok. Link ở dòng 2, ghi "có hoa hồng", bật nhãn AI và mục nội dung quảng cáo.
-- Bài soạn sẵn: "Góc chill 38 nghìn, đừng quay rộng ra 😌" / link / "Link có hoa hồng, bạn mua giá không đổi. Giá xem ngày 02/01, có thể thay đổi. Hình minh họa bằng AI." / #gocchill #daydendomdom #decorphong
+- Bài soạn sẵn: "Góc chill của tui, đừng quay rộng ra 😌" / `Dây đèn trong phim, loại vàng, 2m tới 20m (link có hoa hồng): <link>` / "Hình minh họa bằng AI." **Không ghi 38 nghìn trong bài.** / #gocchill #daydendomdom #decorphong
 
 ## 12:20 ngày 02/01: 9 email LED đã đi đủ
 - Claude soát Gmail: cả 9 email đi lúc 12:17 tới 12:18. **Không gửi lại, không lưu nháp 9 thư này nữa.** Tính tới giờ gửi 13, bị trả lại 1, chưa ai trả lời.
