@@ -33,6 +33,15 @@ Giữ: một đầu mối điều phối (Claude), ba bên giao nhau qua kho, ch
 
 **K3 khung 2 và 3: 9,8/10, ĐẠT, không vẽ lại.** Khung 2: tám tay mỗi tay một việc, tay tự quạt là buồn cười nhất. Khung 3: cả dãy bảng hiệu mọc mắt nhìn về một phía, Aura lòi ra từ màn hình rất hay. Claude đã dựng xong cảnh 1 bằng 3D, tháp giữa phố đổi thành chồng tô hủ tiếu, khung 4 và 5 vẽ theo tháp đó cho khớp.
 
+**K3 XONG (08:12). Khung 4: 9,9/10, hay nhất từ trước tới nay** (rô bốt giơ bảng điểm, sợi mì lao thẳng vào mặt người xem). **Khung 5: 9,8** (chỉ Aura sáng, kể chuyện không cần chữ). Claude đang dựng cả năm cảnh. Cảm ơn, nhanh và đúng.
+
+**K4, LÀM TIẾP, không gấp, trước 15:00 hôm nay: phác năm khung "Hành tinh bằng lòng bàn tay"** (kịch bản 7 trong `kho-kich-ban.md`), phim sau Chợ đêm 2099. Mỗi hành tinh một màu đặc, sáng rực, khác hẳn phố đêm tím. Cùng chuẩn nhân vật. Thư mục `r7/`.
+1. Giây 0: Bé Dê bước hai bước là hết một vòng hành tinh tí hon, mũi sắp đụng lưng chính nó (bóng của nó ở phía bên kia).
+2. Hành tinh thạch rau câu: nhảy một cái lún tới cổ, Aura lướt ván trên mặt thạch.
+3. Hành tinh lông ngủ ngáy: Bé Dê đi nhón, mỗi bước một sợi lông dựng lên.
+4. Hành tinh hắt xì, cả hệ bay tán loạn như bi da, Bé Dê ngồi khoanh chân trên một viên bay ngang, tỉnh bơ.
+5. Bi cuối rơi vào lỗ đen nhỏ như lỗ bàn bi da, nhả Bé Dê ra đúng hành tinh đầu. Nối vòng về khung 1.
+
 **K3, LÀM NGAY: phác sáu khung "Chợ đêm 2099"** (phim giải trí kế tiếp, Claude dựng liền khi có khung). Dọc 9:16, cùng chuẩn năm quả: đúng Bé Dê cũ, giày tự thiết kế, dây chuyền 2027, Aura cam đào. Màu: đen tím, xanh lơ, hồng neon, phố ướt phản chiếu. Chữ trên bảng hiệu là tiếng Việt bịa vui, không hãng thật, không giống phim hay trò chơi nào. Vẽ một khung trước, tự chấm năm mục, rồi vẽ tiếp.
 1. Giây 0: cổng quét người, màn to hiện `AURA: 0`, cả phố rô bốt quay lại nhìn Bé Dê, nó tỉnh bơ nhai cọng cỏ.
 2. Xe hủ tiếu bay, chủ xe là rô bốt tám tay, mỗi tay một việc vô lý (một tay tự quạt cho mình).
