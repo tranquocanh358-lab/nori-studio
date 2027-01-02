@@ -18,7 +18,7 @@ def mach(ten,w,h,nen,day,n,khe=18):
     for _ in range(n//3):
         a,c=random.randrange(w),random.randrange(h);d.text((a,c),random.choice('RCLUQ')+str(random.randint(10,4999)),font=fo(15),fill='#cfd6d2')
     im.save(O+ten+'.png');bp.filter(ImageFilter.GaussianBlur(.8)).save(O+ten+'-cao.png')
-mach('bo',1200,3600,'#10231f','#1d3b34',210)
+mach('bo',1200,3600,'#0b2b22','#1c5a47',210)
 # cáp dẻo: đường đồng song song, rìa phủ
 im=Image.new('RGB',(1024,1024),'#4a2a0c');bp=Image.new('L',(1024,1024),80);d=ImageDraw.Draw(im);b=ImageDraw.Draw(bp);x=10
 while x<1014:
