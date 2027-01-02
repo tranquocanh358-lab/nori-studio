@@ -1,5 +1,5 @@
 # python3 nhac-cho-dem.py su-kien.json ra.wav
-# "Săn Aura: Chợ đêm 2099": nhạc tự soạn, hip hop đèn màu, 120 nhịp/phút đánh nửa nhịp, 24 ô = 48 giây, nối vòng. Cúp điện thì nhạc cũng cúp.
+# "Săn Aura: Chợ đêm 2099": nhạc tự soạn, hip hop đèn màu, 120 nhịp/phút đánh nửa nhịp, 15 ô = 30 giây, nối vòng. Cúp điện thì nhạc cũng cúp.
 import json, sys
 from scipy.io import wavfile
 from tieng_hoat_hinh import *
@@ -17,8 +17,8 @@ def chop(m, d=.22): t = tt(d); x = np.sign(np.sin(2*np.pi*hz(m)*t)) * .5 + (2*((
 HA = [(50, (62, 65, 69, 72)), (46, (62, 65, 70, 74)), (53, (60, 65, 69, 72)), (48, (60, 64, 67, 74))]          # Rê thứ, Si giáng, Fa, Đô
 CAU = [[(0, 74), (.75, 77), (1.5, 79), (2, 81), (3, 79), (3.5, 77)], [(0, 74), (.75, 72), (1.5, 74), (2.5, 77), (3, 74)],
        [(0, 81), (.75, 84), (1.5, 81), (2, 79), (3, 77), (3.5, 79)], [(0, 79), (1, 76), (1.5, 74), (2, 72), (3, 69), (3.5, 72)]]
-TAT = (39.0, 43.2)                                # cúp điện
-for o in range(24):
+TAT = (21.0, 25.2)                                # cúp điện
+for o in range(15):
     t0 = o * 2.0; g_, ha = HA[o % 4]; manh = o >= 4; giai = o % 4 == 3
     for i, m in enumerate(ha): dat(nen, rang(m, 2.1, 1100 + 500 * (o // 4 % 3)), t0, .10, .5 * (-1) ** i)
     for k in range(16):                          # rải phím lấp lánh
@@ -32,17 +32,17 @@ for o in range(24):
     if manh or o < 2:
         for b, m in CAU[o % 4]:                  # câu hát đàn dây, có lớp sáo ở nửa sau phim
             dat(nen, dan(m, .8), t0 + b * B, .30, -.2); dat(nen, dan(m, .5), t0 + b * B + .1875, .09, .6)
-            if 12 <= o < 18: dat(nen, am(m + 0, .26), t0 + b * B, .16, .25)
+            if 4 <= o < 9: dat(nen, am(m + 0, .26), t0 + b * B, .16, .25)
 nh = np.ones(N); tt_ = np.arange(N) / R
-for o in range(24):                              # lớp nền nhún theo trống
+for o in range(15):                              # lớp nền nhún theo trống
     for b in (0, 2): i = np.arange(int(.22 * R)) + int((o * 2 + b * B) * R); nh[i % N] = np.minimum(nh[i % N], .55 + .45 * np.arange(len(i)) / len(i))
 x = nen * nh[:, None] + tr
 im = np.ones(N)
 def nhuong(a, b, k):
     global im; im = np.minimum(im, 1 - (1 - k) * np.clip((tt_ - a) / .05, 0, 1) * np.clip((b - tt_) / .05, 0, 1))
-m1, m2, m3, m4, m5, m6 = M[:6]
-for c in M[1:6]: add(vut(.5, 400, 5200), c - .30, .75); add(choe(.9), c + .02, .16); 
-# ---- 1 cổng quét (giờ tính từ giây 0; đoạn -3..0 nằm ở 45..48)
+m1, m2, m5, m6 = M[:4]
+for c in M[1:4]: add(vut(.5, 400, 5200), c - .30, .75); add(choe(.9), c + .02, .16); 
+# ---- 1 cổng quét (giờ tính từ giây 0; đoạn -3..0 nằm ở 27..30)
 bip = lambda f: tone(f, .09, 22, (1, .4)); hong = lambda: tron(movit(190, .30), movit(143, .34) * .8)
 quet = lambda d: tron(sao(240, 900, d) * .35, loc(rng.standard_normal(int(R * d)), 900, 6000) * .25 * np.sin(np.pi * tt(d) / d))
 for a, b in ((-2.1, -.75), (1.55, 2.55), (3.45, 4.3)): add(quet(b - a), a, .55)
@@ -61,20 +61,6 @@ for i in range(8): add(vut(.16, 600, 1800), m2 + 1.1 + .25 * i, .12, .5)
 add(tron(*[np.concatenate([np.zeros(int(R * .25 * i)), tone(1760, .6, 7, (1, .5, .3))]) for i in range(3)]), m2 + 3.1, .30, .4)
 add(sao(300, 1100, .7), m2 + 4.1, .30, -.1); add(nut(500), m2 + 4.95, .6, -.1)
 nhuong(m2 + 5.7, m2 + 7.0, .35); add(nl((0, nut(700)), (.05, loxo(300, .5) * .7)), m2 + 6.17, .9, -.1); add(miu(84, .28), m2 + 6.45, .5); add(cuoi_(1050, 4), m2 + 7.1, .34); add(sao(500, 1900, .7), m2 + 8.5, .3, .4)
-# ---- 3 bảng hiệu
-for i, t in enumerate((.9, 1.4, 1.9)): add(nl((0, nut(620 + 130 * i)), (.03, rung_(.16, 200) * .3), (.06, tone(1300 + 250 * i, .15, 18))), m3 + t, .7, -.4 + .25 * i)
-add(tron(nut(330), bong_(85), loxo(140, .4) * .5), m3 + 2.5, .9, .3)
-nhuong(m3 + 3.6, m3 + 5.3, .45); add(tone(2637, .5, 8, (1, .4)), m3 + 3.78, .45, .3); add(tic(0), m3 + 3.78, .6, .3)
-for i in range(3): add(rit(900, 1300, .09), m3 + 4.05 + .05 * i, .22, -.4 + .3 * i)
-nhuong(m3 + 5.3, m3 + 6.85, .6)
-add(nl((0, hut(.25)), (.2, tron(thuy(), phich(1), sao(400, 1700, .4) * .5))), m3 + 6.65, .9, .2); add(miu(86, .3), m3 + 7.1, .45, .1); add(rit(900, 500, .12), m3 + 7.0, .25, -.3); 
-for i in range(5): add(tron(khit(.14) * .5, bong_(140 + 12 * (i % 2)) * .6), m3 + .05 + .5 * i, .45, -.3 + .06 * i)
-add(nl((0, sao(1500, 400, .35)), (.10, tron(movit(150, .22), loxo(120, .5) * .7))), m3 + 7.42, .6, .1); add(tron(khit(.12), nut(360)), m3 + 8.0, .6, .1); add(nl((0, loxo(210, .35)), (.02, vut(.6, 300, 4200)), (.05, sao(300, 1700, .6) * .7)), m3 + 8.28, .8)
-# ---- 4 đu mì
-for i in range(5): add(vut(.75, 260, 1900), m4 + .35 + 1.75 * i, .55, .5 * (-1) ** i); add(loxo(95, .5) * .5, m4 + .9 + 1.75 * i, .25)
-for i in range(3): add(nl((0, nut(560 + 120 * i)), (.03, go_(800 + 120 * i))), m4 + 3.0 + .5 * i, .75, -.4 + .4 * i); add(tone(1568 * [1, 1.26, 1.122][i], .5, 7, (1, .5)), m4 + 3.05 + .5 * i, .32, -.4 + .4 * i)
-add(vo_(), m4 + 4.6, .3); add(cuoi_(980, 4), m4 + 5.0, .26, .5)
-nhuong(m4 + 7.55, m4 + 8.35, .25); add(nut(300), m4 + 7.72, .9); add(sao(1500, 260, .85), m4 + 7.85, .42)
 # ---- 5 phích cắm
 add(tron(phich(1.3), bong_(75)), m5 + .28, 1.0)
 for i in range(4): add(rit(260 - 15 * i, 420, .28), m5 + 1.35 + .40 * i, .34)

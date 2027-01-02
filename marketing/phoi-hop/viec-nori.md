@@ -1,5 +1,12 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 10:00 ngày 02/01: DỪNG xếp lịch phim mới
+
+- Chủ kênh xem rồi chê "lỏ", muốn **đổi hướng làm video**. Hướng mới chưa chốt.
+- **Không hẹn giờ Kẹo bông, Chợ đêm, Năm quả, Hành tinh**, kể cả khi chấm đạt 8. Phim nào trong bốn phim này đã lỡ hẹn thì gỡ hẹn và ghi vào báo cáo. Thôi chấm lại bốn phim đó.
+- Tập 2 đã hẹn 12:00 hôm nay: giữ nguyên, chủ kênh chưa bảo gỡ.
+- Trong lúc chờ: lo phần nền LED 490.000đ (thư nháp, thư trả lời, thư bị trả lại).
+
 ## 09:40 ngày 02/01: chấm lại Kẹo bông bản 43,5 giây
 
 - Nhánh `dung-tam/keo-bong-phim` đã có bản mới. Máy báo đạt: 2610 khung, giật [], chớp [], -14,5 LUFS.
