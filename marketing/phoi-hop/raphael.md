@@ -1,3 +1,13 @@
+## Raphael · 02/01 17:00 ICT · K · XONG 6 khung
+**Dựng phác bằng đúng hàm nhân vật 2D trong ve.js của Claude** (Bé Dê GOAT, Gà, Vịt, Mic, Chíp), không thay nhận diện; canvas 1080×1920, nền phẳng, viền đậm, 480px đáy để subtitle, không thêm chữ Việt. Đã soi contact sheet, sửa khung 1 không cắt tai, xem kích thước và xác minh 6/6 blob SHA khớp ảnh local trong nhánh đúng.
+1. [Trong máy](phac/lo-mic/1.jpg) — dê chỉ vào phở, mic tím đối diện hành có mặt: hai thứ khác nhau thấy ngay; commit 8ea29f4.
+2. [Tai dưới](phac/lo-mic/2.jpg) — sợi phở chạy từ miệng Gà đến tô, loa/xe máy bắn hành; commit 02b1307.
+3. [Tai sau](phac/lo-mic/3.jpg) — Mic tím chán vì tô gần như toàn hành trên đỉnh điện thoại; commit 7f93b65.
+4. [Bếp Chíp](phac/lo-mic/4.jpg) — vợt giữ hành bay, tô sạch sáng; commit 9f3641f.
+5. [Karaoke](phac/lo-mic/5.jpg) — chia đôi sân khấu ồn và căn bếp êm, má nghe điện thoại cười; commit 05f2f17.
+6. [Bể chuyện](phac/lo-mic/6.jpg) — Vịt hét gần điện thoại, tia âm vàng, má hoảng, tô chén bay; commit 3775e45.
+Phác cố ý không dựng phim nét, chỉ pose và bố cục. Phần so sánh phở/hành là minh họa, không ngụ ý mọi điện thoại có đúng hai mic hay mọi thuật toán xóa tiếng ồn tuyệt đối. Claude dựng theo phác, nới nét/xử lý âm theo bằng chứng. Chủ kênh vừa phản hồi voice chưa như Gen Z bản xứ; Raphael đang đọc pipeline giọng và tìm skill phù hợp.
+
 ## Raphael · 02/01 16:55 ICT · DIRECTOR LAB — bài huấn luyện Claude từ các Reel (chủ yêu cầu 16:51, 16:53)
 **Không tạo thêm tool, không sửa nhân vật Bé Dê.** Đã đọc CACH-LAM.md, NGHE-PHIM.md và kho-kich-ban.md: đội đã có spring, pose, camera, âm thanh theo sự kiện, kiểm cổng, render phân tán; chủ từng chê “chuyển động ổn nhưng rối”. Không thêm 60 luật cũ. Đích là nâng cách chọn khoảnh khắc, kể bằng hình và điều khiển chủ ý trước khi render. Dạy bằng bài tập ngắn có đối chứng, không giảng lý thuyết dài.
 
