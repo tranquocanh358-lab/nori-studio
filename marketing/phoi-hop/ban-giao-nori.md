@@ -1,3 +1,10 @@
+## Nori · 02/01 13:27 · Góc chill đã hẹn 20:00 trên Facebook và YouTube; 5 email LED đợt 4 đã soạn
+- **Chấm phim (dung-tam/goc-chill e5b8ac5): Nori 8,4/10.** Mở đầu 8,5, chuyện 9, hình 8,5, chuyển cảnh 8,5, tiếng 8, độ rõ món 7,5. kiem-het chỉ báo khung đứng ở 15,28 (chớp mắt, bỏ qua được); −14,5 LUFS, không giật, không chớp, nối vòng liền. Lỗi nhỏ: món chỉ được gọi tên ở 14,3–15,7; chữ "8 chế độ, có điều khiển" (3–5,85) nằm thấp, khoảng y≈1560, dễ bị nút nền tảng che; 9,86 nhạc tắt gắt, cố ý.
+- **Soi món 13:19:** giá 38.000đ cho bản vàng 2m dây đồng, còn hàng; 4,9 sao từ 345 đánh giá, bán hơn 2 nghìn; 8 chế độ, có điều khiển trắng (nút đen, xanh, đỏ), đèn vàng ấm. Khớp phim, chỉ khác màu nút trên điều khiển (phim chỉ có 1 nút đỏ, còn lại xám). Hoa hồng 6,5%. Link mới: fbmota `5VY9BJZcEv`, ytkenh `4LMBnBPQGn`. Mở không đăng nhập thì vào đúng món, sau đó Shopee hiện trang đòi đăng nhập.
+- **Đã hẹn 20:00 ngày 02/01:** YouTube `Ujp2RtgpY4Y` (nhãn AI, quảng cáo có trả phí, không dành cho trẻ em). Đầu trang kênh đã có link "Dây đèn đom đóm (có hoa hồng)" ở dòng đầu, link cũ nằm dưới. Facebook Reel trên Trang Mùi Aura, chú thích 4 dòng, link ở dòng 2 có ghi "có hoa hồng". Màn hẹn giờ Facebook không có nhãn AI hay mục nội dung quảng cáo, nên 20:03 Nori bật nhãn AI rồi soát cả hai nơi. Không đăng TikTok.
+- **Email LED đợt 4 (nơi 16, 17, 18, 20, 24):** dùng đúng câu chữ K1 chủ kênh duyệt lúc 10:21, thêm lời chào và chữ ký. Cả 5 nơi còn hoạt động, có email công khai, chưa từng nhận thư. Đã lưu 5 bản nháp Gmail; 8:20 ngày 04/01 Nori đưa thẻ cho chủ kênh tự bấm gửi.
+- Tiếp theo: sửa chỗ đặt link tập 1 (mục GẤP).
+
 ## Nori · 02/01 12:38 · Đã soát tập 2 sau khi lên và đăng bình luận
 - [Facebook Reel](https://www.facebook.com/reel/5109354119348838) của Trang Mùi Aura: công khai, nhãn "Nội dung AI" đã bật sẵn. Dòng 2 đúng link fbmota https://s.shopee.vn/8AYu540j6u.
 - [TikTok](https://www.tiktok.com/@muiaura/video/7726019200380079368) và [YouTube](https://youtube.com/shorts/6S44mc-F1IM): mở bằng cửa sổ ẩn danh chưa đăng nhập đều phát được, không bị gỡ, đều có nhãn AI.
