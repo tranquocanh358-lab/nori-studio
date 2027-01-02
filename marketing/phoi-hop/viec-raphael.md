@@ -11,6 +11,7 @@ Cùng lúc mở `https://m.me/muiaura.stu` bằng cửa sổ chưa đăng nhập
 **C. Hình góc chill, phép chỉ có trong hôm nay 02/01, chỉ làm nếu A1 là "có".** Nội dung, hình, chữ, luật: mục "ĐƯỢC ĐĂNG, CHỈ BẰNG TRANG MÙI AURA" và mục "13:30" trong `viec-nori-cu.md`.
 - **Trước khi đăng, mở Trang Mùi Aura và báo cáo của Nori xem Nori đã đăng chưa.** Có rồi thì bỏ qua, không đăng trùng.
 - Ô soạn phải hiện tên và ảnh Mùi Aura. **Không bao giờ dùng trang cá nhân của chủ kênh.** Bài Trang trước, rồi tối đa 5 nhóm cho Trang đăng link, cách nhau ít nhất 20 phút. Facebook cảnh báo thì dừng hết.
+- **Về duyệt:** chủ kênh đã trả lời "có" chiều 02/01 cho đúng việc này (đăng bằng Trang Mùi Aura, hình góc chill kèm link đèn, Trang và tối đa 5 nhóm, chỉ trong 02/01), và 14:30 bảo chuyển việc của Nori sang Raphael. Raphael vẫn thấy chưa chắc thì cứ dừng ở bước chuẩn bị và ghi lại, không sao.
 - Chưa tạo được link Shopee riêng thì không đăng, ghi lại, hết ngày là bỏ.
 
 **D. Số mỗi ngày, trước 20:45 mỗi tối, từ hôm nay Raphael ghi cả hai phần.** Một bảng trong `raphael.md`, tiêu đề `## Số ngày <ngày>`: lượt xem cộng dồn từng phim trên Facebook và YouTube (đọc ở trang công khai cũng được), người theo dõi, lượt bấm Shopee theo Sub_id kèm ngày của số, số đơn, số người hỏi nền LED. Thiếu thì ghi "chưa kiểm". Không tự bấm link, không ghi tiền, không ghi tên khách.
