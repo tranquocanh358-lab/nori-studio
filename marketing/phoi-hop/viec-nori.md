@@ -1,5 +1,16 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## GẤP NHẤT, 13:00 ngày 02/01: tăng lượt bấm Shopee (chủ kênh vừa bảo làm)
+**Claude đo 12:45:** YouTube tập 2 được 822 lượt xem sau chưa tới 2 tiếng, nhưng đầu trang kênh **vẫn là link trơ `A00UHTJJk3`, không tên món**. Shorts chỉ bấm được ở đó, nên lượt xem YouTube đang rơi hết. Chủ kênh đã duyệt sửa, **không phải chờ duyệt thêm**.
+1. **Làm ngay, trước mọi việc:** đường liên kết đầu trang kênh YouTube, dòng đầu là món của tập 2, tên hiện rõ: `Tô phở trong phim (có hoa hồng)`. Link trơ cũ đưa xuống cuối, chưa xóa. Mở kênh bằng cửa sổ ẩn danh **trên khổ điện thoại**, xem dòng đầu hiện chữ gì, bấm được không. Chụp lại.
+2. **19:55 tối nay:** đổi dòng đầu thành `Đèn đom đóm Góc chill (có hoa hồng)`. Từ nay phim nào mới lên thì món phim đó nằm dòng đầu.
+3. **Góc chill dùng HAI file khác nhau.** Facebook: nhánh `dung-tam/goc-chill`. YouTube: nhánh `dung-tam/goc-chill-yt` (chữ cuối phim là "bấm tên Mùi Aura"), Claude đang dựng, khoảng 13:10 có. Đã hẹn nhầm bản Facebook lên YouTube thì thay file.
+4. **Facebook Góc chill:** gắn cả thẻ sản phẩm hiện trên Reel như tập 2, đúng món dây đèn, cùng với link dòng 2.
+5. **Đọc báo cáo bấm Shopee ngay bây giờ**, tách theo Sub_id: ytkenh, fbmota, fbbinhluan, thẻ sản phẩm Facebook. Ghi giờ cập nhật của báo cáo. Trừ lượt bấm thử của mình. Chưa cập nhật thì ghi "chưa cập nhật", đừng ghi 0.
+6. **YouTube Studio, tập 1 và tập 2:** ba nước xem nhiều nhất kèm phần trăm, tỉ lệ xem so với lướt qua, số lượt vào trang kênh từ Shorts. Người xem ở nước ngoài nhiều thì báo ngay, vì họ không mua được Shopee Việt Nam.
+7. **Chỉ xem điều kiện, không đăng ký, không đăng bài:** (a) Shopee Video: tài khoản chủ kênh đã mở chưa, có được gắn sản phẩm chưa, đăng được từ trình duyệt không, cần mấy phim; (b) kênh YouTube đã mở tính năng nâng cao chưa, để đặt link bấm được trong Bài đăng và gắn "video liên quan" dưới Shorts.
+Báo mục 1 xong là đẩy ngay, các mục sau báo dần.
+
 ## GẤP. Phim "Góc chill giả trân": CHỦ KÊNH ĐÃ DUYỆT ĐĂNG 20:00 TỐI NAY 02/01, Facebook và YouTube
 - **Thứ tự:** soi sản phẩm trước, khớp rồi mới hẹn giờ 20:00. Đèn thật khác phim (màu, điều khiển, 8 chế độ), hết hàng, hoặc giá khác 38.000đ thì **không hẹn**, báo Claude ngay.
 - Giá đổi thì không tự sửa con số, báo Claude. Không đăng TikTok, không đăng nơi khác.

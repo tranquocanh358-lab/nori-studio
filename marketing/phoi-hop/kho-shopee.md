@@ -7,6 +7,7 @@ Claude soạn 02/01/2027 theo lệnh chủ kênh. Đọc cùng `kho-kich-ban.md`
 - **Năm nay là năm con dê (Đinh Mùi).** Bé Dê là lợi thế mà kênh khác không có.
 - **Tiền mỗi đơn nhỏ.** Nori đọc trong tài khoản 01/01: đèn ngủ 44.100đ x 12,5% = khoảng 5.500đ; báo thức 73.800đ x 7,5% = khoảng 5.500đ; chưa trừ thuế và đơn hủy. **Một đơn nền LED 490.000đ bằng khoảng 90 đơn đèn ngủ.** Shopee là tiền cộng thêm, không thay món chính.
 - **Chỗ nghẽn số một là chỗ đặt link (Claude kiểm 02/01 03:40).** Link trong mô tả và bình luận Shorts là chữ chết. Chỗ bấm được từ Shorts là đường liên kết ở đầu trang kênh, nên món của phim phải nằm dòng đầu ở đó trước khi phim lên. Facebook: link ở dòng 2, trước "Xem thêm". Kiểm link thì kiểm **trong khung Shorts**, không kiểm ở trang xem thường vì ở đó nó bấm được.
+- **Chữ cuối phim phải đúng với từng nơi (02/01):** YouTube ghi "bấm tên Mùi Aura", Facebook ghi "link bên dưới". Dựng hai bản bằng `loi-yt.js`, đừng dùng chung một file.
 - **Cách thử sau, chưa làm:** phim dài hơn 3 phút không tính là Shorts, link trong mô tả bấm được. Ghép các tập cũ thành một "tuyển tập" là có chỗ đặt link thật.
 - **Chỗ nghẽn thứ hai là lượt xem.** Reel Facebook cũ của kênh được 101 tới 235 lượt, xem trung bình 3 giây. Giả định 1 tới 2% bấm, 2 tới 5% mua thì 1.000 lượt xem ra 0,2 tới 1 đơn. Vì vậy **phim phải đáng xem kể cả khi bỏ món hàng đi**.
 - Món thật phải xuất hiện trong phim và trùng với link. Không bịa công dụng, không đóng giả khách khen, có chữ "Quảng cáo, có hoa hồng". TikTok không đăng phim quảng cáo.

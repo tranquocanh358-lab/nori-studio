@@ -138,7 +138,7 @@ window.ready=(async()=>{const FO=await taiPhong('phong/dela.ttf','Dela');await t
    const hi=t<8?1-HM(t,6.0,6.3):HM(t,15.4,15.9);if(hi>0){x.globalAlpha=hi;x.save();x.translate(540-360*.92,96);x.scale(.92,.92);ui(x,720,1456,t>8?0:Math.floor(t),1);x.restore();x.globalAlpha=1}
    x.textAlign='center';x.textBaseline='middle';x.font='900 30px BVN';x.fillStyle='rgba(0,0,0,.50)';x.beginPath();x.roundRect(44,388,404,54,15);x.fill();x.fillStyle='#fff';x.fillText('Quảng cáo, hình minh họa',246,416);
    const nhan_=(s,y,k,z=52)=>{if(k<=0)return;x.globalAlpha=em(k);x.font=`900 ${z}px BVN`;const w=x.measureText(s).width+64;x.fillStyle='#ffd23a';x.beginPath();x.roundRect(540-w/2,y-z*.82+14*(1-k),w,z*1.64,26);x.fill();x.fillStyle='#2a1420';x.fillText(s,540,y+2+14*(1-k));x.globalAlpha=1};
-   nhan_('8 chế độ, có điều khiển',1560,Math.min(HM(t,3.0,3.2),1-HM(t,5.6,5.85)));nhan_('dây đèn đom đóm, link bên dưới',1330,Math.min(HM(t,14.3,14.55),1-HM(t,15.45,15.7)),50)}
+   nhan_('8 chế độ, có điều khiển',1560,Math.min(HM(t,3.0,3.2),1-HM(t,5.6,5.85)));nhan_(globalThis.LOI_KET||'dây đèn đom đóm, link bên dưới',1330,Math.min(HM(t,14.3,14.55),1-HM(t,15.45,15.7)),50)}
   return{vi:m.vi.toArray(),nhin:m.nh.toArray(),fov:m.f,khau:mix(.05,.016,a),ao:.55,aoxa:mix(.6,.7,a),aomau:'#160c24',nang:{huong:[-7,10,8],mem:.10,dich:[0,3,0]},dep}};
  // vị trí hai con mắt lúc vừa tắt đèn và lúc đầu phim, để trượt cho khớp mối nối
  const canh0={};canh(TAT+.3);canh0.b=chieu(TAT+.3);canh(0);canh0.a=chieu(0);
