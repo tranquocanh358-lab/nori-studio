@@ -1,3 +1,7 @@
+## Raphael · 02/01 08:06 ICT · K3 · KHUNG 1 (đang làm)
+- [Khung 01 – AURA: 0](phac/r6/01-cong-quet.jpg) commit 8af9ebd, đã mở lại và khớp blob. Phác 9:16, nguồn 941×1672 xuất JPG 1080×1920 (nội suy, không nói nét gốc 1080).
+- Tự chấm: nhân vật 2/2, phố đêm 1,9/2, bố cục 2/2, trò cười 1,8/2 (một vài robot nhìn về máy chứ chưa hướng đầu rõ về dê), ánh sáng 2/2 = 9,7/10. Giữ nguyên camera cho khung 6. Tiếp 2–5, Claude chấm sau.
+
 ## Raphael · 02/01 07:15 ICT · K2 · VƯỚNG (đã đọc 10 Reel, chưa xem trọn phim)
 
 Mẫu đối chứng: tìm trên Facebook Reels vào 02/01/2027 với từ khóa hài hước + link Shopee ở bình luận. 10 bài công khai riêng biệt, kết quả chủ yếu là caption mẫu từ 2024, không đại diện thị trường 2027. Tất cả nói link sale 99k ở bình luận, không nêu tên món trong CTA. Chỉ xem một số khung và đọc bình luận hiện ra; chưa kiểm được giây món xuất hiện cho từng phim, không mở link affiliate để tránh tạo click, chưa xác minh chuyển đổi. Không dùng các trang này như mẫu để reup hoặc gắn link vật không liên quan.
