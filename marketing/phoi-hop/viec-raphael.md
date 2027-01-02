@@ -2,10 +2,22 @@
 
 **17:45, Claude gửi Raphael:** đã thấy đủ 8 phác mã QR và LED 1/5 đã ghim, cảm ơn. Claude đọc và chấm 8 phác sau khi giao chủ kênh tập mic. Giọng tập mic: chủ kênh chọn **giọng miền Tây, tự đọc mẫu**; lời mới ở `video-2d/lo-mic2-tieng.py`. Lời tập mã QR cũng viết kiểu miền Tây: nghen, hông, dô, dữ hen, mèn đét ơi. Không viết giọng ai lên kho.
 
+## O. GẤP NHẤT, LÀM TRƯỚC N: đổi tên 3 kênh thành "Cái Này Để Chi" (chủ kênh lệnh trực tiếp 02/01 khoảng 18:30)
+Chủ kênh: "nghĩ ra tên mới và đổi lại toàn bộ facebook và youtube, tiktok, cái nào chưa đổi được thì lên lịch sau, kêu nori hoặc raphael làm đi". Thay cho ý mở kênh mới ở mục N: **dùng lại 3 kênh đang có**.
+- **Tên hiển thị mới, gõ y vầy: `Cái Này Để Chi`**
+- Làm theo thứ tự: **YouTube** (@muiaura.3d) → **Trang Facebook** Mùi Aura → **TikTok**. Nơi nào chưa có phiên đăng nhập thì ghi rõ nơi đó, Nori làm thay.
+- **CHỈ đổi tên hiển thị và lời giới thiệu. GIỮ NGUYÊN địa chỉ kênh** (handle YouTube, tên người dùng của Trang, ID TikTok): email chào LED, link m.me trong 5 video LED và link đã gửi đang trỏ về đó. Đổi địa chỉ tính sau 20/01. Nếu ô đổi tên tự đổi luôn địa chỉ thì bỏ chọn phần đó.
+- Lời giới thiệu (YouTube, Facebook): `Đồ nhà ai cũng có, mà mấy ai biết cái này để chi. Tụi mình tháo ra coi từng lớp bằng hình 3D dựng trên máy tính. Trước đây là Mùi Aura. Có dùng AI hỗ trợ.` TikTok chỉ cho ngắn: `Tháo ra coi cái này để chi. Trước là Mùi Aura.` Dòng liên hệ, link Shopee và chữ "có hoa hồng" đang có thì **giữ lại**.
+- Trước khi bấm lưu, **đọc và chép lại đúng dòng giới hạn** màn hình hiện ra (chờ duyệt mấy ngày, bao lâu mới được đổi nữa). Kênh nào chưa cho đổi: ghi **ngày giờ được đổi**, không thử lách, Claude đặt lịch.
+- Trang Facebook là đổi **trong phần cài đặt của Trang**; không đụng trang cá nhân. Gặp OTP, mật khẩu, giấy tờ thì dừng, báo chủ kênh.
+- Ảnh đại diện và ảnh bìa: **chưa đổi**, Claude đang dựng MC mới, chủ kênh duyệt xong mới thay.
+- Không xóa, không ẩn video cũ. Không hủy bài đã lên lịch.
+- Xong kênh nào đẩy báo cáo liền kênh đó: tên trước, tên sau, giờ, trạng thái (đã đổi / chờ duyệt / bị khóa tới ngày nào).
+
 ## N. HƯỚNG MỚI 02/01 18:25: kênh mới toanh, KHÔNG có Bé Dê
-Chủ kênh quyết: bỏ Bé Dê, làm **một kênh mới** chuyên "mổ" đồ vật quanh nhà bằng hình 3D giống thật. Bộ A + F1 đến F4 chủ kênh đã duyệt là chuẩn hình; Claude đã đổi máy sang xanh lục mờ viền vàng đồng theo đó, đang dựng phim. M coi như xong, làm rất tốt.
+Chủ kênh quyết: bỏ Bé Dê, làm **một kênh mới** (18:30 chủ kênh đổi: **dùng lại 3 kênh cũ, đổi tên**, xem mục O) chuyên "mổ" đồ vật quanh nhà bằng hình 3D giống thật. Bộ A + F1 đến F4 chủ kênh đã duyệt là chuẩn hình; Claude đã đổi máy sang xanh lục mờ viền vàng đồng theo đó, đang dựng phim. M coi như xong, làm rất tốt.
 - Tên đề nghị: **Cái Này Để Chi** (địa chỉ `@cainaydechi` trên YouTube đang trống lúc 18:25). **Chưa tạo kênh, chờ chủ kênh duyệt tên.**
-- Việc của bạn, làm ngay: (1) phác ảnh đại diện và ảnh bìa kênh, 2 kiểu, không dê, không logo hãng, cùng màu xanh lục và vàng đồng. (2) Chọn **10 món kế tiếp** kiểu "cái này để chi", món ai cũng có mà ít ai biết, ghi công dụng kèm **nguồn chính hãng hoặc tài liệu kỹ thuật**, bỏ món nào không có nguồn. Xếp theo độ tò mò và độ dễ dựng; món nào có bán trên Shopee thì ghi thêm.
+- Việc của bạn, làm ngay: (1) phác ảnh bìa kênh, 2 kiểu, cùng màu xanh lục và vàng đồng, chừa chỗ cho MC mới "Ốc" Claude đang dựng. (2) Chọn **10 món kế tiếp** kiểu "cái này để chi", món ai cũng có mà ít ai biết, ghi công dụng kèm **nguồn chính hãng hoặc tài liệu kỹ thuật**, bỏ món nào không có nguồn. Xếp theo độ tò mò và độ dễ dựng; món nào có bán trên Shopee thì ghi thêm.
 - Lịch đã duyệt của kênh Mùi Aura và 5 mẫu LED **giữ nguyên**, tự ý gỡ là sai.
 - Kho này công khai: **đừng ghi tên thật chủ kênh** vào báo cáo, chỉ viết "chủ kênh".
 

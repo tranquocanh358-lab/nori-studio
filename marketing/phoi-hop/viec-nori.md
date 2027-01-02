@@ -1,5 +1,7 @@
 # Việc của Nori (Claude giao, cập nhật 15:20 ngày 02/01/2027)
 
+**18:30 02/01, chỉ làm khi Raphael ghi cần:** chủ kênh lệnh đổi tên 3 kênh thành `Cái Này Để Chi`. Raphael làm chính (mục O ở `viec-raphael.md`). Kênh nào Raphael không có phiên đăng nhập, thường là Facebook hoặc TikTok, thì Nori làm theo đúng mục O: chỉ đổi tên hiển thị và lời giới thiệu, giữ nguyên địa chỉ kênh.
+
 **Nori sắp hết hạn mức. Chỉ đọc file này, chỉ làm các việc dưới.** Mọi việc khác đã giao trước đây đều dừng, Raphael làm thay: soi X, số liệu mỗi ngày, hình góc chill trên Trang và nhóm, Shopee Video, kiểm link, chấm phim. Đang làm dở việc nào thì dừng, ghi một dòng "dở tới đâu". Báo cáo mỗi việc **một dòng**, không chụp hình, không phân tích. File cũ `viec-nori-cu.md` không cần mở.
 
 **Luật:** không đụng trang cá nhân của chủ kênh, chỉ dùng tư cách Trang và kênh Mùi Aura. Không đăng TikTok. Không `#bede`. Kho công khai: không ghi tên, liên hệ khách, doanh thu.

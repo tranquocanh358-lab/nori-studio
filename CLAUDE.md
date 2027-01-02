@@ -37,7 +37,7 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 | Trả lời khách trong hộp thư Trang, giao hàng | `marketing/le-tan/README.md` |
 
 ## Phim
-- **Hướng mới chủ kênh quyết 02/01/2027 tối: bỏ Bé Dê trong phim mới, làm một kênh mới** mổ đồ vật bằng 3D giống thật (đề nghị tên "Cái Này Để Chi", chưa tạo). Chuẩn hình: bộ A + F1 đến F4 ở `marketing/phoi-hop/phac/dien-thoai/` nhánh `raphael/nhat-ky`, mã dựng `marketing/video-blender/`. Giọng: xem `marketing/phoi-hop/giong.md`. Kênh Mùi Aura giữ lịch đã duyệt và món LED.
+- **Hướng mới chủ kênh quyết 02/01/2027 tối: bỏ Bé Dê trong phim mới, đổi 3 kênh cũ thành "Cái Này Để Chi"** mổ đồ vật bằng 3D giống thật, MC mới tên Ốc. Tên hiển thị đổi trước, địa chỉ kênh giữ tới sau 20/01 vì link LED đang trỏ về. Chuẩn hình: bộ A + F1 đến F4 ở `marketing/phoi-hop/phac/dien-thoai/` nhánh `raphael/nhat-ky`, mã dựng `marketing/video-blender/`. Giọng: xem `marketing/phoi-hop/giong.md`. Kênh Mùi Aura giữ lịch đã duyệt và món LED.
 - **Ngừng đăng phim mới lên TikTok** (chủ kênh duyệt 02/01/2027), chỉ Facebook và YouTube. Kênh cũ để nguyên. Luật này thay mọi chỗ ghi "3 kênh" hoặc TikTok.
 - **Mẫu chuẩn clip ngắn từ 02/01: khung chat** (tiêu đề trên, màn hình giữa, tin nhắn dưới), sổ lỗi và cách nâng từng clip ở `marketing/video-3d/src/CACH-LAM.md`.
 - Tập sau phải hơn tập trước. Chất lượng trước số lượng. Chủ kênh chỉ xem hình nét: duyệt một ảnh đích 1080 trước khi diễn hoạt, không gửi nháp cỡ nhỏ.
