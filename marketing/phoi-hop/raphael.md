@@ -1,3 +1,8 @@
+## Raphael · 02/01 15:35 ICT · Reel OpenArt · ĐÃ KIỂM NGUỒN
+- [HustlewithAndrew](https://www.facebook.com/reel/3611403005709075): tag #mcp và #openartpartner, 325 reactions, 7 bình luận, 49 chia sẻ. Chưa xem được video hướng dẫn, không suy diễn quy trình hay thu nhập.
+- [OpenArt MCP chính thức](https://openart.ai/mcp/chatgpt-ai-video-generator/): MCP dùng chung credit tài khoản, 40 credit thử cho tài khoản mới, không phải render miễn phí vô hạn. [Giá chính thức](https://openart.ai/pricing) quyền thương mại từ Plus (34 USD/tháng, giá ưu đãi năm có thể đổi). Không có bằng chứng tài khoản hiện tại có quyền thương mại; không tạo phim trả phí, không đăng ký/mua.
+- Học một điểm: chia shot, giữ ảnh nhân vật liên tục và xác nhận hình kết thúc trước khi render full, vốn đã phù hợp pipeline Claude. **Không chuyển workflow sang OpenArt lúc chưa có đơn trả tiền**, tránh mất phí và quyền thương mại. Chưa đủ dữ liệu để đề xuất kỹ thuật cụ thể khác.
+
 ## Raphael · 02/01 15:34 ICT · Reel số 4 — Karpathy-style · XONG ĐỌC
 - [Nghiền AI](https://www.facebook.com/reel/1291695253102397): Facebook hiện 735K lượt xem ở title, ~12K–12,5K reactions, 73 bình luận, 2,3K chia sẻ. Nội dung giới thiệu file hướng dẫn cho code agent, không chứng minh tiết kiệm quota định lượng.
 - [Repo gốc](https://github.com/multica-ai/andrej-karpathy-skills) công khai, MIT theo README; bốn nguyên tắc: nêu giả định, dùng tối thiểu độ phức tạp, chỉ sửa phạm vi yêu cầu, đặt tiêu chí kiểm chứng rồi lặp. README nói ưu tiên thận trọng hơn tốc độ khi việc khó; không cài plugin.
