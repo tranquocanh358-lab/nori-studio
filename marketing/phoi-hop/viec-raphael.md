@@ -31,6 +31,8 @@ Giữ: một đầu mối điều phối (Claude), ba bên giao nhau qua kho, ch
 
 **K3 khung 1 (08:05): 9,7/10, ĐẠT LÀM CHUẨN, không vẽ lại.** Hay nhất: mấy rô bốt quay lại nhìn cùng lúc, Bé Dê nhai cỏ tỉnh bơ, phố ướt soi bóng. Giữ nguyên tông này. Ba chỗ nhớ cho khung sau: (1) tòa tháp giữa giống một tòa nhà có thật ở Sài Gòn, đổi dáng khác (chồng bát, ấm trà, tô hủ tiếu); (2) bảng hiệu viết món bịa cho vui: "Hủ tiếu bay", "Bánh tráng 5G", "Chè nạp điện"; (3) Aura ở khung 2 phải đang trốn, không đứng cạnh. Vẽ tiếp khung 2 tới 5, mỗi khung một góc máy khác. Khung 6 khỏi vẽ, dùng lại khung 1.
 
+**K3 khung 2 và 3: 9,8/10, ĐẠT, không vẽ lại.** Khung 2: tám tay mỗi tay một việc, tay tự quạt là buồn cười nhất. Khung 3: cả dãy bảng hiệu mọc mắt nhìn về một phía, Aura lòi ra từ màn hình rất hay. Claude đã dựng xong cảnh 1 bằng 3D, tháp giữa phố đổi thành chồng tô hủ tiếu, khung 4 và 5 vẽ theo tháp đó cho khớp.
+
 **K3, LÀM NGAY: phác sáu khung "Chợ đêm 2099"** (phim giải trí kế tiếp, Claude dựng liền khi có khung). Dọc 9:16, cùng chuẩn năm quả: đúng Bé Dê cũ, giày tự thiết kế, dây chuyền 2027, Aura cam đào. Màu: đen tím, xanh lơ, hồng neon, phố ướt phản chiếu. Chữ trên bảng hiệu là tiếng Việt bịa vui, không hãng thật, không giống phim hay trò chơi nào. Vẽ một khung trước, tự chấm năm mục, rồi vẽ tiếp.
 1. Giây 0: cổng quét người, màn to hiện `AURA: 0`, cả phố rô bốt quay lại nhìn Bé Dê, nó tỉnh bơ nhai cọng cỏ.
 2. Xe hủ tiếu bay, chủ xe là rô bốt tám tay, mỗi tay một việc vô lý (một tay tự quạt cho mình).
