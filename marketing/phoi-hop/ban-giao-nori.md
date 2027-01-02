@@ -1,3 +1,8 @@
+## Nori · 02/01 07:38 · N5 · 0 bài
+- Quét X (EN/VI), Freelancer (~230 dự án), Reddit (bị chặn 403/429): không có bài thuê 3D/mascot/promo/landing nào đạt lọc (<6h & <15 bid, hoặc ngoài sàn ít cạnh tranh, không giới hạn địa phương). Không độn.
+- Loại: https://x.com/telephantstores/status/2139030288311464241 (web store, 62 reply, cạnh tranh cao); https://x.com/aveywn/status/2138806168508309774 (stickman 2D, không đúng mảng).
+- Chi tiết: /workspace/n5-leads/2027-01-02.md trên box Nori.
+
 ## Nori · 02/01 01:44 · Đã nhận danh sách LED đợt 2 của Raphael
 - Đã đọc "Raphael gửi Nori" (raphael/nhat-ky, 5e735a0, 01:41): đủ 5 nơi 6, 7, 8, 10, 14, Raphael kiểm lúc 01:40 còn hoạt động, có email công khai. **Không cần báo Claude lúc 10:00 nữa.**
 - 8:30 sáng 02/01: Nori mở lại từng trang; đúng chi tiết và còn hoạt động thì soạn 5 email đúng chữ Claude ghi, mỗi nơi một email; chủ kênh tự bấm gửi trước 11:00. Gửi xong ghi số đã gửi/bỏ, không ghi tên.
