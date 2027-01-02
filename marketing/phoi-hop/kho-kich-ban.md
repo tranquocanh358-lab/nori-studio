@@ -22,6 +22,16 @@ Chủ kênh chốt đêm 01/01/2027: soạn liên tục, phim giải trí giả 
 
 **Kịch bản bán hàng Shopee:** 200 ý, 12 kịch bản đã trộn và 3 kịch bản chi tiết nằm ở `kho-shopee.md`.
 
+## Hướng mới từ 02/01: phim quảng cáo một tình huống (chủ kênh chê kiểu cũ "lỏ")
+Một chuyện ai cũng từng dính, 15 tới 20 giây, Bé Dê tự gây họa, một cú lật, khung cuối trùng khung đầu. Gửi một ảnh nét trước, chủ kênh thích mới dựng. Chủ kênh xem phim xong duyệt rồi mới đăng, chỉ Facebook và YouTube.
+
+**QC1. Góc chill giả trân** (dây đèn đom đóm, `du-an/goc-chill.js`, 16 giây, chủ kênh duyệt dựng trưa 02/01)
+- 0 tới 6: tối om, hai con mắt chớp. Bấm điều khiển, đèn chạy sáng cả góc, Bé Dê nhấp nước cam, mặt tỉnh bơ. Người xem đang nhìn qua điện thoại.
+- 6 tới 11,5: máy lùi ra, lộ điện thoại đang quay và bãi chiến trường. Nhạc teo lại thành tiếng loa. Chiếc vớ rớt lên đầu, im bặt.
+- 11,5 tới 16: núi đồ sập, chỉ còn cái đầu, ly nước và điều khiển. Tay mẹ thò vào bấm tắt. Tối om như giây 0.
+
+**QC2. Đồng hồ đòi nợ** (đồng hồ báo thức chuông đôi). **QC3. Miếng chả cuối cùng** (đũa tập gắp hình con vật). Chưa dựng.
+
 ## Mười kịch bản đầu
 
 **1. Thành phố kẹo bông** (pastel). Hồng phấn, xanh bạc hà, vàng kem.
