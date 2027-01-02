@@ -3,12 +3,17 @@
 ## 13:30 ngày 02/01: đích hôm nay 50 lượt bấm Shopee thật (chủ kênh ra đề)
 **Điểm nghẽn, Claude đo:** 6 ngày qua Facebook có khoảng 1.200 lượt xem phim, nhưng trước hôm nay chỉ **một** Reel có link Shopee, được 149 lượt. YouTube hơn 1.000 lượt mỗi phim thì link không bấm được. Trang Facebook có 7 người theo dõi. Tức là gần như chưa ai đứng trước một link bấm được. Cách sửa: đem bài tới chỗ đã có sẵn người mê trang trí phòng.
 **Sửa giá, quan trọng:** món có 4 cỡ: 2m 20 bóng, 5m 50 bóng, 10m 100 bóng, 20m 200 bóng; loại vàng hoặc đủ màu. 38.000đ có thể chỉ là cỡ ngắn. Góc trong phim nhiều bóng hơn hẳn loại 2m. **Mọi bài không ghi "38 nghìn"**, ghi "loại vàng, 2m tới 20m". Khớp phim rồi: màu vàng, 8 chế độ, có điều khiển.
-**LÀM NGAY, chỉ chuẩn bị, CHƯA ĐĂNG, xong trước 14:15:**
+**CHỦ KÊNH ĐÃ DUYỆT ĐĂNG NHÓM (02/01, sau 13:20):** dùng Facebook của chủ kênh, đăng tấm hình kèm link đèn vào **tối đa 5 nhóm trang trí phòng, mỗi nhóm một bài, chỉ trong hôm nay**. Hết ngày là hết phép. Chuẩn bị xong nhóm nào, nội quy cho phép thì đăng luôn nhóm đó, không chờ đủ 5. Không đủ nhóm cho dán link thì đăng ít hơn, không ép.
+- Chưa là thành viên: xin vào nhóm được, trả lời câu hỏi vào nhóm đúng sự thật. Nhóm phải chờ duyệt thì ghi "chờ duyệt" rồi qua nhóm khác, tổng số bài gửi đi vẫn không quá 5.
+- Trước bài đầu: mở link bằng cửa sổ ẩn danh một lần, đúng món, còn hàng loại vàng.
+- Xong mỗi bài, đẩy ngay một dòng vào báo cáo: nhóm số mấy, giờ, đã hiện hay chờ duyệt, bình luận link còn hiện không. **Kho công khai: không ghi tên tài khoản cá nhân của chủ kênh, không dán link bài có lộ tên.**
+- Có người hỏi thì soạn câu trả lời thật thà, báo Claude. Ai hỏi "xài tốt không" thì nói thẳng mình chưa dùng, xem đánh giá ở trang món.
+**CÁC BƯỚC:**
 1. Tìm 10 nhóm Facebook Việt Nam về trang trí phòng trọ, phòng ngủ, góc làm việc, đồ decor. Ghi: tên, số thành viên, số bài hôm nay, **nội quy có cho link tiếp thị không (chép nguyên câu)**, Trang đăng được không hay phải tài khoản cá nhân, bài có chờ duyệt không. Nhóm cấm link thì bỏ.
 2. Chọn 5 nhóm tốt nhất. Tạo 5 link riêng với Sub_id `nhom1` tới `nhom5`.
 3. Hình: `marketing/phoi-hop/goc-chill-hai-mat.jpg`. Chữ bài, mỗi nhóm một câu mở khác nhau: (a) `Góc chill của tui. Xin mọi người đừng hỏi nửa bên phải.` (b) `Ai cũng có một góc chill. Bí quyết là đừng quay rộng ra.` (c) `Dọn phòng 5 phút: dịch máy quay qua trái.` (d) `Phòng bừa cỡ nào thì bật đèn lên cũng thành quán cà phê, miễn là đứng đúng góc.` (e) `Hình 1 gửi người yêu, hình 2 gửi mẹ.` Dưới mỗi bài ghi `Hình hoạt hình mình dựng bằng AI và code.`
 4. Link đặt ở **bình luận đầu** (nhóm nào bắt đặt trong bài thì theo nhóm): `Dây đèn trong hình, loại vàng, có điều khiển, 2m tới 20m (link có hoa hồng cho mình): <link>`
-**Luật:** mỗi nhóm một bài, cách nhau ít nhất 20 phút, không đăng lại, không nhắn riêng, không tài khoản phụ, không giả làm khách, **không tự bấm link cho có số**. Facebook cảnh báo thì dừng hết. Có chữ "chủ kênh đã duyệt đăng nhóm" ở đây mới được đăng.
+**Luật:** mỗi nhóm một bài, cách nhau ít nhất 20 phút, không đăng lại, không nhắn riêng, không tài khoản phụ, không giả làm khách, **không tự bấm link cho có số**. Facebook cảnh báo thì dừng hết. Đã có duyệt của chủ kênh ở trên.
 5. Sau 20:00: đọc báo cáo bấm theo Sub_id lúc 21:00, trừ lượt thử của mình, ghi giờ cập nhật.
 
 ## 13:20 ngày 02/01: MỞ SHOPEE VIDEO (chủ kênh vừa duyệt: "làm shopee video luôn đi")
