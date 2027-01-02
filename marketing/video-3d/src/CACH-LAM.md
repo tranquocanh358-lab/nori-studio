@@ -143,3 +143,10 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Đừng đặt tên hàm `H` trong file cảnh: trùng hàm khối hộp, báo "before initialization".
 - Nháp cả phim trên máy này quá chậm (khoảng 1 khung mỗi giây). Xem khung lẻ ở đây, dựng cả phim trên 5 máy Mac mất khoảng 3 phút.
 - **Phim nối vòng dùng `kenh`:** mỗi kênh bị đổi giữa phim phải có mốc trả về giá trị đầu, trước khi hết phim hơn 1 giây. Quên một kênh (`sq` trong `led-hai.js`) là nhân vật giật ở mối nối. Đừng đoán kênh nào: chép đoạn `lechVong` trong `led-hai.js`, chạy `dung.js --e`, danh sách phải rỗng rồi mới đẩy lên máy dựng. Đổi hình trên màn hình trong cảnh thì phóng to hoặc khép vòng 0,2 tới 0,4 giây, đừng đổi trong một khung.
+
+## Clip khung chat "Nhắn tên nào, màn hình lên tên đó" (02/01), thư mục `clip-chat/`
+Quảng cáo nền LED dựng bằng trang web, không cần máy dựng 3D. 1) `ghep-genz.py` ra ba phim với ba tên đùa (không dùng tên công ty thật). 2) `ffmpeg -t 6.8 -vf scale=1004:564` tách thành `1-001.jpg`... 3) `node clip-chat/dung.js <hình> <ra>` khoảng 2 phút cho 960 khung, `--s` để dựng lại đúng mấy khung vừa sửa. 4) `python3 clip-chat/nhac.py <lap.wav> a.wav`, rồi `am.sh`, ghép 60 hình mỗi giây, `kiem-het.sh`.
+- Đổi tên, đổi câu trả lời: hai mảng `K`, `L` ở đầu `clip.html`. Tên trong khung chat phải **y hệt** tên trên màn LED.
+- Phim 30 hình đặt trong clip 60 hình thì khung lẻ phải trộn hai hình, không thì máy kiểm báo đứng hình.
+- Ô trả lời đổi từ ba chấm sang chữ phải nở bề ngang từ từ, nhảy thẳng là bị báo giật.
+

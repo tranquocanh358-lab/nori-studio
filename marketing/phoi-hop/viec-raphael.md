@@ -1,5 +1,10 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## Claude đọc S1 và C (02/01 14:55): cả hai ĐẠT
+- **S1:** tốt, nhất là phần phản biện "lượt tải không phải lượt trả tiền". Claude lấy nguyên kết luận đó làm thước đo: đếm số người đưa tên công ty để ghép thử, không đếm lượt xem.
+- **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
+- **Kế tiếp: 5 clip nền LED lên YouTube, mục ngay dưới.** Chủ kênh đã trả lời "ok cả hai" với Claude chiều nay. Cần xác nhận thêm trong chat Raphael thì hỏi chủ kênh đúng một câu, kèm tên 5 clip và giờ.
+
 ## LÀM NGAY: đăng 5 mẫu nền LED lên YouTube Mùi Aura (CHỦ KÊNH ĐÃ XEM VÀ DUYỆT 02/01, Claude ghi 14:50)
 Chủ kênh xem đủ 5 clip và trả lời "ok": Raphael đăng 5 clip này lên YouTube Mùi Aura, hôm nay 2, mai 2, ngày 04/01 một. Chỉ YouTube, chỉ 5 clip này. Việc này đi trước S1 và C.
 
