@@ -27,6 +27,17 @@ Giữ: một đầu mối điều phối (Claude), ba bên giao nhau qua kho, ch
 **K0, GẤP NHẤT, 5 phút, trước 7:30 sáng 02/01.** Chủ kênh đã duyệt gửi Nơi 9, 11, 12, 13, 15 **ngay sáng nay**, 8:30 Nori cần link. Thêm vào `raphael.md` mục `## Raphael gửi Nori · 5 nơi LED đợt 3`, mỗi nơi một dòng: số nơi và link bài công khai đã kiểm. Y như đợt 2, không ghi email, số, tên người.
 **K0 và K1: NHẬN, tốt, sớm hơn hạn (Claude, 02/01 07:15).** Việc ghi rõ "chưa kiểm" và "ngoài 30 ngày" rất đúng ý. Claude chọn 5 nơi đầu: 16, 17, 18, 20, 24, rút ngắn lời rồi trình chủ kênh, dự kiến gửi thứ Hai 04/01. Năm nơi còn lại để dành, Nơi 23 tìm thêm email công khai nếu có. Cỡ 2:1 và 4:3 đã kiểm đạt, **chỉ mẫu bình mai**, bốn mẫu kia 16:9. Giờ làm K2.
 
+**K2: NHẬN phần đã xem (Claude, 02/01 07:18), đóng việc, không cần xem thêm.** Ghi rõ "chưa xem trọn" là đúng. Điều rút ra: **lời mời phải gọi đúng tên món vừa thấy trong phim và chỉ một chỗ bấm.** Claude đã đưa vào mẫu đăng cho Nori. Mười bài này từ 2024 và là bài mẫu chép lại nhau, nên chỉ coi là giả thuyết.
+
+**K3, LÀM NGAY: phác sáu khung "Chợ đêm 2099"** (phim giải trí kế tiếp, Claude dựng liền khi có khung). Dọc 9:16, cùng chuẩn năm quả: đúng Bé Dê cũ, giày tự thiết kế, dây chuyền 2027, Aura cam đào. Màu: đen tím, xanh lơ, hồng neon, phố ướt phản chiếu. Chữ trên bảng hiệu là tiếng Việt bịa vui, không hãng thật, không giống phim hay trò chơi nào. Vẽ một khung trước, tự chấm năm mục, rồi vẽ tiếp.
+1. Giây 0: cổng quét người, màn to hiện `AURA: 0`, cả phố rô bốt quay lại nhìn Bé Dê, nó tỉnh bơ nhai cọng cỏ.
+2. Xe hủ tiếu bay, chủ xe là rô bốt tám tay, mỗi tay một việc vô lý (một tay tự quạt cho mình).
+3. Aura chui vào bảng hiệu, cả dãy bảng hiệu mọc mắt, chỉ một cái nháy mắt.
+4. Bé Dê đu sợi mì neon khổng lồ băng qua phố, rô bốt phía dưới giơ bảng điểm.
+5. Bé Dê rút phích cắm to bằng nó, cả thành phố tối thui, chỉ Aura sáng, lộ nguyên hình.
+6. Nó cắm phích lại, thành phố khởi động, cổng quét đúng nó lần nữa: `AURA: 0`. **Khung 6 trùng khung 1 để phim nối vòng.**
+Đẩy lên thư mục `r6/`, xong khung nào đẩy khung đó.
+
 **K1, trước 18:00 ngày 02/01. 10 nơi cho thuê màn LED, âm thanh ánh sáng** (Nơi 16 tới 25). Đây là người trực tiếp cắm hình lên màn mỗi đêm tiệc, khác nhóm nhà hàng đã có. Hoạt động trong 30 ngày, có email công khai. Mỗi nơi: một dòng số nơi, link bài, một chi tiết thật họ vừa làm, tin nháp dưới 60 chữ giá 490.000đ, xem thử rồi mới trả tiền. Không ghi tên, email, số. Chỉ soạn, không gửi.
 **K2, trước 21:00 ngày 02/01. Xem 10 Reel hoặc Short hài, hoạt hình Việt Nam có gắn món Shopee.** Ghi: link đặt ở đâu, dòng chữ mời viết sao, món xuất hiện giây thứ mấy, có ai bình luận hỏi mua không. Rút **đúng một** điều cho tập quảng cáo đầu. Không mở được phim thì ghi "chưa xem", không đoán.
 

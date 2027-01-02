@@ -20,6 +20,7 @@
 8. Ghi kết quả 7 việc này vào đầu báo cáo. **20:10 hôm nay đọc lại lượt bấm theo Sub_id.**
 
 **Mẫu cho mọi phim từ tập 2 (thay cách cũ):** Facebook: dòng 1 câu chọc, **dòng 2 link món và "có hoa hồng"**, dòng 3 thẻ. YouTube: thêm món của phim vào **dòng đầu đường liên kết của kênh** trước khi phim lên, bình luận ghim chỉ đường `bấm tên Mùi Aura`. TikTok vẫn chỉ phim.
+**Lời mời phải gọi đúng tên món người xem vừa thấy trong phim, một chỗ bấm duy nhất.** Ví dụ `Đèn lồng trong phim (có hoa hồng): <link>`. Không viết chung chung kiểu "săn sale ở đây". Không thấy món giống trong phim thì chọn món gần nhất và ghi "gần giống".
 
 ## LÀM TRƯỚC NHẤT sáng 02/01: chấm và lên lịch "Săn aura" tập 2
 - **Phim nét xong:** nhánh `dung-tam/san-aura-2`, file `san-aura-2.mp4` (1080 x 1920, 24 giây, 39 MB). `kiem-het.sh` ĐẠT.
