@@ -10,32 +10,32 @@ def mc_oc(cha,tayp=(1.9,-.9,1.5),tayt=(-1.95,-.5,3.2),mat='nhay',nghieng=0):
     men=hat(chat('men',(1,.60,.02),0,.24,Coat_Weight=1,Coat_Roughness=.05),60,.03);den=chat('matden',(.004,.006,.008),0,.06,Coat_Weight=1,Coat_Roughness=.0);cs=hat(chat('caosu',(.018,.02,.022),0,.55),140,.2);vang=hat(chat('dongthau',(.95,.60,.26),1,.2),40,.08);kem=chat('kemtrang',(.88,.84,.74),0,.35,Coat_Weight=.4);do=chat('cando',(.75,.05,.02),0,.25,Coat_Weight=1)
     sg=chat('mau_mat',(0,0,0),0,.4,Emission_Strength=5);bsdf(sg).inputs['Emission Color'].default_value=(.25,1,.72,1);h2=chat('ma',(0,0,0),0,.4,Emission_Strength=2.2);bsdf(h2).inputs['Emission Color'].default_value=(1,.22,.1,1)
     T=bpy.data.objects.new('than',None);bpy.context.scene.collection.objects.link(T);T.parent=cha;T.location.z=.75;T.rotation_euler=(0,nghieng,0)
-    khoi(T,(0,0,1.25),(2.75,2.0,2.35),men,.52);khoi(T,(0,-.82,1.33),(2.25,.5,1.72),kem,.22);khoi(T,(0,-.9,1.33),(2.02,.5,1.5),den,.2)
-    y=-1.175;L=lambda Q,r,m:day(T,[(x,y,z) for x,z in Q],r,m)
+    khoi(T,(0,0,1.25),(2.6,1.05,2.2),men,.4);khoi(T,(0,-.42,1.3),(2.24,.3,1.72),kem,.14);khoi(T,(0,-.47,1.3),(2.06,.28,1.54),den,.13)
+    y=-.625;L=lambda Q,r,m:day(T,[(x,y,z) for x,z in Q],r,m)
     if mat=='nhay':L([(-.62,1.86),(-.28,1.58),(-.62,1.30)],.085,sg);L([(.28,1.34),(.72,1.34)],.085,sg)        # >_  nháy mắt
     elif mat=='mo':L([(-.45,1.82),(-.45,1.38)],.13,sg);L([(.45,1.82),(.45,1.38)],.13,sg)
     else:L([(-.62,1.84),(-.3,1.6),(-.62,1.36)],.085,sg);L([(.62,1.84),(.3,1.6),(.62,1.36)],.085,sg)             # > <  khoái chí
     L([(.16*q/4*1.6,.98-.13*cos(q/4*pi/2)) for q in range(-4,5)],.055,sg)
     for s in(-1,1):
         for i in range(2):khoi(T,(s*(.86-i*.0),y+.02,1.12-i*.1),(.2-.05*i,.03,.045),h2,.012,doan=2)
-        o=xoay(T,[(0,.1),(.26,.1),(.3,.06),(.3,-.05)],0,0,0,vang,40);o.matrix_basis=Ma.Translation((s*1.4,0,1.3))@Ma.Rotation(s*pi/2,4,'Y')  # ốc hai bên vai
-    khoi(T,(.72,-.86,.24),(.34,.3,.1),do,.04,doan=3)
+        o=xoay(T,[(0,.1),(.26,.1),(.3,.06),(.3,-.05)],0,0,0,vang,40);o.matrix_basis=Ma.Translation((s*1.31,0,1.3))@Ma.Rotation(s*pi/2,4,'Y')  # ốc hai bên vai
+    khoi(T,(.72,-.42,.24),(.34,.3,.1),do,.04,doan=3)
     # con ốc vít trên đầu
     c=bpy.data.objects.new('mu',None);bpy.context.scene.collection.objects.link(c);c.parent=T;c.location=(0,0,2.38);c.rotation_euler=(.2,.0,.3)
-    for i in range(3):xoay(c,[(.3,i*.13),(.42,i*.13+.05),(.3,i*.13+.1)],0,0,0,vang,40)
-    xoay(c,[(.3,0),(.3,.42)],0,0,0,vang,40);xoay(c,[(.3,.36),(.84,.4),(.92,.46),(.94,.56),(.88,.68),(.74,.78),(.5,.85),(.3,.87),(0,.875)],0,0,0,vang,80)
-    for r in(0,pi/2):khoi(c,(0,0,.845),(.74,.15,.09),den,.02,doan=2).rotation_euler=(0,0,r+.5)
+    for i in range(3):xoay(c,[(.17,i*.11),(.25,i*.11+.04),(.17,i*.11+.08)],0,0,0,vang,40)
+    xoay(c,[(.17,-.15),(.17,.42)],0,0,0,vang,40);xoay(c,[(.2,.36),(.60,.38),(.67,.42),(.68,.47),(.63,.54),(.5,.60),(.3,.64),(0,.655)],0,0,0,vang,80)
+    for r in(0,pi/2):khoi(c,(0,0,.63),(.56,.1,.07),den,.02,doan=2).rotation_euler=(0,0,r+.5)
     # tay, chân
     def ong(Q,r,m):
         k=bpy.data.curves.new('ong','CURVE');k.dimensions='3D';k.bevel_depth=r;k.bevel_resolution=6;k.use_fill_caps=True;q=k.splines.new('NURBS');q.points.add(len(Q)-1);q.use_endpoint_u=True;q.order_u=3;q.resolution_u=14
         for a,b in zip(q.points,Q):a.co=(*b,1)
         return them(bpy.data.objects.new('ong',k),cha,m)
     for s,(x,yy,z) in((1,tayp),(-1,tayt)):
-        ong([(s*1.38,0,2.05),(s*1.95,.05,2.0+(z-2)*.25),(x+s*.12,yy*.5,(z+2)/2),(x,yy,z)],.13,cs);khoi(cha,(x,yy,z),(.5,.46,.5),kem,.2)
+        ong([(s*1.38,0,2.05),(s*1.95,.05,2.0+(z-2)*.25),(x+s*.12,yy*.5,(z+2)/2),(x,yy,z)],.085,cs);khoi(cha,(x,yy,z),(.4,.34,.42),kem,.16)
         for q in(-.15,.08):khoi(cha,(x+q,yy-.1,z+.27),(.19,.2,.34),kem,.085,doan=5)
         khoi(cha,(x-s*.29,yy-.1,z+.1),(.3,.19,.19),kem,.085,doan=5)
     for s in(-1,1):
-        ong([(s*.62,0,.95),(s*.64,0,.6),(s*.66,-.02,.3)],.16,cs);khoi(cha,(s*.68,-.14,.22),(.72,1.0,.44),men,.19);khoi(cha,(s*.68,-.14,.06),(.78,1.06,.12),cs,.05,doan=3)
+        ong([(s*.62,0,.95),(s*.64,0,.6),(s*.66,-.02,.3)],.095,cs);khoi(cha,(s*.68,-.14,.19),(.56,.9,.32),men,.14);khoi(cha,(s*.68,-.14,.04),(.6,.94,.08),cs,.05,doan=3)
     # tua vít cầm tay phải
     v=bpy.data.objects.new('tuavit',None);bpy.context.scene.collection.objects.link(v);v.parent=cha;v.location=(tayp[0],tayp[1]-.12,tayp[2]+.1);v.rotation_euler=(.35,.25,0)
     xoay(v,[(0,-.75),(.17,-.72),(.24,-.6),(.19,-.3),(.24,.1),(.2,.32),(.1,.36)],0,0,0,do,32);xoay(v,[(.07,.3),(.07,1.5),(.045,1.62),(0,1.72)],0,0,0,chat('thepvit',(.7,.72,.74),1,.18),20)

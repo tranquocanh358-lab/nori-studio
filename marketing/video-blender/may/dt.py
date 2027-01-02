@@ -99,8 +99,8 @@ def dienthoai(A,seed=3):
     c=lop('lung');tam(c,bo(W-.16,H-.16,R-.08),0,.075,m['kinh_lung'],.03,[tron(.56,*p) for p in LENS]+[tron(.24,*DEN),tron(.095,*MIC)],'kinhlung')
     tam(c,bo(BC[0],BC[1],.85,BC[2],BC[3]),.06,.2,m['kinh_bong'],.05,[tron(.56,*p) for p in LENS]+[tron(.24,*DEN),tron(.1,*MIC)],'buou')
     for x,y in LENS:
-        xoay(c,[(.57,.0),(.57,.34),(.6,.385),(.66,.4),(.75,.4),(.79,.375),(.8,.33),(.8,.17)],x,y,0,m['dongvien'],96,'vongkinh');xoay(c,[(0,.37),(.57,.37),(.575,.35),(.57,.33),(0,.33)],x,y,0,m['kinh_mat'],96,'matkinh');xoay(c,[(.31,.15)]+[(.31*q,.15+.09*(1-q*q)) for q in(.9,.75,.6,.45,.3,.15,0)],x,y,0,m['mat'],72,'con_nguoi');xoay(c,[(.57,.325),(.51,.322),(.505,.29),(.46,.285),(.455,.25),(.40,.245),(.395,.205),(.33,.2),(.325,.16),(.26,.155),(.255,.1)],x,y,0,m['ongkinh'],96,'ong_trong');xoay(c,[(.335,.17)]+[(.335*q,.17+.085*(1-q*q)) for q in(.9,.75,.6,.45,.3,.15,0)],x,y,0,m['trang_phu'],72,'trangphu');xoay(c,[(.50,.291),(.485,.297),(.47,.291)],x,y,0,m['thiec'],72)
-    xoay(c,[(0,.205),(.25,.205),(.26,.19),(.26,.1)],*DEN,0,m['kinh'],48,'kinhden');xoay(c,[(0,.09),(.235,.09)],*DEN,0,m['den_led'],40);xoay(c,[(.095,-.01),(.095,.185),(.105,.2),(.125,.212),(.15,.212),(.165,.2)],*MIC,0,m['dongvien'],56,'lomic');xoay(c,[(0,.1),(.094,.1)],*MIC,0,m['den'],40);xoay(c,[(.0935,.1),(.0935,.18)],*MIC,0,m['den'],48)
+        xoay(c,[(.57,.0),(.57,.325),(.578,.345),(.60,.352),(.632,.35),(.645,.335),(.65,.31),(.65,.17)],x,y,0,m['dongvien'],96,'vongkinh');xoay(c,[(0,.37),(.57,.37),(.575,.35),(.57,.33),(0,.33)],x,y,0,m['kinh_mat'],96,'matkinh');xoay(c,[(.31,.15)]+[(.31*q,.15+.09*(1-q*q)) for q in(.9,.75,.6,.45,.3,.15,0)],x,y,0,m['mat'],72,'con_nguoi');xoay(c,[(.57,.325),(.51,.322),(.505,.29),(.46,.285),(.455,.25),(.40,.245),(.395,.205),(.33,.2),(.325,.16),(.26,.155),(.255,.1)],x,y,0,m['ongkinh'],96,'ong_trong');xoay(c,[(.335,.17)]+[(.335*q,.17+.085*(1-q*q)) for q in(.9,.75,.6,.45,.3,.15,0)],x,y,0,m['trang_phu'],72,'trangphu');xoay(c,[(.50,.291),(.485,.297),(.47,.291)],x,y,0,m['thiec'],72)
+    xoay(c,[(0,.205),(.25,.205),(.26,.19),(.26,.1)],*DEN,0,m['kinh'],48,'kinhden');xoay(c,[(0,.09),(.235,.09)],*DEN,0,m['den_led'],40);xoay(c,[(.095,-.01),(.095,.19),(.1,.2),(.11,.205),(.122,.204),(.128,.196)],*MIC,0,m['dongvien'],56,'lomic');xoay(c,[(0,.1),(.094,.1)],*MIC,0,m['den'],40);xoay(c,[(.0935,.1),(.0935,.18)],*MIC,0,m['den'],48)
     for i in range(-4,5):  # lưới chắn bụi trong lỗ mic
         k=.019*i;e=(.0088-k*k)**.5
         for A_,B_ in(((MIC[0]+k,MIC[1]-e,.128),(MIC[0]+k,MIC[1]+e,.128)),((MIC[0]-e,MIC[1]+k,.131),(MIC[0]+e,MIC[1]+k,.131))):day(c,[A_,B_],.0036,m['thepx'])
@@ -156,7 +156,7 @@ def dienthoai(A,seed=3):
     linhkien(c,None,[],0,40,m,(-1.3,1.0,-6.98,-6.6),[(0,-6.72,1.1,.9),(-.95,-6.9,.4,.3),(.82,-6.9,.4,.3)])
     tam(c,bo(1.5,.34,.06,-.2,-5.42),.1,.125,m['cap'],.004);hop(c,2.35,6.78,0,1.3,.42,.3,m['thepx'],.03,'loatren2',.1);tam(c,bo(.95,.16,.05,2.35,6.78),.3,.306,m['luoi'],.002)
     # 7. khung máy
-    c=lop('khung');tam(c,bo(W,H,R),-.34,.34,m['khung'],.1,[bo(W-.5,H-.5,R-.22)],'khung');tam(c,bo(W-.42,H-.42,R-.2),-.2,-.14,m['thepx'],.01,[bo(3.6,2.6,.5,BC[2],BC[3]),bo(1.6,2.2,.3,2.1,4.9),bo(2.6,.9,.2,0,-6.3)],'nen')
+    c=lop('khung');tam(c,bo(W,H,R),-.34,.34,m['khung'],.1,[bo(W-.24,H-.24,R-.1)],'khung');tam(c,bo(W-.42,H-.42,R-.2),-.2,-.14,m['thepx'],.01,[bo(3.6,2.6,.5,BC[2],BC[3]),bo(1.6,2.2,.3,2.1,4.9),bo(2.6,.9,.2,0,-6.3)],'nen')
     for y,l,s in((3.4,1.0,-1),(2.0,1.0,-1),(4.7,.55,-1),(2.9,1.7,1)):
         o=tam(c,bo(l,.26,.13),-.04,.04,m['khung'],.03);o.rotation_euler=(pi/2,0,pi/2);o.location=(s*(W/2+.0),y,0)
     for x,y,a in((-W/2,6.0,0),(W/2,6.0,0),(-W/2,-6.0,0),(W/2,-6.0,0),(2.2,H/2,1),(-2.2,-H/2,1)):hop(c,x*(1 if a else .9662),y*(.9835 if a else 1),-.3415,.10 if a else .245,.245 if a else .10,.683,m['anten'],.003)
@@ -181,7 +181,9 @@ def dienthoai(A,seed=3):
     # 8. màn hình (nhìn từ lưng), mặt dưới đang sáng
     c=lop('man');o=tam(c,bo(W-.42,H-.42,R-.22),-.094,-.0905,m['man_sang'],.0005,ten='hinh');tam(c,bo(W-.18,H-.18,R-.1),-.09,0,m['oled'],.03,ten='kinhtruoc');tam(c,bo(W-.5,H-.5,R-.25),0,.03,m['graphit'],.006,ten='lungman');tam(c,bo(W-1.3,H-4.6,.3,0,.2),.03,.042,m['graphit'],.004,ten='ladong')
     tam(c,bo(4.2,1.5,.15,0,-5.6),.03,.06,m['cap'],.004);hop(c,-.6,-5.4,.06,1.5,.55,.07,m['chip']);tam(c,bo(1.1,2.0,.1,1.9,-4.4),.045,.07,m['cap'],.004);hop(c,1.9,-3.3,.045,1.2,.4,.09,m['nhua_den']);linhkien(c,None,[],.06,60,m,(-1.9,1.9,-6.25,-4.95),[(-.6,-5.4,1.6,.6)])
-    hop(c,0,6.55,.03,1.7,.3,.14,m['thepx'],.02,'loatren',.1);return L,m
+    hop(c,0,6.55,.03,1.7,.3,.14,m['thepx'],.02,'loatren',.1);
+    for e in L.values():e.scale.z=MONG  # chủ kênh chê dày: ép mỏng mọi lớp
+    return L,m
 def gocbo(P,r,n=8):
     Q=[];k=len(P)
     for i in range(k):
@@ -209,7 +211,9 @@ def linhkien(cha,V,C,z,n,m,khung,tranh=()):  # rải tụ, trở, cuộn dây li
         if any(abs(x-X)<(ww+W_)/2+.02 and abs(y-Y)<(hh+H_)/2+.02 for X,Y,W_,H_ in dat):continue
         dat.append((x,y,ww,hh));o=bpy.data.objects.new('lk',mau(w,h,d,a,'thiec'));o.location=(x,y,z);o.rotation_euler.z=pi/2 if q else 0;them(o,cha);dem+=1
 THU=['man','khung','loa','pin','mach','camera','sac','lung']
+MONG=.56
 Z0={'man':-.34,'khung':0,'loa':-.13,'pin':-.13,'mach':-.13,'camera':-.13,'sac':.27,'lung':.30}   # lúc ráp kín
+Z0={k:v*MONG for k,v in Z0.items()}
 def studio(w=1080,h=1920,mau=96):
     s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=mau;s.cycles.use_adaptive_sampling=True;s.cycles.adaptive_threshold=.03;s.cycles.use_denoising=True;s.cycles.denoiser='OPENIMAGEDENOISE';s.cycles.max_bounces=8;s.cycles.transmission_bounces=6;s.cycles.caustics_reflective=False;s.cycles.caustics_refractive=False;s.cycles.sample_clamp_indirect=6
     s.render.resolution_x=w;s.render.resolution_y=h;s.render.resolution_percentage=100;s.view_settings.view_transform='AgX'

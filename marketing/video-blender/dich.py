@@ -16,7 +16,7 @@ tg=chat('tuong',(.006,.05,.05),0,.8);w=khoi((0,64,ZB-5),(200,2,90),tg)
 def phat(c,k):
     x=chat('phat',(0,0,0),0,.5,Emission_Strength=k);bsdf(x).inputs['Emission Color'].default_value=(*c,1);return x
 if CANH=='tach':
-    Z={'man':0,'khung':1.9,'loa':4.4,'pin':6.0,'mach':7.9,'camera':10.3,'sac':12.3,'lung':15.2}
+    Z={'man':0,'khung':1.9,'loa':4.2,'pin':5.9,'mach':7.8,'camera':10.2,'sac':12.4,'lung':15.2}
     for k,z in Z.items():L[k].location.z=z
     L['lung'].rotation_euler=(radians(-9),0,0);L['lung'].location.y=-.4;goc.rotation_euler=(0,0,radians(151));goc.location=(.1,.3,0)
     mayquay((0,-46,31),(.1,0,5.9),68,48,.6);s.view_settings.exposure=.5
@@ -27,7 +27,7 @@ elif CANH=='trong':  # thu nhỏ: Bé Dê đứng trong máy, tiếng ồn chui 
     L['camera'].location.z=Z0['camera']+.12;L['sac'].location.z=60;L['lung'].location.z=Z0['lung']+2.75;L['lung'].rotation_euler=(radians(5),0,0)
     goc.rotation_euler=(0,0,radians(168));bpy.context.view_layer.update()
     M=L['camera'].matrix_world@Ve((*MIC,.33));H=L['lung'].matrix_world@Ve((*MIC,.1))
-    e=bpy.data.objects.new('mc',None);s.collection.objects.link(e);e.location=M+Ve((1.1,-1.0,.30));e.rotation_euler.z=radians(8);e.scale=(.34,)*3;mc_oc(e,mat='nhay')
+    e=bpy.data.objects.new('mc',None);s.collection.objects.link(e);e.location=M+Ve((1.1,-1.0,.16));e.rotation_euler.z=radians(8);e.scale=(.32,)*3;mc_oc(e,mat='nhay')
     def soi(P,r,mt_,k=0):
         c=bpy.data.curves.new('soi','CURVE');c.dimensions='3D';c.bevel_depth=r;c.bevel_resolution=3;q=c.splines.new('NURBS');q.points.add(len(P)-1);q.use_endpoint_u=True;q.order_u=4;q.resolution_u=4
         for a_,b_ in zip(q.points,P):a_.co=(*b_,1)
