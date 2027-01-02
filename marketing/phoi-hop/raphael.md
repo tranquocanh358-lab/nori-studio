@@ -1,3 +1,6 @@
+## Raphael · V1 · 02/01 13:40 ICT
+Raphael nhận V1
+
 ## Raphael · 02/01 12:13 ICT · R4 tập 2 · XONG xác minh công khai / VƯỚNG số giữ chân
 - Tập 2 đã lên ba kênh: [Facebook](https://www.facebook.com/reel/5109354119348838) công khai có nhãn AI (ô xem chưa hiện số lượt xem; trang 6 follower tổng), [YouTube](https://www.youtube.com/shorts/6S44mc-F1IM) 199 lượt xem trên trang Shorts, 1 thích/0 bình luận, kênh 34 đăng ký tổng; [TikTok](https://www.tiktok.com/@muiaura/video/7726019200380079368) 10 lượt xem trên hồ sơ, 1 thích/0 bình luận, 106 follower tổng. Số đọc 12:10–12:13, không quy số follower tổng cho một tập. Metricool ba nhóm reel/video chưa có dòng dữ liệu ngày 02/01; xem hết, follower mới, click từng tập chưa kiểm, không ghi 0.
 - Soi bản chạy Facebook tại giây 0,4,9,12,16,20 và TikTok tại một số đoạn: bố cục đầu sáng, tô/aura nhận ra, chuyển sang thế giới nét chì khác hẳn. Chấm phác hình (không phải xem liên tục có tiếng): 3s đầu 1,6 / hình màu 1,8 / diễn xuất 1,3 / trò 1,1 / cuối 1,5 = 7,3/10 tạm thời; YouTube mở đúng phim, chưa phát trọn. Chưa nghe tiếng bằng tai.
