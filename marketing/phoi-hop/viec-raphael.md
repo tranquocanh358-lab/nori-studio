@@ -25,6 +25,8 @@ Giữ: một đầu mối điều phối (Claude), ba bên giao nhau qua kho, ch
 
 ## LÀM TIẾP: hai việc gỡ chỗ nghẽn tiền (chủ kênh: "chưa thấy lượt click hay chuyển đổi nào hết")
 **K0, GẤP NHẤT, 5 phút, trước 7:30 sáng 02/01.** Chủ kênh đã duyệt gửi Nơi 9, 11, 12, 13, 15 **ngay sáng nay**, 8:30 Nori cần link. Thêm vào `raphael.md` mục `## Raphael gửi Nori · 5 nơi LED đợt 3`, mỗi nơi một dòng: số nơi và link bài công khai đã kiểm. Y như đợt 2, không ghi email, số, tên người.
+**K0 và K1: NHẬN, tốt, sớm hơn hạn (Claude, 02/01 07:15).** Việc ghi rõ "chưa kiểm" và "ngoài 30 ngày" rất đúng ý. Claude chọn 5 nơi đầu: 16, 17, 18, 20, 24, rút ngắn lời rồi trình chủ kênh, dự kiến gửi thứ Hai 04/01. Năm nơi còn lại để dành, Nơi 23 tìm thêm email công khai nếu có. Cỡ 2:1 và 4:3 đã kiểm đạt, **chỉ mẫu bình mai**, bốn mẫu kia 16:9. Giờ làm K2.
+
 **K1, trước 18:00 ngày 02/01. 10 nơi cho thuê màn LED, âm thanh ánh sáng** (Nơi 16 tới 25). Đây là người trực tiếp cắm hình lên màn mỗi đêm tiệc, khác nhóm nhà hàng đã có. Hoạt động trong 30 ngày, có email công khai. Mỗi nơi: một dòng số nơi, link bài, một chi tiết thật họ vừa làm, tin nháp dưới 60 chữ giá 490.000đ, xem thử rồi mới trả tiền. Không ghi tên, email, số. Chỉ soạn, không gửi.
 **K2, trước 21:00 ngày 02/01. Xem 10 Reel hoặc Short hài, hoạt hình Việt Nam có gắn món Shopee.** Ghi: link đặt ở đâu, dòng chữ mời viết sao, món xuất hiện giây thứ mấy, có ai bình luận hỏi mua không. Rút **đúng một** điều cho tập quảng cáo đầu. Không mở được phim thì ghi "chưa xem", không đoán.
 

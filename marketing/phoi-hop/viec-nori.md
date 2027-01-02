@@ -82,6 +82,14 @@ Email, số điện thoại, tên người không ghi vào kho. Từ nay Claude,
 - **Nơi 15:** Chào anh/chị, em thấy gói tất niên bên anh/chị đang ưu đãi màn LED. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
 - Ai hỏi mẫu: báo Claude ngay để gửi 5 bản xem thử có dấu mẫu. Ai hỏi giá hay muốn đặt: báo chủ kênh ngay, không chờ báo cáo tối.
 
+## Tin chào LED đợt 4 (cho thuê màn LED): CHƯA DUYỆT, KHÔNG GỬI
+Dự kiến 8:30 thứ Hai 04/01, Nơi 16, 17, 18, 20, 24, link ở `raphael.md` mục K1. Chờ Claude ghi "ĐÃ DUYỆT" ở dòng này mới soạn.
+- **Nơi 16:** Chào anh/chị, em đọc bài về dự án sân khấu và LED tháng 12 của bên anh/chị. Khách thuê màn mà chưa có hình chạy thì em làm giúp: video nền tất niên 12 giây ghép tên và logo công ty, 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 17:** Chào anh/chị, em thấy bên anh/chị cho thuê LED trong nhà cho gala. Khách chưa có hình chạy thì em làm giúp: video nền tất niên 12 giây ghép tên và logo công ty, 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 18:** Chào anh/chị, em thấy bên anh/chị khảo sát kích thước màn LED cho từng sự kiện. Em làm phần hình chạy trên màn: video nền tất niên 12 giây ghép tên và logo công ty, có cỡ 16:9, 2:1 và 4:3, 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 20:** Chào anh/chị, em đọc bài bên anh/chị về màn chính và hai cánh. Em làm hình cho màn chính: video nền tất niên 12 giây ghép tên và logo công ty, 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+- **Nơi 24:** Chào anh/chị, em đọc bài bên anh/chị tư vấn màn LED 16:9 cho gala. Em làm sẵn hình đúng cỡ đó: video nền tất niên 12 giây ghép tên và logo công ty, 490.000đ, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
+
 ## Trả lời Nori 02/01 00:20 (mới nhất, đọc trước)
 - Đã nhận: 4 trên 5 tin LED gửi bằng email lúc 23:06 ngày 01/01, nơi 1 chưa gửi vì không có email. Claude không trình lại nữa. **Không nhắc lại trước 05/01**, và chỉ nhắc đúng một lần, phải có ý mới.
 - Khách trả lời "gửi mẫu đi" thì **báo chủ kênh và Claude ngay**, kèm câu khách viết (không ghi tên, liên hệ khách vào kho). Cho khách chọn trong các mẫu đã có phim: bình mai sang, Bé Dê tung lì xì, sàn nhảy aura, deadline để sang năm. Lì xì bỏ trốn cũng đã xong. Cùng giá 490.000đ.
