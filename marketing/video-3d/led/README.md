@@ -43,6 +43,7 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 ## Hàng chờ (chủ kênh duyệt 01/01/2027, 21:15)
 1. Chào thêm nhóm **cho thuê màn LED, âm thanh ánh sáng** bằng chính mẫu tất niên 490.000đ. Tin vẫn gom cho chủ kênh duyệt trước khi gửi.
 2. **Mẫu nền LED đám cưới**, ghép tên cô dâu chú rể, tên giả. Chỉ làm mẫu cho chủ kênh xem, **chưa bán, chưa đặt giá**. Làm sau khi tập 2 và mẫu tất niên xong.
+   **02/01 07:50: có ảnh đích** `src/du-an/led-cuoi.js` (`VAR=led-cuoi PHU=48 node dung-led.js <thư mục> --s 2`), vườn đêm xanh ngọc, cổng trăng hoa hồng, tên giả. Chưa diễn hoạt, chờ chủ kênh xem. Phông Great Vibes (giấy phép mở OFL): chữ A hoa dễ đọc nhầm thành U, tên có chữ A phải soi kỹ hoặc đổi phông. Hoa nhiều cánh phải tăng `shadow.normalBias`, không thì nổi sọc.
 3. Nền tân niên, khai trương: để sát Tết (06/02/2027).
 
 **Bản sang đã xong (01/01/2027, 21:26):** `nen-sang.mp4`, 360 khung. Ghép màn chính và "Vinh danh" mỗi màn khoảng 60 giây, file khoảng 20 MB. Nén phải có `-tune grain` (máy ghép tự thêm), không thì hạt nhiễu rơi rụng làm mối nối nhích. Trượt ở `kiem-led.py` thì so với ảnh gốc chưa nén trước, đừng nới ngưỡng cho đậu.
