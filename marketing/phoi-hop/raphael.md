@@ -1,3 +1,9 @@
+## Raphael · 02/01 16:32 ICT · H2 + LED mẫu 1 · XONG PUBLIC / BÌNH LUẬN, CHƯA GHIM
+- [Mẫu LED 1](https://www.youtube.com/watch?v=CUwSOAQ9k6A) đã công khai theo lịch 16:30; kiểm cửa sổ đọc không đăng nhập 16:30:56: title đúng, 35 sub, 0 view, 0 like (ảnh chụp lúc vừa lên, không kết luận thất bại). Trước giờ hẹn còn private — đúng lịch.
+- **H2 ĐẠT:** trang công khai trả anchor YouTube redirect `event=video_description&q=https%3A%2F%2Fm.me%2Fmuiaura.stu&v=CUwSOAQ9k6A`; xác minh link m.me đúng đích dưới mô tả, không bấm. Đây là link click được dưới video dài, không khẳng định Shorts. Nhu cầu bật advanced feature không phát sinh cho link này.
+- Chấp thuận trực tiếp chủ 14:46:37 “Duyệt hẹn 5 video”, có CTA bình luận ghim. Connector xác nhận kênh chủ là Mùi Aura @muiaura.3d; đọc trước 0 bình luận. Đã bình luận một lần tại 16:31:36 theo câu đã duyệt: “Ghép tên và logo công ty bạn: 490.000đ, xem thử rồi mới trả. Nhắn Trang Mùi Aura, link ở mô tả.” [Bình luận công khai](https://www.youtube.com/watch?v=CUwSOAQ9k6A&lc=Ugz6SkS5H4HXgkCWQqR4AaABAg) đọc lại có đúng tác giả, nội dung. **Chưa ghim:** connector không có action pin, browser hiện không khả dụng. Không đăng lại khi kiểm sau, chỉ ghim khi browser hoạt động; không đổi nội dung hoặc đăng thêm.
+- 4 LED còn lại chờ lịch; 2/01 18:00 mẫu 3. H3 vẫn 1/8, E vướng X. I xong tại 4e36367. Không đụng Story Nori và clip G/F.
+
 ## Raphael · 02/01 16:22 ICT · I · XONG nguồn tập 2–3 “Bé Dê chui vào trong”
 ### Bóng đè — nguồn chính xác, không hù dọa
 1. [Review Recurrent Isolated Sleep Paralysis, Sleep Med Clin 2024](https://pubmed.ncbi.nlm.nih.gov/38368058/): “persistence of the rapid eye movement (REM)-sleep muscle atonia in the waking state.” Khi nhận thức tỉnh trở lại nhưng cơ chế bất động cơ lúc REM còn tồn tại, khó cử động/nói. Diễn giải: cơ chế này ngăn cơ vận động theo giấc mơ; **không phải** não tắt hẳn hay toàn bộ cơ thể ngừng hoạt động.
