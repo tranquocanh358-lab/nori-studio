@@ -90,3 +90,5 @@ Bé Dê làm người dẫn tỉnh bơ, mỗi tập **chui vào trong** một th
 | 2 | Bóng đè: não dậy rồi, người chưa dậy | Raphael tìm (việc I) | | Chờ nguồn |
 | 3 | Máy gắp thú: cái càng nó làm biếng | Raphael tìm (việc I) | | Chờ nguồn |
 | Để dành | Sao Diêm Vương bị đá khỏi nhóm chat; Mặt Trăng đòi chia tay (mỗi năm xa 3,8 cm); Sao Kim xin nghỉ một ngày | | | |
+
+**Bản 2D có lồng tiếng (02/01, chủ kênh gửi clip mẫu rồi bảo làm bản nâng cấp):** tập "Cái lỗ cạnh camera để làm gì?" 43 giây, 6 giọng, nối vòng, mã ở `marketing/video-2d/`. Chờ chủ kênh chấm, chưa đăng. Chỉ học cách kể (câu hỏi ngay đầu, bộ phận máy biết nói, trò đùa lặp lại ở cuối), không dùng nhân vật, lời hay hình của kênh mẫu.

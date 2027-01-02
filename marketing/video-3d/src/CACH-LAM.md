@@ -157,6 +157,7 @@ Mỗi clip sau sửa **hai lỗi nặng nhất** của clip trước và thêm *
 |---|---|---|
 | 1. Nhắn tên nào, màn hình lên tên đó | (1) 2 giây đầu chưa có trò gì; (2) tên trên màn LED nhỏ, máy quay đứng im; (3) ba lượt giống hệt nhau, không có cú lật; (4) Bé Dê chỉ là cái ảnh đại diện; (5) giấy bay che tiêu đề; (6) giá chỉ hiện 2,5 giây cuối | 1, 2, 3, 4, 5 |
 | 2. Tin nhắn nói xạo, màn hình nói thật (`du-an/su-that.js`, `clip-chat/su-that.html`) | (1) từ giây 12 tới 15 sếp nằm một góc, ít chuyện; (2) ba cảnh cùng một phòng, cùng một góc nhìn; (3) tờ lịch bị cắt mất chữ thứ Hai; (4) tiếng mới đo bằng máy, chưa ai nghe | 1, 2 |
+| 3. Mặc áo mẹ mua, tưởng cả lớp nhìn (`du-an/ao-me-mua.js`, `clip-chat/ao-me-mua.html`) | Mới: nắp đầu mở, Bé Dê chui vào. Chờ chủ kênh chấm | |
 
 Cách mới ở clip 2: màn hình là cảnh 3D có diễn, khung đầu đã có đủ trò, câu cuối dẫn lại đúng câu đầu.
 - Ghép 960 khung mất khoảng 2 phút 30 giây ở máy này: chạy nền, đừng đặt giới hạn 2 phút. Bị cắt ngang thì chạy lại, chỉ dựng khung thiếu.
@@ -165,3 +166,16 @@ Cách mới ở clip 2: màn hình là cảnh 3D có diễn, khung đầu đã c
 - Mền đắp hai gò chân đều nhau nhìn thành cái quần: dùng một gò rộng, hai bàn chân lệch nhau ở cuối giường.
 - Đồ có ngày giờ trong cảnh (lịch, đồng hồ) phải hợp chuyện: đi làm trễ thì lịch là thứ Hai, đồng hồ 12 giờ.
 
+## Phim 2D nét đậm có lồng tiếng (`marketing/video-2d/`, từ 02/01, chủ kênh gửi clip mẫu, chờ chấm)
+Không cần máy Mac: 2610 khung 1080x1920 dựng ngay trên máy này khoảng 2 phút, đóng phim 1 phút.
+1. Thu mỗi câu 4 bản bằng VieNeu, cho whisper chép lại, lấy bản giống lời nhất, ghi vào `chon.json`.
+2. `python3 lo-mic-tieng.py <thư mục thu> thoai.wav` sinh `lo-mic/thoai.js` (giờ từng từ, độ mở miệng). Hình, phụ đề, tiếng động đều bám file này, đổi lời thì mọi thứ tự dời theo.
+3. `python3 lo-mic-nhac.py thoai.wav tho.wav`, rồi `am.sh`. Nhạc tự nhường khi có thoại.
+4. Xem tĩnh: `node dung.js lo-mic <ra> --s 1,5,9`. Dựng đủ: `node dung.js lo-mic <ra>`. Đóng: `sh dong.sh <ra> am.wav phim.mp4`.
+- Giọng Quang Sơn bị máy nghe nhầm "biết la" thành "biết lắm": Gà Cồ dùng Thái Sơn. Chọn giọng theo điểm chép lại, không theo cảm tính.
+- Kéo cao giọng trên 3 nửa cung kèm tăng tốc là khó nghe: Chíp để 2,5 và 1,08.
+- Một khung đứng quá 5 giây là chán: cho máy quay lại gần đúng thứ đang được nhắc tên.
+- Hai nhân vật cùng loại trong một khung phải khác màu (mic dưới vàng, mic sau tím).
+- `kiem-het.sh` sẽ báo giật và khung đen ở chỗ cắt cảnh cố ý: soi bằng mắt các giây nó chỉ rồi mới kết luận.
+- Dựng lại một đoạn: nối cứng khung cũ còn đúng sang thư mục mới, máy chỉ vẽ khung thiếu.
+- Lời thoại đọc lên phải kiểm nghĩa bóng: đã bỏ câu "chọc lại cái lỗ đó".

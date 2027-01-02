@@ -108,7 +108,7 @@ class Phim:
         for P,d,m in zip(cat(f),tach(a,CW,CH),s.che(k)):P[:]=np.clip(P+((d.astype(np.int16)*m)>>6),0,255).astype(np.uint8)
         return f
     def chieu(s,f,t,k):s.led.dan(*tach(f,W,H),t,k);return f
-def nen(ra,tp=()):return subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','yuv420p','-s',f'{W}x{H}','-r',str(FPS),'-i','-',*tp,'-c:v','libx264','-preset','veryfast','-threads','1','-crf','21','-g','150','-profile:v','high','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-video_track_timescale','15360',ra],stdin=subprocess.PIPE)
+def nen(ra,tp=()):return subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','yuv420p','-s',f'{W}x{H}','-r',str(FPS),'-i','-',*tp,'-c:v','libx264','-preset','veryfast','-threads','1','-crf',os.environ.get('CRF','21'),'-g','150','-profile:v','high','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-video_track_timescale','15360',ra],stdin=subprocess.PIPE)
 def mucbua(L,i):return sum(1 for x in L[:i] if x[0][:3]=='don')
 def khung(P,L,a,b):
     for i in range(a//4,b//4):
