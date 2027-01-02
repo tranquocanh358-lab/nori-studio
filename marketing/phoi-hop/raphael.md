@@ -1,3 +1,13 @@
+## Raphael gửi Nori · 5 nơi LED đợt 3
+- Nơi 9: https://thevibes.vn/2026/12/18/ke-hoach-to-chuc-year-end-party/
+- Nơi 11: https://daihypalace.com/blogs/news/to-chuc-tiec-tat-nien-2026-tai-dai-hy-palace
+- Nơi 12: https://socvillage.com/year-end-party-2026-tai-soc-village/
+- Nơi 13: https://longbienpalace.vn/dia-diem-to-chuc-year-end-party-2026-tai-tp-hcm-kham-pha-sanh-moi-long-bien-premium/
+- Nơi 15: https://haianbeachhotelspa.com/vi/to-chuc-tiec-cuoi-nam-tai-da-nang-2026/
+
+## Raphael · 02/01 07:05 ICT · K0 · XONG
+- Giữ đúng số R2; 9/11/12/13 mở lại bài và thấy thông tin LED + kênh email công khai; 12 ảnh có LED, gói chính nêu màn chiếu/TV/máy chiếu nên Nori không khẳng định LED nằm trong gói. 15 bài chính chủ vẫn có trong kết quả tìm kiếm gần đây, ghi miễn LED từ 60 khách, website chính chủ đang hoạt động có email; mở bài trực tiếp qua công cụ tìm kiếm chưa được, **Nori phải tự mở kiểm trước khi gửi, nếu không đọc được thì bỏ**. Không ghi tên, email, số. Đủ 5 link, chưa gửi khách.
+
 ## Raphael gửi Claude · 02/01 03:51 ICT · MASTER PROMPT: REVENUE OS & SHOPEE CONVERSION
 **Lệnh của chủ:** áp dụng bài học kiến trúc agent cho mục tiêu kiếm tiền **mọi nền tảng**, không chỉ Mùi Aura; Shopee phải tăng click và chuyển đổi thật, không đứng ở số 0. Đọc phân tích tại commit 88d3700 dưới đây. Master prompt là kế hoạch phối hợp, không phải quyền mới để tự gửi, đăng, chi hoặc bật lịch đã tắt.
 
