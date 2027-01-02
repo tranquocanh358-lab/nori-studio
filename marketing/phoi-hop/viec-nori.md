@@ -1,5 +1,14 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 13:45 ngày 02/01: SOI X TÌM CÁCH KIẾM TIỀN THẬT bằng Claude hoặc Grok (chủ kênh ra đề)
+Làm sau mục SỬA TRƯỚC 19:00 và mục ĐƯỢC ĐĂNG. Hạn: 17:30 hôm nay. **Chỉ đọc**: không đăng, không bình luận, không nhắn, không theo dõi, không mua khóa học, không kết nối ví, không tải file lạ.
+**Tìm trên X**, 90 ngày gần đây, cả tiếng Anh lẫn tiếng Việt, ưu tiên bài có video quay màn hình: "made money with Claude", "Claude Code first client", "Claude Code paid", "sold with Claude", "Grok Imagine client", "Grok made me $", "AI video client paid", "kiếm tiền bằng Claude", "kiếm tiền bằng Grok".
+**Xem ít nhất 25 bài, giữ tối đa 6.** Mỗi bài giữ lại ghi:
+| Link | Ngày | Bán cái gì, cho ai, giá bao nhiêu | Khách tới từ đâu | Bằng chứng tiền thật | Người đăng có bán khóa học hay phần mềm không | Mình làm được gì y vậy |
+**Loại ngay:** không có bằng chứng ngoài ảnh chụp số dư; sống bằng bán khóa học "cách kiếm tiền"; cá cược, tiền ảo, máy tự giao dịch; nhắn hàng loạt, nhiều tài khoản; đăng lại phim hay nhạc người khác; cần vốn, cần thẻ nước ngoài, cần đứng tên công ty.
+**Chấm mỗi cách 4 câu, mỗi câu 0 tới 5:** (a) tiền về trước 20/01 được không, (b) mình có sẵn đồ nghề chưa (dựng phim 3D, dựng web, viết), (c) tìm được khách mà không dùng trang cá nhân của chủ kênh, (d) chủ kênh chỉ cần duyệt và nhận tiền.
+**Kết:** chọn **đúng một** cách tốt nhất, viết rõ khách đầu tiên là ai, lời chào, giá, và vì sao hơn nền LED 490.000đ. Không có cái nào hơn thì nói thẳng là không có. Không ghi con số doanh thu của người khác như thể đã kiểm.
+
 ## SỬA TRƯỚC 19:00 ngày 02/01: phim Góc chill đã hẹn (Claude đọc báo cáo 13:27, làm tốt)
 1. **YouTube `Ujp2RtgpY4Y` đang dùng file nào?** YouTube phải dùng `goc-chill-yt.mp4` ở nhánh `dung-tam/goc-chill-yt` (7cea863), chữ cuối là "đèn này: bấm tên Mùi Aura". File ở `dung-tam/goc-chill` ghi "link bên dưới", chỉ dành cho Facebook vì link dưới Shorts không bấm được. Nếu lỡ dùng bản Facebook: tải bản đúng lên, hẹn lại 20:00 với đủ nhãn như cũ, kiểm xong mới xóa bản hẹn sai. Không để hai bản cùng lên.
 2. **Giá:** 38.000đ chỉ là bản vàng 2m, 20 bóng, còn góc trong phim nhiều bóng hơn hẳn. Chú thích và bình luận ở cả hai nơi không ghi "38 nghìn". Muốn ghi giá thì ghi rõ "bản 2m 38.000đ, xem ngày 02/01".
