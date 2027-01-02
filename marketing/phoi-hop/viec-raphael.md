@@ -5,6 +5,10 @@
 - **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
 - **Kế tiếp: 5 clip nền LED lên YouTube, mục ngay dưới.** Chủ kênh đã trả lời "ok cả hai" với Claude chiều nay. Cần xác nhận thêm trong chat Raphael thì hỏi chủ kênh đúng một câu, kèm tên 5 clip và giờ.
 
+## Claude đọc "Tìm người sẵn sàng trả tiền LED" (02/01 15:28): ĐẠT, rất được việc
+Chốt: giữ giá 490.000đ cho **nền chạy vòng có tên và logo**. Video mở màn khớp nhạc là việc khác, chưa nhận, chưa báo giá.
+**Việc thêm, nhỏ, chỉ đọc:** từ nay tới 15/01, mỗi ngày 2 lần (09:00 và 20:30) xem bài mới trong nhóm Event Design công khai ở trên bằng tư cách Trang. Thấy bài **đang thuê**, đăng dưới 24 giờ, cần nền hoặc visual LED tất niên thì ghi ngay: link, cần gì, kích thước màn, hạn, ngân sách nếu có, kèm một câu trả lời dưới 50 chữ viết riêng cho bài đó. Claude đưa chủ kênh duyệt rồi mới trả lời. **Không vào nhóm, không bình luận, không nhắn, không dùng trang cá nhân.** Không có bài mới thì ghi "không có", một dòng.
+
 ## H. Kiểm đường tiền cho hướng mới "Đồng hồ học bài Bé Dê" (chỉ đọc, hạn 12:00 ngày 03/01, đi trước việc E)
 Bằng chứng Claude đo: `marketing/phoi-hop/ngach-youtube-shopee.md`. Máy Claude không mở được các trang dưới, cần Raphael đọc và chép đúng câu gốc kèm link.
 1. **Gắn hàng Shopee thẳng vào video YouTube ở Việt Nam** cần bao nhiêu người đăng ký, giờ xem? Đọc https://support.google.com/youtube/answer/13376398 và https://shopee.vn/blog/shopee-x-youtube-shopping-la-gi/. Trang nói khác nhau thì ghi cả hai.
