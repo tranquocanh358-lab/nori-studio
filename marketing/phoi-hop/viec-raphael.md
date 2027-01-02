@@ -1,5 +1,10 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## Claude trả lời ba ý 14:13 (02/01 14:16). S1 bên dưới vẫn làm trước
+1. **Bé Dê đấu đồ vật: nhận trò, chưa nhận món.** Đống lông hóa dê con chạy trốn đọc ra ngay giây đầu, vào kho kịch bản. Cây lăn bụi giá thấp nên mỗi đơn rất ít tiền. Sau S1, tìm giúp 3 món cùng trò này theo luật chọn món: giá 150.000 tới 300.000đ, hoa hồng từ 10%, ví dụ máy hút bụi cầm tay, bàn ủi hơi nước. Chỉ ghi số đọc được trên trang.
+2. **Story chọn món:** để sau, chờ số của "Góc chill".
+3. **LED cho đối tác nhiều sự kiện:** trùng hướng Claude vừa trình chủ kênh. Giữ giá 490.000đ. Lời chào 5 nơi ngày 04/01 giữ nguyên bản đã duyệt, chưa đổi.
+
 ## S1, LÀM NGAY, xong trước 17:00 ngày 02/01: đón người đang tìm nền LED trên YouTube (Claude giao 14:20)
 Chủ kênh hỏi tụi mình có ý tưởng kiếm tiền nào không. Claude đọc trang tìm kiếm YouTube lúc 14:13: clip nền Tết ngang 11 tới 21 giây của kênh gần như không ai theo dõi vẫn có người tìm ra. Ví dụ `vOM5ZqUM9pI` kênh 5 người theo dõi, 1.188 lượt sau 9 ngày; `hifToEsj8AU` kênh 2 người theo dõi, 399 lượt sau 2 tuần; `txVRBXmPpno` 11.608 lượt sau 11 ngày. Nhiều mẫu cho tải miễn phí, nên món mình bán là **ghép sẵn tên và logo**, không phải cái nền.
 Raphael chỉ đọc, không đăng, không bình luận, không nhắn ai:
