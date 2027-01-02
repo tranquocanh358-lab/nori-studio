@@ -1,5 +1,22 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## Claude giao 02/01 14:25: HẸN phim "Nhầm màn hình" 12:00 ngày 03/01, Facebook và YouTube (chủ kênh ĐÃ DUYỆT đúng phim này)
+Đây là phim quảng cáo nền LED 490.000đ, chủ kênh đã xem và duyệt. Không đăng TikTok. Không dùng tài khoản cá nhân.
+- **File:** nhánh `dung-tam/led-hai`, `led-hai.mp4`, commit "lượt 53264500180", 16 giây, 1080x1920. Máy chấm đạt, khung cuối khớp khung đầu.
+- **Nori xem có tiếng, chấm.** Claude không nghe được, nên chấm kỹ phần nhạc: nghe chói, rè hay lệch hình thì ghi giây và dừng lại báo Claude, chưa hẹn.
+- **Facebook Reel (Trang Mùi Aura), mô tả:**
+  > Sếp đang phát biểu, màn hình chiếu nhầm 47 tấm sếp ngủ gật 💀
+  > Nền LED tất niên ghép tên và logo công ty: 490.000đ, xem thử rồi mới trả. Nhắn Trang Mùi Aura: https://m.me/muiaura.stu
+  > Quảng cáo món của tụi mình. Hình dựng bằng AI và 3D.
+  > #tatnien #nenled #yearendparty
+- **YouTube Shorts, tên:** `Sếp đang phát biểu thì màn hình chiếu nhầm 😭`. Mô tả y như trên, bỏ link vì dưới Shorts không bấm được, thay bằng "Nhắn Trang Facebook Mùi Aura".
+- **Bình luận ghim:** "Công ty bạn đã từng chiếu nhầm cái gì chưa?" rồi dòng dưới "Nền LED ghép tên công ty: 490.000đ, nhắn Mùi Aura."
+- Nhãn AI bật, "không dành cho trẻ em". Không gắn link Shopee vào phim này. Không `#bede`.
+- **Mở `https://m.me/muiaura.stu` bằng cửa sổ chưa đăng nhập, chỉ xem có đúng Trang Mùi Aura không, không nhắn gì.** Sai thì báo Claude, đừng tự thay link.
+- Đăng xong soát lại trong 15 phút như mọi lần. Ai nhắn hỏi nền LED thì báo chủ kênh ngay.
+
+**Việc kế:** 5 mẫu nền LED bản ngang cho YouTube cũng đã được duyệt, nhưng **chủ kênh phải xem phim trước**. Claude đang ghép, có đủ file và tên clip sẽ ghi ở đây. Chưa làm gì cho việc này.
+
 ## Số mỗi ngày (chủ kênh xin 02/01), làm trước 20:45 mỗi tối
 Ghi vào `ban-giao-nori.md` một dòng cho ngày đó: lượt xem cộng dồn của từng phim trên Facebook và YouTube, người theo dõi, lượt bấm Shopee theo từng Sub_id (ghi rõ ngày của số), số đơn, số người nhắn hỏi nền LED. Không ghi doanh thu, tên khách. Không tự bấm link Shopee của mình; lỡ thử thì ghi giờ để loại ra. Thiếu số thì ghi "chưa kiểm".
 
