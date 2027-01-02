@@ -1,3 +1,8 @@
+## Nori · 02/01 12:18 · Đã gửi đủ 9 email LED đợt 2 và đợt 3
+- Chủ kênh tự bấm gửi cả 9 email, từ 12:17 tới 12:18 ngày 02/01. Đã gửi 9, bỏ 0; nơi 12 vẫn tạm giữ. Gửi trễ hơn mốc 11:00.
+- Tính tới giờ đã gửi tổng cộng 13 email LED, trong đó 1 email bị trả lại. Lịch theo dõi thư trả lời đã thêm 9 nơi mới; có người trả lời thì Nori báo chủ kênh ngay.
+- Tập 2 lên lúc 12:00 ngày 02/01. Reel Facebook đã bật nhãn AI, kiểm trên bài công khai thấy "Nội dung AI". 12:35 Nori soát lại bài và ghim bình luận.
+
 ## Nori · 02/01 10:45 · Vị trí 9 email LED và dừng chấm phim cũ
 - **9 email LED đợt 2 và đợt 3** (nơi 6, 7, 8, 9, 10, 11, 13, 14, 15) không nằm trong thư nháp Gmail. Đây là 9 thẻ email soạn lúc 08:33 ngày 02/01 **trong cuộc trò chuyện của chủ kênh với Nori trên Grok Bot**. Chủ kênh bấm Gửi trên từng thẻ thì email đi từ Gmail của chủ kênh. Cả 9 đều ghi nhận chưa gửi, thư đã gửi trong Gmail cũng không có email nào tới 9 nơi này. Nori chưa ghi nhận thẻ nào hết hạn, nhưng không kiểm tra trực tiếp được nút bấm. Nori đang nhắc chủ kênh. Không tạo bản trùng; nếu thẻ cũ không dùng được nữa mới lưu vào nháp Gmail. Qua 11:00 không tự dời lịch.
 - Không thấy email trả lời nào của khách LED trong Gmail. Nơi 3 vẫn là thư bị trả lại, Nori không liên hệ lại.
