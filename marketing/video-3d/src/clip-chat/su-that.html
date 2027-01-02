@@ -13,7 +13,7 @@ h1{position:absolute;top:196px;width:100%;text-align:center;font-size:96px;line-
 <div id=chat></div><div id=man><canvas id=led width=1032 height=780></canvas></div>
 <script>
 // s là giây trong cảnh 3D (su-that.js): A 0–6, B 6–10, C 10–16. Clip bắt đầu ở s=LECH, lúc tin nói xạo vừa gửi xong, nên khung đầu đã có đủ trò.
-const D=16,LECH=.95,C=[0,6,10],$=i=>document.getElementById(i),I={},cl=x=>Math.min(1,Math.max(0,x)),ra=x=>1-Math.pow(1-cl(x),3),vao=x=>cl(x)**2,bat=(x,f=13,d=8)=>x<=0?0:1-Math.exp(-d*x)*Math.cos(f*x);
+const D=16,LECH=.95,C=[0,6,10],$=i=>document.getElementById(i),I={},cl=x=>Math.min(1,Math.max(0,x)),em=x=>{x=cl(x);return x*x*(3-2*x)},ra=x=>1-Math.pow(1-cl(x),3),vao=x=>cl(x)**2,bat=(x,f=13,d=8)=>x<=0?0:1-Math.exp(-d*x)*Math.cos(f*x);
 // ai: d=Bé Dê (phải), s=sếp (trái). g: bắt đầu gõ, h: gõ xong, x: gửi. Tin sau tới thì tin trước bị đẩy lên rồi chui sau màn hình.
 const TIN=[{ai:'d',c:'Em đang trên đường ạ',g:-.45,h:.45,x:.62},{ai:'s',c:'Sao chưa thấy em?',g:2.45,x:3.3},{ai:'d',c:'Kẹt xe quá sếp ơi',g:4.5,h:5.45,x:5.75},{ai:'d',c:'5 phút nữa em tới',g:8.2,h:8.95,x:9.05},{ai:'s',c:'Lẹ, anh đang họp căng',g:9.3,x:9.85},{ai:'s',c:'zzzzzzzzzzzzz',g:11.2,h:12.9,x:12.95,zz:1},{ai:'s',c:'Em tới đâu rồi?',g:13.7,x:14.5}];
 const CAO=150,DAY=1400,so=n=>String(((n%960)+960)%960).padStart(5,'0');
@@ -26,12 +26,12 @@ window.ve=t=>{const n=Math.round(t*60)+Math.round(LECH*60),s=((n/60)%D+D)%D,c=$(
  if(u<1.2)p=Math.exp(-5*u)*Math.sin(u*16);$('man').style.transform=`scale(${1+.022*p})`;
  // vị trí: mỗi tin mới đẩy các tin trước lên một bậc
  let h='';const W=x=>{c.save();c.font='58px B';const d=c.measureText(x).width-1.2*x.length+89;c.restore();return d};
- TIN.forEach((q,i)=>{for(const v of[s-q.g,s-q.g+D,s-q.g-D]){const tg=q.g,den=TIN.length;if(v<0||v>9)continue;let bac=0;for(let j=1;j<=3;j++){const z=TIN[(i+j)%den],kc=((z.g-q.g)%D+D)%D;bac+=ra((v-kc)/.30)}if(bac>=2.98)continue;const o=1-cl((bac-1.35)/.5),y=DAY-CAO*bac;if(o<=0)continue;
+ TIN.forEach((q,i)=>{for(const v of[s-q.g,s-q.g+D,s-q.g-D]){const tg=q.g,den=TIN.length;if(v<0||v>9)continue;let bac=0;for(let j=1;j<=3;j++){const z=TIN[(i+j)%den],kc=((z.g-q.g)%D+D)%D;bac+=em((v-kc)/.36)}if(bac>=2.98)continue;const o=1-cl((bac-1.35)/.5),y=DAY-CAO*bac;if(o<=0)continue;
   const w=v-(q.x-q.g);
-  if(q.ai=='d'||q.zz){const go=q.h-q.g-.15,N=v-.15>=go?q.c.length:Math.max(1,Math.round((v-.15)/go*q.c.length)),gui=w>=0,z=gui?1+.10*Math.exp(-9*w)*Math.cos(20*w):ra(v/.16);
+  if(q.ai=='d'||q.zz){const go=q.h-q.g-.15,N=v-.15>=go?q.c.length:Math.max(1,Math.round((v-.15)/go*q.c.length)),gui=w>=0,z=gui?1+.10*Math.exp(-9*w)*Math.cos(20*w):em((v-.06)/.22);
    if(q.ai=='d')h+=`<div class="t de" style="top:${y}px;opacity:${o};transform:scale(${z})">${q.c.slice(0,N)}${gui?'':`<i style="opacity:${N<q.c.length||Math.floor(v*4)%2?1:.25}"></i>`}</div>`;
    else h+=`<div class=av style="top:${y-3}px;opacity:${o};transform:scale(${bat(v)})"></div><div class="t se" style="top:${y}px;opacity:${o};transform:scale(${z})">${q.c.slice(0,N)}${gui?'':'<i></i>'}</div>`}
-  else{const noi=w>=0,b=noi?.97+.03*bat(w,16,9):1,y3=[0,1,2].map(j=>`<b style="transform:translateY(${-9*Math.max(0,Math.sin(v*13-j*.9))}px)"></b>`).join(''),rong=noi&&w<.28?`width:${196+(W(q.c)-196)*ra(w/.26)}px;overflow:hidden;`:'';
-   h+=`<div class=av style="top:${y-3}px;opacity:${o};transform:scale(${bat(v)}) rotate(${noi?6*Math.exp(-5*w)*Math.sin(w*22):0}deg)"></div><div class="t se" style="${rong}top:${y}px;opacity:${o};transform:scale(${bat(v)*b})">${noi?q.c:y3}</div>`}
+  else{const vv=v-.06,noi=w>=0,b=noi?.97+.03*bat(w,16,9):1,y3=[0,1,2].map(j=>`<b style="transform:translateY(${-9*Math.max(0,Math.sin(v*13-j*.9))}px)"></b>`).join(''),rong=noi&&w<.28?`width:${196+(W(q.c)-196)*ra(w/.26)}px;overflow:hidden;`:'';
+   h+=`<div class=av style="top:${y-3}px;opacity:${o};transform:scale(${bat(vv)}) rotate(${noi?6*Math.exp(-5*w)*Math.sin(w*22):0}deg)"></div><div class="t se" style="${rong}top:${y}px;opacity:${o};transform:scale(${bat(vv)*b})">${noi?q.c:y3}</div>`}
   break}});$('chat').innerHTML=h};
 </script>

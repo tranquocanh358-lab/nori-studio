@@ -156,9 +156,12 @@ Mỗi clip sau sửa **hai lỗi nặng nhất** của clip trước và thêm *
 | Clip | Lỗi thấy được sau khi xem | Sửa ở clip sau |
 |---|---|---|
 | 1. Nhắn tên nào, màn hình lên tên đó | (1) 2 giây đầu chưa có trò gì; (2) tên trên màn LED nhỏ, máy quay đứng im; (3) ba lượt giống hệt nhau, không có cú lật; (4) Bé Dê chỉ là cái ảnh đại diện; (5) giấy bay che tiêu đề; (6) giá chỉ hiện 2,5 giây cuối | 1, 2, 3, 4, 5 |
-| 2. Tin nhắn nói xạo, màn hình nói thật (`du-an/su-that.js`, `clip-chat/su-that.html`) | ghi sau khi có số 24 và 72 giờ | |
+| 2. Tin nhắn nói xạo, màn hình nói thật (`du-an/su-that.js`, `clip-chat/su-that.html`) | (1) từ giây 12 tới 15 sếp nằm một góc, ít chuyện; (2) ba cảnh cùng một phòng, cùng một góc nhìn; (3) tờ lịch bị cắt mất chữ thứ Hai; (4) tiếng mới đo bằng máy, chưa ai nghe | 1, 2 |
 
 Cách mới ở clip 2: màn hình là cảnh 3D có diễn, khung đầu đã có đủ trò, câu cuối dẫn lại đúng câu đầu.
+- Ghép 960 khung mất khoảng 2 phút 30 giây ở máy này: chạy nền, đừng đặt giới hạn 2 phút. Bị cắt ngang thì chạy lại, chỉ dựng khung thiếu.
+- Tin mới đẩy tin cũ lên phải vào và ra êm (`em`), đẩy giật ngay khung đầu thì máy kiểm báo giật.
+- Tiếng: `python3 nhac-su-that.py su-kien.json a.wav .95`, số cuối là độ lệch giữa cảnh 3D và clip.
 - Mền đắp hai gò chân đều nhau nhìn thành cái quần: dùng một gò rộng, hai bàn chân lệch nhau ở cuối giường.
 - Đồ có ngày giờ trong cảnh (lịch, đồng hồ) phải hợp chuyện: đi làm trễ thì lịch là thứ Hai, đồng hồ 12 giờ.
 

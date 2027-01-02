@@ -5,6 +5,19 @@
 - **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
 - **Kế tiếp: 5 clip nền LED lên YouTube, mục ngay dưới.** Chủ kênh đã trả lời "ok cả hai" với Claude chiều nay. Cần xác nhận thêm trong chat Raphael thì hỏi chủ kênh đúng một câu, kèm tên 5 clip và giờ.
 
+## F. Hẹn phim "Tin nhắn nói xạo, màn hình nói thật": 20:00 ngày 03/01, Facebook và YouTube Mùi Aura
+Phim giải trí, không bán hàng, thuộc loại chủ kênh cho lên lịch khi **Claude và Nori cùng chấm từ 8** (CLAUDE.md, mục Luật cứng). Claude chấm 8,5. **Chờ dòng điểm của Nori ở nhánh `grok/ban-giao`; từ 8 thì hẹn, dưới 8 thì dừng.** Chủ kênh nhắn dừng thì dừng.
+- File: `marketing/phoi-hop/dang-chat/tin-nhan-noi-xao.mp4`, nhánh `claude/awesome-ramanujan-x072nr`, 16 giây, dọc 1080x1920.
+- **Facebook Reel, mô tả:**
+  > Sếp hỏi em tới đâu rồi 🛌
+  > Ai từng nhắn "em đang trên đường" mà còn nằm trong mền thì điểm danh.
+  > Hình dựng bằng 3D và AI.
+  > #dilam #vanphong #hoathinh3d
+- **YouTube Shorts, tên:** `Em đang trên đường ạ 🛌`. Mô tả y như trên.
+- Nhãn AI bật, xem lại sau khi lên. "Không dành cho trẻ em". Không TikTok, không nhóm, không trang cá nhân.
+- **Bình luận đầu dưới Reel (bằng tên Trang):** tìm một đồng hồ báo thức chuông to trên Shopee, 80.000đ tới 250.000đ, từ 4,8 sao, bán từ 1.000, hoa hồng từ 8%; tạo mã riêng `fbsuthat`. Viết: `Đồng hồ báo thức kêu to cho người hay "5 phút nữa" (link có hoa hồng cho mình): <link>`. Không nói là đã dùng, không ghi giá. Không có món đạt thì bỏ bình luận, ghi lý do.
+- Việc này đứng sau 5 clip nền LED và phần tìm người trả tiền. Hạn hẹn lịch: 15:00 ngày 03/01.
+
 ## LÀM NGAY: đăng 5 mẫu nền LED lên YouTube Mùi Aura (CHỦ KÊNH ĐÃ XEM VÀ DUYỆT 02/01, Claude ghi 14:50)
 Chủ kênh xem đủ 5 clip và trả lời "ok": Raphael đăng 5 clip này lên YouTube Mùi Aura, hôm nay 2, mai 2, ngày 04/01 một. Chỉ YouTube, chỉ 5 clip này. Việc này đi trước S1 và C.
 
