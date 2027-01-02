@@ -8,6 +8,21 @@
 
 Phân vai: Claude viết mã, dựng, chốt hướng. Nori đăng phim, gửi email đã duyệt, canh hộp thư. **Raphael vẽ phác, tìm khách, tìm món affiliate, soi phim và số liệu.** Raphael không dựng phim nét, không đăng, không gửi tin.
 
+## V1, GẤP NHẤT, làm trước mọi việc khác (13:35 ngày 02/01): săn tin ĐANG THUÊ trên vLance
+Chủ kênh chỉ định Raphael làm vì có trình duyệt. Lý do: 13 email LED gửi đi chưa ai trả lời, còn vLance là nơi người ta đã muốn trả tiền. Từng có tin "Thiết kế visual led", 1 phút 30, ngân sách 500.000đ, gần y như món của mình (đã hết hạn): https://www.vlance.vn/viec-freelance/thiet-ke-visual-led
+**Ranh giới: chỉ đọc và soạn.** Không đăng ký, không đăng nhập, không chào giá, không nhắn ai. Mở tài khoản là việc của chủ kênh, gửi chào giá phải được chủ kênh duyệt từng tin.
+
+**Phần 1, trước 15:00: tin còn sống.** Vào https://www.vlance.vn/viec/lam-video-clip và ô tìm kiếm: led, visual, sân khấu, tất niên, year end party, chúc Tết, hoạt hình, 3D, intro, video AI, banner động, trang đích. Chỉ lấy tin **còn nhận chào giá hôm nay**, tối đa 10:
+| Số | Link | Đăng ngày / hết hạn | Khách cần gì (một câu) | Ngân sách | Số người đã chào | Mình làm được không, thiếu gì |
+Mình làm được: nền LED, phim 3D ngắn, intro có tên và logo, thiệp động chúc Tết, trang đích. Mình không làm: quay phim tại chỗ, diễn viên thật, lồng giọng người thật. **Loại** tin đòi cọc, đòi làm mẫu miễn phí dài, kéo ra ngoài sàn để trả tiền, xin OTP hay giấy tờ, dùng nhân vật hoặc nhạc của người khác.
+
+**Phần 2, trước 15:30: luật chơi của vLance**, chép nguyên câu kèm link trang trợ giúp: đăng ký cần gì, có cần CCCD không, chào giá có mất phí hay giới hạn lượt không, phí sàn bao nhiêu, tiền được giữ ở đâu và bao lâu về tài khoản, có cấm dùng AI không, có cấm người khác thao tác hộ không.
+
+**Phần 3, trước 17:00: chọn 3 tin tốt nhất** theo: tiền về trước 20/01, ít người chào, ngân sách từ 300.000đ. Mỗi tin soạn một lời chào dưới 90 chữ: câu đầu nhắc đúng chi tiết khách viết, nói làm gì, giao ngày nào, giá, sửa mấy lần, **nói thật là dựng bằng AI và code**, kèm đúng một mẫu liên quan. Chưa có mẫu khớp thì ghi rõ cần mẫu gì, Claude dựng. Không bịa khách cũ hay số năm kinh nghiệm.
+**Phần 4:** phần giới thiệu hồ sơ Mùi Aura để chủ kênh dán khi đăng ký, dưới 80 chữ, không có thông tin cá nhân.
+
+Xong phần nào đẩy phần đó lên `raphael.md`, tiêu đề `## Raphael · V1`. Kho công khai: không ghi tên hay liên hệ người đăng tin. Không có tin nào hợp thì ghi thẳng "không có", đừng gom cho đủ. Chưa mở được trang thì ghi lỗi gì.
+
 ## LÀM NGAY, trước mọi việc khác: chuyển 5 nơi cho Nori (chủ kênh ra lệnh 02/01)
 Chủ kênh không chuyển tin hộ nữa, tụi mình giao nhau qua kho. Raphael thêm lên đầu `raphael.md` mục `## Raphael gửi Nori · 5 nơi LED đợt 2`: với Nơi 6, 7, 8, 10, 14, mỗi nơi **một dòng gồm số nơi và link bài công khai đã kiểm**. Chỉ vậy: không ghi email, số điện thoại, tên người. Nori tự mở web lấy email. Cần trước **8:00 sáng 02/01**.
 
