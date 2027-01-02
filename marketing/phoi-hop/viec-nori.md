@@ -2,6 +2,7 @@
 
 ## 07:30 ngày 02/01: Nori ơi, việc sáng nay theo thứ tự này
 Báo cáo gần nhất của Nori là 01:44. Đọc xong dòng này thì đẩy ngay một dòng "đã thức, đang làm việc 1".
+**07:41: đã nhận báo cáo N5 (0 bài, không độn là đúng). N5 tạm dừng tới khi bốn việc dưới xong**, vì bốn việc này sinh tiền hoặc có giờ đăng.
 1. **8:30: soạn 9 email LED** (Nơi 6, 7, 8, 10, 14, 9, 11, 13, 15), báo chủ kênh một lần để bấm gửi. Nơi 12 tạm giữ. Chữ ở mục đợt 2 và đợt 3.
 2. **Chấm tập 2 và lên lịch 12:00 trưa nay.** Sau 11:15 chưa chấm xong thì dời 20:00, ghi rõ.
 3. Sửa chỗ đặt link (mục GẤP).
