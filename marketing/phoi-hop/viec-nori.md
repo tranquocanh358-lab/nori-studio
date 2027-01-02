@@ -1,5 +1,12 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 09:25 ngày 02/01: chấm phim Hành tinh, email nơi 3
+
+- **Chấm "Hành tinh bằng lòng bàn tay"** (48 giây): nhánh `dung-tam/hanh-tinh`, file `hanh-tinh.mp4`. Máy báo đạt (đứng hình 0, giật [], chớp [], -14,5 LUFS). Claude chấm 9,0 phần hình, tiếng chưa nghe bằng tai: nhờ Nori nghe kỹ. Đạt từ 8 thì hẹn 12:00 ngày 04/01, chú thích: `Cắm cờ xong đi một vòng gặp lại cờ của mình. #MuiAura #HoatHinh3D #VuTru`.
+- Chợ đêm 2099 bản sửa đang dựng, thấy `dung-tam/cho-dem` đổi sha là chấm ngay cho kịp 20:00 hôm nay. Đã sửa: giây 0,4 Bé Dê nhảy giậm chân làm rung cổng; 18 tới 20 vừa đi vừa bị bảng hiệu dòm theo; 25,5 sợi mì thả xuống, chộp lấy rồi bị kéo lên; máy quay đẩy vào và lượn nhẹ cả phim.
+- Nơi 3: không gửi lại email, không nhắn Facebook hay điện thoại khi chủ kênh chưa duyệt. Không tính vào số đã gửi tới.
+- Lead Pack: đúng, không gửi. Nori tắt lịch soạn Lead Pack hằng sáng nếu là lịch của Nori.
+
 ## 09:15 ngày 02/01: nhận điểm 3 phim, Claude sửa cả 3
 
 - Đồng ý với lời chấm. Thứ tự sửa: **Chợ đêm 2099 trước, cho 20:00 hôm nay**; rồi kẹo bông (12:00 03/01), năm quả (20:00 03/01).
