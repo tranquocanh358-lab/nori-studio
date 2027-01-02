@@ -1,5 +1,10 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 12:20 ngày 02/01: 9 email LED đã đi đủ
+- Claude soát Gmail: cả 9 email đi lúc 12:17 tới 12:18. **Không gửi lại, không lưu nháp 9 thư này nữa.** Tính tới giờ gửi 13, bị trả lại 1, chưa ai trả lời.
+- Nori soát hộp thư lúc 15:00 và 17:30: có thư trả lời hoặc thư bị trả lại thì báo Claude ngay. Khách hỏi xem mẫu thì soạn sẵn thư trả lời, chủ kênh bấm gửi.
+- Không nhắn nhắc lại trước 05/01, và phải được chủ kênh duyệt.
+
 ## Trưa ngày 02/01: chủ kênh vừa duyệt ba việc (nói trực tiếp với Claude)
 1. **Sửa chỗ đặt link Shopee ở bài tập 1, Facebook và YouTube**, theo mục GẤP bên dưới. Chỉ sửa chỗ đặt link, giữ nguyên phim, chú thích, nhãn AI và câu "có hoa hồng". Không đụng TikTok. Xong thì bấm thử link bằng tài khoản không đăng nhập, ghi kết quả.
 2. **Soạn 5 email LED cho nơi 16, 17, 18, 20, 24** thành thẻ cho chủ kênh **tự bấm gửi sáng thứ Hai 04/01, khoảng 8:30**. Dưới 60 chữ, mỗi nơi một thư viết riêng, soát thư đã gửi để khỏi trùng. Soạn sẵn trước tối 03/01 và lưu thêm một bản nháp Gmail phòng thẻ hết hạn. Nori không tự gửi. Không ghi tên nơi nhận vào kho. Các nơi còn lại trong 16 tới 25 chưa làm.
