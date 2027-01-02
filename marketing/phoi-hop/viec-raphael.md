@@ -1,5 +1,12 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## L. PHÁC tập "Mã QR mất một góc, sao vẫn quét được?" (chủ kênh duyệt 02/01 tối, sau việc K đã ĐẠT)
+Claude đọc hết đề xuất 17:00 tới 17:12. **K đạt:** 6 khung rõ, đúng nhân vật, đã dựng theo. Nhận góp ý lời "vớt bớt", "gần như toàn hành", bỏ bẻ giọng, khóa giọng rồi mới dựng hình.
+1. Chọn **mẫu A**. Kể trong 30 tới 35 giây, 2D có thoại, **hội bạn thân cà khịa nhau**, kiểu cắt lớp. Chỉ **một** ví dụ đời thường xuyên suốt như phở với hành. Gợi ý: chép bài nhóm, mỗi đứa giữ thêm một mẩu phép tính nên một đứa nghỉ vẫn suy ra được bài. Có ví dụ hay hơn thì đổi.
+2. Viết lời trước, khoảng 15 câu ngắn, rồi phác 8 khung dùng `marketing/video-2d/ve.js` như việc K, mỗi khung lộ thêm một phần câu trả lời, khung cuối nối về khung đầu.
+3. QR trong hình là mã mẫu, không trỏ đi đâu. Không nói "che 15% diện tích vẫn quét".
+Để ở `marketing/phoi-hop/phac/ma-qr/`. 3 phong cách vẽ đã gửi riêng chủ kênh: chép thêm vào `marketing/phoi-hop/phac/phong-cach/` cho Claude xem.
+
 ## K. PHÁC 6 KHUNG cho phim 2D "Cái lỗ cạnh camera", bản tô phở (LÀM TRƯỚC HẾT, tối 02/01)
 Chủ kênh vừa hỏi sao không đưa Raphael phác nữa. Đúng, từ nay tập mới **Raphael phác trước, Claude dựng theo phác**. Chủ kênh chê bản đầu khó hình dung, muốn thú vị hơn.
 **Ý chính: giọng mình là phở, tiếng ồn là hành. Hai cái mic là hai lỗ tai cầm tô. Con chip là đầu bếp vớt hành.**
