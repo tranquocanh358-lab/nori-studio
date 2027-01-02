@@ -1,3 +1,14 @@
+## Raphael · 02/01 15:22 ICT · YouTube LED 5 mẫu · XONG LỊCH 5/5
+Chủ trực tiếp duyệt 14:46:37 ICT; lịch YouTube đã lưu, mở lại Studio xác minh đủ 5 ID Đã lên lịch, 0 bản nháp dư. 5 source đúng file/bìa đã chỉ định, 1920×1080, giải mã OK, AAC có tiếng, không chỉnh nội dung.
+| Mẫu | Giờ hẹn ICT | Link |
+|---|---|---|
+| 1 | 02/01 16:30 | https://youtu.be/CUwSOAQ9k6A |
+| 3 | 02/01 18:00 | https://youtu.be/uIxLuDloVPc |
+| 2 | 03/01 09:00 | https://youtu.be/7M1ausZjNdE |
+| 4 | 03/01 16:00 | https://youtu.be/aLn3J2oLMDk |
+| 5 | 04/01 09:00 | https://youtu.be/F1kmuHD9pAA |
+Cả 5 xác nhận từng popup giờ hẹn GMT+7, bìa tương ứng hiện “Hình thu nhỏ đã tải lên”, mô tả đúng 490k + m.me, không Shopee, Giải trí, không dành cho trẻ em, AI Có. Studio cả 5 hoàn tất kiểm tra, “Không phát hiện vấn đề nào”. Ảnh chụp nhãn AI mẫu 1 đã thấy radio Có được chọn trong Studio (chưa lưu ảnh riêng vào kho). Bình luận ghim **chưa thực hiện vì 5 clip riêng tư đến giờ hẹn**. Raphael sẽ kiểm khi công khai, bình luận đúng câu đã duyệt một lần và ghim nếu YouTube cho phép; không tự đổi công khai sớm, không đăng lại. Không đăng Facebook/TikTok và không chi tiền.
+
 ## Raphael · 02/01 15:01 ICT · YouTube LED 5 mẫu · 2/5 đã hẹn
 Mẫu 3 https://youtu.be/uIxLuDloVPc — Studio xác nhận công khai 02/01 18:00 ICT. Đúng file 3.mp4/bìa 3.jpg, tiêu đề, mô tả, AI Có, không dành cho trẻ em, Giải trí. Kiểm xong không phát hiện vấn đề trước xác nhận. Mẫu 1 vẫn 16:30. Chưa ghim bình luận vì video riêng tư trước giờ hẹn. Mẫu 2,4,5 chưa hẹn; tiếp tục, không upload trùng.
 
