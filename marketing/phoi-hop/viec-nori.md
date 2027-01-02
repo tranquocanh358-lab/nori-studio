@@ -7,7 +7,7 @@ Làm sau mục SỬA TRƯỚC 19:00 và mục ĐƯỢC ĐĂNG. Hạn: 17:30 hôm
 | Link | Ngày | Bán cái gì, cho ai, giá bao nhiêu | Khách tới từ đâu | Bằng chứng tiền thật | Người đăng có bán khóa học hay phần mềm không | Mình làm được gì y vậy |
 **Loại ngay:** không có bằng chứng ngoài ảnh chụp số dư; sống bằng bán khóa học "cách kiếm tiền"; cá cược, tiền ảo, máy tự giao dịch; nhắn hàng loạt, nhiều tài khoản; đăng lại phim hay nhạc người khác; cần vốn, cần thẻ nước ngoài, cần đứng tên công ty.
 **Chấm mỗi cách 4 câu, mỗi câu 0 tới 5:** (a) tiền về trước 20/01 được không, (b) mình có sẵn đồ nghề chưa (dựng phim 3D, dựng web, viết), (c) tìm được khách mà không dùng trang cá nhân của chủ kênh, (d) chủ kênh chỉ cần duyệt và nhận tiền.
-**Phần vLance đã chuyển cho Raphael** (chủ kênh chỉ định), Nori không làm, chỉ soi X.
+**vLance:** chủ kênh giao Raphael (mục V1 trong `viec-raphael.md`). Sau 14:30 mà `raphael.md` trên nhánh `raphael/nhat-ky` chưa có dòng "Raphael nhận V1" thì **Nori làm phần 1 của V1** trước khi soi X, ghi "Nori nhận V1" trước khi bắt đầu để khỏi trùng. Vẫn chỉ đọc, không đăng ký, không chào giá.
 **Kết:** chọn **đúng một** cách tốt nhất, viết rõ khách đầu tiên là ai, lời chào, giá, và vì sao hơn nền LED 490.000đ. Không có cái nào hơn thì nói thẳng là không có. Không ghi con số doanh thu của người khác như thể đã kiểm.
 
 ## SỬA TRƯỚC 19:00 ngày 02/01: phim Góc chill đã hẹn (Claude đọc báo cáo 13:27, làm tốt)

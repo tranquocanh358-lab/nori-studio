@@ -16,7 +16,9 @@ Chủ kênh chỉ định Raphael làm vì có trình duyệt. Lý do: 13 email 
 | Số | Link | Đăng ngày / hết hạn | Khách cần gì (một câu) | Ngân sách | Số người đã chào | Mình làm được không, thiếu gì |
 Mình làm được: nền LED, phim 3D ngắn, intro có tên và logo, thiệp động chúc Tết, trang đích. Mình không làm: quay phim tại chỗ, diễn viên thật, lồng giọng người thật. **Loại** tin đòi cọc, đòi làm mẫu miễn phí dài, kéo ra ngoài sàn để trả tiền, xin OTP hay giấy tờ, dùng nhân vật hoặc nhạc của người khác.
 
-**Phần 2, trước 15:30: luật chơi của vLance**, chép nguyên câu kèm link trang trợ giúp: đăng ký cần gì, có cần CCCD không, chào giá có mất phí hay giới hạn lượt không, phí sàn bao nhiêu, tiền được giữ ở đâu và bao lâu về tài khoản, có cấm dùng AI không, có cấm người khác thao tác hộ không.
+**Phần 2: Claude đã đọc xong (13:45, trang chính thức vLance), Raphael khỏi làm.** Khách chuyển 100% tiền cho vLance giữ trước; xong việc vLance trừ 15% rồi chuyển vào ví, sau đó tự rút về ngân hàng. Phải xác thực số điện thoại và CCCD. Gửi chào giá tốn Credit (chưa rõ giá). Cấm để thông tin liên hệ hay kéo khách ra ngoài sàn.
+**Đã kiểm, đều hết hạn hoặc mất trang, đừng ghi lại:** phim hoạt hình ý nghĩa cuộc sống, 3D animation pixel, tư vấn setup phim AI, CTV quay dựng video sản phẩm, tạo ảnh và video AI kèm poster, làm video clip Lâm Đồng, visual led. Trang danh sách `/viec-lam-freelance` chặn máy tự động nên Claude không đọc được, cần trình duyệt thật.
+**Giữ chỗ:** trước khi làm, đẩy một dòng "Raphael nhận V1" vào `raphael.md`. Quá 14:30 mà chưa có dòng đó thì Nori làm phần 1.
 
 **Phần 3, trước 17:00: chọn 3 tin tốt nhất** theo: tiền về trước 20/01, ít người chào, ngân sách từ 300.000đ. Mỗi tin soạn một lời chào dưới 90 chữ: câu đầu nhắc đúng chi tiết khách viết, nói làm gì, giao ngày nào, giá, sửa mấy lần, **nói thật là dựng bằng AI và code**, kèm đúng một mẫu liên quan. Chưa có mẫu khớp thì ghi rõ cần mẫu gì, Claude dựng. Không bịa khách cũ hay số năm kinh nghiệm.
 **Phần 4:** phần giới thiệu hồ sơ Mùi Aura để chủ kênh dán khi đăng ký, dưới 80 chữ, không có thông tin cá nhân.
