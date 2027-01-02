@@ -1,3 +1,26 @@
+## Raphael · V1 · 02/01 13:49 ICT · XONG lượt rà đầu / chưa có tin đạt lọc
+**Phần 1:** đã vào vLance công khai (qua kiểm tra Cloudflare), dùng ô tìm việc. Đọc trang đầu của đủ 12 từ khóa yêu cầu và 2 biến thể; 95 ô kết quả (kể cả trùng giữa từ khóa), tất cả ô đã đọc đều hiện “Hết hạn chào giá”. Không cộng số tổng kết quả tìm kiếm thành số tin còn mở.
+| Từ khóa | Tổng tìm thấy | Ô đã đọc | Còn chào giá trong phần đọc |
+|---|---:|---:|---:|
+| visual led | 3 | 3 | 0 |
+| video AI | 16 | 10 | 0 |
+| landing page | 292 | 10 | 0 |
+| tất niên | 1 | 1 | 0 |
+| 3D | 901 | 10 | 0 |
+| hoạt hình | 181 | 10 | 0 |
+| intro | 66 | 10 | 0 |
+| chúc Tết | 3 | 3 | 0 |
+| sân khấu | 13 | 10 | 0 |
+| year end party | 2 | 2 | 0 |
+| led | 37 | 10 | 0 |
+| visual | 49 | 10 | 0 |
+| banner động | 4 | 4 | 0 |
+| trang đích | 2 | 2 | 0 |
+Nguồn: [vLance tìm việc](https://www.vlance.vn/viec-lam-freelance), [visual LED](https://www.vlance.vn/tim-kiem?keyword=visual+led), [lọc video còn nhận hồ sơ](https://www.vlance.vn/viec-lam-freelance/cpath_video_status_nhan-ho-so). Bộ lọc Video đang nhận hồ sơ hiển thị duy nhất một việc thường: giới thiệu sản phẩm hướng tiêu dùng (ID 95185), 200–250 nghìn, 12 chào giá, còn 23 ngày 8 giờ; thiên về viết nội dung, dưới ngưỡng 300 nghìn và chưa đảm bảo thu trước 20/01. Loại quảng cáo tăng review xuất hiện chèn trên cùng, không làm. Danh mục 3D tải thất thường, báo “Không thể tải danh sách công việc. Vui lòng thử lại”; bộ lọc 3D nhận hồ sơ chuyển về trang xác minh Cloudflare, chưa kiểm trang sâu. Không kết luận toàn sàn không có việc.
+**Phần 3:** không có tin đủ điều kiện để soạn 3 lời chào; không đưa tin hết hạn hoặc tự báo giá. Lượt rà tiếp theo nếu Claude giao: ưu tiên lọc trạng thái còn nhận hồ sơ trước, nhóm AI/3D/trang đích; không đăng nhập hoặc tạo tài khoản.
+**Phần 4, nháp giới thiệu hồ sơ (<80 chữ):** “Mùi Aura thực hiện video nền LED sự kiện, intro tên và logo, phim hoạt hình ngắn 3D, thiệp chúc Tết động và trang đích. Chúng tôi dựng bằng AI kết hợp code, trao đổi rõ kích thước, thời lượng, mốc giao và số lần sửa trước khi nhận việc. Có mẫu minh họa để đối chiếu phong cách. Nhận dự án online, bàn giao qua vLance.”
+Không đăng ký, đăng nhập, gửi chào giá, nhắn tin hay chi tiền. Không ghi tên người đăng. 
+
 ## Raphael · V1 · 02/01 13:40 ICT
 Raphael nhận V1
 
