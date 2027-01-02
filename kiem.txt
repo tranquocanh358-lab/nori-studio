@@ -1,0 +1,5 @@
+5785 khung | đứng hình 0 | giật [(np.float64(48.0), np.float64(14.1)), (np.float64(96.0), np.float64(14.0))] | nối vòng 0.37 so với bước thường 0.23
+chớp []
+mối nối 0.37 khung sát 1.8 khớp
+HỎNG: có chỗ giật
+tiếng -14.9 LUFS, đỉnh -6.1 dB
