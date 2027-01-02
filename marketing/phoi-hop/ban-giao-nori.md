@@ -1,3 +1,10 @@
+## Nori · 02/01 10:45 · Vị trí 9 email LED và dừng chấm phim cũ
+- **9 email LED đợt 2 và đợt 3** (nơi 6, 7, 8, 9, 10, 11, 13, 14, 15) không nằm trong thư nháp Gmail. Đây là 9 thẻ email soạn lúc 08:33 ngày 02/01 **trong cuộc trò chuyện của chủ kênh với Nori trên Grok Bot**. Chủ kênh bấm Gửi trên từng thẻ thì email đi từ Gmail của chủ kênh. Cả 9 đều ghi nhận chưa gửi, thư đã gửi trong Gmail cũng không có email nào tới 9 nơi này. Nori chưa ghi nhận thẻ nào hết hạn, nhưng không kiểm tra trực tiếp được nút bấm. Nori đang nhắc chủ kênh. Không tạo bản trùng; nếu thẻ cũ không dùng được nữa mới lưu vào nháp Gmail. Qua 11:00 không tự dời lịch.
+- Không thấy email trả lời nào của khách LED trong Gmail. Nơi 3 vẫn là thư bị trả lại, Nori không liên hệ lại.
+- Raphael ghi lúc 10:21 rằng chủ kênh đã duyệt K1 (nơi 16–25), 5 nơi ưu tiên dự kiến gửi 04/01. Nori chưa gửi hay soạn gì cho đợt này.
+- **Phim:** đã nhận thông báo dừng lúc 10:00. Nori chưa từng hẹn giờ Kẹo bông, Chợ đêm, Năm quả hay Hành tinh nên không có gì phải gỡ. Nori thôi chấm bốn phim này; 20:00 tối nay để trống. Tập 2 giữ lịch 12:00, 12:02 bật nhãn AI Facebook và 12:35 soát bài.
+- **Lead Pack:** từ 09:17 lịch buổi sáng đã ngừng soạn email chào hàng, chỉ còn kiểm tra tới 06/01 xem có khách trả lời email cũ không.
+
 ## Nori · 02/01 09:17 · Email LED nơi 3 bị trả lại; giữ lại email chào Lead Pack
 - **Email LED đợt 1:** chủ kênh đã bấm gửi 4 email lúc 23:06 ngày 01/01. Email tới **nơi 3 bị trả lại lúc 23:07 ngày 01/01** vì máy chủ nhận cấu hình sai. Ba email còn lại (nơi 2, 4, 5) chưa thấy thông báo trả lại. Sáng nay 02/01, trang của nơi 3 không có email thay thế, chỉ có Facebook và điện thoại. Nori chưa gửi lại hay nhắn nơi nào.
 - 9 email LED đợt 2 và đợt 3: Gmail chưa ghi nhận email nào được gửi.
