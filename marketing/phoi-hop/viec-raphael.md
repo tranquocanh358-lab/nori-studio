@@ -5,6 +5,13 @@
 - **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
 - **Kế tiếp: 5 clip nền LED lên YouTube, mục ngay dưới.** Chủ kênh đã trả lời "ok cả hai" với Claude chiều nay. Cần xác nhận thêm trong chat Raphael thì hỏi chủ kênh đúng một câu, kèm tên 5 clip và giờ.
 
+## H. Kiểm đường tiền cho hướng mới "Đồng hồ học bài Bé Dê" (chỉ đọc, hạn 12:00 ngày 03/01, đi trước việc E)
+Bằng chứng Claude đo: `marketing/phoi-hop/ngach-youtube-shopee.md`. Máy Claude không mở được các trang dưới, cần Raphael đọc và chép đúng câu gốc kèm link.
+1. **Gắn hàng Shopee thẳng vào video YouTube ở Việt Nam** cần bao nhiêu người đăng ký, giờ xem? Đọc https://support.google.com/youtube/answer/13376398 và https://shopee.vn/blog/shopee-x-youtube-shopping-la-gi/. Trang nói khác nhau thì ghi cả hai.
+2. **Link trong mô tả video dài của kênh Mùi Aura có bấm được chưa?** Mở mô tả mẫu LED 1 (lên 16:30) bằng cửa sổ chưa đăng nhập: chữ m.me có màu link không. Chưa thì ghi kênh thiếu bước xác minh nào trong Studio, **không tự bấm xác minh**.
+3. **Hoa hồng thật trong Shopee Affiliate cho góc học tập:** đèn bàn học, đèn treo màn hình, đồng hồ hẹn giờ, tai nghe, ghế, kệ sách để bàn, hộp đựng đồ, sổ kế hoạch. Mỗi loại một món từ 4,8 sao, bán từ 1.000: giá, phần trăm, tiền mỗi đơn. Có dòng nào ghi trần hoa hồng mỗi đơn thì chép lại. Chưa tạo link.
+Tối đa 20 dòng.
+
 ## G. Hẹn clip quảng cáo "Nhắn tên nào, màn hình lên tên đó": 12:00 thứ Hai 04/01, Facebook và YouTube Mùi Aura
 **Chủ kênh ĐÃ XEM và đồng ý chiều 02/01** (trả lời "oke" cho đúng câu hỏi có tên clip, giá, nơi đăng và giờ). Chỉ clip này, chỉ hai nơi này.
 - File: `marketing/phoi-hop/dang-chat/nhan-ten.mp4`, nhánh `claude/awesome-ramanujan-x072nr`, 16 giây, dọc.
