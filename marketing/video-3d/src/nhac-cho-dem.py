@@ -82,7 +82,7 @@ for i, (t, m) in enumerate(((.95, 86), (1.45, 84), (1.95, 81), (2.45, 79), (3.2,
 add(nl((0, miu(88, .18)), (.2, miu(88, .18)), (.42, miu(91, .34))), m5 + 4.5, .55, .15)
 for i in range(4): add(tic(i % 2), m5 + 5.55 + .27 * i, .35, .1 + .1 * i)
 add(tron(phich(1), on(.35, 12, 1500, 9000), choe(.6) * .4), m5 + 7.12, 1.0, .25); add(slide(40, 420, .9, .6, (1, .5, .3)) * np.minimum(1, (.9 - tt(.9)) / .1), m5 + 7.15, .55)
-for i in range(6): add(rung_(.07, 120), m5 + 7.2 + .13 * i, .3, .3 * (-1) ** i)
+for i in range(3): add(tron(rung_(.12, 120), bip(660 * (1, 1.26, 1.5)[i])), m5 + 7.2 + .46 * i, .45, .3 * (-1) ** i)
 im *= 1 - np.clip((tt_ - TAT[0]) / .04, 0, 1) * np.clip((TAT[1] - tt_) / .04, 0, 1)
 # nhạc chậm dần như tắt máy, rồi bật lại
 def lui(x, a, d): i0 = int(a * R); n = int(d * R); u = np.arange(n) / R; s = a + u - u * u / (2 * d); k = np.clip((s * R).astype(int), 0, N - 1); return x[k] * (1 - u / d)[:, None] ** .5
