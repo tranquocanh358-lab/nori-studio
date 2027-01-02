@@ -134,3 +134,11 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - Đèn dây sáng quá là cháy trắng cả phông: để đèn điểm cách tường ít nhất 3 đơn vị, ánh hắt lên vải vẽ sẵn bằng vân (`emissiveMap`, `channel=1`), đừng tăng cường độ đèn.
 - Áo quần phủ lên gò: đi từng bước theo mặt dốc, đừng chiếu thẳng xuống, không thì chữ và sọc bị kéo giãn.
 - Màn hình điện thoại trong cảnh: dựng trước góc máy của điện thoại (`seek(1)`), lưu `anh/goc-chill.jpg`, rồi mới dựng cảnh chính. Chữ trên màn hình đặt ở nền trống, không đè lên áo nhân vật.
+
+## Rút ra từ "Góc chill giả trân" (02/01)
+- Nước trong ly: tô đầy thành ly rồi cắt theo một mặt phẳng ngang của thế giới (`mNuoc`, `mucNuoc` trong `goc-chill.js`), nghiêng ly thì nước vẫn phẳng. Đừng làm khối nước cứng.
+- Màn hình điện thoại chiếu trực tiếp cảnh: vẽ vào `RenderTarget` một lần mỗi khung, hạ màu vật liệu còn khoảng 0,65 cho khỏi cháy.
+- Đoạn nhân vật tỉnh bơ không nhúc nhích quá 1 giây phải có một vật nhỏ chuyển động (con ruồi), không thì nhìn như phim đứng.
+- `kiem.py` báo "đứng hình 1" đúng đỉnh cú chớp mắt trong cảnh tối là báo nhầm; tìm đúng khung rồi mới kết luận.
+- Đừng đặt tên hàm `H` trong file cảnh: trùng hàm khối hộp, báo "before initialization".
+- Nháp cả phim trên máy này quá chậm (khoảng 1 khung mỗi giây). Xem khung lẻ ở đây, dựng cả phim trên 5 máy Mac mất khoảng 3 phút.

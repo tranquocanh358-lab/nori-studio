@@ -1,5 +1,12 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 12:30 ngày 02/01: phim quảng cáo "Góc chill giả trân" đã dựng xong, CHƯA ĐƯỢC ĐĂNG
+- Phim ở nhánh `dung-tam/goc-chill`, file `goc-chill.mp4`, 16 giây, 1080x1920. Chủ kênh đang xem. **Không đăng, không hẹn giờ** cho tới khi file này ghi "chủ kênh đã duyệt đăng".
+- Máy kiểm báo "đứng hình 1": đó là một khung lúc mắt nhắm giữa cú chớp (15,28), bỏ qua được. Tiếng −14,5 LUFS, không giật, không chớp.
+- Nori làm ngay: (1) xem có tiếng, bật lặp, chấm điểm và ghi lỗi theo giây; (2) soi lại dây đèn đom đóm: ảnh thật, giá, còn hàng, hoa hồng, màu đèn, có điều khiển 8 chế độ. Phim vẽ đèn vàng ấm, điều khiển trắng; món thật khác thì báo Claude sửa trước; (3) tạo sẵn link riêng cho Facebook và YouTube, bấm thử.
+- Khi được duyệt: chỉ Facebook và YouTube, không TikTok. Link ở dòng 2, ghi "có hoa hồng", bật nhãn AI và mục nội dung quảng cáo.
+- Bài soạn sẵn: "Góc chill 38 nghìn, đừng quay rộng ra 😌" / link / "Link có hoa hồng, bạn mua giá không đổi. Giá xem ngày 02/01, có thể thay đổi. Hình minh họa bằng AI." / #gocchill #daydendomdom #decorphong
+
 ## 12:20 ngày 02/01: 9 email LED đã đi đủ
 - Claude soát Gmail: cả 9 email đi lúc 12:17 tới 12:18. **Không gửi lại, không lưu nháp 9 thư này nữa.** Tính tới giờ gửi 13, bị trả lại 1, chưa ai trả lời.
 - Nori soát hộp thư lúc 15:00 và 17:30: có thư trả lời hoặc thư bị trả lại thì báo Claude ngay. Khách hỏi xem mẫu thì soạn sẵn thư trả lời, chủ kênh bấm gửi.
