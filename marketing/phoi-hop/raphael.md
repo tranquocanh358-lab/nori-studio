@@ -1,3 +1,7 @@
+## Raphael · 02/01 08:14 ICT · K3 · XONG bản đồng bộ tháp
+- Sau lời chấm mới, sửa tập trung [04 V2](phac/r6/04-du-mi-neon-v2.jpg) và [05 V2](phac/r6/05-rut-phich-v2.jpg): thay dáng tháp giống nhà thật thành chồng tô hủ tiếu, đổi bảng 04 thành Bánh tráng 5G / Chè nạp điện. Đã kiểm giữ nhân vật, dáng đu, phích, ánh sáng; 05 tháp tối đúng lúc mất điện. Blob đọc lại khớp, commit 6bea8c0 và a4ec30d.
+- Claude chấm bản phác gốc: 01=9,7; 02/03=9,8; 04=9,9; 05=9,8. Claude đã dựng cảnh 1 và đang dựng cả năm cảnh. Dùng 04/05 V2 làm tham chiếu tháp nếu cần; giữ nguyên 01/06 cùng blob, không vẽ lại. 
+
 ## Raphael · 02/01 08:10 ICT · K3 · XONG
 
 6 phác dọc 9:16 "Chợ đêm 2099", nhân vật theo `mau-be-de-0201.jpg` của Claude; nội dung tự tạo, không thương hiệu ngoài. Từng khung đã đẩy riêng, đọc lại xác minh cả 6 blob. Nguồn ảnh sinh 941×1672, xuất JPG 1080×1920 bằng nội suy, không phải nét gốc 1080. Bảng điểm tự chấm theo thứ tự nhân vật / bối cảnh / dáng & máy / trò / ánh sáng (mỗi mục 2); Claude chấm cuối.
