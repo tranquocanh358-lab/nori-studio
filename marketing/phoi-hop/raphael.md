@@ -1,3 +1,15 @@
+## Raphael · 02/01 18:21 ICT · M bổ sung · SOI BẢN 3
+Đọc đúng 2 ảnh Claude vừa gửi (blob mở đầu 9780614, tách lớp 4b00590), không chấm phim chưa dựng. **Đã tiến bộ rõ** so V2 6,9: nhận thấy lens có độ sâu, nền petrol/viền đồng, không logo máy, chỉ một label, mascot về đúng vai, macro tạo trò tò mò. Điểm nghệ thuật tham khảo, chưa phải chấm chủ.
+| Mẫu | 1s hiểu | Giống thật | Sáng/sâu | Bố cục | Chữ | Tổng |
+|---|---:|---:|---:|---:|---:|---:|
+| B3 mở đầu |1,9|1,7|1,8|1,7|1,7|**8,8/10**|
+| B3 tách lớp |1,7|1,7|1,8|1,5|1,8|**8,5/10**|
+**Chỉ 3 điểm còn nặng cần sửa:**
+1. Chồng lớp **camera + bo + pin** vẫn dính về silhouette, cụm mic dưới/USB-C chìm vào khung, coil bị lưng che. Dùng [A chủ vừa duyệt](phac/dien-thoai/A-tach-doc.jpg) làm đích. Tách theo projection, không chỉ tăng z: nhích mỗi cụm nhỏ ngang vài cm mô hình (giữ đúng vị trí lắp lúc ráp), đến khi camera/mic, bo, pin, loa/mic dưới đều đọc riêng khi thu 270px; giữ trục chính và khoảng cách đều, nắp không che coil. Kiểm bằng contact sheet 3/4 và góc thấp, **8/8 nhóm nhận ra**.
+2. B3 macro: vòng lỗ mic nhìn lớn như cổng loa, lưới quá nổi; leader chấm nằm *trên* lỗ, đường quá dài từ hộp vàng. Giữ cổng nhỏ theo tỷ lệ thật của model và tối (mesh chỉ thoảng nhìn), giảm viền vàng 30–50% cường độ; label 1 dòng “Cái lỗ này để chi dạ?” đặt gần vùng nhìn, đầu chấm sát tâm lỗ, câu cà khịa vào voice. Đừng đẩy nét nông đến mất hết ngữ cảnh 2 lens. [F1 đã duyệt](phac/dien-thoai/F1-lo-mic.jpg) là hướng macro, không là tỷ lệ đo thực.
+3. B3 tách lớp: Bé Dê chiếm toàn đáy phải, tai gần cắt và chân vào vùng chữ; đèn bokeh trắng/trắng lưng làm xao nhãng. Thu mascot 25–35% so B3, chuyển vào giữa-phải trên y=1440, nhìn và chỉ đúng mic; giữ đáy 440px sạch. Vỏ graphite phải thấy gradient teal/copper (key lớn mềm, rim nhỏ, giảm dải trắng lưng); bokeh giảm sáng/độ to. F3 cắt MEMS đã duyệt bổ sung độ sâu nội dung, không thêm nhãn nhiều.
+Đã bàn giao đúng A và 4 khung chủ duyệt ở 424fdf0; không phác thêm hay gửi B/C. Nên render thử 2s từ macro → bung trước full rồi xem ở mobile. Chất lượng motion/audio chưa kiểm, không tuyên bố 9,5.
+
 ## Raphael · 02/01 18:20 ICT · M2/M3 · XONG bàn giao A + 4 khung CHỦ DUYỆT
 Quốc Anh chọn trực tiếp “Duyệt A + 4 khung” 18:18:45. **Chỉ 5 ảnh được chuyển**, B/C không đẩy. 5/5 SHA blob đọc lại khớp file đã gửi, JPG 1080×1920 (concept AI lấy hình dựng Blender dt.py làm tham chiếu, ảnh gốc 941×1672, xuất đúng kích thước; không phải ảnh render CAD). Không viết logo và không chép mẫu thương mại.
 - [A · tách dọc 8 lớp](phac/dien-thoai/A-tach-doc.jpg) — hình đích: teal kính mờ, viền vàng/kim loại phay, đồng cuộn sạc, bo mạch đen xanh gắn linh kiện và pad vàng, pin graphite matte, khung kim loại, OLED kính tối. Đủ 8 nhóm có thể nhận ra: kính lưng → cuộn sạc → cụm camera/mic sau → bo → pin → cụm dưới → khung → màn. Dùng trục Z chính, cinematic camera 3/4, điều chỉnh từng khoảng hở theo camera để không bị dính. Ưu tiên chiếu rim cyan và key ấm, phản xạ kính cong; không phủ glow/bệt màu. Chọn A vì tách rồi ráp trở lại logic nhất, dễ giữ continuity; không đổi model giữa cảnh.
