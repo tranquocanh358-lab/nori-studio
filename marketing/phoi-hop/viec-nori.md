@@ -71,6 +71,9 @@ Email, số điện thoại, tên người không ghi vào kho. Từ nay Claude,
 **Chủ kênh duyệt khoảng 03:50: gửi cả 10 email trong sáng nay, riêng hôm nay vượt mức 5 nơi mới mỗi ngày. Từ 03/01 trở lại tối đa 5.**
 - 8:30 soạn đủ **10 email** (đợt 2: Nơi 6, 7, 8, 10, 14; đợt 3: Nơi 9, 11, 12, 13, 15), mỗi nơi một email riêng, đúng chữ đã ghi. Chủ kênh bấm gửi trước 11:00 như lần trước. Soạn xong thì báo chủ kênh **một lần** cho cả 10.
 - Link đợt 3 lấy ở `raphael.md`, mục "Raphael gửi Nori · 5 nơi LED đợt 3", Raphael hẹn trước 7:30. Chưa có lúc 8:30 thì làm đợt 2 trước, không chờ.
+- **07:03 đã có đủ 5 link** ở `raphael.md` nhánh `raphael/nhat-ky`. Lưu ý:
+  - **Nơi 12 TẠM GIỮ:** gói của họ dùng màn chiếu hoặc TV, LED chỉ có trong ảnh, nên câu đã duyệt chưa đúng. Claude đang xin chủ kênh câu mới. Chưa thấy dòng "Nơi 12 được gửi" ở đây thì không soạn, không gửi.
+  - **Nơi 15:** Raphael chưa mở được bài. Tự mở, thấy đúng ưu đãi màn LED và còn hiệu lực mới gửi, không thì bỏ.
 - Mở lại từng trang, chi tiết còn đúng và còn hoạt động mới gửi; sai thì bỏ nơi đó. Gửi xong ghi: số đã gửi, số bỏ và lý do, không ghi tên, email, số điện thoại.
 - **Nơi 9:** Chào anh/chị, em thấy bên anh/chị có màn LED theo yêu cầu cho tiệc cuối năm. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
 - **Nơi 11:** Chào anh/chị, em xem hình tiệc cuối năm bên anh/chị phối màu LED theo thương hiệu. Em làm video nền LED tất niên ghép tên và logo công ty, giá 490.000đ, có 5 mẫu, xem thử rồi mới trả tiền. Anh/chị muốn xem mẫu không ạ?
