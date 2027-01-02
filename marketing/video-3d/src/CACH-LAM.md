@@ -179,3 +179,5 @@ Không cần máy Mac: 2610 khung 1080x1920 dựng ngay trên máy này khoảng
 - `kiem-het.sh` sẽ báo giật và khung đen ở chỗ cắt cảnh cố ý: soi bằng mắt các giây nó chỉ rồi mới kết luận.
 - Dựng lại một đoạn: nối cứng khung cũ còn đúng sang thư mục mới, máy chỉ vẽ khung thiếu.
 - Lời thoại đọc lên phải kiểm nghĩa bóng: đã bỏ câu "chọc lại cái lỗ đó".
+- **Raphael phác khung trước, Claude dựng theo** (chủ kênh nhắc 02/01). Giải thích bằng đồ vật ai cũng biết (phở với hành), không dùng tên bộ phận máy.
+- Giọng: chỉ dùng giọng miền Nam (Adam, Thái Sơn, Đức Trí, Minh Triết, Mỹ Duyên, Thục Đoan, Thùy Dung, Kim Thanh). **Trúc Ly là giọng Bắc.** Nhắm khoảng 5 tiếng mỗi giây, cắt bớt khoảng lặng giữa câu. Không bẻ dạng sóng, không `loudnorm` từng câu ngắn: nghe gắt.

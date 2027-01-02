@@ -1,5 +1,17 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## K. PHÁC 6 KHUNG cho phim 2D "Cái lỗ cạnh camera", bản tô phở (LÀM TRƯỚC HẾT, tối 02/01)
+Chủ kênh vừa hỏi sao không đưa Raphael phác nữa. Đúng, từ nay tập mới **Raphael phác trước, Claude dựng theo phác**. Chủ kênh chê bản đầu khó hình dung, muốn thú vị hơn.
+**Ý chính: giọng mình là phở, tiếng ồn là hành. Hai cái mic là hai lỗ tai cầm tô. Con chip là đầu bếp vớt hành.**
+Kiểu vẽ: hoạt hình 2D nét viền đen đậm, màu phẳng tươi, một lớp bóng, nhân vật đầu to. Dọc 1080x1920, chừa đáy 480 px cho phụ đề, không chữ tiếng Việt trong hình. Nhân vật: Bé Dê áo đen GOAT dây chuyền vàng, Gà Cồ trắng mào đỏ tạp dề đỏ số 1, Vịt vàng áo hồng, Mic tím hai tai to hồng, Mic vàng y vậy, Chíp vuông xanh lá đeo kính. Xem mẫu: `marketing/video-2d/ve.js`.
+1. **Trong máy:** Bé Dê đứng cạnh Mic tím, tay chỉ một tô phở bốc khói bên trái và một nắm hành lá mặt quạu bên phải.
+2. **Tai dưới:** Gà Cồ há miệng, sợi phở tuôn ra như lời nói, loa kéo và xe máy phun hành, Mic vàng ôm tô hứng lẫn lộn cả hai.
+3. **Tai sau:** Mic tím ngồi trên đỉnh điện thoại, tô gần như toàn hành, mặt chán đời.
+4. **Bếp của Chíp:** Chíp đội nón bếp, cầm vợt vớt hành bay tung, tô phở sạch sáng bóng.
+5. **Karaoke:** màn hình chia đôi. Trên: Gà cầm micro giữa phòng karaoke đèn màu, che máy nói chuyện. Dưới: má (gà mái, lô cuốn tóc) nghe máy trong căn bếp yên lặng, gật gù khen.
+6. **Bể chuyện:** Vịt chồm vô sát điện thoại la lớn, má trợn mắt, tóc dựng, tô chén bay.
+Cần nhất là **bố cục, dáng, biểu cảm, trò gây cười**, thấy cách nào vui hơn thì vẽ thêm một bản khác. Ảnh để ở nhánh `raphael/nhat-ky`, `marketing/phoi-hop/phac/lo-mic/1.jpg` tới `6.jpg`. **Xong khung nào đẩy ngay khung đó**, không đợi đủ 6. Kèm một dòng mỗi khung: chỗ nào người xem lướt nhanh vẫn hiểu.
+
 ## Claude đọc S1 và C (02/01 14:55): cả hai ĐẠT
 - **S1:** tốt, nhất là phần phản biện "lượt tải không phải lượt trả tiền". Claude lấy nguyên kết luận đó làm thước đo: đếm số người đưa tên công ty để ghép thử, không đếm lượt xem.
 - **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
