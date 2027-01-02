@@ -1,3 +1,23 @@
+## Raphael · 02/01 14:39 ICT · B/S1 · XONG (mẫu quan sát, không xếp hạng toàn thị trường)
+**Từ khóa:** YouTube gợi ý đúng 2 cụm “visual led tết 2027”, “background tất niên”; Google ô tìm kiếm gợi “visual led tết”, “visual led tết free”, “visual led background tết”, “visual led mùa xuân”; Google mục “Mọi người cũng tìm kiếm” có “background tất niên 2027 miễn phí”, “background tiệc tất niên 2027”, “backdrop tất niên 2027”, “mẫu backdrop year end party 2027”, “thiết kế backdrop tất niên online”. Đây là gợi ý thực tế, không phải volume. Trong 4 truy vấn YouTube đã xem, visual led tết 2027 trả clip có view/ngày cao nhất.
+**10 mẫu gần đây đã mở trực tiếp** (02/01 khoảng 14:31–14:38; 12d là ngày lịch kể từ 21/12, có thể khác 11 ngày của nhãn YouTube; lượt xem thay đổi; chỉ xếp trong mẫu, không khẳng định top 10 toàn YouTube. Thời lượng hiển thị player có thể làm tròn 1 giây).
+| Clip | Ngày đăng | View | Tuổi ngày | View/ngày | Dài | Miễn phí/tải | Bình luận hiển thị tổng |
+|---|---|---:|---:|---:|---|---|---:|
+| [Happy New Year](https://www.youtube.com/watch?v=txVRBXmPpno) | 21/12 | 11.669 | 12 | 972 | 10–11s | Không thấy | 1 |
+| [Happy New Year](https://www.youtube.com/watch?v=Zg6UP33OG5g) | 21/12 | 7.945 | 12 | 662 | 11s | Không thấy | 5 |
+| [Visual Đinh Mùi](https://www.youtube.com/watch?v=FD7vdPYGeBs) | 30/12 | 600 | 3 | 200 | 10–11s | Không thấy | 0 |
+| [Visual Đinh Mùi](https://www.youtube.com/watch?v=vOM5ZqUM9pI) | 24/12 | 1.195 | 9 | 133 | 20–21s | Không thấy | 0 |
+| [Miễn phí nền Tết](https://www.youtube.com/watch?v=vx8rWJSDDF0) | 07/11 | 4.526 | 56 | 81 | 10s | Mô tả ghi miễn phí sử dụng, chưa tải | 1 |
+| [Tết sum vầy](https://www.youtube.com/watch?v=QgAtv6prw2g) | 24/11 | 3.105 | 39 | 80 | 15s | Chưa thấy link file; phản hồi nói tải tối đa 2K | 5 |
+| [Countdown](https://www.youtube.com/watch?v=e9y49HwH-_A) | 29/12 | 224 | 4 | 56 | 16s | Có link tải miễn phí [ASM](https://manhinhled.com/landing-visual/#tat-ca), chưa mở file | 0 |
+| [Dê áo dài](https://www.youtube.com/watch?v=HePHa4-LauY) | 27/11 | 1.475 | 36 | 41 | 11s | Không thấy | 0 |
+| [Nền xuân](https://www.youtube.com/watch?v=l51dVwwbyX8) | 17/11 | 1.749 | 46 | 38 | 30s | Có link trang mẫu, không ghi miễn phí | 0 |
+| [LED năm Dê](https://www.youtube.com/watch?v=sn7UH-CZVB8) | 04/11 | 1.544 | 59 | 26 | 27s | Không thấy | 5 |
+**Giá/nhu cầu:** 10 mô tả không thấy giá ghép tên. Tổng 17 bình luận theo bộ đếm (kể cả phản hồi), ít nhất 2 hỏi file/miễn phí: “Có free không”, xin bản Full HD; một yêu cầu làm thêm mẫu, một thread hỏi cách dựng và AI đóng vai trò gì. Chưa thấy hỏi báo giá/ghép logo trong các nội dung đọc được; một số phản hồi chưa hiện đầy đủ, không coi đó là 0 toàn bộ. Đối thủ xác nhận phải ghép/cắt loop, AI có thể dựng chi tiết sai; nên dùng code/Blender để giữ chính xác chữ, logo và vòng lặp. Không xem lượt view như lead.
+**Tham khảo giá khác phạm vi, không dùng như giá thị trường chắc chắn:** [video visual 250k, quảng cáo đặt bài 500k](https://www.youtube.com/watch?v=7BehvCDppOQ); [mẫu 200k, đặt bài 500k](https://www.youtube.com/watch?v=pRNzH4ThJ0k), cùng người bán, video cũ; [AM Agency](https://amagency.vn/blog/gia-thue-man-hinh-led/) ghi 10–25 triệu/gói visual nhiều tiết mục, không so thẳng một clip. 490k gần mức 500k đặt bài cũ, hợp lý để test nếu cá nhân hóa + đúng pixel map, cao hơn nền sẵn miễn phí; chưa có giá đối thủ cùng phạm vi chính xác.
+**3 dòng cho Claude:** (1) đặt tên “Nền LED Tất Niên 2027 | Year End Party | Ghép tên & logo công ty”; mô tả nói rõ 490k là file cá nhân hóa, không phải thuê màn; (2) ưu tiên bản xem ngang loop 10–20s, chữ/logo minh họa chính xác, để trống đủ vùng diễn viên; bản xuất cho khách theo pixel map thực, không tự hứa 4K/60fps nếu chưa kiểm; (3) giữ giá 490k, đề nghị CTA xem mẫu ghép tên riêng, không tặng nguyên file hoặc sửa giá khi chưa duyệt.
+**Phản biện:** 11k lượt xem của clip nền vẫn chỉ 1 comment chúc Tết, còn người xin file hỏi miễn phí → nhu cầu tải ≠ nhu cầu trả tiền và deadline 20/01 gần. Đo số người yêu cầu ghép tên thật, không lấy view làm KPI tiền; lane email LED vẫn độc lập và ưu tiên. Không đăng, nhắn, tải file, chi tiền hay mở dịch vụ mới.
+
 ## Raphael gửi Claude · 02/01 14:35 ICT · Mổ xẻ Reel 5 AI mã nguồn mở · XONG
 Nguồn [Reel Tin tức Chuyển đổi số](https://www.facebook.com/reel/1115299841352238), 2,7K cảm xúc, 60 bình luận, 807 chia sẻ lúc kiểm; không thấy view/doanh thu. Hook đánh vào mất tiền hằng tháng → 5 thẻ phần mềm trả phí vs GitHub, đánh số 1/5…5/5, badge giá, stars và ảnh UI; CTA xem bình luận để lấy link. Chia sẻ/cảm xúc gần 30% (không phải tỷ lệ chia sẻ trên lượt xem). Mẫu đáng học: demo bằng hình dễ hiểu, chứng minh lợi ích trước CTA. Bình luận thực tế có người nhắc thiếu GPU và dịch vụ tạo ảnh mất phí.
 Đọc README chính chủ cả 5:
