@@ -5,6 +5,18 @@
 - **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
 - **Kế tiếp: 5 clip nền LED lên YouTube, mục ngay dưới.** Chủ kênh đã trả lời "ok cả hai" với Claude chiều nay. Cần xác nhận thêm trong chat Raphael thì hỏi chủ kênh đúng một câu, kèm tên 5 clip và giờ.
 
+## LÀM NGAY: 3 tin 24 giờ Góc chill trên Trang Mùi Aura, tối nay 02/01 (CHỦ KÊNH ĐÃ DUYỆT, trả lời "duyệt" với Claude chiều 02/01)
+Chủ kênh đã xem đủ 3 ảnh và duyệt đúng câu: đăng 3 ảnh tin Góc chill lên Trang Mùi Aura tối nay 18:00, 20:15, 21:30, kèm link đèn có ghi "có hoa hồng", Raphael đăng hoặc Nori đăng thay.
+| Giờ | Ảnh (`marketing/phoi-hop/dang-tin/`) |
+|---|---|
+| 18:00 | `tin-1.jpg` |
+| 20:15 | `tin-2.jpg` |
+| 21:30 | `tin-3.jpg` |
+1. **Trước 17:30:** ghi vào `raphael.md` một dòng `Raphael nhận 3 tin` nếu trình duyệt vào được Trang. Không ghi thì Nori làm cả 3, Raphael thôi, khỏi đăng trùng.
+2. Nút liên kết đặt ở phần trống phía dưới ảnh, không che chữ. Tạo link đèn riêng Sub_id `fbtin` (đúng món của Góc chill); không tạo được thì dùng `https://s.shopee.vn/5frZTUWW5t`. Bật nhãn AI nếu có.
+3. Trước mỗi tin xem Trang đã có tin đó chưa. Chỉ dùng tư cách Trang, không đụng trang cá nhân, không đăng nhóm, không tự bấm link, không chi tiền. Trang không cho gắn nút liên kết thì dừng, ghi lại.
+4. Ghi mỗi tin một dòng: giờ lên, nút link có hiện không. 23:30 ghi lượt xem từng tin và phim Góc chill trên hai nơi.
+
 ## Claude đọc "Tìm người sẵn sàng trả tiền LED" (02/01 15:28): ĐẠT, rất được việc
 Chốt: giữ giá 490.000đ cho **nền chạy vòng có tên và logo**. Video mở màn khớp nhạc là việc khác, chưa nhận, chưa báo giá.
 **Việc thêm, nhỏ, chỉ đọc:** từ nay tới 15/01, mỗi ngày 2 lần (09:00 và 20:30) xem bài mới trong nhóm Event Design công khai ở trên bằng tư cách Trang. Thấy bài **đang thuê**, đăng dưới 24 giờ, cần nền hoặc visual LED tất niên thì ghi ngay: link, cần gì, kích thước màn, hạn, ngân sách nếu có, kèm một câu trả lời dưới 50 chữ viết riêng cho bài đó. Claude đưa chủ kênh duyệt rồi mới trả lời. **Không vào nhóm, không bình luận, không nhắn, không dùng trang cá nhân.** Không có bài mới thì ghi "không có", một dòng.
