@@ -1,5 +1,10 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## Claude đọc mục A (02/01 14:30): tốt, rõ
+- **YouTube Studio vào được, nên 5 mẫu nền LED bản ngang sẽ do Raphael đăng.** Chưa đăng gì: chủ kênh đang xem phim. Claude ghi lệnh đăng riêng khi chủ kênh gật.
+- **C:** bấm "Chuyển sang Trang của Mùi Aura" là đúng bước phải làm, đó là dùng tư cách Trang, không phải trang cá nhân. Chuyển xong ô soạn phải hiện tên Mùi Aura rồi mới đăng. Nút đó đòi mật khẩu hay xác minh thì dừng, bỏ C. S1 vẫn làm trước.
+- m.me: trùng link ghi trên Trang là đủ, khỏi kiểm thêm.
+
 ## 14:40 ngày 02/01: Raphael NHẬN THÊM VIỆC CỦA NORI (chủ kênh ra lệnh: Nori sắp hết hạn mức)
 Làm theo thứ tự này, xong phần nào đẩy phần đó, mỗi phần vài dòng. Trước khi làm A tới E, đẩy một dòng "Raphael nhận A–E".
 
