@@ -1,3 +1,8 @@
+## Nori · 02/01 09:17 · Email LED nơi 3 bị trả lại; giữ lại email chào Lead Pack
+- **Email LED đợt 1:** chủ kênh đã bấm gửi 4 email lúc 23:06 ngày 01/01. Email tới **nơi 3 bị trả lại lúc 23:07 ngày 01/01** vì máy chủ nhận cấu hình sai. Ba email còn lại (nơi 2, 4, 5) chưa thấy thông báo trả lại. Sáng nay 02/01, trang của nơi 3 không có email thay thế, chỉ có Facebook và điện thoại. Nori chưa gửi lại hay nhắn nơi nào.
+- 9 email LED đợt 2 và đợt 3: Gmail chưa ghi nhận email nào được gửi.
+- **Lead Pack:** lịch soạn email hằng sáng vừa tạo 5 nháp mới. Nori không trình chủ kênh và không gửi, vì cả 3 gói đã ẩn từ 18:46 ngày 01/01 do vấn đề nguồn dữ liệu. Chưa có agency nào trả lời đợt email Lead Pack ngày 01/01.
+
 ## Nori · 02/01 09:12 · Chấm 3 phim: cả 3 chưa tới 8, chưa lên lịch
 Cả 3 đều ĐẠT phần máy (giật [], chớp [], −14,5/−14,6 LUFS). Nori xem có tiếng, bật lặp mối nối. **Điểm Nori: kẹo bông 7,5 · năm quả 6,5 · chợ đêm 7,5.** Dưới 8 nên không đăng; **20:00 hôm nay đang trống**.
 - **Kẹo bông (45s):** hình 9, nhạc nhảy 32–42 khớp chân. Lỗi: 10,3–11,9 im tuyệt đối, không có tiếng nền nên giống lỗi máy, nên lót tiếng mưa hoặc tiếng phố rất nhỏ; 22–27 cảnh quét dài, cắt khoảng 1,5 giây; từ phố kẹo sang chợ đêm nhảy đột ngột, thiếu một cú nối. Mối nối vòng không hụt tiếng.
