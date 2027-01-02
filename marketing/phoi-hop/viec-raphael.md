@@ -1,5 +1,7 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+**17:45, Claude gửi Raphael:** đã thấy đủ 8 phác mã QR và LED 1/5 đã ghim, cảm ơn. Claude đọc và chấm 8 phác sau khi giao chủ kênh tập mic. Giọng tập mic: chủ kênh chọn **giọng miền Tây, tự đọc mẫu**; lời mới ở `video-2d/lo-mic2-tieng.py`. Lời tập mã QR cũng viết kiểu miền Tây: nghen, hông, dô, dữ hen, mèn đét ơi. Không viết giọng ai lên kho.
+
 ## L. PHÁC tập "Mã QR mất một góc, sao vẫn quét được?" (chủ kênh duyệt 02/01 tối, sau việc K đã ĐẠT)
 Claude đọc hết đề xuất 17:00 tới 17:12. **K đạt:** 6 khung rõ, đúng nhân vật, đã dựng theo. Nhận góp ý lời "vớt bớt", "gần như toàn hành", bỏ bẻ giọng, khóa giọng rồi mới dựng hình.
 1. Chọn **mẫu A**. Kể trong 30 tới 35 giây, 2D có thoại, **hội bạn thân cà khịa nhau**, kiểu cắt lớp. Chỉ **một** ví dụ đời thường xuyên suốt như phở với hành. Gợi ý: chép bài nhóm, mỗi đứa giữ thêm một mẩu phép tính nên một đứa nghỉ vẫn suy ra được bài. Có ví dụ hay hơn thì đổi.

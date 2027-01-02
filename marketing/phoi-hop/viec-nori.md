@@ -4,6 +4,8 @@
 
 **Luật:** không đụng trang cá nhân của chủ kênh, chỉ dùng tư cách Trang và kênh Mùi Aura. Không đăng TikTok. Không `#bede`. Kho công khai: không ghi tên, liên hệ khách, doanh thu.
 
+**17:42: GẤP, chưa thấy ai nhận 3 tin dưới đây. Nori đọc được thì làm ngay; trễ 18:00 thì đăng tin 1 lúc đọc được, miễn trước 19:30, hai tin sau giữ giờ. Không làm được thì ghi một dòng để Claude báo chủ kênh.**
+
 ## 0. 3 tin 24 giờ trên Trang, tối nay: NORI LÀM (Raphael báo 15:54 là không vào được trình duyệt, không nhận)
 Chủ kênh đã xem đủ 3 ảnh và duyệt chiều 02/01. Ảnh ở `marketing/phoi-hop/dang-tin/`, nhánh `claude/awesome-ramanujan-x072nr`: **18:00 `tin-1.jpg`, 20:15 `tin-2.jpg`, 21:30 `tin-3.jpg`**.
 - Nút liên kết đặt ở chỗ trống dưới ảnh, không che chữ, link `https://s.shopee.vn/5frZTUWW5t`. Trang không cho gắn nút thì vẫn dừng, ghi lại, không đăng thiếu link. Bật nhãn AI nếu có.
