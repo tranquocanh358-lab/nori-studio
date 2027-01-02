@@ -1,6 +1,6 @@
 # ảnh đích: python dich.py <thư mục hình> <ra.png> <phần trăm cỡ> <số mẫu> [tach|mo]
 import sys,os,json;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))+'/may')
-import bpy,math;from math import *;from dt import *;
+import bpy,math;from math import *;from dt import *;from oc import mc_oc
 from bpy_extras.object_utils import world_to_camera_view as wc;from mathutils import Vector as Ve
 A,RA,PT,MAU=sys.argv[1]+'/',sys.argv[2],int(sys.argv[3]),int(sys.argv[4]);CANH=sys.argv[5] if len(sys.argv)>5 else 'tach'
 don();L,m=dienthoai(A);s=studio(mau=MAU);s.render.resolution_percentage=PT
@@ -27,6 +27,7 @@ elif CANH=='trong':  # thu nhỏ: Bé Dê đứng trong máy, tiếng ồn chui 
     L['camera'].location.z=Z0['camera']+.12;L['sac'].location.z=60;L['lung'].location.z=Z0['lung']+2.75;L['lung'].rotation_euler=(radians(5),0,0)
     goc.rotation_euler=(0,0,radians(168));bpy.context.view_layer.update()
     M=L['camera'].matrix_world@Ve((*MIC,.33));H=L['lung'].matrix_world@Ve((*MIC,.1))
+    e=bpy.data.objects.new('mc',None);s.collection.objects.link(e);e.location=M+Ve((1.1,-1.0,.30));e.rotation_euler.z=radians(8);e.scale=(.34,)*3;mc_oc(e,mat='nhay')
     def soi(P,r,mt_,k=0):
         c=bpy.data.curves.new('soi','CURVE');c.dimensions='3D';c.bevel_depth=r;c.bevel_resolution=3;q=c.splines.new('NURBS');q.points.add(len(P)-1);q.use_endpoint_u=True;q.order_u=4;q.resolution_u=4
         for a_,b_ in zip(q.points,P):a_.co=(*b_,1)
