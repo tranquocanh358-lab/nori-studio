@@ -128,7 +128,7 @@ if __name__=='__main__':
     if len(sys.argv)>2:L=[L[int(sys.argv[2])]];L[0]['bat']=0;N=int((L[0]['dai']+4)*SR)
     else:N=3600*SR
     for b in L:print('%2d %6.1f +%5.1fs %4.1f bpm giọng %2d vòng %d đệm %d hát %d'%(b['so'],b['bat'],b['dai'],b['bpm'],b['giong'],b['vong'],b['dem'],b['hat']))
-    Y=mua(N,np.random.default_rng(5))*.040/.6
+    Y=mua(N,np.random.default_rng(5))*.150
     with ThreadPoolExecutor(4) as ex:
         for b,x in zip(L,ex.map(choi,L)):i=int(b['bat']*SR);m=min(len(x),N-i);Y[i:i+m]+=x[:m]
     if len(sys.argv)<3:
