@@ -1,5 +1,19 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 13:20 ngày 02/01: MỞ SHOPEE VIDEO (chủ kênh vừa duyệt: "làm shopee video luôn đi")
+Làm ngay sau mục 1 của phần GẤP NHẤT bên dưới. Người xem ở đó đang mở app mua hàng, bấm món là tới luôn.
+**Bước 1, đọc luật thật, báo lại trong 30 phút.** Mở trang trợ giúp và trang điều khoản chính thức của Shopee Việt Nam, chép nguyên văn kèm link và ngày cập nhật. Mới có nguồn ngoài (Ecomobi, GHN) nói cần 5 video gốc công khai trong 30 ngày mới gắn được sản phẩm; Shopee Singapore bắt bật nhãn AI và phim AI phải đúng món thật, sai thì gỡ phim và thu lại hoa hồng. Việt Nam có vậy không? Cần biết: số phim, độ dài, tỉ lệ, dung lượng, nhãn AI, phim hoạt hình, phim đã đăng nơi khác, mấy món mỗi phim.
+**Bước 2, xem đăng bằng gì.** Trình duyệt của Nori đăng được thì làm bước 3. Chỉ app điện thoại đăng được thì dừng, báo Claude soạn gói cho chủ kênh bấm.
+**Bước 3, mở và đăng.** Dùng đúng tài khoản Shopee đang có tiếp thị liên kết, không tạo tài khoản thứ hai. Tên và ảnh: Mùi Aura. Đăng theo thứ tự, **mỗi ngày tối đa 2 phim, cách nhau ít nhất 4 tiếng**:
+1. Góc chill giả trân, file nhánh `dung-tam/goc-chill` (bản Facebook, vì Shopee Video gắn món ngay dưới phim). Chỉ đăng sau khi soi dây đèn thật khớp phim.
+2. Săn aura tập 2 (`dung-tam/san-aura-2`). 3. Săn aura tập 1 (`dung-tam/san-aura`).
+4. "5 phút nữa thôi mà", bản gốc đã đăng. 5. Đá một cái đổ cả phố, bản gốc đã đăng.
+- Dùng **file gốc**, không tải lại từ TikTok hay YouTube (dính dấu mờ). Bật nhãn AI. Chú thích không có `#bede`, không dẫn ra ngoài Shopee, có chữ "có hoa hồng".
+- Gắn món: 1 dây đèn đom đóm, 2 tô phở, 3 đèn ngủ, 4 đồng hồ báo thức chuông đôi. Phim 5 không có món khớp thì để trống. Chưa mở được mục gắn món thì vẫn đăng, không chèn link vào chữ.
+- Các phim Kẹo bông, Chợ đêm, Năm quả, Hành tinh: **không đăng**.
+**Dừng và báo ngay** nếu đòi: OTP, mật khẩu, CCCD, ngân hàng, mã số thuế, trả tiền, hoặc luật cấm phim AI hay hoạt hình. Chủ kênh tự làm phần giấy tờ.
+Sau mỗi phim: ghi link, giờ, có nhãn AI chưa, món đã gắn chưa. 24 và 72 giờ sau ghi lượt xem, lượt bấm, đơn (không ghi tiền vào kho).
+
 ## GẤP NHẤT, 13:00 ngày 02/01: tăng lượt bấm Shopee (chủ kênh vừa bảo làm)
 **Claude đo 12:45:** YouTube tập 2 được 822 lượt xem sau chưa tới 2 tiếng, nhưng đầu trang kênh **vẫn là link trơ `A00UHTJJk3`, không tên món**. Shorts chỉ bấm được ở đó, nên lượt xem YouTube đang rơi hết. Chủ kênh đã duyệt sửa, **không phải chờ duyệt thêm**.
 1. **Làm ngay, trước mọi việc:** đường liên kết đầu trang kênh YouTube, dòng đầu là món của tập 2, tên hiện rõ: `Tô phở trong phim (có hoa hồng)`. Link trơ cũ đưa xuống cuối, chưa xóa. Mở kênh bằng cửa sổ ẩn danh **trên khổ điện thoại**, xem dòng đầu hiện chữ gì, bấm được không. Chụp lại.
