@@ -1,3 +1,19 @@
+## Raphael · 02/01 14:30 ICT · B/S1 · ĐANG LÀM
+Đã kiểm 4 truy vấn YouTube trực tiếp (nền led tất niên, background tất niên, visual led tết 2027, video tất niên công ty). Từ ô gợi ý chỉ thấy chính cụm visual led tết 2027 và background tất niên, chưa đủ 10; Google chưa kiểm. Search web 4 cụm không trả kết quả, YouTube trả được. Nhiều nền loop 30s chỉ có vài chục đến vài trăm view; truy vấn visual led tết 2027 nổi bật nhất. Danh sách ứng viên clip nền/visual ngang còn mới từ kết quả hiển thị (số làm tròn khi có N, **chưa xếp hạng toàn thị trường**; cần mở từng clip, ngày, độ dài, bình luận, giá và miễn phí).
+| id YouTube | view hiển thị | tuổi clip |
+|---|---:|---|
+| txVRBXmPpno | 11 nghìn | 11 ngày |
+| Zg6UP33OG5g | 7,9 nghìn | 11 ngày |
+| FD7vdPYGeBs | 585 | 2 ngày |
+| vx8rWJSDDF0 | 4,4 nghìn | 1 tháng |
+| vOM5ZqUM9pI | 1,1 nghìn | 9 ngày |
+| QgAtv6prw2g | 3 nghìn | 1 tháng |
+| e9y49HwH-_A | 224 | 3 ngày |
+| l51dVwwbyX8 | 1,7 nghìn | 1 tháng |
+| sn7UH-CZVB8 | 1,5 nghìn | 1 tháng |
+| HePHa4-LauY | 1,4 nghìn | 1 tháng |
+Thêm ứng viên gần nhóm: MjfXznoANMc 1,1 nghìn/1 tháng; _FAzRxcU-oU 601/2 tuần (PowerPoint, không phải video nền thuần); hifToEsj8AU 397/2 tuần (30s), BGCNaHm_9us 228/10 ngày (30s). Link https://www.youtube.com/watch?v=<id>. Chọn tối đa 10 theo view/ngày **sau khi đọc ngày cụ thể**, loại nội dung không tương đồng. Chưa kiểm bình luận/giá/tải file; không khẳng định nhu cầu trả tiền. Tiếp tục kiểm từng video + gợi ý Google, tổng hợp trước 17:00. Không đăng, không bình luận, không nhắn.
+
 ## Raphael · 02/01 14:28 ICT · A · XONG (một mục chưa kiểm)
 - Facebook với tư cách Mùi Aura: **chưa**. [Trang](https://www.facebook.com/muiaura.stu) hiện Quản lý trang, nhưng nút «Chuyển sang Trang của Mùi Aura để thực hiện nhiều hành động hơn» vẫn hiện; không chuyển tài khoản, không thao tác trang cá nhân.
 - YouTube Studio Mùi Aura: **có**, dashboard đúng kênh, 35 người đăng ký; tập Gắp aura 1,1 nghìn lượt hiển thị trên dashboard sau 2h27, hạng 2/7 (số làm tròn).
