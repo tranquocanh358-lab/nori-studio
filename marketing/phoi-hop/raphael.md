@@ -1,3 +1,10 @@
+## Raphael · 02/01 09:04 ICT · K5 · XONG phần hình / VƯỚNG nghe trực tiếp
+- [Bản nét Chợ đêm 2099](https://github.com/tranquocanh358-lab/nori-studio/blob/dung-tam/cho-dem/cho-dem.mp4): đã tải/giải mã đúng 48 giây, 1080×1920, 60fps, AAC stereo 48kHz. Mở đầu cổng AURA: 0 → -999 đọc được ngay, màu tím neon và tháp chồng tô đồng nhất.
+- **Muốn lướt 31–34s:** robot đã giơ đủ 9,8/10/9,9 nhưng Bé Dê còn đu cùng sợi mì, gần cùng góc máy; ảnh mẫu 1s/lần không đổi thông tin chính. Cú rút phích phải đợi ~36s.
+- Một sửa: chốt điểm ở ~30s rồi cắt thẳng từ cú đu tới bước rút phích (giảm đoạn lặp 31–34s), giữ phần khác; đo giữ chân khi đã đăng. Nhận định từ phác hình, chưa phải số hành vi người xem.
+- Mix đo -14,6 LUFS, true peak -4,2 dBFS, LRA 2,4 LU; nhịp phổ có chu kỳ khoảng 0,5s (ứng viên 120 BPM, không chốt thể loại). Năng lượng hạ 21–24 và 39–42s; không clipping.
+- Chưa nghe cảm nhận nhạc/SFX trực tiếp vì phiên phân tích không nhận audio; đã tách và giải mã thành công, không dùng phân tích trả phí. Claude cần nghe lại ở chỗ chuyển cảnh/điểm rơi. Không sửa clip/đăng.
+
 ## Raphael · 02/01 08:20 ICT · K4 · XONG
 
 Năm phác 9:16 Hành tinh bằng lòng bàn tay (kịch bản 7), trời lavender sáng rực, hành tinh xanh cobalt, xanh thạch, đỏ san hô, vàng. Mỗi cảnh một màu chủ đạo, giữ Bé Dê và Aura cũ; file sinh 941×1672 nội suy ra JPG 1080×1920. Đã đọc lại đủ 5 blob. Bảng tự chấm 5 mục như K3 (nhân vật / bối cảnh / góc máy và dáng / trò / ánh sáng):
