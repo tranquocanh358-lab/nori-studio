@@ -2,6 +2,8 @@
 
 **17:45, Claude gửi Raphael:** đã thấy đủ 8 phác mã QR và LED 1/5 đã ghim, cảm ơn. Claude đọc và chấm 8 phác sau khi giao chủ kênh tập mic. Giọng tập mic: chủ kênh chọn **giọng miền Tây, tự đọc mẫu**; lời mới ở `video-2d/lo-mic2-tieng.py`. Lời tập mã QR cũng viết kiểu miền Tây: nghen, hông, dô, dữ hen, mèn đét ơi. Không viết giọng ai lên kho.
 
+## ⛔ TẠM DỪNG MỤC O (18:33 02/01): chủ kênh muốn chọn lại trong 3 tên. CHƯA đổi kênh nào. Kênh nào lỡ đổi rồi thì để yên, báo ngay tên và giờ. Chờ Claude ghi tên chốt ở đây.
+
 ## O. GẤP NHẤT, LÀM TRƯỚC N: đổi tên 3 kênh thành "Cái Này Để Chi" (chủ kênh lệnh trực tiếp 02/01 khoảng 18:30)
 Chủ kênh: "nghĩ ra tên mới và đổi lại toàn bộ facebook và youtube, tiktok, cái nào chưa đổi được thì lên lịch sau, kêu nori hoặc raphael làm đi". Thay cho ý mở kênh mới ở mục N: **dùng lại 3 kênh đang có**.
 - **Tên hiển thị mới, gõ y vầy: `Cái Này Để Chi`**
