@@ -1,5 +1,8 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## DỪNG ĐĂNG NHÓM bằng Facebook cá nhân (02/01, 13:25). Đọc mục này trước mọi mục khác
+Điều khoản tiếp thị liên kết Shopee (help.shopee.vn, bài 208515, đăng 02/11/2026) ghi: qua Facebook thì chỉ được qua "fan page", không qua "trang cá nhân". Lệnh đăng 5 nhóm bằng Facebook cá nhân ở mục dưới **tạm ngưng** cho tới khi Claude viết lại ở đây. Chưa đăng thì đừng đăng. Đã đăng bài nào thì **không tự xóa**, báo ngay: nhóm số mấy, giờ, có link chưa. Việc tìm nhóm và đọc nội quy vẫn làm tiếp, thêm cột "Trang Mùi Aura có vào nhóm và đăng được không".
+
 ## 13:30 ngày 02/01: đích hôm nay 50 lượt bấm Shopee thật (chủ kênh ra đề)
 **Điểm nghẽn, Claude đo:** 6 ngày qua Facebook có khoảng 1.200 lượt xem phim, nhưng trước hôm nay chỉ **một** Reel có link Shopee, được 149 lượt. YouTube hơn 1.000 lượt mỗi phim thì link không bấm được. Trang Facebook có 7 người theo dõi. Tức là gần như chưa ai đứng trước một link bấm được. Cách sửa: đem bài tới chỗ đã có sẵn người mê trang trí phòng.
 **Sửa giá, quan trọng:** món có 4 cỡ: 2m 20 bóng, 5m 50 bóng, 10m 100 bóng, 20m 200 bóng; loại vàng hoặc đủ màu. 38.000đ có thể chỉ là cỡ ngắn. Góc trong phim nhiều bóng hơn hẳn loại 2m. **Mọi bài không ghi "38 nghìn"**, ghi "loại vàng, 2m tới 20m". Khớp phim rồi: màu vàng, 8 chế độ, có điều khiển.
