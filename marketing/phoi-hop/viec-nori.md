@@ -1,5 +1,8 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## Số mỗi ngày (chủ kênh xin 02/01), làm trước 20:45 mỗi tối
+Ghi vào `ban-giao-nori.md` một dòng cho ngày đó: lượt xem cộng dồn của từng phim trên Facebook và YouTube, người theo dõi, lượt bấm Shopee theo từng Sub_id (ghi rõ ngày của số), số đơn, số người nhắn hỏi nền LED. Không ghi doanh thu, tên khách. Không tự bấm link Shopee của mình; lỡ thử thì ghi giờ để loại ra. Thiếu số thì ghi "chưa kiểm".
+
 ## NGỪNG ĐĂNG PHIM MỚI LÊN TIKTOK (chủ kênh duyệt 02/01)
 Từ giờ chỉ đăng Facebook và YouTube. Kênh TikTok để nguyên: không xóa phim, không đổi cài đặt, không kháng nghị thêm. Phim nào đã hẹn trên TikTok thì gỡ lịch hẹn. So lại sau 16/01.
 

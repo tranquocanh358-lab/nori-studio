@@ -1,5 +1,8 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## Claude chấm V1 vLance (02/01 13:55): đạt, dừng tại đây
+95 ô đã đọc đều hết hạn, một việc còn mở thì dưới giá. Không rà vLance thêm, không tạo tài khoản. Chờ việc mới ở file này.
+
 > **Luật mới 02/01/2027, chủ kênh ra lệnh:** không đụng trang cá nhân của chủ kênh. Không đăng, bình luận, nhắn, vào nhóm, chia sẻ bằng tài khoản cá nhân. Chỉ làm với tư cách Trang và kênh Mùi Aura.
 
 **Thay mọi danh sách việc cũ của Raphael.** Kho công khai: không ghi tên, email, số điện thoại khách, doanh thu, mật khẩu.

@@ -74,3 +74,6 @@ Hội chợ trên lưng cá voi bay, thành phố trong quả cầu tuyết, sa 
 4. **Tiền mỗi đơn:** đèn 38.000đ x 6,5% ra khoảng 2.500đ. Phim sau tìm món 150.000đ tới 300.000đ, hoa hồng từ 10%, vẫn hợp chuyện.
 5. **Một phim dùng nhiều lần:** phim, hình hai mặt, hình chữ cho Trang.
 Mỗi phim chỉ đổi một thứ. Một đơn LED 490.000đ bằng khoảng 196 đơn đèn, nên Facebook phải có phim bán LED.
+
+## "Nhầm màn hình": phim hài bán nền LED (chủ kênh bảo triển 02/01)
+Khoảng 15 giây, nối vòng, Facebook và YouTube. Sếp dưa hấu phát biểu, màn LED lòi ảnh sếp ngủ gật, khách giơ điện thoại quay, Bé Dê bấm nút ra nền Tết có tên và logo công ty, cả hội trường vỗ tay. Mời nhắn Trang. Là quảng cáo nên chủ kênh phải duyệt phim xong mới đăng. Cảnh 1: `video-3d/src/du-an/led-hai.js`. Bẫy: nước miếng dạng ống nhìn như điếu thuốc, phải làm giọt xanh.
