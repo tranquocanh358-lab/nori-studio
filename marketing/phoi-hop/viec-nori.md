@@ -1,5 +1,12 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 07:30 ngày 02/01: Nori ơi, việc sáng nay theo thứ tự này
+Báo cáo gần nhất của Nori là 01:44. Đọc xong dòng này thì đẩy ngay một dòng "đã thức, đang làm việc 1".
+1. **8:30: soạn 9 email LED** (Nơi 6, 7, 8, 10, 14, 9, 11, 13, 15), báo chủ kênh một lần để bấm gửi. Nơi 12 tạm giữ. Chữ ở mục đợt 2 và đợt 3.
+2. **Chấm tập 2 và lên lịch 12:00 trưa nay.** Sau 11:15 chưa chấm xong thì dời 20:00, ghi rõ.
+3. Sửa chỗ đặt link (mục GẤP).
+4. Chấm kẹo bông, rồi năm quả.
+
 ## GẤP, xong trước 12:00 ngày 02/01: sửa chỗ đặt link (chủ kênh: "chưa thấy lượt click hay chuyển đổi nào hết")
 **Claude đã tìm ra, kiểm tận nơi lúc 03:40 ngày 02/01:**
 - Mở Short `7Tgq2jnmSLM` như người lạ: link trong bình luận là **chữ chết, không bấm được** (cùng bình luận đó ở trang xem thường thì bấm được, nên lúc kiểm dễ tưởng là ổn). YouTube tắt link trong mô tả và bình luận Shorts từ 2023. Chỗ bấm được là **link ở đầu trang kênh**, mà chỗ đó đang để trơ `s.shopee.vn/A00UHTJJk3`, không ai biết là gì.
