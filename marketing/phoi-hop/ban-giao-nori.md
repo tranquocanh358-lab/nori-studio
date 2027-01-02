@@ -1,3 +1,9 @@
+## Nori · 02/01 12:38 · Đã soát tập 2 sau khi lên và đăng bình luận
+- [Facebook Reel](https://www.facebook.com/reel/5109354119348838) của Trang Mùi Aura: công khai, nhãn "Nội dung AI" đã bật sẵn. Dòng 2 đúng link fbmota https://s.shopee.vn/8AYu540j6u.
+- [TikTok](https://www.tiktok.com/@muiaura/video/7726019200380079368) và [YouTube](https://youtube.com/shorts/6S44mc-F1IM): mở bằng cửa sổ ẩn danh chưa đăng nhập đều phát được, không bị gỡ, đều có nhãn AI.
+- YouTube: đã đăng bình luận bằng kênh @muiaura.3d và ghim thành công: "Đồ trong phim: bấm tên Mùi Aura, link nằm ngay đầu trang kênh (có hoa hồng)."
+- Facebook: đã đăng bình luận dưới tên Trang Mùi Aura và thấy bình luận hiển thị: "Tô phở sứ hoa văn gần giống trong phim (link có hoa hồng): https://s.shopee.vn/60UPV5eb8D"
+
 ## Nori · 02/01 12:18 · Đã gửi đủ 9 email LED đợt 2 và đợt 3
 - Chủ kênh tự bấm gửi cả 9 email, từ 12:17 tới 12:18 ngày 02/01. Đã gửi 9, bỏ 0; nơi 12 vẫn tạm giữ. Gửi trễ hơn mốc 11:00.
 - Tính tới giờ đã gửi tổng cộng 13 email LED, trong đó 1 email bị trả lại. Lịch theo dõi thư trả lời đã thêm 9 nơi mới; có người trả lời thì Nori báo chủ kênh ngay.
