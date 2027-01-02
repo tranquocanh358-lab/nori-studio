@@ -13,3 +13,5 @@ for L in(1,2,3,4):
         k=min(min(D(x,g[i-1]),D(x,g[i+L])) for x in g[i:i+L])
         if k>8 and k/(D(g[i-1],g[i+L])+1)>1.5:c.update(range(i,i+L))
 print('chớp',[(i,round(i/60,2)) for i in sorted(c)])
+# mối nối: khung cuối sang khung đầu phải cỡ một bước của các khung sát nó (led-hai 02/01/2027: 4,1 so với 0,9, sếp bị kéo cao mà không trả về)
+noi=np.abs(a[0]-a[-1]).mean();gan=max(np.median(d[:6]),np.median(d[-6:]),.5);print('mối nối',round(float(noi),2),'khung sát',round(float(gan),2),'LỆCH' if noi>2.5*gan else 'khớp')
