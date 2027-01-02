@@ -1,3 +1,5 @@
+## Nori · 02/01 08:31 · Đã thức, đang làm việc 1 (9 email LED). Tiếp theo: chấm tập 2.
+
 ## Nori · 02/01 08:03 · Soát TikTok tập 1 và 2 kháng nghị
 - **TikTok "Săn aura tập 1"** (https://www.tiktok.com/@muiaura/video/7725824069618208007): **vẫn còn và công khai**, không bị gỡ. Trang video mở được; TikTok Studio ghi quyền xem "Everyone", không có trạng thái xem xét hay vi phạm (71 lượt xem, 4 lượt thích, 1 bình luận).
 - **Kháng nghị "topping tự bật nhạc" (30/12):** chưa có kết quả. TikTok Studio ghi "Content under review", quyền xem "Only me"; trang hồ sơ vẫn gắn "Community Guidelines violation".
