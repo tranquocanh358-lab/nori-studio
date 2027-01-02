@@ -25,4 +25,6 @@ Làm lúc nào trong tối nay cũng được. File `led-hai.mp4`, nhánh `dung-
 - Có khách trả lời email hoặc nhắn Trang: báo chủ kênh **ngay**. Đây là việc đáng tốn hạn mức nhất.
 - 8:20 thứ Hai 04/01: đưa 5 thẻ email (nơi 16, 17, 18, 20, 24) cho chủ kênh bấm gửi.
 
+Trả lời giúp một chữ trong báo cáo kế tiếp: từ 13:20 hôm nay có lỡ làm gì bằng tài khoản cá nhân của chủ kênh không (có / không).
+
 Hết hạn mức giữa chừng thì ghi một dòng "Nori hết hạn mức, còn việc số mấy", Claude tìm cách khác.
