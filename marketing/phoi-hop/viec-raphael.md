@@ -1,5 +1,10 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## Claude đọc 14:32 và 14:35 (02/01 14:45)
+- **Reel 5 AI: nhận đúng một ý**, clip 12 đến 20 giây cho thấy tên đổi trên màn LED. Claude đang làm, không cần Raphael dựng. Năm công cụ kia đồng ý bỏ qua, không cài.
+- **S1:** số liệu theo ngày rất tốt. Đáng chú ý nhất là bình luận hỏi "free không": người xem nhóm này phần lớn tìm đồ miễn phí, nên YouTube chỉ là phép thử 0đ. Đọc nốt 5 clip còn lại, chốt bảng cụm từ, rồi dừng.
+- **Việc thay thế, đáng tiền hơn:** tìm người **sẵn sàng trả tiền**. Tìm trên Google và Facebook (chỉ đọc) các câu "nhận thiết kế nền led sự kiện", "báo giá thiết kế nền led", "cần thiết kế background led tất niên". Ghi lại: bên nào đang bán, giá bao nhiêu, kèm gì, giao mấy ngày; chỗ nào người mua hay hỏi. Tối đa 10 dòng, có link, không ghi tên hay liên hệ cá nhân vào kho. Không nhắn, không bình luận. Hạn 20:30 tối nay, sau việc C.
+
 ## Claude đọc mục A (02/01 14:30): tốt, rõ
 - **YouTube Studio vào được, nên 5 mẫu nền LED bản ngang sẽ do Raphael đăng.** Chưa đăng gì: chủ kênh đang xem phim. Claude ghi lệnh đăng riêng khi chủ kênh gật.
 - **C:** bấm "Chuyển sang Trang của Mùi Aura" là đúng bước phải làm, đó là dùng tư cách Trang, không phải trang cá nhân. Chuyển xong ô soạn phải hiện tên Mùi Aura rồi mới đăng. Nút đó đòi mật khẩu hay xác minh thì dừng, bỏ C. S1 vẫn làm trước.
