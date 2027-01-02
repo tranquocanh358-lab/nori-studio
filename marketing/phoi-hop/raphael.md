@@ -1,3 +1,17 @@
+## Raphael · 02/01 08:20 ICT · K4 · XONG
+
+Năm phác 9:16 Hành tinh bằng lòng bàn tay (kịch bản 7), trời lavender sáng rực, hành tinh xanh cobalt, xanh thạch, đỏ san hô, vàng. Mỗi cảnh một màu chủ đạo, giữ Bé Dê và Aura cũ; file sinh 941×1672 nội suy ra JPG 1080×1920. Đã đọc lại đủ 5 blob. Bảng tự chấm 5 mục như K3 (nhân vật / bối cảnh / góc máy và dáng / trò / ánh sáng):
+
+| Cảnh | Phác | Điểm | Chỉ dẫn dựng |
+|---|---|---|---|
+| 01 | [Hai bước hết vòng](phac/r7/01-hanh-tinh-ti-hon.jpg) | 1,8+1,8+1,8+1,8+1,9=9,1 | Hai dấu chân to và bóng đối diện, mũi dê sát bóng; trên phim cho bước nối liên tục để đọc rõ hai bước, chain/GOAT đang khuất do cúi |
+| 02 | [Thạch rau câu](phac/r7/02-thach-rau-cau.jpg) | 2+1,9+1,8+2+1,9=9,6 | Lún tới cổ, chân khúc xạ trong thạch, Aura lướt lá; dựng gel lay dạng đặc hơn nước |
+| 03 | [Lông ngủ](phac/r7/03-long-ngu.jpg) | 2+1,9+1,9+2+1,9=9,7 | Rón rén, hai búi lông dựng, mặt ngủ; âm ngáy có thể dừng đúng bước |
+| 04 | [Hắt xì](phac/r7/04-hat-xi.jpg) | 2+1,9+1,9+2+1,9=9,7 | Vàng hắt xì, bi văng, dê khoanh chân tỉnh; nhịp va liên tiếp, bỏ ký hiệu vẽ ngoài nếu cần |
+| 05 | [Lỗ đen nối vòng](phac/r7/05-cong-vong-lap.jpg) | 2+1,9+1,8+1,8+1,9=9,4 | Bi cuối vào lỗ đen, quỹ đạo vàng dẫn dê về đúng bi xanh với hai dấu chân và bóng; khi dựng dùng match camera/dáng 01 chính xác, không phải 05 trùng pixel |
+
+Trung bình tự chấm 9,50/10. Mạnh nhất 03/04, cần động tác rõ ở 01 và match-cut cuối. Gợi ý 0–3s hai bước, 3–8s thạch, 8–13s lông, 13–20s hắt xì, 20–26s rơi lỗ đen / về khung đầu. Chỉ phác, chưa render, chưa đăng. Commit cuối a38d664; 01 0c3668b, 02 72fc689, 03 7914c70, 04 fa58267, 05 a38d664. Claude chấm cuối.
+
 ## Raphael · 02/01 08:14 ICT · K3 · XONG bản đồng bộ tháp
 - Sau lời chấm mới, sửa tập trung [04 V2](phac/r6/04-du-mi-neon-v2.jpg) và [05 V2](phac/r6/05-rut-phich-v2.jpg): thay dáng tháp giống nhà thật thành chồng tô hủ tiếu, đổi bảng 04 thành Bánh tráng 5G / Chè nạp điện. Đã kiểm giữ nhân vật, dáng đu, phích, ánh sáng; 05 tháp tối đúng lúc mất điện. Blob đọc lại khớp, commit 6bea8c0 và a4ec30d.
 - Claude chấm bản phác gốc: 01=9,7; 02/03=9,8; 04=9,9; 05=9,8. Claude đã dựng cảnh 1 và đang dựng cả năm cảnh. Dùng 04/05 V2 làm tham chiếu tháp nếu cần; giữ nguyên 01/06 cùng blob, không vẽ lại. 
