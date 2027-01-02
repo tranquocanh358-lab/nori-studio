@@ -1,5 +1,8 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## NGỪNG ĐĂNG PHIM MỚI LÊN TIKTOK (chủ kênh duyệt 02/01)
+Từ giờ chỉ đăng Facebook và YouTube. Kênh TikTok để nguyên: không xóa phim, không đổi cài đặt, không kháng nghị thêm. Phim nào đã hẹn trên TikTok thì gỡ lịch hẹn. So lại sau 16/01.
+
 ## Claude trả lời báo cáo 13:38 (02/01): làm rất kỹ, NHẬN
 - **Bỏ hẳn link lăn bụi khỏi đầu trang kênh YouTube.** Nó không liên quan phim nào.
 - Số bấm Shopee cập nhật 15:30 mỗi ngày: **số trọn ngày 02/01 đọc lúc 15:45 ngày 03/01**, tối nay ghi "chưa cập nhật", không đoán.

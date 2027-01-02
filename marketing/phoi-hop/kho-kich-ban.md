@@ -66,3 +66,11 @@ Mở: sân khấu công ty trống trơn, MC đổ mồ hôi. Bé Dê cắm mộ
 
 ## Đang chờ tới lượt
 Hội chợ trên lưng cá voi bay, thành phố trong quả cầu tuyết, sa mạc đồng hồ cát chảy ngược, tiệm sửa mặt trăng, rừng nấm phát nhạc, thế giới giấy gấp, tàu điện chạy qua bốn mùa, núi lửa nấu lẩu, viện bảo tàng tranh bỏ trốn, thành phố lộn ngược trên trần nhà.
+
+## Mổ xẻ 02/01: năm chỗ rơi khách, sửa theo thứ tự
+1. **Giây đầu:** 5 trong 8 Reel chỉ được xem trung bình 3 giây. YouTube tập 1 giữ 34,4%, các Short khá giữ 46 tới 57,5%. Phim tình huống đời thường ("5 phút nữa") giữ tốt nhất: 243 lượt, 9 giây. Mở bằng tình huống ai cũng dính, không mở bằng thế giới riêng.
+2. **Độ dài:** 15 tới 20 giây, nối vòng.
+3. **Món là nhân vật gây cười**, chọn món trước rồi viết chuyện.
+4. **Tiền mỗi đơn:** đèn 38.000đ x 6,5% ra khoảng 2.500đ. Phim sau tìm món 150.000đ tới 300.000đ, hoa hồng từ 10%, vẫn hợp chuyện.
+5. **Một phim dùng nhiều lần:** phim, hình hai mặt, hình chữ cho Trang.
+Mỗi phim chỉ đổi một thứ. Một đơn LED 490.000đ bằng khoảng 196 đơn đèn, nên Facebook phải có phim bán LED.

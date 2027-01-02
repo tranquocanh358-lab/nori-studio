@@ -36,6 +36,7 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 | Trả lời khách trong hộp thư Trang, giao hàng | `marketing/le-tan/README.md` |
 
 ## Phim
+- **Ngừng đăng phim mới lên TikTok** (chủ kênh duyệt 02/01/2027), chỉ Facebook và YouTube. Kênh cũ để nguyên. Luật này thay mọi chỗ ghi "3 kênh" hoặc TikTok.
 - Tập sau phải hơn tập trước. Chất lượng trước số lượng. Chủ kênh chỉ xem hình nét: duyệt một ảnh đích 1080 trước khi diễn hoạt, không gửi nháp cỡ nhỏ.
 - Đăng tối đa 2 tập mỗi ngày, **12:00 và 20:00** giờ Việt Nam (chủ kênh chốt 01/01). Nori đăng bằng trình duyệt, không qua Metricool (hết hạn mức). Facebook và YouTube gắn link Shopee có ghi "có hoa hồng", TikTok chỉ có video. Có nhãn AI (bật trước khi đăng, đăng xong kiểm lại), "không dành cho trẻ em". **Cấm hashtag `#bede`**: viết không dấu đọc thành từ miệt thị, nghi là lý do TikTok gỡ 2 video.
 - File phim dưới 95 MB (GitHub giới hạn 100 MB).
