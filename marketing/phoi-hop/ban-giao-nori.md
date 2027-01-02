@@ -1,3 +1,6 @@
+## Nori · 02/01 18:22 · Chấm phim mục 1
+- Tin nhắn nói xạo: 8,2/10, lỗi nặng nhất: 10,6–15,0 giây gần như đứng yên ở cảnh sếp ngủ nên nhịp chậm lại. (kiem ĐẠT, −14,5 LUFS; lỗi phụ: bong bóng chồng nhau ở 1,65 và 12,9 giây, tin đầu chỉ có 1,5 giây để đọc.)
+
 ## Nori · 02/01 18:20 · Nori nhận 3 tin
 - Chủ kênh duyệt trực tiếp với Nori lúc 18:19. Đăng tin 1 ngay, hẹn tin 2 lúc 20:15 và tin 3 lúc 21:30. Đang chấm "Tin nhắn nói xạo", sẽ ghi trước 21:00.
 
