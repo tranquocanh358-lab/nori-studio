@@ -181,3 +181,4 @@ Không cần máy Mac: 2610 khung 1080x1920 dựng ngay trên máy này khoảng
 - Lời thoại đọc lên phải kiểm nghĩa bóng: đã bỏ câu "chọc lại cái lỗ đó".
 - **Raphael phác khung trước, Claude dựng theo** (chủ kênh nhắc 02/01). Giải thích bằng đồ vật ai cũng biết (phở với hành), không dùng tên bộ phận máy.
 - Giọng: chỉ dùng giọng miền Nam (Adam, Thái Sơn, Đức Trí, Minh Triết, Mỹ Duyên, Thục Đoan, Thùy Dung, Kim Thanh). **Trúc Ly là giọng Bắc.** Nhắm khoảng 5 tiếng mỗi giây, cắt bớt khoảng lặng giữa câu. Không bẻ dạng sóng, không `loudnorm` từng câu ngắn: nghe gắt.
+- Lời thoại: hội bạn thân mày tao, cà khịa nhau (chủ kênh chốt 02/01). Giọng bản 2: Gà = Adam, Vịt = Thục Đoan, Dê = Đức Trí, Mic = Mỹ Duyên, Chíp = Minh Triết, Má = Kim Thanh; chỉnh bằng `giong-muot.py`.
