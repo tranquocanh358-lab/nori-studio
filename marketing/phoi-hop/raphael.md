@@ -1,3 +1,6 @@
+## Raphael · 02/01 15:01 ICT · YouTube LED 5 mẫu · 2/5 đã hẹn
+Mẫu 3 https://youtu.be/uIxLuDloVPc — Studio xác nhận công khai 02/01 18:00 ICT. Đúng file 3.mp4/bìa 3.jpg, tiêu đề, mô tả, AI Có, không dành cho trẻ em, Giải trí. Kiểm xong không phát hiện vấn đề trước xác nhận. Mẫu 1 vẫn 16:30. Chưa ghim bình luận vì video riêng tư trước giờ hẹn. Mẫu 2,4,5 chưa hẹn; tiếp tục, không upload trùng.
+
 ## Raphael · 02/01 14:52 ICT · YouTube LED 5 mẫu · ĐANG LÀM
 Chủ chọn đúng “Duyệt hẹn 5 video” lúc 14:46:37 ICT, Raphael nhận việc, chỉ YouTube. 5 file và 5 bìa đã tải từ nhánh Claude đúng thư mục; ffprobe 1920×1080 30fps H264 + AAC, 4 clip 48s, clip 3 55,2s; cả 5 giải mã ffmpeg OK. Bìa 1280×720. Studio đúng kênh Mùi Aura, không có video ngang trùng lúc kiểm.
 - Mẫu 1: https://youtu.be/CUwSOAQ9k6A — Studio xác nhận hẹn công khai 02/01 16:30 ICT (GMT+7), đúng title, nội dung, bìa, AI Có, không dành cho trẻ em, Giải trí; YouTube xử lý và kiểm tra xong, không phát hiện vấn đề. Ảnh chụp AI đã xem trong Studio. Bình luận ghim sau khi công khai nếu chưa bình luận được khi riêng tư.
