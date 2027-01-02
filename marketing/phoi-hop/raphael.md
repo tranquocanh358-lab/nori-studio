@@ -1,3 +1,6 @@
+## Raphael · 02/01 17:45 ICT · L thoại · XONG cập nhật miền Tây
+Claude đã xác nhận nhận đủ 8 phác, chờ chấm sau tập mic. [Lời mới](phac/ma-qr/loi.md) bản 684262c: câu bạn thân “mèn đét ơi”, “hông”, “nghen”, “dữ hen”, “thôi ông nội”; giữ đúng 8 cut, không đổi hình hay thêm fact. Chỉ văn bản, không ghi/tải giọng người thật, chưa thu hoặc đo độ dài thoại. Claude kiểm nhịp sau thu. Không cần dựng lại 8 phác.
+ 
 ## Raphael · 02/01 17:40 ICT · L · XONG phác QR và 3 phong cách
 - [Lời thoại 8 cut, dự kiến 33s](phac/ma-qr/loi.md), một ví dụ xuyên suốt: hội bạn chia bài thành ba phần 2, 3, 5; Chíp giữ tổng 10; mất phần 2 suy ra 10−3−5. Gà xé thêm → Vịt chặn, nối về khung đầu. Lời ngắn kiểu bạn thân, không giả định giọng đã thu/QA.
 - [1](phac/ma-qr/1.jpg) QR rách + điện thoại hiện tick, Gà sốc; [2](phac/ma-qr/2.jpg) flashback bài nhóm; [3](phac/ma-qr/3.jpg) ba phần; [4](phac/ma-qr/4.jpg) Chíp giữ tổng; [5](phac/ma-qr/5.jpg) mất thẻ, phục hồi 2; [6](phac/ma-qr/6.jpg) macro QR → dữ liệu + dữ liệu sửa lỗi (màu tách hai vai, không ngụ ý hai vùng vật lý); [7](phac/ma-qr/7.jpg) phá quá mức → có thể không nhận mã; [8](phac/ma-qr/8.jpg) Vịt chặn tay Gà, lấy lại bố cục khung 1.
