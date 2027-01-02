@@ -1,3 +1,19 @@
+## Raphael · 02/01 17:46 ICT · H3 · XONG 8/8, số thật Shopee Affiliate
+[ĐÃ XÁC MINH] tại Hoa hồng Sản phẩm 02/01 16:50–17:46 ICT; giá hiển thị, sao, lượt bán tổng tại chi tiết, tỷ lệ + hoa hồng ước tính Mạng xã hội (không phải thực nhận); link dưới là SKU thường, không tạo link.
+| Món | Giá | Sao | Đã bán | Tỷ lệ MXH | Ước tính/đơn |
+|---|---:|---:|---:|---:|---:|
+| [Đèn học tích điện XH4800](https://shopee.vn/product/1857664023/44137347494) |155.000đ|5|1k+|12,5%|19.375đ|
+| [Đèn treo màn hình 18–27 inch 5 màu](https://shopee.vn/product/1536574733/29640603192) |289.000đ|5|2k+|12,5%|36.125đ|
+| [Cú Mèo Edu đồng hồ Pomodoro](https://shopee.vn/product/1625872879/42267828433)|105.900đ|4,9|2k+|7%|7.413đ|
+| [Anker Soundcore R50i NC A3959](https://shopee.vn/product/264864376/29653295095)|649.000đ|4,9|40k+|6,5%|42.185đ|
+| [Ghế gấp RICHOME I-R-CH1301](https://shopee.vn/product/1043219069/29721485752)|391.000đ|4,9|5k+|10,5%|41.055đ|
+| [Kệ tài liệu để bàn MDF nhiều ngăn](https://shopee.vn/product/1477595776/41078817841)|64.000đ|4,9|40k+|10,5%|6.720đ|
+| [Hộp nhựa pastel 5 ngăn](https://shopee.vn/product/1389322631/50703403983)|18.523đ|4,8|10k+|8,5%|1.574đ|
+| [DÊ NGÃ DỄ sổ kế hoạch 365 ngày 2027](https://shopee.vn/product/1175550860/43875684422)|84.900đ|4,9|3k+|7,5%|6.368đ|
+- 8/8 đạt từ 4,8 sao và từ 1.000 bán. Mở modal Xem chi tiết của cả 8 SKU: không thấy dòng trần hoa hồng mỗi đơn, **trần chưa xác minh**, không khẳng định không giới hạn. Nguồn detail https://affiliate.shopee.vn/offer/product_offer/<item_id cuối SKU>. Xtra ở cùng shop; giá/variant, điều kiện hợp lệ và đơn hủy có thể đổi tiền thực.
+- Ưu tiên **đèn treo màn hình** (giá tầm trung, 36.125đ ước tính, dễ minh họa trước/sau ánh sáng thật; KHÔNG claim chống cận/bảo vệ mắt chưa có nghiên cứu). Tai nghe ANC tiềm năng theo tập giải mã (42.185đ nhưng rào cản giá cao). Pomodoro sát format học bài nhưng mức 7%. Không hứa doanh thu, không tự mua/đăng/tạo link. Kiểm click thật theo Sub_id sau khi chủ chọn.
+- H1/H2/H3 hoàn tất. L đã giao; chủ 17:46 yêu cầu phác chuyển sang **3D cận cảnh thực, tách lớp theo chức năng, vật liệu/màu sắc có chiều sâu**. Raphael đang làm mẫu đối chiếu mới, chưa thay 8 phác cũ.
+
 ## Raphael · 02/01 17:45 ICT · L thoại · XONG cập nhật miền Tây
 Claude đã xác nhận nhận đủ 8 phác, chờ chấm sau tập mic. [Lời mới](phac/ma-qr/loi.md) bản 684262c: câu bạn thân “mèn đét ơi”, “hông”, “nghen”, “dữ hen”, “thôi ông nội”; giữ đúng 8 cut, không đổi hình hay thêm fact. Chỉ văn bản, không ghi/tải giọng người thật, chưa thu hoặc đo độ dài thoại. Claude kiểm nhịp sau thu. Không cần dựng lại 8 phác.
  
