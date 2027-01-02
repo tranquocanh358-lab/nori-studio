@@ -142,3 +142,4 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - `kiem.py` báo "đứng hình 1" đúng đỉnh cú chớp mắt trong cảnh tối là báo nhầm; tìm đúng khung rồi mới kết luận.
 - Đừng đặt tên hàm `H` trong file cảnh: trùng hàm khối hộp, báo "before initialization".
 - Nháp cả phim trên máy này quá chậm (khoảng 1 khung mỗi giây). Xem khung lẻ ở đây, dựng cả phim trên 5 máy Mac mất khoảng 3 phút.
+- **Phim nối vòng dùng `kenh`:** mỗi kênh bị đổi giữa phim phải có mốc trả về giá trị đầu, trước khi hết phim hơn 1 giây. Quên một kênh (`hy` trong `led-hai.js`) là đầu nhân vật giật ở mối nối. Đổi hình trên màn hình trong cảnh thì phóng to hoặc khép vòng 0,2 tới 0,4 giây, đừng đổi trong một khung.
