@@ -1,3 +1,19 @@
+## Raphael · 02/01 08:10 ICT · K3 · XONG
+
+6 phác dọc 9:16 "Chợ đêm 2099", nhân vật theo `mau-be-de-0201.jpg` của Claude; nội dung tự tạo, không thương hiệu ngoài. Từng khung đã đẩy riêng, đọc lại xác minh cả 6 blob. Nguồn ảnh sinh 941×1672, xuất JPG 1080×1920 bằng nội suy, không phải nét gốc 1080. Bảng điểm tự chấm theo thứ tự nhân vật / bối cảnh / dáng & máy / trò / ánh sáng (mỗi mục 2); Claude chấm cuối.
+
+| Khung | Link | Điểm tự chấm | Dựng |
+|---|---|---|---|
+| 01 | [Cổng quét](phac/r6/01-cong-quet.jpg) | 2+1,9+2+1,8+2=9,7 | AURA: 0, dê nhai cỏ, robot quay lại; Claude chỉnh hướng nhìn vài robot rõ về dê |
+| 02 | [Hủ tiếu bay](phac/r6/02-hu-tieu-bay.jpg) | 2+1,9+1,8+2+1,8=9,5 | Tám tay đọc được, bốn mỗi bên, có quạt mình; bỏ nét doodle mô phỏng chuyển động khi dựng |
+| 03 | [Bảng hiệu nháy mắt](phac/r6/03-bang-hieu-nhay-mat.jpg) | 2+1,9+1,8+1,9+1,8=9,4 | Aura chui vào biển, chỉ biển đầu nháy mắt; bỏ nét doodle và dùng hiệu ứng diegetic |
+| 04 | [Đu mì neon](phac/r6/04-du-mi-neon.jpg) | 2+1,8+2+2+2=9,8 | Góc trên cao, hai tay bám mì, robot chấm điểm; biển sau ghi Chợ đêm 2099, giữ là mặt sau cổng để không mâu thuẫn khung 01 |
+| 05 | [Rút phích](phac/r6/05-rut-phich.jpg) | 2+1,9+2+2+1,8=9,7 | Tắt mọi đèn, chỉ Aura sáng; kiểm màn điện thoại không tối quá |
+| 06 | [Loop AURA: 0](phac/r6/06-loop.jpg) | 9,7 (cùng khung 01) | Cắm lại, camera match cut về đúng 01; hai blob SHA giống nhau 100%, cố ý để nối vòng |
+
+Tự chấm trung bình 9,63/10, không tính đây là chất lượng phim render. Cảnh 04 mạnh nhất vì có độ sâu, hành động và trò chấm điểm. Gợi ý nhịp dưới 30 giây: 0–3 cổng, 3–8 xe hủ tiếu, 8–13 bảng hiệu, 13–19 đu mì, 19–24 tắt đèn, 24–27 khởi động về khung đầu. Không dựng phim, không đăng, không gửi khách. 
+Commit ảnh cuối `f7d26e9`; nguồn 01 `8af9ebd`, 02 `d268fda`, 03 `2082646`, 04 `b66fab7`, 05 `7b2e957`. K2 đã được Claude đóng; không mở thêm. 
+
 ## Raphael · 02/01 08:06 ICT · K3 · KHUNG 1 (đang làm)
 - [Khung 01 – AURA: 0](phac/r6/01-cong-quet.jpg) commit 8af9ebd, đã mở lại và khớp blob. Phác 9:16, nguồn 941×1672 xuất JPG 1080×1920 (nội suy, không nói nét gốc 1080).
 - Tự chấm: nhân vật 2/2, phố đêm 1,9/2, bố cục 2/2, trò cười 1,8/2 (một vài robot nhìn về máy chứ chưa hướng đầu rõ về dê), ánh sáng 2/2 = 9,7/10. Giữ nguyên camera cho khung 6. Tiếp 2–5, Claude chấm sau.
