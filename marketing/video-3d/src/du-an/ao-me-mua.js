@@ -81,7 +81,7 @@ window.ready=(async()=>{await taiPhong('phong/bevietnam-900.ttf','BVN');await ta
   dien(3.6,{nhinx:.3,nhiny:.6,dry:.1,mi:.1,mato:1.08,mayl:.7,mayr:.8},[[.55,{nhinx:.8,dry:.45,nhiny:.2}],[1.25,{mi:.5,mato:1,mayl:.05,mayr:.7,tr:[1.45,2.35,1.0],drz:-.10}],[1.55,{tr:[1.55,2.15,1.1]}],[1.85,{tr:[1.45,2.4,1.0]}],[2.25,{tl:[1.5,2.0,1.1],tr:[1.5,2.0,1.1],nhinx:0,dry:0,nhiny:0,drz:.12,vai:.5,mayl:.6,mayr:.9}],[3.0,{tl:[1.12,.95,.3],tr:[1.12,.95,.3]}]]),
   dien(3.8,{nhinx:-.7,dry:-.4,mi:.34,mayr:.6,mayl:.4},[[.7,{nhinx:.3,dry:.1}],[1.25,{nhinx:.9,dry:.55,mi:.15,mayl:.7,mayr:.9,mato:1.06}],[2.2,{nhinx:0,nhiny:-.7,drx:.22,dry:.05,mi:.3,tl:[.55,1.35,1.35],tr:[.55,1.35,1.35]}],[2.85,{nhiny:.05,drx:-.14,mi:.55,mato:1,mayl:.5,mayr:.95,drz:-.10,tl:[1.05,1.25,.25],tr:[1.05,1.25,.25],sq:.06,trx:-.06}]]),
   dien(5.4,{nhinx:-.5,dry:-.45,mi:.42,mayr:.7,voi:1.9,tl:[1.35,2.5,.9]},[[1.5,{nhinx:0,dry:-.1,mi:.48}],[2.35,{nhinx:-.6,dry:-.5,tl:[1.25,2.9,.9]}],[2.65,{tl:[1.35,2.35,.9],mi:.1,mato:1.08,mayl:.9,mayr:.9}],[3.5,{nhinx:0,dry:-.05,mi:.52,mato:1,mayl:.1,mayr:.85,drz:.08}]]),
-  dien(3.6,{mi:.72,drx:-.14,drz:.06,mayl:.4,mayr:.5,tl:[1.25,1.35,-.1],tr:[1.25,1.35,-.1],sq:.04,tai:.25},[[.9,{drz:-.06,mi:.6}],[1.55,{mi:.25,drz:0,drx:.0,mayr:.9,nhinx:0}],[1.85,{drx:.42,nhiny:-1,nhinx:.45,mi:.1,trx:.12,sq:-.04}],[2.38,{...DUNG,trx:0,drz:0}]])];
+  dien(3.6,{mi:.72,drx:-.14,drz:.06,mayl:.4,mayr:.5,tl:[1.25,1.35,-.1],tr:[1.25,1.35,-.1],sq:.04,tai:.25},[[.9,{drz:-.06,mi:.6}],[1.30,{mi:.25,drz:0,drx:.0,mayr:.9,nhinx:0}],[1.58,{drx:.42,nhiny:-1,nhinx:.45,mi:.1,trx:.12,sq:-.04}],[2.38,{...DUNG,trx:0,drz:0}]])];
  const nhinVe=(b,X=0,Z=2.2)=>{const[x,,z]=b.goc;return Math.atan2(X-x,Z-z)};
  const MAUNAO=[,'#ff9d8a','#ffc35a','#9a86ff'];
  const dat=(tt,i=0)=>{const t=((tt%DAI)+DAI)%DAI;lechLong(t);let k=DOAN.length-1;while(t<DOAN[k])k--;const u=t-DOAN[k],lop=k==0||k>3,w=n=>Math.sin(V2*t*n/DAI);
@@ -108,7 +108,7 @@ window.ready=(async()=>{await taiPhong('phong/bevietnam-900.ttf','BVN');await ta
   MUN.visible=GU.visible=COI.visible=k==1;NH.visible=k==3;DAI_.visible=k==2;DCOI.intensity=0;AN.forEach(g=>g.visible=k==2);MB.forEach(g=>g.visible=k==3);GI.forEach(g=>g.visible=k==3);if(!lop)mNao.color.set(MAUNAO[k]);
   if(k==1){const n=.5+.5*Math.sin(u*V2*2.1),h=xung(u,2.02,4,26);MUN.scale.setScalar(1+.16*n+.5*Math.abs(h));mMun.emissiveIntensity=.35+.9*n;mCoi.color.set('#ff3040').multiplyScalar(.7+1.3*n);DCOI.intensity=34*n;COI.rotation.y=u*9;mNao.color.lerp(C('#ff5a55'),.30*n);
    MEO.than.updateWorldMatrix(true,false);GU.position.set(1.16,1.62,.95).applyMatrix4(MEO.than.matrixWorld);GU.rotation.set(-.05,-.75,-.10+.05*Math.sin(u*9));GU.scale.setScalar(1.25)}
-  if(k==2){AN.forEach((g,j)=>{const a=j/AN.length*V2+u*1.15+.35,r=3.55;g.position.set(1.0+Math.sin(a)*r*1.02,4.55-1.35*Math.cos(a)+.35*Math.sin(a*2+.6)+.15*Math.sin(u*4+j),Math.cos(a)*r*.62-.5);g.rotation.set((j==0||j==5?.12:.55)+.12*Math.sin(u*3+j),.5*Math.sin(a+j),.15*Math.sin(u*2.6+j*2));g.scale.setScalar(j==2||j==7?.78:.88)});
+  if(k==2){AN.forEach((g,j)=>{const a=j/AN.length*V2+u*1.15+.35,r=3.55;g.position.set(1.0+Math.sin(a)*r*1.02,4.5-1.95*Math.cos(a)+.35*Math.sin(a*2+.6)+.15*Math.sin(u*4+j),Math.cos(a)*r*.62-.5);g.rotation.set((j==0||j==5?.12:.55)+.12*Math.sin(u*3+j),.5*Math.sin(a+j),.15*Math.sin(u*2.6+j*2));g.scale.setScalar(j==2||j==7?.78:.88)});
    DAI_.position.set(.16,-.72-.16*((u*1.1)%1),1.10);DAI_.scale.set(.06,.10+.14*((u*1.1)%1),.05);
    // Bé Dê chộp ổ bánh mì đang bay
    const g=AN[1],e=H(u,1.02,1.16);if(e>0){d.tay[0].g.getWorldPosition(v0);g.position.lerp(v0.add(V(.28,.20,.22)),e);g.rotation.set(mix(g.rotation.x,.1,e),mix(g.rotation.y,.35,e),mix(g.rotation.z,.45,e));g.scale.setScalar(mix(.88,.66,e))}}
@@ -117,7 +117,7 @@ window.ready=(async()=>{await taiPhong('phong/bevietnam-900.ttf','BVN');await ta
   BAY.forEach((g,j)=>{g.visible=k==4&&u>.3;if(!g.visible)return;const b=LOP[j],q=cl((u-.34-.10*j)/.5),e=1-Math.pow(1-q,3),hh=[2.2,2.2,2.5,2.35][j];g.position.set(b.goc[0],b.goc[1]+mix(2.6,2.45+hh,e)+.10*Math.sin(u*2.6+j),b.goc[2]+.35);g.rotation.set(0,(j==3?.25:.5)*Math.sin(u*1.7+j),.08*Math.sin(u*2.2+j*2));g.scale.setScalar(Math.max(.01,[1.05,.95,1.35,.98][j]*e*(1+.25*xung(u,.84+.1*j,7,18))))});
   TIM.forEach((g,j)=>{g.visible=k==4&&u>1.25;const q=((Math.max(0,u-1.25))*.62+j*.2)%1;g.position.set(THO.goc[0]-1.25+.35*Math.sin(j*2.3)+.25*Math.sin(u*3+j),THO.goc[1]+2.2+2.6*q,THO.goc[2]+1.15);g.scale.setScalar(.01+.34*Math.sin(PI*q)*H(u,1.25,1.5));g.rotation.set(0,.4*Math.sin(u*3+j),.2*Math.sin(u*2+j))});
   if(k==5){MAT.forEach((g,n_)=>{const r=thuTu.indexOf(n_),l=r<6?H(u,.45+.10*r,.68+.10*r):0,t2=r>=3&&r<6?H(u,2.62+.14*(r-3),2.86+.14*(r-3)):0;g.rotation.y=PI+PI*l+PI*t2;const n=xung(u,.68+.1*r,7,20)*(r<6?1:0)+xung(u,2.86+.14*(r-3),7,20)*(r>=3&&r<6?1:0);g.scale.setScalar(1+.25*n+(r<3?.10*H(u,3.3,3.6)*(1+.5*Math.sin(u*7)):0))});const c=H(u,2.5,2.62);DA_[0].visible=c<.5;DA_[1].visible=c>=.5;DA_[0].scale.set(1,1-c*2+.001,1);DA_[1].scale.set(1+.10*xung(u,2.62,6,18),Math.max(.001,c*2-1)+.10*xung(u,2.62,6,18),1);
-   d.tay[0].g.getWorldPosition(v0);GAY.position.copy(v0);GAY.rotation.set(-.42,0,1.12+.05*Math.sin(u*3))}
+   d.tay[0].g.getWorldPosition(v0);GAY.position.copy(v0);GAY.rotation.set(-.42,0,1.27+.04*Math.sin(u*3))}
   // ---- đèn
   nonM.uniforms.a.value=.26*toi*(k==0?1-H(u,4.2,4.9)*.6:1);VET.material.opacity=.20*toi;DR.intensity=5.2*toi;
   if(lop){may.chinh.color.set('#fff0d4').lerp(C('#5f7cff'),toi);may.chinh.intensity=mix(1.95,.22,toi);may.troi.color.set('#e3efff').lerp(C('#4a5cc8'),toi);may.troi.intensity=mix(1.0,.30,toi);may.vien.color.set('#ffe2b8').lerp(C('#8fa4ff'),toi);may.vien.intensity=mix(.8,.9,toi);may.sangnen.color.set('#fff8ea').lerp(C('#3a4290'),toi);may.sangnen.groundColor.set('#c99a70').lerp(C('#1a1838'),toi);may.sangnen.intensity=mix(.78,.38,toi);sc.environmentIntensity=mix(.45,.10,toi)}
@@ -125,12 +125,12 @@ window.ready=(async()=>{await taiPhong('phong/bevietnam-900.ttf','BVN');await ta
   // ---- máy quay
   const r=.05*xung(u,.36,5,38),X=MEO.goc;let c;
   if(k==0){const e=H(u,4.0,5.35),z1=mix(12.6,11.9,em(u/3.9));c={vi:[mix(0,X[0]-.35,e),mix(3.9,X[1]+4.5,e),mix(z1,X[2]+2.3,e)],nhin:[mix(0,X[0],e),mix(3.35,X[1]+2.35,e),mix(0,X[2]-.1,e)],fov:mix(37,34,e)}}
-  else if(k==6)c={vi:[0,3.9,mix(13.2,12.6,em(u/2.4))],nhin:[0,3.35-.85*H(u,1.75,2.05)*(1-H(u,2.25,2.55)),0],fov:37};
+  else if(k==6){const q_=H(u,1.60,1.86)*(1-H(u,2.24,2.50));c={vi:[0,3.9,mix(13.2,12.6,em(u/2.4))],nhin:[.25*q_,3.35-1.75*q_,0],fov:37-9*q_}}
   else if(k==1)c={vi:[.35-.25*u/3.7,4.1,12.6-.9*em(u/3.7)],nhin:[.05,3.45+r,0],fov:37};
   else if(k==2)c={vi:[-2.6+.45*u,5.6,11.8],nhin:[.10,3.75,0],fov:39};
   else if(k==3)c={vi:[1.4-.25*u,5.6,12.0-.25*u],nhin:[.05,3.45,0],fov:38};
   else if(k==4){const e=H(u,1.1,1.9);c={vi:[mix(0,2.6,e)+.05*u,mix(8.6,5.2,e),mix(14.2,11.6,e)],nhin:[mix(0,2.7,e),mix(3.55,3.75,e),mix(-1,0,e)],fov:mix(41,38,e)}}
-  else{const e=em(u/5.4);c={vi:[mix(.5,.25,e),4.9,mix(3.2,2.5,e)],nhin:[mix(.42,.25,e),5.15,-9.5],fov:42}}
+  else{const e=em(u/5.4);c={vi:[mix(.5,.42,e),4.9,mix(3.2,2.5,e)],nhin:[mix(.42,.40,e),5.15,-9.5],fov:42}}
   return{...c,khau:.05,ao:.6,aoxa:.9,aomau:lop&&toi>.5?'#0c0a24':'#3a1a28',nang:{huong:[-8,10,9],mem:.07,dich:[0,3,k==5?-7:0]},dep:{loe:mix(.06,.22,toi),ro:.06,tp:1.10,bao:1.14,ph:mix(1.10,1.22,toi),toi:'#f0e6ff',sang:'#fff6e6'}}};
  if(!/khonggop/.test(location.search)){const moc=[];for(let t=0;t<DAI;t+=.25)moc.push(t);window.gop=gopTinh(sc,dat,moc)}
  // mối nối đầu cuối: danh sách phải rỗng

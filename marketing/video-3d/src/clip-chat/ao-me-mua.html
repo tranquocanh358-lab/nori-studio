@@ -1,0 +1,38 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:B;src:url(../phong/bevietnam-900.ttf)}*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#120a22;overflow:hidden;position:relative;font-family:B;color:#fff}
+canvas{position:absolute;left:0;top:0}#g1{left:-140px;top:60px;width:1360px;height:1900px;filter:blur(90px) saturate(1.5);opacity:.62}
+.toi{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,6,24,.72) 0,rgba(12,6,24,.35) 420px,rgba(12,6,24,.30) 1240px,rgba(12,6,24,.78) 1920px)}
+h1{position:absolute;top:196px;width:100%;text-align:center;font-size:96px;line-height:1.1;letter-spacing:-2.6px;text-shadow:0 6px 34px rgba(0,0,0,.6)}
+#man{position:absolute;left:24px;top:446px;width:1032px;height:780px}#man:before{content:"";position:absolute;inset:0;border-radius:44px;box-shadow:0 34px 70px rgba(0,0,0,.55)}#led{border-radius:44px}
+.t{position:absolute;font-size:58px;letter-spacing:-1.2px;line-height:1;white-space:pre;padding:33px 44px 39px;box-shadow:0 20px 50px rgba(0,0,0,.45);height:130px}
+.de{right:36px;background:#2f6bff;border-radius:50px 50px 14px 50px;transform-origin:100% 100%}i{display:inline-block;width:6px;height:58px;background:currentColor;vertical-align:-10px;margin:0 -2px 0 6px}
+.se{left:192px;background:#fff;color:#15121f;border-radius:50px 50px 50px 14px;transform-origin:0 100%}.se b{display:inline-block;width:20px;height:20px;border-radius:50%;background:#8e88a0;margin:22px 8px 0}
+.av{position:absolute;left:36px;width:136px;height:136px;border-radius:50%;border:6px solid #ffd63d;background:#ffd63d center/cover}
+</style><canvas id=g1 width=54 height=76></canvas><div class=toi></div><h1>Mặc áo mẹ mua,<br>tưởng cả lớp nhìn</h1>
+<div id=chat></div><div id=man><canvas id=led width=1032 height=780></canvas></div>
+<script>
+// s là giây trong cảnh 3D (ao-me-mua.js), 7 cảnh. Cảnh 2 vào bằng ánh sáng trong đầu mèo lóa lên, các cảnh sau bung tròn từ góc có ô chữ vừa gửi.
+const D=29,N=D*60,LECH=0,C=[0,5.4,9.1,12.6,16.2,20,25.4],GOC=[0,0,250,250,800,250,800],$=i=>document.getElementById(i),I={},cl=x=>Math.min(1,Math.max(0,x)),em=x=>{x=cl(x);return x*x*(3-2*x)},ra=x=>1-Math.pow(1-cl(x),3),vao=x=>cl(x)**2,bat=(x,f=13,d=8)=>x<=0?0:1-Math.exp(-d*x)*Math.cos(f*x);
+// ai: d=Bé Dê (phải), còn lại bên trái: nao, meo, gau, ech, tho (trùng tên ảnh đại diện). g: bắt đầu gõ, h: gõ xong, x: gửi. Tin sau tới thì tin trước bị đẩy lên rồi chui sau màn hình.
+const AVA=['nao','meo','gau','ech','tho'],TIN=[{ai:'d',c:'Chết, cả lớp nhìn tui',g:-1.1,h:-.25,x:-.1},{ai:'nao',c:'Ừ, quê hết cứu',g:1.0,x:1.7},{ai:'d',c:'Để chui vô đầu coi',g:2.6,h:3.4,x:3.55},{ai:'meo',c:'Trời ơi, cái mụn!',g:5.55,x:6.0},{ai:'d',c:'Ủa, nó lo cái mụn',g:7.1,h:7.9,x:8.05},{ai:'gau',c:'Trưa nay ăn gì ta?',g:9.3,x:9.85},{ai:'ech',c:'Chết, mặc áo ngược!',g:12.75,x:13.25},{ai:'d',c:'Ai cũng lo thân mình',g:14.5,h:15.4,x:15.55},{ai:'tho',c:'Áo xinh, mua đâu vậy?',g:17.0,x:17.55},{ai:'nao',c:'Khoa học đo rồi nha',g:20.1,x:20.6},{ai:'nao',c:'Chỉ 1 phần 4 để ý thôi',g:22.3,x:22.95},{ai:'d',c:'Phù, nhẹ cả người',g:24.9,h:25.6,x:25.75},{ai:'nao',c:'Ê, tuột dây giày kìa',g:26.25,x:26.8}];
+const CAO=150,DAY=1400,so=n=>String(((Math.round(n)%N)+N)%N).padStart(5,'0');
+window.nap=async ns=>{const c=new Set;for(const n of ns){const k=n+Math.round(LECH*60);c.add(so(k));const s=((k/60)%D+D)%D;C.forEach(x=>{if(x&&s>=x-.01&&s<x+.45)c.add(so(x*60-1))})}for(const k in I)if(!c.has(k))delete I[k];await Promise.all([...c].filter(k=>!I[k]).map(async k=>{const m=new Image;m.src=window.THU+k+'.jpg';await m.decode();I[k]=m}));await document.fonts.load('60px B');await document.fonts.ready;await Promise.all(AVA.map(n=>{const a=new Image;a.src='anh/'+n+'.jpg';return a.decode()}))};
+window.ve=t=>{const n=Math.round(t*60)+Math.round(LECH*60),s=((n/60)%D+D)%D,c=$('led').getContext('2d'),g=$('g1').getContext('2d');let p=0;
+ const k=C.filter(x=>s>=x-.001).length-1,u=s-C[k],mo=k?ra(u/.42):1,cu=I[so(C[k]*60-1)],moi=I[so(n)];c.clearRect(0,0,1032,780);
+ // sự thật bung ra từ góc có ô chữ vừa gửi
+ if(k<2){c.drawImage(moi,0,0);const z=s<5.4?cl((s-5.02)/.38)**1.6:1-em((s-5.4)/.42);if(z>0&&s<6){const q=c.createRadialGradient(516,400,0,516,400,160+900*z);q.addColorStop(0,`rgba(255,246,214,${z})`);q.addColorStop(.55,`rgba(255,222,140,${z})`);q.addColorStop(1,`rgba(255,196,90,${z*z})`);c.fillStyle=q;c.fillRect(0,0,1032,780)}}
+ else if(mo<1&&cu){const X=GOC[k],r=mo*1320;c.drawImage(cu,0,0);c.save();c.beginPath();c.arc(X,800,r,0,7);c.clip();c.drawImage(moi,0,0);c.restore();c.save();c.lineWidth=54*(1-mo)+4;c.strokeStyle=`rgba(255,236,170,${1-mo*.7})`;c.shadowColor='#ffcf5a';c.shadowBlur=50;c.beginPath();c.arc(X,800,r,0,7);c.stroke();c.restore()}else c.drawImage(moi,0,0);
+ g.globalAlpha=1;const ho=k>1&&mo<1&&cu;g.drawImage(ho?cu:moi,0,0,54,76);if(ho){g.globalAlpha=mo;g.drawImage(moi,0,0,54,76)}
+ if(k&&u<1.2)p=Math.exp(-5*u)*Math.sin(u*16);$('man').style.transform=`scale(${1+.022*p})`;
+ // vị trí: mỗi tin mới đẩy các tin trước lên một bậc
+ let h='';const W=x=>{c.save();c.font='58px B';const d=c.measureText(x).width-1.2*x.length+89;c.restore();return d};
+ TIN.forEach((q,i)=>{for(const v of[s-q.g,s-q.g+D,s-q.g-D]){const tg=q.g,den=TIN.length;if(v<0||v>14)continue;let bac=0;for(let j=1;j<=3;j++){const z=TIN[(i+j)%den],kc=((z.g-q.g)%D+D)%D;bac+=em((v-kc)/.36)}if(bac>=2.98)continue;const o=1-cl((bac-1.35)/.5),y=DAY-CAO*bac;if(o<=0)continue;
+  const w=v-(q.x-q.g);
+  if(q.ai=='d'||q.zz){const go=q.h-q.g-.15,N=v-.15>=go?q.c.length:Math.max(1,Math.round((v-.15)/go*q.c.length)),gui=w>=0,z=gui?1+.10*Math.exp(-9*w)*Math.cos(20*w):em((v-.06)/.22);
+   if(q.ai=='d')h+=`<div class="t de" style="top:${y}px;opacity:${o};transform:scale(${z})">${q.c.slice(0,N)}${gui?'':`<i style="opacity:${N<q.c.length||Math.floor(v*4)%2?1:.25}"></i>`}</div>`;
+   else h+=`<div class=av style="background-image:url(anh/${q.ai}.jpg);top:${y-3}px;opacity:${o};transform:scale(${bat(v)})"></div><div class="t se" style="top:${y}px;opacity:${o};transform:scale(${z})">${q.c.slice(0,N)}${gui?'':'<i></i>'}</div>`}
+  else{const vv=v-.06,noi=w>=0,b=noi?.97+.03*bat(w,16,9):1,y3=[0,1,2].map(j=>`<b style="transform:translateY(${-9*Math.max(0,Math.sin(v*13-j*.9))}px)"></b>`).join(''),rong=noi&&w<.28?`width:${196+(W(q.c)-196)*ra(w/.26)}px;overflow:hidden;`:'';
+   h+=`<div class=av style="background-image:url(anh/${q.ai}.jpg);top:${y-3}px;opacity:${o};transform:scale(${bat(vv)}) rotate(${noi?6*Math.exp(-5*w)*Math.sin(w*22):0}deg)"></div><div class="t se" style="${rong}top:${y}px;opacity:${o};transform:scale(${bat(vv)*b})">${noi?q.c:y3}</div>`}
+  break}});$('chat').innerHTML=h};
+</script>
