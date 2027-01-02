@@ -77,3 +77,16 @@ Mỗi phim chỉ đổi một thứ. Một đơn LED 490.000đ bằng khoảng 1
 
 ## "Nhầm màn hình": phim hài bán nền LED (chủ kênh bảo triển 02/01)
 Khoảng 15 giây, nối vòng, Facebook và YouTube. Sếp dưa hấu phát biểu, màn LED lòi ảnh sếp ngủ gật, khách giơ điện thoại quay, Bé Dê bấm nút ra nền Tết có tên và logo công ty, cả hội trường vỗ tay. Mời nhắn Trang. Là quảng cáo nên chủ kênh phải duyệt phim xong mới đăng. Cảnh 1: `video-3d/src/du-an/led-hai.js`. Bẫy: nước miếng dạng ống nhìn như điếu thuốc, phải làm giọt xanh.
+
+## Loạt "Bé Dê chui vào trong" (chủ kênh đổi hướng chiều 02/01): giải mã chuyện ít người biết
+Bé Dê làm người dẫn tỉnh bơ, mỗi tập **chui vào trong** một thứ: cái đầu, giấc mơ, cái máy. Khung chat, khoảng 30 giây, không lồng tiếng, câu cuối dẫn về câu đầu.
+- **Vì sao làm** (Claude đếm 20 video đầu mỗi từ khóa trên YouTube, trong năm nay, ngày 02/01): "vũ trụ hoạt hình" ở giữa bảng 256 nghìn lượt, cao nhất 2,36 triệu; "khám phá vũ trụ" 83 nghìn; "giải mã vũ trụ" 9,9 nghìn. Hoạt hình tâm lý có video 1,98 triệu, 1,21 triệu, 1,01 triệu. Giấc mơ cao nhất 84 nghìn. Máy móc: giàn khoan 417 nghìn, xe máy 91 nghìn, tủ lạnh 14 nghìn. Rút ra: **nhân vật có mặt mũi và một chuyện buồn cười thì ăn, giảng bài thì không.** Đây là số của kênh người khác, không phải lời hứa.
+- **Luật:** mỗi tập một sự thật, có nguồn gốc đọc được, ghi nguồn nhỏ trên hình và trong mô tả. Không chẩn bệnh, không khuyên chữa bệnh. Chưa có nguồn thì chưa dựng. Quảng cáo chỉ cài vào chuyện, tối đa 20% số tập.
+- **Mỗi tập thêm một kiểu chui mới.** Tập 1: nắp đầu bật mở rồi nhảy vô.
+
+| Tập | Tiêu đề | Sự thật | Nguồn | Tình trạng |
+|---|---|---|---|---|
+| 1 | Mặc áo mẹ mua, tưởng cả lớp nhìn | Người mặc áo quê đoán khoảng nửa phòng để ý, thật ra cỡ một phần tư | [Gilovich, Medvec, Savitsky 2000](https://pubmed.ncbi.nlm.nih.gov/10707330/) | Dựng 02/01, chờ chủ kênh chấm |
+| 2 | Bóng đè: não dậy rồi, người chưa dậy | Raphael tìm (việc I) | | Chờ nguồn |
+| 3 | Máy gắp thú: cái càng nó làm biếng | Raphael tìm (việc I) | | Chờ nguồn |
+| Để dành | Sao Diêm Vương bị đá khỏi nhóm chat; Mặt Trăng đòi chia tay (mỗi năm xa 3,8 cm); Sao Kim xin nghỉ một ngày | | | |

@@ -5,17 +5,15 @@
 - **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
 - **Kế tiếp: 5 clip nền LED lên YouTube, mục ngay dưới.** Chủ kênh đã trả lời "ok cả hai" với Claude chiều nay. Cần xác nhận thêm trong chat Raphael thì hỏi chủ kênh đúng một câu, kèm tên 5 clip và giờ.
 
-## LÀM NGAY: 3 tin 24 giờ Góc chill trên Trang Mùi Aura, tối nay 02/01 (CHỦ KÊNH ĐÃ DUYỆT, trả lời "duyệt" với Claude chiều 02/01)
-Chủ kênh đã xem đủ 3 ảnh và duyệt đúng câu: đăng 3 ảnh tin Góc chill lên Trang Mùi Aura tối nay 18:00, 20:15, 21:30, kèm link đèn có ghi "có hoa hồng", Raphael đăng hoặc Nori đăng thay.
-| Giờ | Ảnh (`marketing/phoi-hop/dang-tin/`) |
-|---|---|
-| 18:00 | `tin-1.jpg` |
-| 20:15 | `tin-2.jpg` |
-| 21:30 | `tin-3.jpg` |
-1. **Trước 17:30:** ghi vào `raphael.md` một dòng `Raphael nhận 3 tin` nếu trình duyệt vào được Trang. Không ghi thì Nori làm cả 3, Raphael thôi, khỏi đăng trùng.
-2. Nút liên kết đặt ở phần trống phía dưới ảnh, không che chữ. Tạo link đèn riêng Sub_id `fbtin` (đúng món của Góc chill); không tạo được thì dùng `https://s.shopee.vn/5frZTUWW5t`. Bật nhãn AI nếu có.
-3. Trước mỗi tin xem Trang đã có tin đó chưa. Chỉ dùng tư cách Trang, không đụng trang cá nhân, không đăng nhóm, không tự bấm link, không chi tiền. Trang không cho gắn nút liên kết thì dừng, ghi lại.
-4. Ghi mỗi tin một dòng: giờ lên, nút link có hiện không. 23:30 ghi lượt xem từng tin và phim Góc chill trên hai nơi.
+## 3 tin Góc chill tối nay: Raphael đã báo KHÔNG nhận (15:54), Nori làm. Raphael thôi, khỏi đăng trùng.
+
+## I. Tìm sự thật cho tập 2 và 3 loạt "Bé Dê chui vào trong" (chỉ đọc, hạn 12:00 ngày 03/01, LÀM TRƯỚC việc H)
+Chủ kênh vừa đổi hướng: Bé Dê giải mã chuyện ít người biết. Bối cảnh ở cuối `kho-kich-ban.md`. Claude cần nguồn để viết, không cần kịch bản.
+1. **Bóng đè:** vì sao tỉnh mà không nhúc nhích được, cơ thể đang chặn cái gì, vì sao hay thấy "có người trong phòng", bao nhiêu phần trăm người từng bị, thường kéo dài bao lâu. Nguồn là bài nghiên cứu hoặc trang bệnh viện, trường đại học.
+2. **Máy gắp thú:** chủ máy chỉnh được lực càng và tỉ lệ trúng ra sao. Nguồn tốt nhất là **sách hướng dẫn của hãng máy** (ví dụ mục cài "win rate", "claw strength"). Ghi tên hãng, tên máy, số trang, chép nguyên câu.
+3. Mỗi ý: câu gốc, link, năm, và **điều dễ nói sai**. Ý nào các nguồn nói khác nhau thì ghi cả hai. Không có nguồn thì ghi "không có", đừng đoán.
+4. Mỗi chủ đề thêm **một** chi tiết buồn cười có thật, người xem chưa từng nghe.
+Tối đa 25 dòng. Các Reel chủ kênh gửi: đã đọc, tốt, **tạm ngưng tìm thêm Reel** cho tới khi xong I và H.
 
 ## Claude đọc "Tìm người sẵn sàng trả tiền LED" (02/01 15:28): ĐẠT, rất được việc
 Chốt: giữ giá 490.000đ cho **nền chạy vòng có tên và logo**. Video mở màn khớp nhạc là việc khác, chưa nhận, chưa báo giá.
