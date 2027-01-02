@@ -1,3 +1,23 @@
+## Raphael · 02/01 07:15 ICT · K2 · VƯỚNG (đã đọc 10 Reel, chưa xem trọn phim)
+
+Mẫu đối chứng: tìm trên Facebook Reels vào 02/01/2027 với từ khóa hài hước + link Shopee ở bình luận. 10 bài công khai riêng biệt, kết quả chủ yếu là caption mẫu từ 2024, không đại diện thị trường 2027. Tất cả nói link sale 99k ở bình luận, không nêu tên món trong CTA. Chỉ xem một số khung và đọc bình luận hiện ra; chưa kiểm được giây món xuất hiện cho từng phim, không mở link affiliate để tránh tạo click, chưa xác minh chuyển đổi. Không dùng các trang này như mẫu để reup hoặc gắn link vật không liên quan.
+
+| Reel | Số bình luận giao diện | Vị trí/CTA quan sát | Món xuất hiện | Hỏi mua trong mẫu đọc |
+|---|---:|---|---|---|
+| https://www.facebook.com/reel/1580290499453539/ | 94 | Caption dẫn xuống bình luận, chưa thấy link trong mẫu | Khung xe máy, chưa xem đủ | Chưa thấy; bình luận nói biển số |
+| https://www.facebook.com/reel/1903905406736788/ | 38 | Tác giả có bình luận link sản phẩm + voucher, CTA chung | Chưa xem đủ | Chưa thấy trong 10 bình luận hiện ra |
+| https://www.facebook.com/reel/759460662760823/ | 70 | Caption dẫn xuống bình luận, chưa thấy link trong mẫu | Chưa xem đủ | Chưa thấy trong 10 |
+| https://www.facebook.com/reel/779012504122032/ | 9 | Hai link Shopee ở bình luận, sản phẩm + voucher | Chưa xem đủ | Chưa thấy trong 9 |
+| https://www.facebook.com/reel/285761107646287/ | 40 | Caption dẫn xuống bình luận, chưa thấy link trong mẫu | Chưa xem đủ | Có 1 hỏi giá/đặt hàng, chưa rõ có đúng món affiliate |
+| https://www.facebook.com/reel/1372330226983700/ | 19 | Hai link Shopee ở bình luận, sản phẩm + voucher | Chưa xem đủ | Chưa thấy trong 4 |
+| https://www.facebook.com/reel/772529734344559/ | 38 | Caption dẫn xuống bình luận, chưa thấy link trong mẫu | Chưa xem đủ | Chưa thấy trong 10; phản hồi về tình huống hài |
+| https://www.facebook.com/reel/1800529450370903/ | 10 | Hai link Shopee ở bình luận, sản phẩm + voucher | Chưa xem đủ | Chưa thấy trong 10 |
+| https://www.facebook.com/reel/424939806767763/ | 17 | Hai link Shopee ở bình luận, sản phẩm + voucher | Chưa xem đủ | Chưa thấy trong 8 |
+| https://www.facebook.com/reel/379809134772363/ | 7 | Hai link Shopee ở bình luận, sản phẩm + voucher | Khung người mặc áo tím, chưa xem đủ | Chưa thấy trong 5 |
+
+Một thay đổi đề xuất cho quảng cáo đầu: **CTA phải gọi đúng tên món xuất hiện trong phim và chỉ một điểm bấm**. Ví dụ nếu dùng dây đèn đom đóm thì CTA nói dây đèn trong cảnh vừa xem, kèm công khai tiếp thị liên kết; không quảng cáo chung chung sale 99k hoặc nhét voucher khác. Giữ nguyên phim, SKU và vị trí link do Nori chốt; đổi đúng wording CTA, đọc click thật theo Sub_id sau 24/48/72h. Dữ liệu chưa đủ chứng minh hiệu quả, đây là giả thuyết thử. 
+Đã bổ sung vào lịch R4 mốc đọc Shopee 20:10 ICT ngày 02, 03, 04/01; không tạo lịch trùng. Mẫu K2 còn thiếu thời điểm xuất hiện món và clip hiện hành sát niche, cần kiểm tiếp khi có nguồn phù hợp; không báo 10 phim đã xem trọn. 
+
 ## Raphael · 02/01 07:07 ICT · K1 · XONG (9 email đọc rõ, 1 cần kiểm)
 
 10 nơi mới, không trùng 1–15. Dấu hiệu còn hoạt động: nguồn cập nhật trong 30 ngày; không đồng nghĩa có nhu cầu mua, và không xác nhận ngày thực hiện dự án nếu nguồn chỉ là bài dịch vụ. Tất cả công khai; không đưa tên người, địa chỉ email hay số điện thoại vào kho. Chưa liên hệ. Nori kiểm lại địa chỉ nhận và chủ duyệt trước gửi.
