@@ -150,3 +150,15 @@ Quảng cáo nền LED dựng bằng trang web, không cần máy dựng 3D. 1) 
 - Phim 30 hình đặt trong clip 60 hình thì khung lẻ phải trộn hai hình, không thì máy kiểm báo đứng hình.
 - Ô trả lời đổi từ ba chấm sang chữ phải nở bề ngang từ từ, nhảy thẳng là bị báo giật.
 
+### Mẫu chuẩn từ 02/01 (chủ kênh chốt): tiêu đề trên, màn hình giữa, khung chat dưới
+Mỗi clip sau sửa **hai lỗi nặng nhất** của clip trước và thêm **một** cách mới. Cảnh 3D chỉ dựng khung ngang 1032x780 (nhanh hơn cả khung dọc), rồi `TRANG=<tên> node clip-chat/dung.js` ghép vào khung chat.
+
+| Clip | Lỗi thấy được sau khi xem | Sửa ở clip sau |
+|---|---|---|
+| 1. Nhắn tên nào, màn hình lên tên đó | (1) 2 giây đầu chưa có trò gì; (2) tên trên màn LED nhỏ, máy quay đứng im; (3) ba lượt giống hệt nhau, không có cú lật; (4) Bé Dê chỉ là cái ảnh đại diện; (5) giấy bay che tiêu đề; (6) giá chỉ hiện 2,5 giây cuối | 1, 2, 3, 4, 5 |
+| 2. Tin nhắn nói xạo, màn hình nói thật (`du-an/su-that.js`, `clip-chat/su-that.html`) | ghi sau khi có số 24 và 72 giờ | |
+
+Cách mới ở clip 2: màn hình là cảnh 3D có diễn, khung đầu đã có đủ trò, câu cuối dẫn lại đúng câu đầu.
+- Mền đắp hai gò chân đều nhau nhìn thành cái quần: dùng một gò rộng, hai bàn chân lệch nhau ở cuối giường.
+- Đồ có ngày giờ trong cảnh (lịch, đồng hồ) phải hợp chuyện: đi làm trễ thì lịch là thứ Hai, đồng hồ 12 giờ.
+

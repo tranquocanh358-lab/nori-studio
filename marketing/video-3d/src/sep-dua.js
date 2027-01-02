@@ -1,0 +1,24 @@
+// Sếp dưa hấu, dùng lại được cho mọi clip (chép từ du-an/led-hai.js). const g=taoSep(cha,ngu): ngu=1 mắt nhắm, há miệng, chảy nước miếng; ngu=0 có K để diễn (mi con may cuoi o mo soi).
+// g.children[0] là đầu. Thân vest cao 1,6, đầu ở 2,55, chưa có tay chân.
+import {T,nhua,hop,ong as onG} from './may.js';import {M} from './phong-ngu.js';import {vai,kimLoai} from './vat-lieu.js';
+const PI=Math.PI,V2=PI*2,V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),C=c=>new T.Color(c);
+const nhom=(c,x=0,y=0,z=0,ry=0)=>{const g=new T.Group;g.position.set(x,y,z);g.rotation.y=ry;c.add(g);return g};
+const ve=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};
+const phat=(c,k=1,o={})=>new T.MeshBasicMaterial({color:C(c).multiplyScalar(k),...o}),cau=(a=40,b=28)=>new T.SphereGeometry(1,a,b);
+const ong=(cha,ds,r,m)=>{const o=M(new T.TubeGeometry(new T.CatmullRomCurve3(ds.map(a=>V(...a))),40,r,14),m);cha.add(o);return o};
+export function taoSep(cha,ngu=0){const den=nhua('#17111c',{roughness:.12,envMapIntensity:1.2}),trang=nhua('#fffaf2',{roughness:.2});
+ const voDua=ve(1024,512,(x,w,h)=>{x.fillStyle='#3fa845';x.fillRect(0,0,w,h);for(let i=0;i<12;i++){const c=(i+.5)*w/12;for(const[m,r]of[['#2f8a3a',30],['#14532a',19]]){x.fillStyle=m;x.beginPath();for(let y=0;y<=h;y+=8){const q=c-r-8*Math.sin(y*.05+i*2)-6*Math.sin(y*.13+i);y?x.lineTo(q,y):x.moveTo(q,y)}for(let y=h;y>=0;y-=8)x.lineTo(c+r+8*Math.sin(y*.06+i*3)+6*Math.sin(y*.15+i),y);x.fill()}}});
+ const sep=(cha,ngu=0)=>{const g=nhom(cha),K_=g.K={mi:[],con:[],may:[]},da=nhua('#fff',{map:voDua,roughness:.28,envMapIntensity:1.1}),vest=vai('#20305e',{n:60,nhung:.25}),d=nhom(g,0,2.55,0);d.add(M(cau(72,52),da,[0,0,0],[0,-.26,0],[1.42,1.34,1.30]));
+  for(const e of[-1,1]){const q=nhom(d,e*.46,.16,1.15);q.rotation.y=e*.28;if(ngu)q.add(M(new T.TorusGeometry(.20,.045,10,30,PI),den,[0,.05,.10],[0,0,PI]));else{const c=nhom(q),l=M(new T.SphereGeometry(1,40,18,0,V2,0,PI*.40),nhua('#3fa845',{side:T.DoubleSide}),[0,0,0],[.12,0,-e*.10],[.325,.36,.18]);c.add(M(cau(),den,[.03,.02,.11],0,[.17,.20,.08]),M(cau(12,10),phat('#fff',1.3),[.09,.10,.175],0,.045));q.add(M(cau(),trang,[0,0,0],0,[.30,.33,.15]),l);K_.mi.push(l);K_.con.push(c)}
+   {const m=M(new T.CapsuleGeometry(.065,.34,8,16),nhua('#1c1420',{roughness:.6}),[0,ngu?.34:.50,.10],[0,0,PI/2+e*(ngu?-.15:.22)]);m.e=e;q.add(m);K_.may.push(m)}d.add(M(cau(),nhua('#ff8fa0',{roughness:.7,transparent:true,opacity:.75}),[e*.86,-.20,.93],[0,e*.7,0],[.21,.13,.05]))}
+  if(ngu){d.add(M(cau(),nhua('#5a1220'),[.04,-.42,1.17],[.25,0,0],[.27,.23,.10]),M(cau(),nhua('#ff7f92'),[.04,-.54,1.20],[.25,0,0],[.16,.09,.08]),M(cau(),nhua('#4db8ff',{roughness:.05,envMapIntensity:2}),[.27,-.66,1.17],[.3,0,.1],[.085,.15,.06]),M(new T.ConeGeometry(.062,.2,24),nhua('#4db8ff',{roughness:.05,envMapIntensity:2}),[.25,-.50,1.21],[.3,0,.1]))}
+  else{const mi=new T.Shape;mi.moveTo(-.36,.04);mi.quadraticCurveTo(0,-.08,.36,.04);mi.quadraticCurveTo(.26,-.36,0,-.36);mi.quadraticCurveTo(-.26,-.36,-.36,.04);K_.cuoi=nhom(d,0,-.44,1.15);K_.cuoi.add(M(new T.ExtrudeGeometry(mi,{depth:.05,bevelSize:.02,bevelThickness:.02,curveSegments:24}),nhua('#5a1220'),[0,.08,0],[.22,0,0]));K_.o=nhom(d,0,-.52,1.14);K_.o.add(M(cau(),nhua('#5a1220'),[0,0,0],[.35,0,0],[.20,.27,.10]),M(cau(),nhua('#ff7f92'),[0,-.13,.04],[.35,0,0],[.12,.09,.07]));K_.mo=[-1,1].map(e=>{const m=M(cau(),nhua('#4db8ff',{roughness:.05,envMapIntensity:2}),[e*.98,.62,.72],[0,0,e*.4],[.07,.13,.06]);d.add(m);return m})}
+  const toc=nhua('#1b1420',{roughness:.35,envMapIntensity:1.4});for(let i=0;i<6;i++){const z=.98-.14*i,y=q=>Math.sqrt(Math.max(.1,1-(q/1.42)**2-(z/1.3)**2))*1.34+.02,P=[];for(let k=0;k<=8;k++){const q=-.98+.22*k+.05*i;P.push([q,y(q)+.05*Math.sin(k/8*PI),z+.10*Math.sin(k*.8+i)])}ong(d,P,.048,toc)}
+  if(!ngu){K_.soi=nhom(d,.2,1.30,.1);ong(K_.soi,[[0,0,0],[.3,.40,.1],[.62,.30,.2],[.66,.13,.26]],.035,toc)}
+  // thân vest bụng bự
+  g.add(M(new T.LatheGeometry([[0,.02],[.86,.05],[1.10,.35],[1.16,.75],[1.02,1.20],[.72,1.52],[.3,1.62]].map(a=>new T.Vector2(...a)),64),vest,[0,0,0],0,[1,1,.92]));const so=new T.Shape;so.moveTo(-.30,.62);so.lineTo(.30,.62);so.lineTo(0,-.52);so.closePath();
+  const tr=new T.ShapeGeometry(so,20);{const p=tr.attributes.position;for(let i=0;i<p.count;i++)p.setZ(i,0);}g.add(M(new T.ExtrudeGeometry(so,{depth:.04,bevelSize:.02,bevelThickness:.02}),trang,[0,.86,.98],[-.20,0,0]));
+  const cv=new T.Shape;cv.moveTo(-.07,.55);cv.lineTo(.07,.55);cv.lineTo(.17,-.35);cv.lineTo(0,-.58);cv.lineTo(-.17,-.35);cv.closePath();g.add(M(new T.ExtrudeGeometry(cv,{depth:.06,bevelSize:.02,bevelThickness:.02}),vai('#e0213a',{n:60}),[0,.80,1.06],[-.14,0,0]),M(cau(),vai('#c2182f'),[0,1.40,.92],0,[.14,.12,.10]));
+  for(const e of[-1,1])g.add(M(cau(),kimLoai('#ffcc55'),[e*.36,.42,1.00],0,.06));
+  return g};
+ return sep(cha,ngu)}
