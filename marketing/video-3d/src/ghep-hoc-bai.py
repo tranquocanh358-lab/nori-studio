@@ -114,9 +114,17 @@ def khung(P,L,a,b):
     for i in range(a//4,b//4):
         ten,j=L[i];k=mucbua(L,i)
         if ten[:3]=='don':
-            for n,f in enumerate(doc(P.d['mp4'],P.D[ten]['dau'],120)):yield P.chieu(f.copy(),i*4+n/FPS,k+(n>100))
+            # đống đồ trong đoạn dọn lệch ảnh tĩnh vài điểm ảnh: 1 giây đầu và 1 giây cuối tan dần vào nhau, không thì giật
+            for n,f in enumerate(doc(P.d['mp4'],P.D[ten]['dau'],120)):
+                f=f.copy();e=min(n,119-n)/30
+                if e<1:w=round(256*e*e*(3-2*e));f=((f.astype(np.int32)*w+P.dien('viet',n+120*(n>60),k+(n>60)).astype(np.int32)*(256-w)+128)>>8).astype(np.uint8)
+                yield P.chieu(f,i*4+n/FPS,k+(n>100))
         else:
-            for n in range(120):yield P.chieu(P.dien(ten,j*120+n,k),i*4+n/FPS,k)
+            le=j==0 and P.D[ten]['n']==240 and L[i+1:i+2]!=[(ten,1)]   # chỉ lấy 4 giây đầu: giây cuối tan sang đoạn kết của nó cho liền
+            for n in range(120):
+                f=P.dien(ten,j*120+n,k)
+                if le and n>=90:e=(n-89)/30;w=round(256*e*e*(3-2*e));f=((P.dien(ten,120+n,k).astype(np.int32)*w+f.astype(np.int32)*(256-w)+128)>>8).astype(np.uint8)
+                yield P.chieu(f,i*4+n/FPS,k)
 if __name__=='__main__':
     c,*A=sys.argv[1:]
     if c=='chuanbi':chuanbi(*A)
