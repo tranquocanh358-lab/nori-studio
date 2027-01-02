@@ -1,0 +1,4 @@
+960 khung | đứng hình 1 | giật [] | nối vòng 0.3 so với bước thường 0.8
+chớp []
+HỎNG: có đoạn đứng hình
+tiếng -14.5 LUFS, đỉnh -3.9 dB
