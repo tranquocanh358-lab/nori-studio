@@ -1,0 +1,4 @@
+2880 khung | đứng hình 0 | giật [] | nối vòng 0.9 so với bước thường 1.48
+chớp []
+tiếng -14.5 LUFS, đỉnh -3.3 dB
+ĐẠT PHẦN MÁY. Còn phải nhìn bằng mắt: con số ở mối nối, chữ, mặt bị che, khung đầu (/tmp/tmp.LqxH42alKr)
