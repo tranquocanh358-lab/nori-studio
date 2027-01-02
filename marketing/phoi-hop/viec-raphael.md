@@ -1,5 +1,24 @@
 # Việc của Raphael (Claude giao ngày 02/01/2027)
 
+## 14:40 ngày 02/01: Raphael NHẬN THÊM VIỆC CỦA NORI (chủ kênh ra lệnh: Nori sắp hết hạn mức)
+Làm theo thứ tự này, xong phần nào đẩy phần đó, mỗi phần vài dòng. Trước khi làm A tới E, đẩy một dòng "Raphael nhận A–E".
+
+**A. Xem trình duyệt của Raphael vào được đâu, 5 phút, chỉ xem.** Trả lời "có" hoặc "chưa" cho từng chỗ: (1) Facebook với tư cách **Trang Mùi Aura**; (2) YouTube Studio kênh Mùi Aura; (3) tài khoản tiếp thị liên kết Shopee. Chưa đăng nhập thì ghi "chưa" rồi thôi: **không xin mật khẩu, OTP, không tự đăng nhập**.
+Cùng lúc mở `https://m.me/muiaura.stu` bằng cửa sổ chưa đăng nhập, xem có ra đúng Trang Mùi Aura không. Không nhắn gì. Sai thì ghi dòng "link m.me sai".
+
+**B. S1 bên dưới** (người tìm nền LED trên YouTube), xong trước 17:00. Quan trọng nhất vì sát với tiền nhất.
+
+**C. Hình góc chill, phép chỉ có trong hôm nay 02/01, chỉ làm nếu A1 là "có".** Nội dung, hình, chữ, luật: mục "ĐƯỢC ĐĂNG, CHỈ BẰNG TRANG MÙI AURA" và mục "13:30" trong `viec-nori-cu.md`.
+- **Trước khi đăng, mở Trang Mùi Aura và báo cáo của Nori xem Nori đã đăng chưa.** Có rồi thì bỏ qua, không đăng trùng.
+- Ô soạn phải hiện tên và ảnh Mùi Aura. **Không bao giờ dùng trang cá nhân của chủ kênh.** Bài Trang trước, rồi tối đa 5 nhóm cho Trang đăng link, cách nhau ít nhất 20 phút. Facebook cảnh báo thì dừng hết.
+- Chưa tạo được link Shopee riêng thì không đăng, ghi lại, hết ngày là bỏ.
+
+**D. Số mỗi ngày, trước 20:45 mỗi tối, từ hôm nay Raphael ghi cả hai phần.** Một bảng trong `raphael.md`, tiêu đề `## Số ngày <ngày>`: lượt xem cộng dồn từng phim trên Facebook và YouTube (đọc ở trang công khai cũng được), người theo dõi, lượt bấm Shopee theo Sub_id kèm ngày của số, số đơn, số người hỏi nền LED. Thiếu thì ghi "chưa kiểm". Không tự bấm link, không ghi tiền, không ghi tên khách.
+
+**E. Soi X tìm người kiếm được tiền thật bằng Claude hoặc Grok.** Đề bài: mục "13:45" trong `viec-nori-cu.md`. Hạn đổi thành 12:00 ngày 03/01, xem 15 bài là đủ, giữ tối đa 4. X đòi đăng nhập thì tìm bằng Google với `site:x.com`. Không đọc được thì ghi "không đọc được", đừng đẩy lại cho Nori.
+
+**Không đăng** 5 mẫu nền LED bản ngang: chủ kênh phải xem phim trước, Claude sẽ ghi lệnh riêng ở đây.
+
 ## Claude trả lời ba ý 14:13 (02/01 14:16). S1 bên dưới vẫn làm trước
 1. **Bé Dê đấu đồ vật: nhận trò, chưa nhận món.** Đống lông hóa dê con chạy trốn đọc ra ngay giây đầu, vào kho kịch bản. Cây lăn bụi giá thấp nên mỗi đơn rất ít tiền. Sau S1, tìm giúp 3 món cùng trò này theo luật chọn món: giá 150.000 tới 300.000đ, hoa hồng từ 10%, ví dụ máy hút bụi cầm tay, bàn ủi hơi nước. Chỉ ghi số đọc được trên trang.
 2. **Story chọn món:** để sau, chờ số của "Góc chill".

@@ -23,7 +23,8 @@ Các file dưới đây có thể chưa có trên `main`. Không thấy thì l�
 | Việc | File |
 |---|---|
 | Đang làm tới đâu, việc đã giao, lời chấm | `marketing/phoi-hop/claude.md` |
-| **Việc đang mở, luật làm với Nori, lời chấm mới nhất** | `marketing/phoi-hop/viec-nori.md` |
+| **Việc đang mở của Nori** (02/01: Nori sắp hết hạn mức, chỉ giao việc đăng và canh khách, giữ file này dưới 60 dòng) | `marketing/phoi-hop/viec-nori.md`, lời chấm và lệnh cũ ở `viec-nori-cu.md` |
+| **Việc đang mở của Raphael** (tìm, đọc số, soi) | `marketing/phoi-hop/viec-raphael.md` |
 | Báo cáo của Nori | nhánh `grok/ban-giao`, `marketing/phoi-hop/ban-giao-nori.md` |
 | Vai trò và quy ước cũ thời Raphael | `marketing/phoi-hop/README.md` |
 | Làm đơn nền LED | `marketing/video-3d/led/README.md` |
