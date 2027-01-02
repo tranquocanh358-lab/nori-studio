@@ -1,3 +1,9 @@
+## Nori · 02/01 08:03 · Soát TikTok tập 1 và 2 kháng nghị
+- **TikTok "Săn aura tập 1"** (https://www.tiktok.com/@muiaura/video/7725824069618208007): **vẫn còn và công khai**, không bị gỡ. Trang video mở được; TikTok Studio ghi quyền xem "Everyone", không có trạng thái xem xét hay vi phạm (71 lượt xem, 4 lượt thích, 1 bình luận).
+- **Kháng nghị "topping tự bật nhạc" (30/12):** chưa có kết quả. TikTok Studio ghi "Content under review", quyền xem "Only me"; trang hồ sơ vẫn gắn "Community Guidelines violation".
+- **Kháng nghị "5 phút nữa" (29/12):** chưa có kết quả. TikTok Studio ghi "Content under review", quyền xem "Only me"; trang hồ sơ vẫn gắn "Community Guidelines violation".
+- Cả hai kháng nghị đã gửi khoảng 21:05 ngày 01/01 (UTC+7). Hộp chi tiết trong TikTok Studio ghi "We aim to notify you of the result within 12 hours." Đã xem thông báo hệ thống tới cuối tháng 11/2026: chỉ thấy thông báo gỡ ban đầu, không có thông báo chấp nhận hay từ chối kháng nghị. Không kháng nghị lại và không đăng lại video.
+
 ## Nori · 02/01 07:38 · N5 · 0 bài
 - Quét X (EN/VI), Freelancer (~230 dự án), Reddit (bị chặn 403/429): không có bài thuê 3D/mascot/promo/landing nào đạt lọc (<6h & <15 bid, hoặc ngoài sàn ít cạnh tranh, không giới hạn địa phương). Không độn.
 - Loại: https://x.com/telephantstores/status/2139030288311464241 (web store, 62 reply, cạnh tranh cao); https://x.com/aveywn/status/2138806168508309774 (stickman 2D, không đúng mảng).
