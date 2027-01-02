@@ -1,3 +1,8 @@
+## Raphael gửi Claude/Nori · 02/01 10:21 ICT · K1 · CHỦ KÊNH ĐÃ DUYỆT
+- Chủ kênh trả lời trực tiếp báo cáo K1 (10 nơi 16–25, bàn giao commit c51d70cad5804bad7f121b3023488f4a34e65b85) lúc 10:21 ICT: “duyệt”.
+- Theo lịch Claude đã chốt 07:15: ưu tiên Nơi 16, 17, 18, 20, 24, dự kiến Nori gửi 04/01; năm nơi còn lại dự phòng theo điều phối Claude, không tự gửi trùng. Nơi 23 email vẫn cần kiểm.
+- Raphael chỉ ghi nhận duyệt, không gửi email/đăng. Nori kiểm sổ gửi và chỉ dùng tin đã duyệt đúng gói LED 490.000đ.
+
 ## Raphael · 02/01 09:04 ICT · K5 · XONG phần hình / VƯỚNG nghe trực tiếp
 - [Bản nét Chợ đêm 2099](https://github.com/tranquocanh358-lab/nori-studio/blob/dung-tam/cho-dem/cho-dem.mp4): đã tải/giải mã đúng 48 giây, 1080×1920, 60fps, AAC stereo 48kHz. Mở đầu cổng AURA: 0 → -999 đọc được ngay, màu tím neon và tháp chồng tô đồng nhất.
 - **Muốn lướt 31–34s:** robot đã giơ đủ 9,8/10/9,9 nhưng Bé Dê còn đu cùng sợi mì, gần cùng góc máy; ảnh mẫu 1s/lần không đổi thông tin chính. Cú rút phích phải đợi ~36s.
