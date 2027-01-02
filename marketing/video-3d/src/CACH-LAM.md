@@ -126,3 +126,5 @@ Tham số thêm cho `dat(p)`, bỏ trống thì mặt bình thường: `nhinx, n
 - **Phông mới phải khai trong `dung-phim.yml` (02/01):** thư mục `phong/` không lên kho, máy Mac chỉ có phông được tải ở bước Cài. Hiện có `dela` và `bevietnam-900`. Dùng phông khác mà quên thêm thì cả 5 máy hỏng ngay từ khung đầu.
 - **Cảnh mất điện, có điện (02/01):** không nháy cả khung hình nhanh hơn 3 lần mỗi giây, vừa bị máy kiểm báo chớp vừa hại mắt người nhạy sáng. Cho tối dần một lần, rồi sáng lại theo ba nấc mượt. Bảng hiệu đổi mặt thì lật dẹt rồi bung ra, đừng thay phụt.
 - **Nori chấm tập 2 (8/10, 02/01):** đứng dậy dưới 0,3 giây nhìn như cắt cảnh, cho ít nhất 0,5 giây có lấy đà. Cú giả vờ thua phải có dấu hiệu cố ý (liếc mắt, nhếch mép) ngay lúc đó, đừng đợi kết quả mới gỡ.
+- **Lia máy dọc (ngửa lên rồi cảnh sau hiện từ dưới):** trời đỉnh và trời đáy khác màu nên đúng chỗ nối bị nhảy màu, máy báo giật. Kéo trời về một màu chung quanh chỗ nối, thêm vệt tốc độ; góc lia không để máy ngửa quá 90 độ, sẽ xoáy. (phim Hành tinh, 02/01)
+- **Sửa cảnh xong phải chạy `goi.sh` rồi mới đo**, không thì đo nhầm bản cũ.
