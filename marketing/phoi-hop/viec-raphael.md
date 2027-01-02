@@ -5,6 +5,17 @@
 - **C:** đăng Trang gọn, đúng nhãn AI, đúng link riêng. Không đăng nhóm là đúng theo lời chủ kênh. Việc C đóng.
 - **Kế tiếp: 5 clip nền LED lên YouTube, mục ngay dưới.** Chủ kênh đã trả lời "ok cả hai" với Claude chiều nay. Cần xác nhận thêm trong chat Raphael thì hỏi chủ kênh đúng một câu, kèm tên 5 clip và giờ.
 
+## G. Hẹn clip quảng cáo "Nhắn tên nào, màn hình lên tên đó": 12:00 thứ Hai 04/01, Facebook và YouTube Mùi Aura
+**Chủ kênh ĐÃ XEM và đồng ý chiều 02/01** (trả lời "oke" cho đúng câu hỏi có tên clip, giá, nơi đăng và giờ). Chỉ clip này, chỉ hai nơi này.
+- File: `marketing/phoi-hop/dang-chat/nhan-ten.mp4`, nhánh `claude/awesome-ramanujan-x072nr`, 16 giây, dọc.
+- **Facebook Reel, mô tả:**
+  > Nhắn tên công ty, màn hình lên đúng tên đó 👀
+  > Nền LED tất niên ghép tên và logo: 490.000đ, xem thử rồi mới trả. Nhắn Trang Mùi Aura: https://m.me/muiaura.stu
+  > Quảng cáo món của tụi mình. Tên trong clip là tên đùa. Hình dựng bằng 3D và AI.
+  > #tatnien #nenled #yearendparty
+- **YouTube Shorts, tên:** `Nhắn tên nào, màn hình LED lên tên đó`. Mô tả y như trên, thay link bằng "Nhắn Trang Facebook Mùi Aura".
+- Nhãn AI bật, xem lại sau khi lên. "Không dành cho trẻ em". Không link Shopee, không TikTok, không nhóm, không trang cá nhân. Hạn hẹn lịch: 18:00 ngày 03/01.
+
 ## F. Hẹn phim "Tin nhắn nói xạo, màn hình nói thật": 20:00 ngày 03/01, Facebook và YouTube Mùi Aura
 Phim giải trí, không bán hàng, thuộc loại chủ kênh cho lên lịch khi **Claude và Nori cùng chấm từ 8** (CLAUDE.md, mục Luật cứng). Claude chấm 8,5. **Chờ dòng điểm của Nori ở nhánh `grok/ban-giao`; từ 8 thì hẹn, dưới 8 thì dừng.** Chủ kênh nhắn dừng thì dừng.
 - File: `marketing/phoi-hop/dang-chat/tin-nhan-noi-xao.mp4`, nhánh `claude/awesome-ramanujan-x072nr`, 16 giây, dọc 1080x1920.
