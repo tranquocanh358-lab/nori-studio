@@ -23,7 +23,7 @@ window.ve=t=>{const n=Math.round(t*60)+Math.round(LECH*60),s=((n/60)%D+D)%D,c=$(
  // sự thật bung ra từ góc có ô chữ vừa gửi
  if(k<2){c.drawImage(moi,0,0);const z=s<5.4?cl((s-5.02)/.38)**1.6:1-em((s-5.4)/.42);if(z>0&&s<6){const q=c.createRadialGradient(516,400,0,516,400,160+900*z);q.addColorStop(0,`rgba(255,246,214,${z})`);q.addColorStop(.55,`rgba(255,222,140,${z})`);q.addColorStop(1,`rgba(255,196,90,${z*z})`);c.fillStyle=q;c.fillRect(0,0,1032,780)}}
  else if(mo<1&&cu){const X=GOC[k],r=mo*1320;c.drawImage(cu,0,0);c.save();c.beginPath();c.arc(X,800,r,0,7);c.clip();c.drawImage(moi,0,0);c.restore();c.save();c.lineWidth=54*(1-mo)+4;c.strokeStyle=`rgba(255,236,170,${1-mo*.7})`;c.shadowColor='#ffcf5a';c.shadowBlur=50;c.beginPath();c.arc(X,800,r,0,7);c.stroke();c.restore()}else c.drawImage(moi,0,0);
- g.globalAlpha=1;const ho=k>1&&mo<1&&cu;g.drawImage(ho?cu:moi,0,0,54,76);if(ho){g.globalAlpha=mo;g.drawImage(moi,0,0,54,76)}
+ g.globalAlpha=1;const ho=k&&mo<1&&cu;g.drawImage(ho?cu:moi,0,0,54,76);if(ho){g.globalAlpha=mo;g.drawImage(moi,0,0,54,76)}
  if(k&&u<1.2)p=Math.exp(-5*u)*Math.sin(u*16);$('man').style.transform=`scale(${1+.022*p})`;
  // vị trí: mỗi tin mới đẩy các tin trước lên một bậc
  let h='';const W=x=>{c.save();c.font='58px B';const d=c.measureText(x).width-1.2*x.length+89;c.restore();return d};

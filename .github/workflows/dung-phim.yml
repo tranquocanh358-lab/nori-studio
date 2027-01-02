@@ -97,11 +97,12 @@ jobs:
             if [ "$con" = 0 ]; then xong=$((${xong:-0}+1)); [ $xong -ge 3 ] && echo "mọi máy đã nghỉ mà mới có $co trên $can khung" && exit 1; fi
             sleep 5
           done; exit 1
-      - uses: actions/download-artifact@v4
-        with: {path: /tmp/k, pattern: k-*, merge-multiple: true}
+      # Lấy khung lượt cũ TRƯỚC, khung mới đè lên sau. Ngược lại thì đoạn dựng lại bị khung cũ đè mất
       - if: fromJson(needs.chia.outputs.viec).tu_luot
         uses: actions/download-artifact@v4
         with: {path: /tmp/k, pattern: k-*, merge-multiple: true, run-id: "${{ fromJson(needs.chia.outputs.viec).tu_luot }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/k, pattern: k-*, merge-multiple: true}
       - name: Ghép, kiểm, đưa lên nhánh tạm
         run: |
           [ "$(ls /tmp/k/*.jpg | wc -l)" = "$K" ]
