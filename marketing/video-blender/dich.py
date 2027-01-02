@@ -1,6 +1,6 @@
 # ảnh đích: python dich.py <thư mục hình> <ra.png> <phần trăm cỡ> <số mẫu> [tach|mo]
 import sys,os,json;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))+'/may')
-import bpy,math;from math import *;from dt import *;from de import be_de
+import bpy,math;from math import *;from dt import *;
 from bpy_extras.object_utils import world_to_camera_view as wc;from mathutils import Vector as Ve
 A,RA,PT,MAU=sys.argv[1]+'/',sys.argv[2],int(sys.argv[3]),int(sys.argv[4]);CANH=sys.argv[5] if len(sys.argv)>5 else 'tach'
 don();L,m=dienthoai(A);s=studio(mau=MAU);s.render.resolution_percentage=PT
@@ -16,17 +16,35 @@ tg=chat('tuong',(.006,.05,.05),0,.8);w=khoi((0,64,ZB-5),(200,2,90),tg)
 def phat(c,k):
     x=chat('phat',(0,0,0),0,.5,Emission_Strength=k);bsdf(x).inputs['Emission Color'].default_value=(*c,1);return x
 if CANH=='tach':
-    am=phat((1,.55,.2),14);lan=phat((.15,.75,.7),5);random.seed(11)
-    for i in range(11):
-        d=bpy.data.meshes.new('dom');P=tron(random.uniform(.35,.8),0,0,20);d.from_pydata([(x,0,y) for x,y in P],[],[tuple(range(20))]);o=bpy.data.objects.new('dom',d);o.location=(random.uniform(-22,22),random.uniform(46,60),random.uniform(1,22));them(o,None,am if i%3 else lan)
-    for i,(c,ww) in enumerate((((.16,.03,.02),9),((.015,.09,.10),8.2),((.20,.11,.03),8.6))):
-        khoi((13.5-i*.4,21,ZB+i*1.5),(ww,6.4,1.4),chat('bia',c,0,.55),.25-i*.12,.1,.2);khoi((13.5-i*.4,20.8,ZB+.15+i*1.5),(ww-.3,6.5,1.1),chat('ruot',(.6,.5,.35),0,.9),.25-i*.12,.03)
-    Z={'man':0,'khung':1.7,'loa':3.9,'pin':5.1,'mach':6.5,'camera':8.2,'sac':10.9,'lung':14.6}
+    Z={'man':0,'khung':1.9,'loa':4.4,'pin':6.0,'mach':7.9,'camera':10.3,'sac':12.3,'lung':15.2}
     for k,z in Z.items():L[k].location.z=z
-    L['lung'].rotation_euler=(radians(-9),0,0);L['lung'].location.y=-1.4;goc.rotation_euler=(0,0,radians(151));goc.location=(-.3,2.5,0)
-    e=bpy.data.objects.new('de',None);s.collection.objects.link(e);e.location=(3.95,-9.4,ZB);e.rotation_euler.z=radians(-16);e.scale=(1.22,)*3;be_de(e,(-1.55,-.55,4.0) if 0 else (1.35,-.5,1.5),(-2.15,-.5,3.5),(-.7,.9),.16)
-    mayquay((0,-46,31),(.1,0,5.75),67,50.5,.13);s.view_settings.exposure=.5
-    den('chinh',(-20,-10,26),(0,0,7),6800,9,14,(1,.80,.58));den('vien',(20,16,14),(0,0,7),7000,2.5,24,(.42,.85,1));den('truoc',(4,-34,20),(0,0,6),1700,16,14,(1,.93,.86));den('tren',(-4,22,34),(0,0,12),2600,2,24,(1,.9,.78));den('trai',(-22,10,8),(0,0,6),3800,2.5,20,(1,.6,.3));den('mat',(9,-26,13),(4.7,-9.6,3),900,6,6,(1,.88,.75));den('tuong',(0,46,8),(0,64,14),3800,26,10,(.1,.75,.7))
+    L['lung'].rotation_euler=(radians(-9),0,0);L['lung'].location.y=-.4;goc.rotation_euler=(0,0,radians(151));goc.location=(.1,.3,0)
+    mayquay((0,-46,31),(.1,0,5.9),68,48,.6);s.view_settings.exposure=.5
+    den('chinh',(-20,-10,26),(0,0,7),6800,9,14,(1,.80,.58));den('vien',(20,16,14),(0,0,7),7000,2.5,24,(.42,.85,1));den('truoc',(4,-34,20),(0,0,6),1700,16,14,(1,.93,.86));den('tren',(-4,22,34),(0,0,12),2600,2,24,(1,.9,.78));den('trai',(-22,10,8),(0,0,6),3800,2.5,20,(1,.6,.3));den('tuong',(0,46,8),(0,64,14),3800,26,10,(.1,.75,.7))
+elif CANH=='trong':  # thu nhỏ: Bé Dê đứng trong máy, tiếng ồn chui qua lỗ xuống con mic
+    Z={'man':0,'khung':0,'loa':.1,'pin':.1,'mach':.15,'camera':.25,'sac':9,'lung':3.5}
+    for k,z in Z0.items():L[k].location.z=z
+    L['camera'].location.z=Z0['camera']+.12;L['sac'].location.z=60;L['lung'].location.z=Z0['lung']+2.75;L['lung'].rotation_euler=(radians(5),0,0)
+    goc.rotation_euler=(0,0,radians(168));bpy.context.view_layer.update()
+    M=L['camera'].matrix_world@Ve((*MIC,.33));H=L['lung'].matrix_world@Ve((*MIC,.1))
+    def soi(P,r,mt_,k=0):
+        c=bpy.data.curves.new('soi','CURVE');c.dimensions='3D';c.bevel_depth=r;c.bevel_resolution=3;q=c.splines.new('NURBS');q.points.add(len(P)-1);q.use_endpoint_u=True;q.order_u=4;q.resolution_u=4
+        for a_,b_ in zip(q.points,P):a_.co=(*b_,1)
+        them(bpy.data.objects.new('soi',c),None,mt_)
+    random.seed(4);MAU_=[phat(c,k) for c,k in(((1,.20,.01),1.5),((1,.42,.03),1.5),((1,.07,.05),1.5))]
+    for i in range(20):  # sợi tiếng ồn rối ở trên, chụm lại qua lỗ, xuống mic
+        a0=random.uniform(0,6.28);f=random.uniform(5,11);b0=random.uniform(.5,1);P=[]
+        for j in range(90):
+            t=j/89;p_=H.lerp(M,(t-.5)*2) if t>.5 else Ve((H.x-2.6*(1-2*t)**1.5*b0,H.y+1.2*(1-2*t)*cos(a0),H.z+2.4*(1-2*t)**.8*(.6+.5*b0)))
+            w=(.03+.62*max(0,1-2.15*t)**1.1) if t<.5 else .03+(.10+.05*b0)*sin(pi*(t-.5)*2)**.8
+            P.append((p_.x+w*sin(f*t*5+a0),p_.y+w*cos(f*t*4.3+a0),p_.z+w*.7*sin(f*t*6.1+a0*2)))
+        soi(P,random.uniform(.004,.012),MAU_[i%3])
+    for i in range(3):
+        o=xoay(goc,[(.0,0)],0,0,0,MAU_[1],8) if 0 else None
+        K=.13+i*.1;P=[(M.x+K*cos(q/36*6.283),M.y+K*sin(q/36*6.283),M.z+.012) for q in range(38)];soi(P,.007-.0015*i,MAU_[1])
+    V=Ve((M.x+.35,M.y+.2,M.z+.95));c=V+Ve((2.9,-7.7,3.0))
+    mayquay(c,V,55,(M+Ve((.9,-.9,.9))-c).length,2.2);s.view_settings.exposure=.5
+    den('chinh',(-9,-4,7),M,330,3,4,(1,.78,.55));den('vien',(8,9,5),M,700,2,8,(.35,.85,1));den('truoc',(3,-12,6),M,170,6,5,(1,.92,.84));den('ho',(H.x,H.y,H.z+4),M,60,.5,.5,(1,.6,.25));den('tim',(-7,7,4),M,900,3,6,(.45,.35,1));den('bo',(-7,-2,5),(M.x-4,M.y+3,M.z),420,3,3,(.5,.9,1));den('pinsau',(3,16,6),(M.x,M.y+6,M.z),900,8,2,(.3,.85,.85));den('duoi',(H.x+1,H.y-3,M.z+.9),(H.x,H.y,H.z),50,3,.6,(1,.7,.45))
 else:
     for k,z in Z0.items():L[k].location.z=z
     goc.rotation_euler=(0,0,radians(158));h=goc.matrix_world

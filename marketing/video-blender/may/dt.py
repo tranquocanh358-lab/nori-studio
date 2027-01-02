@@ -62,10 +62,10 @@ def hop(cha,x,y,z0,w,h,d,m,vat=.02,ten='hop',r=.03):return tam(cha,bo(w,h,r,x,y,
 def oc(cha,x,y,z,m,r=.085):  # ốc vít 5 cạnh
     xoay(cha,[(r*.45,-.02),(r*.45,.012),(r*.55,.028),(r*.92,.028),(r,.015),(r,-.03)],x,y,z,m['thep'],32,'oc');xoay(cha,[(0,-.012),(r*.46,-.012)],x,y,z,m['den'],5,'oc2')
 def chatlieu(A):
-    m={};m['kinh_lung']=hat(chat('kinh_lung',(.030,.036,.042),.55,.33,Coat_Weight=.35,Coat_Roughness=.2),700,.05)
-    m['kinh_bong']=chat('kinh_bong',(.022,.027,.032),.4,.12,Coat_Weight=1,Coat_Roughness=.03)
-    m['thep']=chat('thep',(.72,.73,.75),1,.16);m['khung']=xuoc(chat('khung',(.42,.40,.38),1,.2),(1,1,90),.15,.27);m['thepx']=xuoc(chat('thepx',(.62,.63,.65),1,.3),(4,220,1),.2,.42)
-    m['vang']=chat('vang',(1,.68,.28),1,.22);m['dong']=chat('dong',(.93,.40,.18),1,.26);m['dongvien']=chat('dongvien',(.95,.50,.24),1,.16);m['luoimic']=hat(chat('luoimic',(.25,.14,.07),1,.4),60,1);m['den']=chat('den',(.006,.006,.007),0,.45);m['nhua_den']=hat(chat('nhua_den',(.012,.012,.014),0,.5),500,.15)
+    m={};m['kinh_lung']=hat(chat('kinh_lung',(.012,.115,.085),.35,.3,Coat_Weight=.35,Coat_Roughness=.2),700,.05)
+    m['kinh_bong']=chat('kinh_bong',(.010,.10,.074),.3,.16,Coat_Weight=1,Coat_Roughness=.03)
+    m['thep']=chat('thep',(.72,.73,.75),1,.16);m['khung']=xuoc(chat('khung',(.66,.52,.36),1,.24),(1,1,90),.15,.27);m['thepx']=xuoc(chat('thepx',(.62,.63,.65),1,.3),(4,220,1),.2,.42)
+    m['vang']=chat('vang',(1,.68,.28),1,.22);m['dong']=chat('dong',(.93,.40,.18),1,.26);m['dongvien']=chat('dongvien',(.95,.62,.30),1,.2);m['luoimic']=hat(chat('luoimic',(.25,.14,.07),1,.4),60,1);m['den']=chat('den',(.006,.006,.007),0,.45);m['nhua_den']=hat(chat('nhua_den',(.012,.012,.014),0,.5),500,.15)
     m['chip']=hat(chat('chip',(.016,.016,.018),0,.42),900,.1);m['graphit']=hat(chat('graphit',(.03,.031,.034),.6,.5),300,.12);m['su_trang']=chat('su_trang',(.72,.66,.56),0,.35);m['su_nau']=chat('su_nau',(.3,.17,.09),0,.35);m['thiec']=chat('thiec',(.8,.8,.82),1,.28)
     m['bo']=dan(chat('bo',(.02,.06,.05),0,.38,Coat_Weight=.5,Coat_Roughness=.18),A+'bo.png',2.45,7.6,1.95,2.75,A+'bo-cao.png',.5);m['canhbo']=chat('canhbo',(.10,.09,.05),0,.6)
     m['cap']=dan(chat('cap',(.2,.1,.03),0,.35,Coat_Weight=.4,Coat_Roughness=.2),A+'cap.png',1.1,1.1,0,0,A+'cap-cao.png',.25)

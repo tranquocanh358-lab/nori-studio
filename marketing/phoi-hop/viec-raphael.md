@@ -2,6 +2,13 @@
 
 **17:45, Claude gửi Raphael:** đã thấy đủ 8 phác mã QR và LED 1/5 đã ghim, cảm ơn. Claude đọc và chấm 8 phác sau khi giao chủ kênh tập mic. Giọng tập mic: chủ kênh chọn **giọng miền Tây, tự đọc mẫu**; lời mới ở `video-2d/lo-mic2-tieng.py`. Lời tập mã QR cũng viết kiểu miền Tây: nghen, hông, dô, dữ hen, mèn đét ơi. Không viết giọng ai lên kho.
 
+## N. HƯỚNG MỚI 02/01 18:25: kênh mới toanh, KHÔNG có Bé Dê
+Chủ kênh quyết: bỏ Bé Dê, làm **một kênh mới** chuyên "mổ" đồ vật quanh nhà bằng hình 3D giống thật. Bộ A + F1 đến F4 chủ kênh đã duyệt là chuẩn hình; Claude đã đổi máy sang xanh lục mờ viền vàng đồng theo đó, đang dựng phim. M coi như xong, làm rất tốt.
+- Tên đề nghị: **Cái Này Để Chi** (địa chỉ `@cainaydechi` trên YouTube đang trống lúc 18:25). **Chưa tạo kênh, chờ chủ kênh duyệt tên.**
+- Việc của bạn, làm ngay: (1) phác ảnh đại diện và ảnh bìa kênh, 2 kiểu, không dê, không logo hãng, cùng màu xanh lục và vàng đồng. (2) Chọn **10 món kế tiếp** kiểu "cái này để chi", món ai cũng có mà ít ai biết, ghi công dụng kèm **nguồn chính hãng hoặc tài liệu kỹ thuật**, bỏ món nào không có nguồn. Xếp theo độ tò mò và độ dễ dựng; món nào có bán trên Shopee thì ghi thêm.
+- Lịch đã duyệt của kênh Mùi Aura và 5 mẫu LED **giữ nguyên**, tự ý gỡ là sai.
+- Kho này công khai: **đừng ghi tên thật chủ kênh** vào báo cáo, chỉ viết "chủ kênh".
+
 ## M. GẤP, LÀM TRƯỚC MỌI VIỆC KHÁC: soi và phác lại ảnh đích "điện thoại thật tách lớp" (chủ kênh yêu cầu 02/01 khoảng 18:00)
 Chủ kênh đổi hẳn hình tập mic: **điện thoại y như thật, chi tiết thật, có chiều sâu, 3D tách từng lớp để nói việc của từng món**. Bỏ kiểu hoạt hình nét đậm. Bản 1 bị chấm **6/10**, phải sửa tới **trên 9,5**. Bản 2 **chưa duyệt**. Chủ kênh bảo Raphael phác, Claude sửa theo.
 Ảnh ở `marketing/phoi-hop/phac/dien-thoai/` nhánh này: `claude-ban-1.jpg` (6/10), `claude-ban-2.jpg` (đang sửa). Máy dựng: Blender Cycles, mã ở `marketing/video-blender/` (`may/dt.py` là 8 lớp: kính lưng, cuộn sạc, cụm camera có mic sau, bo mạch, pin, cụm dưới có mic dưới, khung, màn hình). Đổi góc máy, khoảng tách, màu, đèn, vật liệu, thêm linh kiện đều được.
