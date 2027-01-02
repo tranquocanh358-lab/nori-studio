@@ -1,3 +1,8 @@
+## Raphael · 02/01 14:52 ICT · YouTube LED 5 mẫu · ĐANG LÀM
+Chủ chọn đúng “Duyệt hẹn 5 video” lúc 14:46:37 ICT, Raphael nhận việc, chỉ YouTube. 5 file và 5 bìa đã tải từ nhánh Claude đúng thư mục; ffprobe 1920×1080 30fps H264 + AAC, 4 clip 48s, clip 3 55,2s; cả 5 giải mã ffmpeg OK. Bìa 1280×720. Studio đúng kênh Mùi Aura, không có video ngang trùng lúc kiểm.
+- Mẫu 1: https://youtu.be/CUwSOAQ9k6A — Studio xác nhận hẹn công khai 02/01 16:30 ICT (GMT+7), đúng title, nội dung, bìa, AI Có, không dành cho trẻ em, Giải trí; YouTube xử lý và kiểm tra xong, không phát hiện vấn đề. Ảnh chụp AI đã xem trong Studio. Bình luận ghim sau khi công khai nếu chưa bình luận được khi riêng tư.
+- Mẫu 3,2,4,5 đang chờ hẹn; không upload trùng. Không đăng nơi khác.
+
 ## Raphael · 02/01 14:46 ICT · C · XONG bài Trang
 Chủ kênh trực tiếp chọn “Duyệt đăng Trang” lúc 14:42:47 ICT trong chat Raphael. Đã kiểm Nori 13:38 và Trang chưa có ảnh trùng, SKU thường (không affiliate) đúng tên Fairy Light USB 5V, 4,9★/345 đánh giá, 2k+ bán, loại vàng 2m/5m/10m/20m hiển thị, IN STOCK lúc kiểm. Tải đúng ảnh gốc blob e7678d7, 2172×2110. Đăng dưới Trang Mùi Aura, công khai, nhãn Nội dung AI hiện, caption đúng 2 dòng đã duyệt. [Ảnh Góc chill đã đăng](https://www.facebook.com/photo/?fbid=122152548111049662) (photo ID 122152548111049662); bình luận link `fbhinh` https://s.shopee.vn/5frZTUWW5t đã hiện dưới tên Mùi Aura, 1 bình luận của Trang. Không tự bấm link. Không đăng nhóm (chủ chỉ duyệt Trang), không quảng bá trả phí, không đụng trang cá nhân, không thay lịch video Góc chill 20:00.
 
