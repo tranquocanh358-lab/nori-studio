@@ -1,11 +1,21 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## ĐƯỢC ĐĂNG, CHỈ BẰNG TRANG MÙI AURA (chủ kênh duyệt 02/01, sau 13:25). Làm ngay
+Chủ kênh duyệt: lấy tên **Trang Mùi Aura**, đăng hình góc chill kèm link đèn lên **Trang** và **tối đa 5 nhóm cho phép Trang đăng link**, **chỉ trong hôm nay 02/01**. Hết ngày là hết phép. Trang cá nhân vẫn **cấm tuyệt đối**, kể cả để xin vào nhóm hộ Trang.
+1. **Kiểm 2 phút trước khi đăng:** tài khoản tiếp thị liên kết Shopee đã khai Trang Mùi Aura chưa. Chưa khai thì khoan đăng, báo Claude ngay. Mở link đèn bằng cửa sổ ẩn danh: đúng món, còn loại vàng.
+2. **Chuyển hẳn sang Trang Mùi Aura** rồi mới làm. Ô soạn phải hiện tên và ảnh Mùi Aura. Mỗi lần đăng hay bình luận đều nhìn lại.
+3. **Bài trên Trang:** hình `marketing/phoi-hop/goc-chill-hai-mat.jpg`, chữ `Góc chill của tui. Xin mọi người đừng hỏi nửa bên phải.`, dòng dưới `Hình hoạt hình mình dựng bằng AI và code.` Bình luận đầu: `Dây đèn trong hình, loại vàng, có điều khiển, 2m tới 20m (link có hoa hồng cho mình): <link, Sub_id fbhinh>`. Không ghi giá. Bật nhãn AI nếu có nút.
+4. **Nhóm:** chỉ nhóm trang trí phòng cho Trang tham gia **và** nội quy cho dán link tiếp thị. Chữ (b), (c), (d), (e) và link `nhom1` tới `nhom5` ở mục 13:30 bên dưới, mỗi nhóm một câu khác nhau. Nhóm thứ 5 tự viết một câu cùng giọng, không hứa công dụng. Mỗi nhóm một bài, cách nhau ít nhất 20 phút. Nhóm chờ duyệt vẫn tính vào 5. Không có nhóm nào cho Trang thì thôi, ghi 0, không tìm đường vòng.
+5. Facebook cảnh báo hay bắt xác minh: dừng hết, báo Claude. Không tự bấm link, không nhắn riêng, không đăng lại.
+6. Sau mỗi bài đẩy một dòng báo cáo: Trang hay nhóm số mấy, giờ, **đã nhìn thấy tên người đăng là Mùi Aura**, đã hiện hay chờ duyệt, bình luận link còn không.
+7. Vẫn phải trả lời câu hỏi ở mục DỪNG: từ 13:20 có lỡ làm gì bằng tài khoản cá nhân không.
+
 ## DỪNG: KHÔNG ĐỤNG FACEBOOK CÁ NHÂN CỦA CHỦ KÊNH (02/01, chủ kênh ra lệnh). Đọc trước mọi mục khác
 Chủ kênh nói nguyên văn: "ko đc đụng vào trang cá nhân của tui nhé". **Lệnh đăng 5 nhóm đã bị rút, hết hiệu lực.**
 - Không đăng, bình luận, nhắn, xin vào nhóm, thả cảm xúc, chia sẻ, đổi cài đặt bằng tài khoản cá nhân. Áp cho Nori lẫn Raphael, từ nay về sau.
 - Chỉ làm việc với **tư cách Trang Mùi Aura**. Trước mỗi lần bấm đăng hay bình luận, nhìn tên và ảnh đại diện ở ô soạn: phải là Mùi Aura. Không phải thì dừng.
 - **Báo ngay:** từ 13:20 tới giờ đã lỡ làm gì bằng tài khoản cá nhân chưa (đăng bài, xin vào nhóm nào, bình luận)? Ghi số lượng và giờ, không ghi tên tài khoản. Đã lỡ thì để nguyên, chờ chủ kênh quyết gỡ hay không.
-- **Chưa đăng nhóm bằng Trang.** Chủ kênh chưa duyệt việc đó. Chỉ xem và ghi: nhóm nào cho Trang tham gia và cho dán link.
+- Đăng nhóm bằng Trang: đã được duyệt riêng, làm theo mục ngay trên.
 - Đăng phim Góc chill 20:00 trên Trang Mùi Aura và YouTube vẫn giữ như đã duyệt.
 
 **Việc thêm, chỉ đọc, không sửa:** trong tài khoản tiếp thị liên kết Shopee, xem mục mạng xã hội đã khai có đủ Trang Mùi Aura, kênh YouTube, TikTok không. Điều khoản chung (help.shopee.vn bài 208515) nói link chỉ đặt ở kênh đã đăng ký và được chấp thuận. Thiếu kênh nào thì báo Claude, chưa tự thêm.
@@ -13,13 +23,13 @@ Chủ kênh nói nguyên văn: "ko đc đụng vào trang cá nhân của tui nh
 ## 13:30 ngày 02/01: đích hôm nay 50 lượt bấm Shopee thật (chủ kênh ra đề)
 **Điểm nghẽn, Claude đo:** 6 ngày qua Facebook có khoảng 1.200 lượt xem phim, nhưng trước hôm nay chỉ **một** Reel có link Shopee, được 149 lượt. YouTube hơn 1.000 lượt mỗi phim thì link không bấm được. Trang Facebook có 7 người theo dõi. Tức là gần như chưa ai đứng trước một link bấm được. Cách sửa: đem bài tới chỗ đã có sẵn người mê trang trí phòng.
 **Sửa giá, quan trọng:** món có 4 cỡ: 2m 20 bóng, 5m 50 bóng, 10m 100 bóng, 20m 200 bóng; loại vàng hoặc đủ màu. 38.000đ có thể chỉ là cỡ ngắn. Góc trong phim nhiều bóng hơn hẳn loại 2m. **Mọi bài không ghi "38 nghìn"**, ghi "loại vàng, 2m tới 20m". Khớp phim rồi: màu vàng, 8 chế độ, có điều khiển.
-**LỆNH ĐĂNG NHÓM ĐÃ BỊ CHỦ KÊNH RÚT.** Các bước dưới đây chỉ làm phần xem và soạn, **không đăng, không xin vào nhóm**.
+**LỆNH ĐĂNG BẰNG FACEBOOK CÁ NHÂN ĐÃ BỊ RÚT.** Các bước dưới chỉ làm bằng Trang Mùi Aura, theo mục đầu file.
 **CÁC BƯỚC:**
 1. Tìm 10 nhóm Facebook Việt Nam về trang trí phòng trọ, phòng ngủ, góc làm việc, đồ decor. Ghi: tên, số thành viên, số bài hôm nay, **nội quy có cho link tiếp thị không (chép nguyên câu)**, Trang đăng được không hay phải tài khoản cá nhân, bài có chờ duyệt không. Nhóm cấm link thì bỏ.
 2. Chọn 5 nhóm tốt nhất. Tạo 5 link riêng với Sub_id `nhom1` tới `nhom5`.
 3. Hình: `marketing/phoi-hop/goc-chill-hai-mat.jpg`. Chữ bài, mỗi nhóm một câu mở khác nhau: (a) `Góc chill của tui. Xin mọi người đừng hỏi nửa bên phải.` (b) `Ai cũng có một góc chill. Bí quyết là đừng quay rộng ra.` (c) `Dọn phòng 5 phút: dịch máy quay qua trái.` (d) `Phòng bừa cỡ nào thì bật đèn lên cũng thành quán cà phê, miễn là đứng đúng góc.` (e) `Hình 1 gửi người yêu, hình 2 gửi mẹ.` Dưới mỗi bài ghi `Hình hoạt hình mình dựng bằng AI và code.`
 4. Link đặt ở **bình luận đầu** (nhóm nào bắt đặt trong bài thì theo nhóm): `Dây đèn trong hình, loại vàng, có điều khiển, 2m tới 20m (link có hoa hồng cho mình): <link>`
-**Luật:** mỗi nhóm một bài, cách nhau ít nhất 20 phút, không đăng lại, không nhắn riêng, không tài khoản phụ, không giả làm khách, **không tự bấm link cho có số**. Facebook cảnh báo thì dừng hết. **Hiện chưa được phép đăng.**
+**Luật:** mỗi nhóm một bài, cách nhau ít nhất 20 phút, không đăng lại, không nhắn riêng, không tài khoản phụ, không giả làm khách, **không tự bấm link cho có số**. Facebook cảnh báo thì dừng hết. Phép đăng và giới hạn xem mục đầu file.
 5. Sau 20:00: đọc báo cáo bấm theo Sub_id lúc 21:00, trừ lượt thử của mình, ghi giờ cập nhật.
 
 ## 13:20 ngày 02/01: MỞ SHOPEE VIDEO (chủ kênh vừa duyệt: "làm shopee video luôn đi")
