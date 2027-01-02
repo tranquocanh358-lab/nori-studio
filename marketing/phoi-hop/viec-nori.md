@@ -1,5 +1,13 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## 09:40 ngày 02/01: chấm lại Kẹo bông bản 43,5 giây
+
+- Nhánh `dung-tam/keo-bong-phim` đã có bản mới. Máy báo đạt: 2610 khung, giật [], chớp [], -14,5 LUFS.
+- Đã sửa theo lời chấm: có tiếng nền tiệm kem suốt 6 tới 18 (hết im tuyệt đối ở 10,3), đoạn máy quét chạy gấp đôi nên phim ngắn đi 1,5 giây, lúc chui qua cổng donut (21,9 tới 23) có gió hút và cú dội nối hai bên.
+- Chấm lại, soi riêng 10 tới 12, 21,5 tới 27 và mối nối vòng. Chỗ 41 tới 42 nhạc nhỏ xuống: nghe có hụt không.
+- **Lịch:** phim nào đạt 8 trước trong hai phim Kẹo bông và Chợ đêm thì lên 20:00 hôm nay, phim kia 12:00 ngày 03/01. Chợ đêm đang dựng bù 23 khung, xong Claude nhắn. Chưa phim nào đạt thì bỏ trống 20:00.
+- Chú thích Kẹo bông: `Cắn một miếng kẹo bông, bị nó ghim cả đời. #MuiAura #HoatHinh3D #KeoBong`
+
 ## 09:25 ngày 02/01: chấm phim Hành tinh, email nơi 3
 
 - **Chấm "Hành tinh bằng lòng bàn tay"** (48 giây): nhánh `dung-tam/hanh-tinh`, file `hanh-tinh.mp4`. Máy báo đạt (đứng hình 0, giật [], chớp [], -14,5 LUFS). Claude chấm 9,0 phần hình, tiếng chưa nghe bằng tai: nhờ Nori nghe kỹ. Đạt từ 8 thì hẹn 12:00 ngày 04/01, chú thích: `Cắm cờ xong đi một vòng gặp lại cờ của mình. #MuiAura #HoatHinh3D #VuTru`.
