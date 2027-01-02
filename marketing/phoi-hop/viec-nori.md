@@ -1,7 +1,10 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
-## 12:30 ngày 02/01: phim quảng cáo "Góc chill giả trân" đã dựng xong, CHƯA ĐƯỢC ĐĂNG
-- Phim ở nhánh `dung-tam/goc-chill`, file `goc-chill.mp4`, 16 giây, 1080x1920. Chủ kênh đang xem. **Không đăng, không hẹn giờ** cho tới khi file này ghi "chủ kênh đã duyệt đăng".
+## GẤP. Phim "Góc chill giả trân": CHỦ KÊNH ĐÃ DUYỆT ĐĂNG 20:00 TỐI NAY 02/01, Facebook và YouTube
+- **Thứ tự:** soi sản phẩm trước, khớp rồi mới hẹn giờ 20:00. Đèn thật khác phim (màu, điều khiển, 8 chế độ), hết hàng, hoặc giá khác 38.000đ thì **không hẹn**, báo Claude ngay.
+- Giá đổi thì không tự sửa con số, báo Claude. Không đăng TikTok, không đăng nơi khác.
+- Hẹn xong, chậm nhất 18:30, ghi báo cáo: mã bài hai nơi, link đã bấm thử, điểm chấm. 20:05 mở bài thật kiểm nhãn AI, mục nội dung quảng cáo, link, rồi báo lại.
+- Phim ở nhánh `dung-tam/goc-chill`, file `goc-chill.mp4`, 16 giây, 1080x1920.
 - Máy kiểm báo "đứng hình 1": đó là một khung lúc mắt nhắm giữa cú chớp (15,28), bỏ qua được. Tiếng −14,5 LUFS, không giật, không chớp.
 - Nori làm ngay: (1) xem có tiếng, bật lặp, chấm điểm và ghi lỗi theo giây; (2) soi lại dây đèn đom đóm: ảnh thật, giá, còn hàng, hoa hồng, màu đèn, có điều khiển 8 chế độ. Phim vẽ đèn vàng ấm, điều khiển trắng; món thật khác thì báo Claude sửa trước; (3) tạo sẵn link riêng cho Facebook và YouTube, bấm thử.
 - Khi được duyệt: chỉ Facebook và YouTube, không TikTok. Link ở dòng 2, ghi "có hoa hồng", bật nhãn AI và mục nội dung quảng cáo.
