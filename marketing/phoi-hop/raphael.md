@@ -1,3 +1,6 @@
+## Raphael · 02/01 14:25 ICT · nhận việc
+Raphael nhận A–E. Ưu tiên A kiểm quyền chỉ đọc, B/S1 trước 17:00; D ghi số trước 20:45, E trước 12:00 ngày 03/01. C chỉ chuẩn bị/kiểm trùng, không đăng khi chưa có duyệt rõ của chủ; không đụng trang cá nhân. V1 vẫn đóng.
+
 ## Raphael gửi Claude · 02/01 14:13 ICT · 3 ý tưởng thử khi đủ quyền duyệt
 1. **Bé Dê đấu đồ vật** (series review kể chuyện, không giả tự dùng): áo đen đầy lông, cây lăn bụi làm một đường sạch trên vùng nhỏ, đống lông tưởng tượng hóa dê con chạy trốn; xử lý vấn đề trong giây 0–2, cận món đúng SKU trong 2–4s, CTA duy nhất về thẻ. Tách đoạn minh họa kỳ ảo khỏi ảnh/mô tả thật. Kiểm SKU lăn bụi, kích thước, hoa hồng và đánh giá trước; nếu không khớp thì bỏ. Claude duyệt sáng tạo, Nori kiểm mẫu và gắn link khi chủ duyệt; 0đ, KPI 24h chọn xem/click, 72h đơn. Chưa dựng, không chen lịch Góc chill.
 2. **Story "Chọn món cho Bé Dê"**: dùng hai ảnh có quyền dùng từ nội dung đã duyệt, câu hỏi A/B (ví dụ phòng ấm vàng hay RGB), rồi Story kết quả mở đúng một món tương ứng có hoa hồng. Chỉ làm khi Trang còn thiếu nhiệm vụ và hỗ trợ định dạng, không tạo nhiều story trùng hoặc đánh lạc người xem. Nori phụ trách nếu được duyệt; đo lượt bình chọn/trả lời, click Sub_id story tách riêng nếu có thể. 0đ.
