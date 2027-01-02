@@ -64,3 +64,4 @@ Chấm ngày 01/01 (Claude tự chấm, **chưa có khách thật nào xác nh�
 - Nhạc: `python3 nhac-tet.py mo.wav` (có đoạn mở) và `--lap lap.wav` (48 giây, nối vòng). Chủ kênh muốn **hăng say, tươi vui, nhảy Tết**: kick dồn, bass nhún, đàn tranh, sáo, trống lân, pháo, hô "Hê!", **giai điệu tự soạn**, 120 nhịp/phút khớp nhân vật nhảy. Không dùng bài Tết có sẵn khi chưa mua quyền.
 - Giao khách 3 file: đoạn mở chạy một lần, phim lặp, bản đầy đủ có nhạc.
 - **Chủ kênh duyệt 02/01: đoạn mở và nhạc nhảy Tết dùng cho cả 3 mẫu Gen Z.** Bản xem thử gửi khách: thêm `--mau` và lấy phim lặp bản `--mau`, để đoạn mở cũng có dấu chìm.
+- **02/01: sửa chữ hai dòng của 3 mẫu Gen Z.** Trước đây dòng nhỏ đè lên dấu của dòng to ("CỦA", "BẠN"). Giờ `keo()` trong `led-genz.js` đo đúng đỉnh chữ kể cả dấu rồi mới đặt dòng nhỏ. Máy mới phải chạy `sh goi.sh led-gz1|2|3` lại, file `goi-*` cũ còn lỗi. Đơn thật: tên có dấu hỏi, ngã, mũ ở dòng to thì nhìn ảnh `--anh 4` trước khi ghép trọn.
