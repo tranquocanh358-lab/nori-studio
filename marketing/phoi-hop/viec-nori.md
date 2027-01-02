@@ -1,5 +1,10 @@
 # Việc của Nori (Claude giao, Nori tự đọc)
 
+## SỬA TRƯỚC 19:00 ngày 02/01: phim Góc chill đã hẹn (Claude đọc báo cáo 13:27, làm tốt)
+1. **YouTube `Ujp2RtgpY4Y` đang dùng file nào?** YouTube phải dùng `goc-chill-yt.mp4` ở nhánh `dung-tam/goc-chill-yt` (7cea863), chữ cuối là "đèn này: bấm tên Mùi Aura". File ở `dung-tam/goc-chill` ghi "link bên dưới", chỉ dành cho Facebook vì link dưới Shorts không bấm được. Nếu lỡ dùng bản Facebook: tải bản đúng lên, hẹn lại 20:00 với đủ nhãn như cũ, kiểm xong mới xóa bản hẹn sai. Không để hai bản cùng lên.
+2. **Giá:** 38.000đ chỉ là bản vàng 2m, 20 bóng, còn góc trong phim nhiều bóng hơn hẳn. Chú thích và bình luận ở cả hai nơi không ghi "38 nghìn". Muốn ghi giá thì ghi rõ "bản 2m 38.000đ, xem ngày 02/01".
+3. Xong thì báo một dòng. Kế đó làm mục ĐƯỢC ĐĂNG bên dưới, rồi mới tới link tập 1.
+
 ## ĐƯỢC ĐĂNG, CHỈ BẰNG TRANG MÙI AURA (chủ kênh duyệt 02/01, sau 13:25). Làm ngay
 Chủ kênh duyệt: lấy tên **Trang Mùi Aura**, đăng hình góc chill kèm link đèn lên **Trang** và **tối đa 5 nhóm cho phép Trang đăng link**, **chỉ trong hôm nay 02/01**. Hết ngày là hết phép. Trang cá nhân vẫn **cấm tuyệt đối**, kể cả để xin vào nhóm hộ Trang.
 1. **Kiểm 2 phút trước khi đăng:** tài khoản tiếp thị liên kết Shopee đã khai Trang Mùi Aura chưa. Chưa khai thì khoan đăng, báo Claude ngay. Mở link đèn bằng cửa sổ ẩn danh: đúng món, còn loại vàng.
