@@ -1,8 +1,8 @@
-{"lung":[1040,560,"Kính lưng","cho sóng sạc chui qua","#9fd4ff"],
-"sac":[1040,700,"Cuộn sạc không dây","hút điện từ đế sạc","#ffb27a"],
-"mic":[40,520,"Mic sau","chuyên hóng tiếng ồn","#ffe14d"],
-"mach":[1040,1010,"Bo mạch","bộ não, lọc tiếng ồn","#8ff0c0"],
-"pin":[40,1120,"Pin","nuôi cả xóm","#ffffff"],
-"khung":[1040,1290,"Khung máy","giữ cả nhà lại","#cfe0f5"],
-"loa":[40,1240,"Mic dưới, loa, cổng sạc","hốt giọng của mày","#ff9fb0"],
-"man":[40,1560,"Màn hình","ngó hoài không chán","#d8c4ff"]}
+{"lung":[40,230,"Kính lưng","cho sóng sạc chui qua","#9fd4ff",[470,372]],
+"sac":[1040,600,"Cuộn sạc","hút điện từ đế","#ffb27a",[690,800]],
+"mic":[40,500,"Mic sau","hóng tiếng ồn","#ffe14d"],
+"mach":[1040,950,"Bo mạch","bộ não","#8ff0c0",[838,905]],
+"pin":[40,1010,"Pin","nuôi cả xóm","#ffffff",[330,1110]],
+"khung":[1040,1330,"Khung máy","giữ cả nhà lại","#cfe0f5"],
+"loa":[30,1210,"Mic dưới","hốt giọng mày","#ff9fb0",[322,1388]],
+"man":[40,1640,"Màn hình","ngó hoài hông chán","#d8c4ff",[262,1590]]}
