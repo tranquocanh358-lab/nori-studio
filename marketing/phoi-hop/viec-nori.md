@@ -12,7 +12,7 @@
 Bật nhãn AI trên Reel Góc chill, xem qua hai nơi có lên đúng không. Xong nghỉ.
 
 ## 3. Hẹn phim "Nhầm màn hình": 12:00 ngày 03/01, Facebook và YouTube (chủ kênh ĐÃ DUYỆT đúng phim này)
-Làm lúc nào trong tối nay cũng được. File `led-hai.mp4`, nhánh `dung-tam/led-hai`, 16 giây. Không cần chấm điểm.
+Làm trong tối nay, **sau 15:15** (Claude đang dựng lại vì chữ trên màn LED bị đè). File `led-hai.mp4`, nhánh `dung-tam/led-hai`, 16 giây, lấy bản mới nhất trên nhánh. Lỡ hẹn bản cũ rồi thì thay bằng bản mới. Không cần chấm điểm.
 - **Facebook Reel, mô tả:**
   > Sếp đang phát biểu, màn hình chiếu nhầm 47 tấm sếp ngủ gật 💀
   > Nền LED tất niên ghép tên và logo công ty: 490.000đ, xem thử rồi mới trả. Nhắn Trang Mùi Aura: https://m.me/muiaura.stu
